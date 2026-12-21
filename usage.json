@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_output_tokens": 36345,
+      "llm_input_tokens": 188946,
       "threads_publish_calls": 14,
+      "llm_requests": 143,
+      "llm_output_tokens": 36730,
       "threads_read_calls": 38,
-      "llm_input_tokens": 185713,
-      "llm_cache_hits": 0,
-      "quota_pauses": 33,
-      "llm_requests": 141
+      "llm_cache_hits": 4,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -574,12 +574,20 @@
     "545f33e59a3162dea730207697230e9a": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 3, \"credibility\": 4, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5, \"grammar\": 8}, \"reject_reason\": \"Источник содержит обзорный отчет NASA за прошедший год без конкретной бизнес-идеи или подтвержденного рыночного спроса. Предложенная бизнес-идея является искусственной экстраполяцией редактора на общие итоги года, что нарушает правила отбора для рубрики business_idea.\"}",
       "cached_at": "2026-12-21T21:01:25+00:00"
+    },
+    "d83d53eba686389fd953be999ffb68d2": {
+      "value": "{\"title\": \"Сервис сбора налоговых форм\", \"text\": \"Налоговая служба США смягчила требования к форме W-9, разрешив бизнесу дольше использовать старые бланки и электронные подписи.\\n\\nМожно запустить нишевый B2B-сервис для локальных компаний, автоматизирующий сбор и проверку этих документов у фрилансеров по подписке.\\n\\nГлавный риск — жесткая конкуренция с универсальными платформами документооборота.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T21:16:14+00:00"
+    },
+    "a55813ca49d40a3fe5666f65c4dad484": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 6, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик предлагает идею B2B-сервиса под американскую налоговую форму W-9, при этом сама новость касается лишь смягчения бюрократических процедур Налоговой службы США для бизнеса. Предложенный продукт (автоматизация сбора W-9) не является уникальной бизнес-идеей, а существующие универсальные платформы уже решают эту задачу, что делает рынок перенасыщенным и нецелесообразным для широкой аудитории медиа.\"}",
+      "cached_at": "2026-12-21T21:16:16+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 23,
-      "estimated_minutes": 23
+      "runs": 24,
+      "estimated_minutes": 24
     }
   }
 }
