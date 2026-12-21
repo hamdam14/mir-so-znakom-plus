@@ -2,12 +2,12 @@
   "daily": {
     "2026-12-21": {
       "llm_cache_hits": 0,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
       "threads_read_calls": 30,
-      "llm_input_tokens": 169042,
-      "llm_requests": 130,
-      "llm_output_tokens": 33605
+      "llm_requests": 135,
+      "quota_pauses": 33,
+      "llm_input_tokens": 176524,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 35297
     }
   },
   "llm_cache": {
@@ -530,12 +530,32 @@
     "37ffc262e10fe8625ee550757c94c6c2": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Засухи уничтожали стада в Танзании: у местной жительницы погибло почти 50 коров. Женская финансовая группа занялась восстановлением саванны у Серенгети.\\n\\nЗа два года выжженные земли вновь покрылись травой, сохранив влагу для животных и защитив пастбища.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-21T19:46:42+00:00"
+    },
+    "680c34dc1b742aaa2108a7ee56d544cd": {
+      "value": "[\n  {\n    \"id\": \"544ee52d09de21ca\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b68454750a1faac5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9815ef7283e80763\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ed8b1d56fefb1a63\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Неполное описание и слишком узкая техническая тема без явного прорыва в заголовке\"\n  },\n  {\n    \"id\": \"be5802e17ba1fc9b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"70fa93f4996486f0\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c1e2154bf73280be\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e180e0bab236fd1f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 74,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторное исследование\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5d9b44463b86483d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 79,\n    \"interest\": 76,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторный метод, требует масштабирования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"080348784423d076\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рекламный релиз облачного сервиса и новых версий моделей\"\n  }\n]",
+      "cached_at": "2026-12-21T20:01:13+00:00"
+    },
+    "5d0198c610b539c576658e2494c5f55b": {
+      "value": "{\"text\": \"Раньше риск опасного повышения давления при беременности выявляли с трудом. Теперь анализ крови на раннем сроке помогает точно предсказать угрозу преэклампсии.\\n\\nУченые проанализировали данные более 15 тысяч женщин и выяснили: у будущих мамочек с риском осложнения тромбоциты значительно крупнее нормы. Это позволит вовремя защитить пациенток и избежать лишних лекарств.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T20:01:15+00:00"
+    },
+    "468e6e6b2f7dd34ec1ae10d7a5c288c1": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Анализ крови на раннем сроке беременности помогает предсказать риск преэклампсии — опасного состояния с высоким давлением.\\n\\nУченые изучили данные более 15 тысяч женщин и выяснили: у пациенток с повышенным риском тромбоциты значительно крупнее нормы. Открытие позволит точнее выявлять угрозу и избегать лишних лекарств.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T20:01:19+00:00"
+    },
+    "82af3aa13fe04b209da70e0f4839a4c1": {
+      "value": "{\"text\": \"Астрономы опубликовали четыре тысячи радиоснимков глубокого космоса, чья детализация в двадцать раз превосходит прежние аналоги.\\n\\nНовая технология позволила разглядеть структуру удаленных галактик и сверхмассивных черных дыр, которые раньше сливались с фоном.\\n\\nПроект объединил данные радиотелескопов нового поколения с разрешением, эквивалентным оптическим обсерваториям.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T20:01:20+00:00"
+    },
+    "a2b38735ac9ec04de26eaf1c14862923": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-21\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Космос\",\n  \"corrected_text\": \"Астрономы опубликовали четыре тысячи радиоснимков глубокого космоса, чья детализация в двадцать раз превосходит прежние аналоги. Новая технология позволила разглядеть структуру удаленных галактик и черных дыр, которые раньше сливались с фоном.\\n\\nПроект объединил данные радиотелескопов с разрешением, эквивалентным лучшим оптическим обсерваториям.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-21T20:01:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 18,
-      "estimated_minutes": 18
+      "runs": 19,
+      "estimated_minutes": 19
     }
   }
 }
