@@ -38,7 +38,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     sub.add_parser("run", help="Полный 15-минутный цикл: сбор -> фильтрация -> генерация -> публикация")
     sub.add_parser("collect", help="Только сбор, фильтрация и постановка в очередь")
     sub.add_parser("publish", help="Только публикация следующего поста по расписанию")
-    sub.add_parser("analytics", help="Сбор официальных метрик Threads и еженедельная адаптация квот")
+    p_an = sub.add_parser("analytics", help="Сбор официальных метрик Threads и еженедельная адаптация квот")
+    p_an.add_argument("--daily-only", action="store_true", help="Только ежедневный сбор метрик без недельной адаптации квот")
     sub.add_parser("healthcheck", help="Самодиагностика источников, токенов, лимитов и API")
     sub.add_parser("refresh-token", help="Продление долгоживущего токена Threads на 60 дней")
     sub.add_parser("validate-config", help="Проверка конфигурации и списка источников")
@@ -98,8 +99,11 @@ def main(argv: Optional[List[str]] = None) -> int:
         metrics_res = engine.refresh_metrics_from_threads(
             lookback_days=int(config.analytics.get("lookback_days", 7))
         )
+        if getattr(args, "daily_only", False):
+            _print_json({"mode": "daily_metrics", "metrics_refresh": metrics_res})
+            return 0
         adapt_res = engine.run_weekly_adaptation()
-        _print_json({"metrics_refresh": metrics_res, "weekly_adaptation": adapt_res})
+        _print_json({"mode": "weekly_full", "metrics_refresh": metrics_res, "weekly_adaptation": adapt_res})
         return 0
 
     if args.command == "healthcheck":

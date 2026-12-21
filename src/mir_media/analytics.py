@@ -230,5 +230,59 @@ class AnalyticsEngine:
         snaps.append(snapshot)
         analytics["snapshots"] = snaps[-52:]
         self.store.save_analytics(analytics)
+        report_md = self.build_weekly_report(snapshot)
+        try:
+            (self.store.state_dir / "weekly_report.md").write_text(report_md, encoding="utf-8")
+        except Exception as exc:
+            logger.warning("Не удалось записать weekly_report.md: %s", exc)
+        snapshot["report_markdown"] = report_md
         logger.info("Еженедельная аналитика завершена: %s", adjustment_note)
         return snapshot
+
+    @staticmethod
+    def build_weekly_report(snapshot: Dict[str, Any]) -> str:
+        """Формирует понятный еженедельный аналитический отчёт с рекомендациями по росту."""
+        summary = snapshot.get("summary", {})
+        rubrics = summary.get("rubrics", {})
+        hours = summary.get("hours", {})
+        follower_delta = summary.get("follower_delta")
+        lines = [
+            f"# Еженедельный отчёт «Мир со знаком плюс» ({snapshot.get('timestamp', '')[:10]})",
+            "",
+            f"- **Изменение квот:** {snapshot.get('note', '—')}",
+            f"- **Новые квоты/сутки:** `{snapshot.get('new_quotas', {})}`",
+            f"- **Динамика подписчиков за окно:** {follower_delta if follower_delta is not None else 'накапливаются данные'}",
+            "",
+            "## Эффективность рубрик",
+        ]
+        if rubrics:
+            ranked = sorted(rubrics.items(), key=lambda kv: kv[1].get("avg_engagement", 0), reverse=True)
+            for r, st in ranked:
+                lines.append(
+                    f"- **{r}**: постов {st.get('posts', 0)}, средняя вовлечённость **{st.get('avg_engagement', 0)}**, "
+                    f"просмотры {st.get('views', 0)}, лайки {st.get('likes', 0)}, репосты {st.get('reposts', 0)}"
+                )
+        else:
+            lines.append("- Пока недостаточно реальных публикаций за последние 7 дней.")
+
+        lines.append("")
+        lines.append("## Лучшие часы публикации (МСК)")
+        if hours:
+            top_hours = sorted(hours.items(), key=lambda kv: kv[1].get("avg_engagement", 0), reverse=True)[:3]
+            for h, st in top_hours:
+                lines.append(f"- **{h}:00 МСК** — средняя вовлечённость {st.get('avg_engagement', 0)} (постов: {st.get('posts', 0)})")
+        else:
+            lines.append("- Статистика по часам появится после первой недели публикаций.")
+
+        lines.append("")
+        lines.append("## Рекомендации по развитию аккаунта")
+        if rubrics:
+            ranked = sorted(rubrics.items(), key=lambda kv: kv[1].get("avg_engagement", 0), reverse=True)
+            top_r = ranked[0][0]
+            lines.append(f"- Лидер недели — рубрика **{top_r}**: сохраняйте короткий фактический хук в первой строке и 2–3 абзаца.")
+            if len(ranked) > 1:
+                low_r = ranked[-1][0]
+                lines.append(f"- Рубрика **{low_r}** показала меньший отклик: усильте практическую пользу в 3-м абзаце.")
+        else:
+            lines.append("- Продолжайте стабильный выпуск по расписанию (07:00–23:00 МСК, интервал ≥ 40 мин) для набора первой недельной выборки.")
+        return "\n".join(lines) + "\n"

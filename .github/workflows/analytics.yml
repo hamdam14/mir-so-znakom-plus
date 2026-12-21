@@ -1,8 +1,10 @@
-name: Weekly Analytics & Quota Adaptation
+name: Daily Metrics & Weekly Analytics Report
 
 on:
   schedule:
-    # Каждый понедельник в 05:08 UTC (08:08 Europe/Moscow — сдвинуто, чтобы не пересекаться с */15)
+    # Ежедневный сбор статистики в 20:08 UTC (23:08 МСК — сразу после окончания дневного окна)
+    - cron: '8 20 * * *'
+    # Еженедельный аналитический отчёт и мягкая адаптация квот по понедельникам в 05:08 UTC (08:08 МСК)
     - cron: '8 5 * * 1'
   workflow_dispatch:
 
@@ -15,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  weekly-analytics:
+  analytics:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
@@ -40,7 +42,7 @@ jobs:
       - name: Restore persistent state
         run: bash scripts/sync_state.sh pull
 
-      - name: Collect Threads insights and adapt rubric quotas
+      - name: Collect Threads insights (daily) & weekly report/adaptation (Mondays / manual)
         env:
           DRY_RUN: ${{ secrets.DRY_RUN || vars.DRY_RUN || 'true' }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
@@ -49,7 +51,12 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python -m mir_media.cli analytics
+        run: |
+          if [[ "${{ github.event.schedule }}" == "8 20 * * *" ]]; then
+            python -m mir_media.cli analytics --daily-only
+          else
+            python -m mir_media.cli analytics
+          fi
 
       - name: Persist state
         if: always()

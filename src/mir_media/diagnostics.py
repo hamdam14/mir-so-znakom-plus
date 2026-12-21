@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import os
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
 
@@ -125,6 +126,53 @@ class SelfDiagnostics:
         elif not self.config.dry_run:
             issues_critical.append("В рабочем режиме (DRY_RUN=false) не заданы THREADS_USER_ID / THREADS_ACCESS_TOKEN")
         report["checks"]["threads"] = token_info
+
+        # 4b. Проверка срока действия GH_SECRETS_PAT (предупреждение за 30 дней)
+        gh_pat = os.getenv("GH_SECRETS_PAT", "").strip()
+        gh_repo = os.getenv("GITHUB_REPOSITORY", "").strip()
+        gh_pat_info: Dict[str, Any] = {
+            "configured": bool(gh_pat),
+            "expires_at": meta.get("gh_pat_expires_at"),
+        }
+        if live_api_probe and gh_pat and gh_repo:
+            try:
+                import requests as _req
+
+                resp = _req.get(
+                    f"https://api.github.com/repos/{gh_repo}/actions/secrets/public-key",
+                    headers={
+                        "Authorization": f"Bearer {gh_pat}",
+                        "Accept": "application/vnd.github+json",
+                        "X-GitHub-Api-Version": "2022-11-28",
+                    },
+                    timeout=15,
+                )
+                gh_pat_info["live_status"] = resp.status_code
+                exp_hdr = resp.headers.get("github-authentication-token-expiration")
+                if exp_hdr:
+                    # Формат GitHub: "2027-12-20 21:00:00 UTC"
+                    exp_clean = exp_hdr.replace(" UTC", "+00:00").replace(" ", "T")
+                    gh_pat_info["expires_at"] = exp_clean
+                    self.store.update_meta({"gh_pat_expires_at": exp_clean})
+                if resp.status_code != 200:
+                    issues_critical.append(
+                        f"GH_SECRETS_PAT не имеет доступа к секретам репозитория (HTTP {resp.status_code})"
+                    )
+            except Exception as exc:
+                gh_pat_info["error"] = str(exc)
+
+        if gh_pat_info.get("expires_at"):
+            pat_exp_dt = parse_iso_utc(str(gh_pat_info["expires_at"]))
+            if pat_exp_dt is not None:
+                pat_days_left = (pat_exp_dt - datetime.now(timezone.utc)).total_seconds() / 86400.0
+                gh_pat_info["days_until_expiry"] = round(pat_days_left, 1)
+                if pat_days_left <= 0:
+                    issues_critical.append("Срок действия GH_SECRETS_PAT ИСТЁК — автопродление токена Threads остановлено")
+                elif pat_days_left <= 30:
+                    issues_critical.append(
+                        f"GH_SECRETS_PAT истекает через {pat_days_left:.1f} дн. — обновите Fine-Grained PAT"
+                    )
+        report["checks"]["gh_secrets_pat"] = gh_pat_info
 
         # 5. Проверка Gemini API
         gemini_info: Dict[str, Any] = {
