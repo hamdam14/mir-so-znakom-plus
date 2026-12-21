@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "quota_pauses": 33,
-      "threads_publish_calls": 12,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 154272,
+      "llm_input_tokens": 158443,
+      "threads_publish_calls": 12,
+      "llm_output_tokens": 31683,
+      "llm_requests": 123,
       "threads_read_calls": 27,
-      "llm_output_tokens": 30423,
-      "llm_requests": 120
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -490,12 +490,24 @@
     "898c67216430e513bf45012c42cd0df2": {
       "value": "{\"text\": \"Раньше рыбаки на Филиппинах боялись потерять жилье и промысел из-за масштабной стройки ветряков на море.\\n\\nТеперь власти и разработчики начали открытые консультации с общинами, чтобы учесть их интересы и сохранить рыбные места.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Конфликтная ситуация и тревога местных жителей, нет однозначного позитивного результата.\"}",
       "cached_at": "2026-12-21T19:16:42+00:00"
+    },
+    "4763e027f7934859b9ffe2c550db8b84": {
+      "value": "[\n  {\n    \"id\": \"544ee52d09de21ca\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b68454750a1faac5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a18539227cf9ecfd\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"70fa93f4996486f0\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 83,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"71a9d13482901779\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это трагедия, голод и гуманитарный кризис, что противоречит формату позитивного медиа.\"\n  },\n  {\n    \"id\": \"c1e2154bf73280be\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока лабораторные испытания технологии.\"\n  },\n  {\n    \"id\": \"e180e0bab236fd1f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 78,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Ранняя стадия лабораторных исследований.\"\n  },\n  {\n    \"id\": \"5d9b44463b86483d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 79,\n    \"interest\": 74,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторный этап исследования.\"\n  },\n  {\n    \"id\": \"d20db566c1cfc72e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d4959aa18b0d4dd2\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал фокусируется на страхах, кибератаках и панике топ-менеджеров, что не подходит под позитивный формат.\"\n  }\n]",
+      "cached_at": "2026-12-21T19:32:06+00:00"
+    },
+    "24b549d28774ab1f3c3682bd3fb25e51": {
+      "value": "{\"text\": \"Раньше влияние питания на продолжительность жизни оценивали лишь в теории. Теперь канадские ученые доказали на практике: строгое следование национальным рекомендациям снижает риск преждевременной смерти.\\n\\nИсследование охватило данные тысяч участников и показало измеримое увеличение ожидаемой продолжительности жизни при сбалансированном рационе.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 4, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Это общее описание проблемы и рассуждения о питании без конкретного нового прорывного результата или свежего события, relevance и interest ниже порога.\"}",
+      "cached_at": "2026-12-21T19:32:10+00:00"
+    },
+    "a65332eaba0b4b28846c874cda01b107": {
+      "value": "{\"text\": \"Раньше полезные свойства пальм в Бенине знали лишь местные жители, а теперь ученые составили полный каталог из 12 видов.\\n\\nИсследователи зафиксировали 246 способов применения этих деревьев — от медицины до строительства. Главный результат: власти получили точные данные для защиты редких видов от исчезновения к 2026 году.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:32:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 16,
-      "estimated_minutes": 16
+      "runs": 17,
+      "estimated_minutes": 17
     }
   }
 }
