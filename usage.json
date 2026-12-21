@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
+      "llm_cache_hits": 42,
+      "llm_input_tokens": 195151,
+      "llm_output_tokens": 37444,
+      "threads_publish_calls": 14,
       "quota_pauses": 33,
       "llm_requests": 147,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 37444,
-      "llm_cache_hits": 36,
-      "llm_input_tokens": 195151,
-      "threads_publish_calls": 14
+      "threads_read_calls": 38
     }
   },
   "llm_cache": {
@@ -602,8 +602,8 @@
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 30,
-      "estimated_minutes": 30
+      "runs": 31,
+      "estimated_minutes": 31
     }
   }
 }
