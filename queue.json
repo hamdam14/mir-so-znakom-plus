@@ -715,6 +715,36 @@
       "event_date": "2026-12-21",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "d23a3c7bf3f3a2ae",
+      "idempotency_key": "5fb85828772441165ff7ff5e",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nЭнтузиаст создал автономный headless AI-клиент для умных часов на Wear OS без использования браузера, Chromium и WebView. Проект упакован в APK размером всего 1,1 МБ и работает без тяжелых зависимостей после обновления протокола duck.ai.\n\nРазработка обошлась без Node.js и Gradle благодаря чистому JavaScript-модулю.\n\nИсточник: https://habr.com/ru/articles/1123268",
+      "source_url": "https://habr.com/ru/articles/1123268/?utm_campaign=1123268&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "c5f7c488d8593eb5",
+      "title": "HTTP 418: I’m a watch — запускаем headless AI-клиент без браузера на Wear OS в APK на 1.1 МБ",
+      "quality_score": 88.3,
+      "significance_score": 65.2,
+      "interest_score": 76.4,
+      "format_name": "workflow_change",
+      "created_at": "2026-12-21T18:31:16+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "c3c3a8255151cc9efd2baa81c25ba6e8",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-21",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

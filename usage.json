@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_input_tokens": 126402,
-      "threads_publish_calls": 10,
       "threads_read_calls": 23,
-      "llm_output_tokens": 23760,
+      "llm_requests": 107,
       "llm_cache_hits": 0,
-      "llm_requests": 100,
-      "quota_pauses": 33
+      "quota_pauses": 33,
+      "llm_output_tokens": 25748,
+      "threads_publish_calls": 10,
+      "llm_input_tokens": 135629
     }
   },
   "llm_cache": {
@@ -410,12 +410,40 @@
     "6da9c40fa1352d20cfb0cda2b583d946": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышла новая версия языковой модели LFM3 с поддержкой алгоритма ускорения DFlash2. На обычных ноутбуках и смартфонах генерация текста стала работать до 4,5 раз быстрее.\\n\\nОбновление полностью оптимизировано для работы на пользовательских устройствах без отправки данных на удаленные серверы. Исходный код и модель доступны в открытом доступе на Hugging Face.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-21T18:16:53+00:00"
+    },
+    "a8f30f4850afdbb0728166041fdb4337": {
+      "value": "[\n  {\n    \"id\": \"a11ce90a8652aa4d\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Доклиническое исследование на ранней стадии\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5d9b44463b86483d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторное исследование\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b1fd01e3efc2c34f\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 79,\n    \"interest\": 74,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Требуются дальнейшие клинические подтверждения\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c5f7c488d8593eb5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инженерный эксперимент для энтузиастов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a174fb2f6b827e5f\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие советы по кибербезопасности без прорывного технологического события\"\n  },\n  {\n    \"id\": \"3529a6c85985eb1a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f9d2c2e21a25d825\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Дизайнерское эссе, слишком узкая тема\"\n  },\n  {\n    \"id\": \"5b61b01275d7e861\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Авторская колонка/мнение, нет конкретного ИИ-новостного повода\"\n  },\n  {\n    \"id\": \"5ecd5d25a0953553\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Забавный курьез в сообществе разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"41ba41cfc5e923fd\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Промо-релиз коммерческого ПО\"\n  }\n]",
+      "cached_at": "2026-12-21T18:31:11+00:00"
+    },
+    "170c55d57c9e2e54bd3709ab65fecaef": {
+      "value": "{\"text\": \"Ученые создали антитело, которое лишает раковые клетки возможности обманывать иммунитет ложными молекулярными сигналами. В доклинических тестах препарат помог защитным клеткам организма сохранить силы и эффективно атаковать опухоль.\\n\\nСледующим этапом станут клинические испытания на пациентах.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Доклиническое исследование на ранней стадии, нет реального результата лечения людей на текущий момент\"}",
+      "cached_at": "2026-12-21T18:31:12+00:00"
+    },
+    "e4fc286df523585bc2b89a38c7372dd0": {
+      "value": "{\"text\": \"Энтузиаст собрал headless AI-клиент для умных часов на Wear OS без использования браузера, Chromium и WebView.\\n\\nВесь проект упакован в APK размером 1.1 МБ и работает автономно после обновления протокола duck.ai, обойдясь без тяжелых зависимостей и Node.js.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T18:31:14+00:00"
+    },
+    "56596ff78247a61050e5b41a02df8e4f": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Энтузиаст создал автономный headless AI-клиент для умных часов на Wear OS без использования браузера, Chromium и WebView. Проект упакован в APK размером всего 1,1 МБ и работает без тяжелых зависимостей после обновления протокола duck.ai.\\n\\nРазработка обошлась без Node.js и Gradle благодаря чистому JavaScript-модулю.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T18:31:16+00:00"
+    },
+    "9ec9ed3a6c6bf22e62c0abae73c8cc43": {
+      "value": "{\"text\": \"Ученые нашли способ точнее прогнозировать выживаемость при раке желудка. Анализ жидкости из брюшной полости дает более полную картину болезни, чем традиционная биопсия опухоли.\\n\\nМетод уже протестирован на пациентах с запущенной стадией заболевания.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Раннее исследование на животных или малой выборке, нет конкретного готового результата для пациентов, новость носит чисто научный характер без доказанного улучшения качества жизни на текущий момент.\"}",
+      "cached_at": "2026-12-21T18:31:18+00:00"
+    },
+    "4c54cfcf675dc20f2656d77026d51c13": {
+      "value": "{\"text\": \"Появился новый отчет аналитиков Omdia по игровой индустрии за 2026 год. Впервые в статистике Unreal Engine обошел Unity по популярности среди студий.\\n\\nПри этом 77% разработчиков называют текущую ситуацию на рынке видеоигр сложной.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 6, \"credibility\": 7, \"interest\": 7, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Новость скорее игровая индустрия, а не про практическое применение ИИ, агентов или новые языковые модели. Низкая релевантность ИИ-рубрике.\"}",
+      "cached_at": "2026-12-21T18:31:21+00:00"
+    },
+    "e21d5ba87bc70fd6c9656e228daddc73": {
+      "value": "{\"text\": \"Разработчик в шутку предложил компании Anthropic удалить их собственный язык программирования Rattle. Этот пулл-реквест набрал рекордное число одобрений в истории GitHub.\\n\\nБолее полутора тысяч специалистов официально поддержали шутку на ревью. Из-за огромного наплыва пользователей страница репозитория временами перестает загружаться без авторизации.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 6, \"credibility\": 9, \"interest\": 7, \"usefulness\": 5, \"naturalness\": 9}, \"reject_reason\": \"Мелкий курьез без практической пользы для работы или учебы, низкий балл релевантности для полезного ИИ-медиа.\"}",
+      "cached_at": "2026-12-21T18:31:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 12,
-      "estimated_minutes": 12
+      "runs": 13,
+      "estimated_minutes": 13
     }
   }
 }
