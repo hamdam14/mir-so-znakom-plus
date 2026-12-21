@@ -1,12 +1,12 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_input_tokens": 188946,
-      "threads_publish_calls": 14,
-      "llm_requests": 143,
-      "llm_output_tokens": 36730,
+      "llm_input_tokens": 192354,
       "threads_read_calls": 38,
-      "llm_cache_hits": 4,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 37093,
+      "llm_cache_hits": 8,
+      "llm_requests": 145,
       "quota_pauses": 33
     }
   },
@@ -582,12 +582,20 @@
     "a55813ca49d40a3fe5666f65c4dad484": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 6, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик предлагает идею B2B-сервиса под американскую налоговую форму W-9, при этом сама новость касается лишь смягчения бюрократических процедур Налоговой службы США для бизнеса. Предложенный продукт (автоматизация сбора W-9) не является уникальной бизнес-идеей, а существующие универсальные платформы уже решают эту задачу, что делает рынок перенасыщенным и нецелесообразным для широкой аудитории медиа.\"}",
       "cached_at": "2026-12-21T21:16:16+00:00"
+    },
+    "d053ef83dddd0bfde2e2c854be7f47c9": {
+      "value": "{\n  \"title\": \"Сервис финансового планирования для малых зарплат\",\n  \"text\": \"В новом году почти треть американских штатов поднимает минимальную оплату труда, что затронет миллионы работников с возросшими доходами.\\n\\nГипотеза: запустить мобильное приложение для микросбережений и распределения небольших прибавок к зарплате. Модель — freemium с подпиской на автоматическое бюджетирование.\\n\\nГлавный риск — высокая конкуренция с крупными финтех-гигантами.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-21T21:31:03+00:00"
+    },
+    "bf6634ee31c276dc982d7a320f2e7374": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 4, \"grammar\": 5}, \"reject_reason\": \"Черновик подменяет новость об изменении минимальной зарплаты в США искусственной бизнес-идеей про мобильное приложение, выдавая рыночные домыслы за проверенную бизнес-модель.\"}",
+      "cached_at": "2026-12-21T21:31:09+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 24,
-      "estimated_minutes": 24
+      "runs": 25,
+      "estimated_minutes": 25
     }
   }
 }

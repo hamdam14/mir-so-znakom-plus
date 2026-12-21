@@ -8943,6 +8943,39 @@
       "published_at": "2026-12-21T21:14:09+00:00",
       "fetched_at": "2026-12-21T21:16:06+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "66a063bf453f18ec": {
+      "id": "66a063bf453f18ec",
+      "source_id": "space_com",
+      "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
+      "canonical_url": "https://space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86",
+      "content_hash": "03e2af3c982d123ac5e5466f38e4ff1e",
+      "simhash": 3834633953781387839,
+      "tokens": [
+        "aliens",
+        "termina",
+        "actor",
+        "lance",
+        "henriks",
+        "died",
+        "family",
+        "friends",
+        "remembe",
+        "his",
+        "generou",
+        "spirit",
+        "impish",
+        "often",
+        "irrever",
+        "sense",
+        "humor",
+        "fearles",
+        "heart"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-21T21:19:08+00:00",
+      "fetched_at": "2026-12-21T21:31:00+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -9297,7 +9330,8 @@
     "https://producthunt.com/products/readwise": "7ba74abf059f7555",
     "https://github.com/DeHor-Labs/mcp-fiscal-brasil": "4b73f7d7529ff578",
     "https://github.com/anasfik/openai": "c0e01f66ae9f3925",
-    "https://github.com/1jehuang/jcode": "af371529a689c7e6"
+    "https://github.com/1jehuang/jcode": "af371529a689c7e6",
+    "https://space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86": "66a063bf453f18ec"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -9651,6 +9685,7 @@
     "3a9a864e43bfd0378762e70fc36fa6f8": "7ba74abf059f7555",
     "1da00fd33c8f95208a0a89179dcd0293": "4b73f7d7529ff578",
     "8ceecce9e7ad33df9475b94fca374942": "c0e01f66ae9f3925",
-    "1828ce98732849006b48e3c1994c00c6": "af371529a689c7e6"
+    "1828ce98732849006b48e3c1994c00c6": "af371529a689c7e6",
+    "03e2af3c982d123ac5e5466f38e4ff1e": "66a063bf453f18ec"
   }
 }
