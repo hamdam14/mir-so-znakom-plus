@@ -99,6 +99,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "519a2a15c67e4053",
+      "idempotency_key": "5f0bc9a69789bd0ad7f0d796",
+      "media_id": "18130982131672216",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhOLndFGvcV",
+      "rubric": "good_news",
+      "title": "Opioid prescribing falls after doctors are asked to justify treatment",
+      "text": "🌍 Хорошие новости\n\nОбычное всплывающее окно в электронной карте пациента помогло врачам снизить число выписываемых опиоидных препаратов.\n\nИсследование в JAMA Internal Medicine показало: когда медиков попросили просто обосновать назначение, объем рецептов заметно сократился.\n\nИсточник: https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html",
+      "source_name": "Medical Xpress",
+      "published_at": "2026-12-21T19:01:44+00:00",
+      "published_local_hour": 22,
+      "format_name": "human_impact",
+      "content_hash": "307bb2e1180d2858192e71571887fd7a",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -130,6 +150,12 @@
       "media_id": "18354128074253676",
       "published_at": "2026-12-21T18:17:01+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "5f0bc9a69789bd0ad7f0d796": {
+      "media_id": "18130982131672216",
+      "published_at": "2026-12-21T19:01:44+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
