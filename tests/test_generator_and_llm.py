@@ -87,6 +87,7 @@ def test_post_generator_with_mocked_gemini_news_and_business_idea(app_config, st
 
     gemini = GeminiClient(app_config, budget, api_key="test-key-123456", session=session)
     app_config.raw["llm"]["min_seconds_between_calls"] = 0.0
+    app_config.raw["style"]["enable_independent_editor_review"] = False
     gen = PostGenerator(app_config, store, gemini=gemini)
 
     item = enrich_dedup_fields(

@@ -9,7 +9,7 @@ permissions:
 jobs:
   preview-batch:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
 
     steps:
       - name: Checkout main
@@ -27,13 +27,14 @@ jobs:
           pip install -r requirements.txt
           pip install --no-deps -e .
 
-      - name: Generate 5 preview posts per rubric (zero Threads API calls, zero state writes)
+      - name: Generate 5 diverse high-quality preview posts per rubric (2-layer audit, ZERO Threads publish)
         env:
           DRY_RUN: "true"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python3 - <<'PY'
           import json, tempfile
+          from collections import Counter
           from pathlib import Path
           from mir_media.budget import BudgetGuard
           from mir_media.collectors.manager import CollectorManager
@@ -46,12 +47,11 @@ jobs:
           from mir_media.storage import StateStore
 
           config = load_config()
-          # Временное изолированное хранилище — НЕ трогаем ветку state и ничего не шлём в Threads
           with tempfile.TemporaryDirectory() as td:
               config.raw["storage"]["state_dir"] = td
-              config.raw["llm"]["free_tier_guards"]["max_requests_per_run"] = 35
-              config.raw["llm"]["free_tier_guards"]["max_requests_per_day"] = 90
-              config.raw["llm"]["min_seconds_between_calls"] = 1.5
+              config.raw["llm"]["free_tier_guards"]["max_requests_per_run"] = 85
+              config.raw["llm"]["free_tier_guards"]["max_requests_per_day"] = 120
+              config.raw["llm"]["min_seconds_between_calls"] = 1.2
 
               store = StateStore(Path(td))
               store.ensure_initialized()
@@ -64,60 +64,105 @@ jobs:
               enriched = [enrich_dedup_fields(it) for it in items]
               accepted, _ = filter_and_score_items(enriched, config, gemini_client=None, skip_llm=True)
 
-              by_rubric = {"good_news": [], "innovations": [], "ai_news": []}
+              by_rubric = {"good_news": [], "innovations": [], "ai_news": [], "business_idea": []}
               for it, fa in accepted:
                   if fa.rubric in by_rubric:
                       by_rubric[fa.rubric].append((it, fa))
 
+              # Разнообразим порядок источников (round-robin по source_id), чтобы один сайт не занимал всю ленту
+              def diversify(pairs):
+                  buckets = {}
+                  for it, fa in pairs:
+                      buckets.setdefault(it.source_id, []).append((it, fa))
+                  out = []
+                  while any(buckets.values()):
+                      for sid in list(buckets.keys()):
+                          if buckets[sid]:
+                              out.append(buckets[sid].pop(0))
+                  return out
+
+              for r in by_rubric:
+                  by_rubric[r] = diversify(by_rubric[r])
+
               results = {"good_news": [], "innovations": [], "ai_news": [], "business_idea": []}
+              rejected_counts = Counter()
               used_urls = set()
 
               for rubric in ("good_news", "innovations", "ai_news"):
+                  gh_used = 0
+                  source_used = Counter()
                   for it, fa in by_rubric[rubric]:
                       if len(results[rubric]) >= 5:
                           break
+                      canon = (it.canonical_url or it.url or "").split("?")[0].rstrip("/")
+                      if canon in used_urls:
+                          continue
+                      is_gh = it.source_id == "github_trending_ai" or "github.com/" in canon.lower()
+                      # Жёстко: GitHub <= 15% в ai_news (в выборке из 5 максимум 1 — или 0, если хватает СМИ) и 0 в innovations
+                      if rubric == "ai_news" and is_gh and gh_used >= 1:
+                          continue
+                      if rubric == "innovations" and is_gh:
+                          continue
+                      if source_used[it.source_id] >= 2:
+                          continue
                       ok_url, _ = verify_source_url_live(it.url)
                       if not ok_url:
                           continue
                       post = generator.generate_news_post(it, fa)
-                      if post is not None:
-                          results[rubric].append({
-                              "title": post.title,
-                              "source_url": post.source_url,
-                              "len": len(post.text),
-                              "text": post.text,
-                          })
-                          used_urls.add(it.canonical_url)
-
-              # 5 тестовых бизнес-идей на основе 5 разных свежих проверенных трендов/источников
-              trend_pool = []
-              for r in ("ai_news", "innovations", "good_news"):
-                  for it, _ in by_rubric[r]:
-                      if it.canonical_url not in used_urls:
-                          trend_pool.append(it)
-              # Если свободных не хватило, добавим оставшиеся из принятых
-              for it, _ in accepted:
-                  if it not in trend_pool:
-                      trend_pool.append(it)
-
-              day_idx = 1
-              for it in trend_pool:
-                  if len(results["business_idea"]) >= 5:
-                      break
-                  ok_url, _ = verify_source_url_live(it.url)
-                  if not ok_url:
-                      continue
-                  post = generator.generate_business_idea(local_date_str=f"2026-12-{10+day_idx:02d}", trend_item=it)
-                  day_idx += 1
-                  if post is not None:
-                      results["business_idea"].append({
-                          "title": post.title,
+                      if post is None:
+                          rejected_counts[rubric] += 1
+                          continue
+                      results[rubric].append({
+                          "source_name": post.source_name,
                           "source_url": post.source_url,
-                          "score_10": round(post.quality_score / 10.0, 1),
+                          "event_date": post.event_date,
+                          "topic_tag": post.topic_tag,
+                          "editorial_score": post.editorial_score,
                           "len": len(post.text),
                           "text": post.text,
                       })
+                      used_urls.add(canon)
+                      source_used[it.source_id] += 1
+                      if is_gh:
+                          gh_used += 1
 
-              print("BATCH_USAGE=" + json.dumps(budget.daily_summary(), ensure_ascii=False))
+              # Бизнес-идеи из профильных бизнес/e-commerce/retail/startups источников (разнообразие, не только ИИ!)
+              biz_source_used = Counter()
+              day_idx = 1
+              for it, _ in by_rubric["business_idea"] + by_rubric["innovations"] + by_rubric["good_news"]:
+                  if len(results["business_idea"]) >= 5:
+                      break
+                  canon = (it.canonical_url or it.url or "").split("?")[0].rstrip("/")
+                  if canon in used_urls:
+                      continue
+                  if biz_source_used[it.source_id] >= 1:
+                      continue
+                  ok_url, _ = verify_source_url_live(it.url)
+                  if not ok_url:
+                      continue
+                  post = generator.generate_business_idea(local_date_str=f"2026-12-{day_idx:02d}", trend_item=it)
+                  day_idx += 1
+                  if post is None:
+                      rejected_counts["business_idea"] += 1
+                      continue
+                  results["business_idea"].append({
+                      "title": post.title,
+                      "source_name": post.source_name,
+                      "source_url": post.source_url,
+                      "event_date": post.event_date,
+                      "topic_tag": post.topic_tag,
+                      "editorial_score": post.editorial_score,
+                      "len": len(post.text),
+                      "text": post.text,
+                  })
+                  used_urls.add(canon)
+                  biz_source_used[it.source_id] += 1
+
+              print("BATCH_STATS=" + json.dumps({
+                  "sources_ok": stats.get("ok_sources"),
+                  "sources_total": stats.get("total_sources"),
+                  "rejected_by_quality_gate": dict(rejected_counts),
+                  "usage": budget.daily_summary(),
+              }, ensure_ascii=False))
               print("BATCH_RESULTS_JSON=" + json.dumps(results, ensure_ascii=False))
           PY

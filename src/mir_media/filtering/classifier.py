@@ -52,6 +52,11 @@ HIGH_SIGNAL_TERMS = [
 
 def classify_rubric_heuristic(item: NewsItem) -> str:
     """Определяет наиболее подходящую рубрику по ключевым словам и подсказке источника."""
+    if item.rubric_hint == "business_idea":
+        return "business_idea"
+    # GitHub-репозитории не должны попадать в рубрику «Инновации» — только в ai_news (в пределах лимита 15%)
+    if item.source_id == "github_trending_ai" or "github.com/" in (item.canonical_url or item.url or "").lower():
+        return "ai_news"
     text = f"{item.title} {item.summary[:400]}".lower()
     scores = {"good_news": 0.0, "innovations": 0.0, "ai_news": 0.0}
 
@@ -109,17 +114,14 @@ def score_item_heuristic(item: NewsItem) -> FilterAssessment:
     signal_hits = sum(1 for term in HIGH_SIGNAL_TERMS if term in text_lower)
     significance += min(16.0, signal_hits * 4.0)
 
-    # Бонус от живых метрик HN / GitHub
+    # Бонус от живых метрик HN; популярность GitHub-репозитория сама по себе новостью НЕ является
     hn_score = int(item.extra.get("hn_score", 0) or 0)
     if hn_score >= 250:
-        significance += 10.0
-    elif hn_score >= 120:
-        significance += 5.0
-    gh_stars = int(item.extra.get("stars", 0) or 0)
-    if gh_stars >= 1000:
         significance += 8.0
-    elif gh_stars >= 300:
+    elif hn_score >= 120:
         significance += 4.0
+    if item.source_id == "github_trending_ai":
+        significance -= 6.0
 
     # Оценка интереса аудитории
     interest = 48.0 + min(10, max(1, item.source_priority)) * 2.2

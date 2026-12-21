@@ -537,10 +537,159 @@ sources:
     url: "https://api.github.com/search/repositories"
     rubric_hint: ai_news
     language: en
-    priority: 8
-    is_primary_source: true
+    priority: 5
+    is_primary_source: false
     enabled: true
     params:
-      query: "topic:ai stars:>200"
-      lookback_days: 14
-      per_page: 8
+      query: "topic:ai stars:>300"
+      lookback_days: 7
+      per_page: 4
+
+  # --------------------------------------------------------------------------
+  # РАСШИРЕНИЕ ИСТОЧНИКОВ: МЕЖДУНАРОДНЫЕ СМИ, НАУКА, ЭКОЛОГИЯ, РОБОТОТЕХНИКА,
+  # ЭНЕРГЕТИКА, БИЗНЕС, E-COMMERCE, СТАРТАПЫ И ПОТРЕБИТЕЛЬСКИЕ ТРЕНДЫ
+  # (все проверены HTTP 200 + валидный RSS 21.12.2026)
+  # --------------------------------------------------------------------------
+  - id: bbc_science_env
+    name: "BBC Science & Environment"
+    type: rss
+    url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+    rubric_hint: good_news
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: un_news
+    name: "UN News"
+    type: rss
+    url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
+    rubric_hint: good_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: electrek_ev
+    name: "Electrek (EV & Clean Energy)"
+    type: rss
+    url: "https://electrek.co/feed/"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: robot_report
+    name: "The Robot Report"
+    type: rss
+    url: "https://www.therobotreport.com/feed/"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: naked_science
+    name: "Naked Science"
+    type: rss
+    url: "https://naked-science.ru/feed"
+    rubric_hint: innovations
+    language: ru
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: ars_tech
+    name: "Ars Technica — Technology"
+    type: rss
+    url: "https://feeds.arstechnica.com/arstechnica/technology-lab"
+    rubric_hint: ai_news
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  # --------------------------------------------------------------------------
+  # РУБРИКА: БИЗНЕС-ИДЕИ И РЫНОЧНЫЕ ТРЕНДЫ (business_idea — не только ИИ!)
+  # Онлайн-бизнес, e-commerce, локальные услуги, микро-SaaS, потребительские ниши
+  # --------------------------------------------------------------------------
+  - id: tc_startups
+    name: "TechCrunch — Startups"
+    type: rss
+    url: "https://techcrunch.com/category/startups/feed/"
+    rubric_hint: business_idea
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: tc_commerce
+    name: "TechCrunch — Commerce & E-commerce"
+    type: rss
+    url: "https://techcrunch.com/category/commerce/feed/"
+    rubric_hint: business_idea
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: retail_dive
+    name: "Retail Dive"
+    type: rss
+    url: "https://www.retaildive.com/feeds/news/"
+    rubric_hint: business_idea
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: fast_company
+    name: "Fast Company"
+    type: rss
+    url: "https://www.fastcompany.com/latest/rss"
+    rubric_hint: business_idea
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: entrepreneur
+    name: "Entrepreneur"
+    type: rss
+    url: "https://www.entrepreneur.com/latest.rss"
+    rubric_hint: business_idea
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: yc_blog
+    name: "Y Combinator Blog"
+    type: rss
+    url: "https://www.ycombinator.com/blog/rss/"
+    rubric_hint: business_idea
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: sifted_eu
+    name: "Sifted — European Startups"
+    type: rss
+    url: "https://sifted.eu/feed"
+    rubric_hint: business_idea
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: habr_business
+    name: "Habr — Продукты и бизнес"
+    type: rss
+    url: "https://habr.com/ru/rss/hubs/pm/articles/all/"
+    rubric_hint: business_idea
+    language: ru
+    priority: 8
+    is_primary_source: false
+    enabled: true

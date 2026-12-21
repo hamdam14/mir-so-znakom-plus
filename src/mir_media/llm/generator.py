@@ -61,7 +61,7 @@ BANNED_BIZ_TEMPLATE_RE = re.compile(
     r"(?im)^\s*(проблема|аудитория|mvp|монетизация|сложность(\s+запуска)?)\s*:"
 )
 
-# Нейросетевые штампы, снижающие редакционную оценку качества
+# Нейросетевые штампы и шаблонные пустые концовки, снижающие редакционную оценку качества
 AI_CLICHE_PATTERNS = [
     re.compile(r"(?i)это\s+важный\s+шаг"),
     re.compile(r"(?i)открывает\s+новые\s+горизонты"),
@@ -70,7 +70,27 @@ AI_CLICHE_PATTERNS = [
     re.compile(r"(?i)настоящий\s+прорыв"),
     re.compile(r"(?i)золотая\s+жила"),
     re.compile(r"(?i)пассивный\s+доход"),
+    re.compile(r"(?i)такие\s+поступки\s+показывают"),
+    re.compile(r"(?i)такой\s+подход\s+приближает"),
+    re.compile(r"(?i)это\s+поможет\s+разработчикам"),
+    re.compile(r"(?i)это\s+поможет\s+вовремя\s+спасти"),
+    re.compile(r"(?i)простой\s+продукт\s+делает"),
+    re.compile(r"(?i)будущих\s+мамочек"),
+    re.compile(r"(?i)ценный\s+вклад\s+в\s+общее\s+дело"),
+    re.compile(r"(?i)праздничного\s+настроения,\s+а\s+не\s+новые\s+научные"),
 ]
+
+# Необоснованные медицинские обещания и прямые врачебные рекомендации
+MEDICAL_PROMISE_RE = re.compile(
+    r"(?i)(гарантированно\s+вылеч|полностью\s+излеч|защитит\s+(вас|организм|будущих|от\s+рака|от\s+тяж[её]лых)|"
+    r"пейте\s+каждый\s+день|принимайте\s+ежедневно|заменит\s+врач|избавит\s+от\s+болезн)"
+)
+
+# Программный контроль грубых опечаток и пропусков слов в русском тексте
+RUSSIAN_GRAMMAR_BUG_RE = re.compile(
+    r"(?i)(\bискусственный\s+(научился|помогает|создал|смог|стал)\b|"
+    r"\bшстнадцать\b|\bструкртирован|\b(\w{4,})\s+\3\b)"
+)
 
 
 # Встроенный банк проверенных качественных гипотез-резервов (используется ТОЛЬКО в DRY_RUN без GEMINI_API_KEY)
@@ -115,10 +135,16 @@ def evaluate_editorial_quality(
         if len(BANNED_BIZ_TEMPLATE_RE.findall(text)) >= 2:
             return False, 4.0, "banned_business_idea_template"
 
+    if MEDICAL_PROMISE_RE.search(text):
+        return False, 3.0, "unsafe_medical_promise_or_advice"
+
+    if RUSSIAN_GRAMMAR_BUG_RE.search(text):
+        return False, 5.0, "russian_grammar_or_typo_detected"
+
     criteria = ("relevance", "credibility", "interest", "usefulness", "naturalness")
     if isinstance(payload_scores, dict) and payload_scores:
         vals: Dict[str, float] = {}
-        for k in criteria:
+        for k in ("relevance", "credibility", "interest", "usefulness", "naturalness", "grammar"):
             raw_v = payload_scores.get(k)
             if raw_v is None:
                 continue
@@ -126,9 +152,11 @@ def evaluate_editorial_quality(
                 vals[k] = max(1.0, min(10.0, float(raw_v)))
             except (TypeError, ValueError):
                 continue
-        if len(vals) == len(criteria):
+        if all(c in vals for c in criteria):
             if vals["credibility"] < 8.0:
                 return False, round(sum(vals.values()) / len(vals), 2), f"low_credibility({vals['credibility']})"
+            if "grammar" in vals and vals["grammar"] < 8.0:
+                return False, round(sum(vals.values()) / len(vals), 2), f"low_grammar({vals['grammar']})"
             lowest_k, lowest_v = min(vals.items(), key=lambda kv: kv[1])
             if lowest_v < 7.0:
                 return False, round(sum(vals.values()) / len(vals), 2), f"low_{lowest_k}({lowest_v})"
@@ -259,6 +287,74 @@ class PostGenerator:
         )
         return clean_post_text(text, self.config)
 
+    def _run_independent_editor_review(
+        self,
+        draft_text: str,
+        raw_source: str,
+        rubric: str,
+        max_chars: int,
+        cache_key_seed: str,
+    ) -> Tuple[bool, str, float, Optional[str], Optional[str], str]:
+        """Независимый аудит черновика шеф-редактором:
+        проверяет орфографию/грамматику, свежесть и дату события, медицинскую безопасность,
+        отсутствие штампов, подбирает тематический topic_tag и выставляет итоговую оценку >= 8.0/10.
+        """
+        if not self.config.style.get("enable_independent_editor_review", True):
+            return True, draft_text, 8.5, None, None, ""
+        if self.gemini is None or not self.gemini.is_configured:
+            return True, draft_text, 8.5, None, None, ""
+
+        prompt_file = self.config.style.get("editor_review_prompt_file", "config/prompts/editor_review.txt")
+        try:
+            prompt_template = self.config.read_prompt(prompt_file)
+        except Exception:
+            return True, draft_text, 8.5, None, None, ""
+
+        system_prompt = prompt_template.format(max_chars=max_chars)
+        user_prompt = (
+            f"Рубрика: {rubric}\n\n"
+            f"{wrap_untrusted_block('untrusted_source_data', raw_source)}\n\n"
+            f"{wrap_untrusted_block('draft_post', draft_text)}"
+        )
+        review = self.gemini.generate_json(
+            system_prompt=system_prompt,
+            user_prompt=user_prompt,
+            cache_namespace=f"editor_review_{rubric}",
+            cache_key_seed=cache_key_seed,
+            temperature=0.2,
+        )
+        if not isinstance(review, dict):
+            return False, draft_text, 0.0, None, None, "invalid_editor_review_json"
+
+        if not bool(review.get("approved", False)):
+            return False, draft_text, 0.0, None, review.get("event_date"), str(review.get("reject_reason") or "editor_rejected")
+        if not bool(review.get("is_fresh_event", True)):
+            return False, draft_text, 0.0, None, review.get("event_date"), "not_a_fresh_event"
+        if not bool(review.get("medical_safe", True)):
+            return False, draft_text, 0.0, None, review.get("event_date"), "medical_safety_rejected"
+        if not bool(review.get("grammar_ok", True)):
+            return False, draft_text, 0.0, None, review.get("event_date"), "grammar_rejected"
+
+        final_text = clean_post_text(str(review.get("corrected_text") or draft_text), self.config)
+        # Повторная независимая программная проверка уже вычитанного текста
+        valid, v_err = validate_generated_post(final_text, rubric=rubric, max_chars=500)
+        if not valid:
+            return False, final_text, 0.0, None, review.get("event_date"), v_err
+
+        min_score = float(self.config.style.get("min_editorial_score", 8.0))
+        ed_ok, ed_score, ed_err = evaluate_editorial_quality(
+            final_text,
+            rubric=rubric,
+            payload_scores=review.get("scores"),
+            min_score=min_score,
+        )
+        if not ed_ok:
+            return False, final_text, ed_score, None, review.get("event_date"), ed_err
+
+        topic_tag = str(review.get("topic_tag") or "").strip()[:50] or None
+        event_date = str(review.get("event_date") or "").strip()[:20] or None
+        return True, final_text, ed_score, topic_tag, event_date, ""
+
     def generate_news_post(
         self,
         item: NewsItem,
@@ -281,6 +377,10 @@ class PostGenerator:
         max_chars = max(180, base_max - len(link_suffix)) if link_suffix else base_max
 
         generated_text = ""
+        ed_score = 8.5
+        topic_tag: Optional[str] = None
+        event_date: Optional[str] = (item.published_at or "")[:10] or None
+
         if self.gemini is not None and self.gemini.is_configured:
             prompt_template = self.config.read_prompt(rubric_cfg["prompt_file"])
             system_prompt = prompt_template.format(
@@ -327,6 +427,27 @@ class PostGenerator:
                         ed_err,
                     )
                     return None
+                # Слой 2: независимый аудит шеф-редактором (орфография, дата события, анти-штамп, topic_tag)
+                rev_ok, rev_text, rev_score, rev_tag, rev_date, rev_err = self._run_independent_editor_review(
+                    draft_text=generated_text,
+                    raw_source=raw_source,
+                    rubric=rubric,
+                    max_chars=max_chars,
+                    cache_key_seed=f"{item.content_hash}:{format_name}",
+                )
+                if not rev_ok:
+                    logger.warning(
+                        "Пост по %s отклонён шеф-редактором (оценка %.2f/10: %s)",
+                        item.id,
+                        rev_score,
+                        rev_err,
+                    )
+                    return None
+                generated_text = rev_text
+                ed_score = rev_score
+                topic_tag = rev_tag
+                if rev_date:
+                    event_date = rev_date
             else:
                 logger.warning("Некорректный JSON от Gemini при генерации поста %s", item.id)
                 return None
@@ -358,12 +479,15 @@ class PostGenerator:
             source_name=item.source_name,
             source_item_id=item.id,
             title=item.title,
-            quality_score=assessment.quality_score,
+            quality_score=round(ed_score * 10.0, 1),
             significance_score=assessment.significance_score,
             interest_score=assessment.interest_score,
             format_name=format_name,
             created_at=utc_now_iso(),
             content_hash=item.content_hash,
+            topic_tag=topic_tag,
+            event_date=event_date,
+            editorial_score=ed_score,
         )
 
     def generate_business_idea(
@@ -446,6 +570,21 @@ class PostGenerator:
             if not ed_ok:
                 logger.warning("Бизнес-идея отклонена редакционным контролем (%.2f/10: %s)", ed_score, ed_err)
                 return None
+            # Слой 2: независимый аудит шеф-редактором
+            rev_ok, rev_text, rev_score, rev_tag, rev_date, rev_err = self._run_independent_editor_review(
+                draft_text=text,
+                raw_source=raw_trend if trend_item is not None else trend_block,
+                rubric="business_idea",
+                max_chars=max_chars,
+                cache_key_seed=cache_seed,
+            )
+            if not rev_ok:
+                logger.warning("Бизнес-идея отклонена шеф-редактором (%.2f/10: %s)", rev_score, rev_err)
+                return None
+            text = rev_text
+            ed_score = rev_score
+            topic_tag = rev_tag
+            event_date = rev_date or ((trend_item.published_at or "")[:10] if trend_item else date_str)
         else:
             if not self.config.dry_run:
                 logger.error("Невозможно сгенерировать бизнес-идею в production без GEMINI_API_KEY")
@@ -454,6 +593,8 @@ class PostGenerator:
             idea = OFFLINE_BUSINESS_IDEAS[idx]
             title = idea["title"]
             text = clean_post_text(idea["text"], self.config)
+            topic_tag = "Бизнес-идея"
+            event_date = date_str
 
         if link_suffix and clean_url not in text:
             allowed_body = 495 - threads_char_count(link_suffix)
@@ -480,4 +621,7 @@ class PostGenerator:
             format_name="trend_hypothesis",
             created_at=utc_now_iso(),
             content_hash=content_hash,
+            topic_tag=topic_tag,
+            event_date=event_date,
+            editorial_score=ed_score,
         )

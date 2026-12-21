@@ -365,6 +365,7 @@ def test_news_post_always_includes_canonical_source_link_within_500_chars(app_co
         "text": "Инженеры испытали новую солнечную батарею с рекордным КПД.\n\nПрототип прошёл проверку в реальных погодных условиях и сохранил стабильность работы.\n\nЭто приближает более дешёвую чистую энергетику.",
         "format": "fact_story",
     }
+    app_config.raw["style"]["enable_independent_editor_review"] = False
     gen = PostGenerator(app_config, store, gemini=fake_gemini)
     long_url = "https://www.sciencedaily.com/releases/2026/12/261221103542-solar-efficiency-breakthrough.htm"
     item = NewsItem(
@@ -422,9 +423,25 @@ def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> N
         "Панели охлаждаются водой и одновременно уменьшают испарение в засушливый сезон.\n\n"
         "Станция уже подключена к локальной сети.",
         rubric="innovations",
-        payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 8, "naturalness": 9},
+        payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 8, "naturalness": 9, "grammar": 10},
     )
     assert ok_good is True
     assert score_good >= 8.0
+
+    ok_med, _, reason_med = evaluate_editorial_quality(
+        "Обычный сок свеклы защитит будущих мамочек от тяжелых осложнений.\n\nПейте каждый день.",
+        rubric="good_news",
+        payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 9, "naturalness": 9, "grammar": 9},
+    )
+    assert ok_med is False
+    assert reason_med == "unsafe_medical_promise_or_advice"
+
+    ok_typo, _, reason_typo = evaluate_editorial_quality(
+        "Искусственный научился оценивать риск смерти по фото.\n\nШстнадцать клиник уже тестируют систему.",
+        rubric="good_news",
+        payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 9, "naturalness": 9, "grammar": 9},
+    )
+    assert ok_typo is False
+    assert reason_typo == "russian_grammar_or_typo_detected"
 
 

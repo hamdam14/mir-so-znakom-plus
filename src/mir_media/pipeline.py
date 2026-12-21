@@ -125,10 +125,14 @@ class MediaPipeline:
             else verify_live_urls
         )
 
-        # Выбираем лучших кандидатов равномерно по рубрикам с учётом текущей заполненности очереди
+        # Выбираем лучших кандидатов равномерно по 3 новостным рубрикам (business_idea обрабатывается отдельно)
         accepted_by_rubric: Dict[str, List[Any]] = {}
+        business_trend_candidates: List[Any] = []
         for pair in accepted:
-            accepted_by_rubric.setdefault(pair[1].rubric, []).append(pair)
+            if pair[1].rubric == "business_idea":
+                business_trend_candidates.append(pair)
+            else:
+                accepted_by_rubric.setdefault(pair[1].rubric, []).append(pair)
         ordered_candidates = []
         while any(accepted_by_rubric.values()):
             rubric_order = sorted(
@@ -138,6 +142,22 @@ class MediaPipeline:
             for r in rubric_order:
                 if accepted_by_rubric[r]:
                     ordered_candidates.append(accepted_by_rubric[r].pop(0))
+
+        # Межрубричная защита от дублей: не используем один и тот же canonical_url повторно
+        used_canonical_urls = {
+            (p.source_url or "").split("?")[0].rstrip("/")
+            for p in existing_queue
+            if p.source_url
+        }
+        # Контроль лимита GitHub-проектов в ai_news (не более 15% дневной квоты -> max 1 в очереди/сутки)
+        ai_quota = max(1, int(quotas.get("ai_news", 7)))
+        max_gh_share = float(self.config.style.get("max_github_share_in_ai_news", 0.15))
+        max_gh_posts = max(1, int(ai_quota * max_gh_share))
+        gh_in_ai_queue = sum(
+            1 for p in existing_queue
+            if p.rubric == "ai_news" and p.status in ("queued", "container_created")
+            and "github.com/" in (p.source_url or "").lower()
+        )
 
         new_posts: List[QueuedPost] = []
         generated_count = 0
@@ -151,8 +171,15 @@ class MediaPipeline:
                 rubric_quota = quotas.get(rubric, 0)
                 if rubric_quota <= 0:
                     continue
-                # Не копим в очереди больше дневного лимита рубрики + 2 запасных поста
                 if queued_by_rubric.get(rubric, 0) >= rubric_quota + 2:
+                    continue
+
+                canon_key = (item.canonical_url or item.url or "").split("?")[0].rstrip("/")
+                if canon_key and canon_key in used_canonical_urls:
+                    continue
+
+                is_gh = item.source_id == "github_trending_ai" or "github.com/" in canon_key.lower()
+                if rubric == "ai_news" and is_gh and gh_in_ai_queue >= max_gh_posts:
                     continue
 
                 if should_verify_url:
@@ -175,23 +202,32 @@ class MediaPipeline:
                     new_posts.append(post)
                     queued_by_rubric[rubric] = queued_by_rubric.get(rubric, 0) + 1
                     generated_count += 1
+                    if canon_key:
+                        used_canonical_urls.add(canon_key)
+                    if rubric == "ai_news" and is_gh:
+                        gh_in_ai_queue += 1
                     self.store.mark_seen_status(item.id, "queued")
         finally:
             sess.close()
 
-        # Генерируем 1 ежедневную «Бизнес-идею дня» на базе реального свежего тренда/источника
+        # Генерируем 1 ежедневную «Бизнес-идею дня» преимущественно из профильных бизнес/e-commerce/потребительских источников
         biz_generated = False
         if not quota_paused and self.scheduler.needs_business_idea_today():
             trend_item = None
-            for cand_item, cand_assess in accepted:
-                if cand_assess.rubric in ("ai_news", "innovations", "good_news"):
-                    if not should_verify_url:
-                        trend_item = cand_item
-                        break
-                    ok_url, _ = verify_source_url_live(cand_item.url)
-                    if ok_url:
-                        trend_item = cand_item
-                        break
+            biz_pool = [it for it, _ in business_trend_candidates] + [
+                it for it, fa in accepted if fa.rubric in ("innovations", "good_news", "ai_news")
+            ]
+            for cand_item in biz_pool:
+                c_key = (cand_item.canonical_url or cand_item.url or "").split("?")[0].rstrip("/")
+                if c_key and c_key in used_canonical_urls:
+                    continue
+                if not should_verify_url:
+                    trend_item = cand_item
+                    break
+                ok_url, _ = verify_source_url_live(cand_item.url)
+                if ok_url:
+                    trend_item = cand_item
+                    break
             try:
                 biz_post = self.generator.generate_business_idea(trend_item=trend_item)
                 if biz_post is not None:

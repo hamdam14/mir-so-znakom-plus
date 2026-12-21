@@ -93,6 +93,10 @@ class QueuedPost:
     is_sponsored: bool = False
     disclosure_label: str = ""
     partner_id: Optional[str] = None
+    topic_tag: Optional[str] = None
+    event_date: Optional[str] = None
+    editorial_score: Optional[float] = None
+    editorial_notes: str = ""
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)

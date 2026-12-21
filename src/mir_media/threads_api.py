@@ -205,7 +205,12 @@ class ThreadsClient:
 
     # ---- Двухшаговая публикация с защитой от двойного постинга ----
 
-    def create_text_container(self, text: str, link_attachment: Optional[str] = None) -> str:
+    def create_text_container(
+        self,
+        text: str,
+        link_attachment: Optional[str] = None,
+        topic_tag: Optional[str] = None,
+    ) -> str:
         """Шаг 1: POST /{user_id}/threads (media_type=TEXT)."""
         self._require_auth()
         self.validate_post_payload(text, link_attachment)
@@ -215,6 +220,10 @@ class ThreadsClient:
         }
         if link_attachment:
             payload["link_attachment"] = link_attachment
+        if topic_tag and self.config.style.get("enable_threads_topic_tag", True):
+            clean_tag = topic_tag.strip().lstrip("#").replace(".", "").replace("&", "").strip()[:50]
+            if clean_tag:
+                payload["topic_tag"] = clean_tag
         res = self._request(
             "POST",
             f"{self.base_url}/{self.user_id}/threads",
@@ -340,7 +349,11 @@ class ThreadsClient:
 
         # Защита от двойной публикации: если creation_id уже создан в прошлой попытке, не создаём новый контейнер
         if not creation_id:
-            creation_id = self.create_text_container(post.text, link_attachment=link_attachment)
+            creation_id = self.create_text_container(
+                post.text,
+                link_attachment=link_attachment,
+                topic_tag=post.topic_tag,
+            )
             post.creation_id = creation_id
             post.status = "container_created"
             self.store.update_queued_post(post)
