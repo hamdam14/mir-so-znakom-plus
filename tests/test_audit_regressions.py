@@ -15,7 +15,7 @@ from mir_media.budget import BudgetGuard
 from mir_media.cli import main as cli_main
 from mir_media.filtering.classifier import filter_and_score_items
 from mir_media.filtering.quality import verify_source_url_live
-from mir_media.llm.generator import limit_emojis
+from mir_media.llm.generator import PostGenerator, limit_emojis
 from mir_media.models import NewsItem, PublishedPostRecord, QueuedPost
 from mir_media.monetization import MonetizationManager
 from mir_media.scheduler import PublicationScheduler
@@ -353,3 +353,46 @@ def test_semantic_state_merge_preserves_concurrent_workflow_writes(tmp_path) -> 
     assert l_store.is_idempotency_key_published("k_remote", dry_run=False) is True
     assert l_store.load_meta()["token_expires_at"] == "2027-02-19T10:01:00+00:00"
     assert l_store.load_meta()["last_publish_at"] == "2026-12-21T10:00:00+00:00"
+
+
+def test_news_post_always_includes_canonical_source_link_within_500_chars(app_config, store) -> None:
+    """Пункт 5: каждая новостная публикация гарантированно содержит ссылку на первоисточник и <= 500 симв."""
+    from mir_media.models import FilterAssessment
+
+    fake_gemini = MagicMock()
+    fake_gemini.is_configured = True
+    fake_gemini.generate_json.return_value = {
+        "text": "Инженеры испытали новую солнечную батарею с рекордным КПД.\n\nПрототип прошёл проверку в реальных погодных условиях и сохранил стабильность работы.\n\nЭто приближает более дешёвую чистую энергетику.",
+        "format": "fact_story",
+    }
+    gen = PostGenerator(app_config, store, gemini=fake_gemini)
+    long_url = "https://www.sciencedaily.com/releases/2026/12/261221103542-solar-efficiency-breakthrough.htm"
+    item = NewsItem(
+        id="src_link_1",
+        source_id="sciencedaily",
+        source_name="ScienceDaily",
+        title="New solar cell achieves record efficiency",
+        summary="Researchers built and tested a stable tandem solar cell outdoors.",
+        url=long_url + "?utm_source=rss",
+        canonical_url=long_url,
+        published_at=datetime.now(timezone.utc).isoformat(),
+        fetched_at=datetime.now(timezone.utc).isoformat(),
+        rubric_hint="innovations",
+        source_priority=9,
+        is_primary_source=True,
+    )
+    assessment = FilterAssessment(
+        item_id=item.id,
+        accepted=True,
+        rubric="innovations",
+        significance_score=85.0,
+        interest_score=85.0,
+        quality_score=85.0,
+        evidence_level="confirmed",
+    )
+    post = gen.generate_news_post(item, assessment)
+    assert post is not None
+    assert f"Источник: {long_url}" in post.text
+    assert post.source_url == item.url
+    assert threads_char_count(post.text) <= 500
+

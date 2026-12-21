@@ -107,8 +107,8 @@ filtering:
 style:
   # Жёсткое ограничение Threads API — 500 символов (эмодзи считаются по UTF-8 байтам); запас 15 символов
   max_post_length: 485
-  # Оставляем запас на ссылку, если она вставляется в текст
-  include_link_in_text: false
+  # Вставляем чистую каноническую ссылку на первоисточник в текст + нативную карточку link_attachment
+  include_link_in_text: true
   use_link_attachment: true
   max_emojis_per_post: 1
   forbid_generic_ctas: true

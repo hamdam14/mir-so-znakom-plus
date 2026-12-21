@@ -222,9 +222,14 @@ class PostGenerator:
             return None
 
         format_name, format_hint = self._pick_format(rubric)
-        max_chars = min(500, int(self.config.style.get("max_post_length", 490)))
-        if self.config.style.get("include_link_in_text", False) and rubric_cfg.get("require_source_link", True):
-            max_chars = max(250, max_chars - min(60, len(item.url) + 4))
+        base_max = min(495, int(self.config.style.get("max_post_length", 485)))
+        include_link = bool(self.config.style.get("include_link_in_text", True)) and bool(
+            rubric_cfg.get("require_source_link", True)
+        )
+        clean_url = (item.canonical_url or item.url or "").strip()
+        link_suffix = f"\n\nИсточник: {clean_url}" if (include_link and clean_url) else ""
+        # Резервируем точное место под ссылку, чтобы она гарантированно поместилась в лимит 500 символов
+        max_chars = max(180, base_max - len(link_suffix)) if link_suffix else base_max
 
         generated_text = ""
         if self.gemini is not None and self.gemini.is_configured:
@@ -269,10 +274,14 @@ class PostGenerator:
                 return None
             generated_text = self._offline_preview_news_post(item, assessment, format_name)
 
-        if self.config.style.get("include_link_in_text", False) and rubric_cfg.get("require_source_link", True):
-            candidate = f"{generated_text}\n\nИсточник: {item.url}"
-            if threads_char_count(candidate) <= 500:
-                generated_text = candidate
+        if link_suffix:
+            # Если в тексте уже нет самой ссылки — гарантированно добавляем её, при необходимости аккуратно сократив основной текст
+            if clean_url not in generated_text:
+                allowed_body = 495 - threads_char_count(link_suffix)
+                if allowed_body >= 80:
+                    if threads_char_count(generated_text) > allowed_body:
+                        generated_text = truncate_to_threads_limit(generated_text, max_chars=allowed_body)
+                    generated_text = f"{generated_text}{link_suffix}"
 
         idem_key = hashlib.sha256(f"news:{item.canonical_url}".encode("utf-8")).hexdigest()[:24]
         post_id = hashlib.sha256(f"{idem_key}:{utc_now_iso()}".encode("utf-8")).hexdigest()[:16]
