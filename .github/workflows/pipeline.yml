@@ -1,0 +1,60 @@
+name: Autonomous Media Pipeline (15 min)
+
+on:
+  schedule:
+    # Каждые 15 минут круглосуточно (для public-репозитория — 0 евро, безлимитно).
+    # Если используете PRIVATE-репозиторий (бесплатный лимит ~2000 мин/мес),
+    # замените на: '*/15 3-20 * * *' (06:00-23:45 МСК, ~1980 мин/мес) или '*/20 * * * *'.
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: mir-media-state
+  cancel-in-progress: false
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: 'requirements.txt'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install --no-deps -e .
+
+      - name: Restore persistent state
+        run: bash scripts/sync_state.sh pull
+
+      - name: Run autonomous cycle
+        env:
+          DRY_RUN: ${{ secrets.DRY_RUN || vars.DRY_RUN || 'true' }}
+          EMERGENCY_STOP: ${{ secrets.EMERGENCY_STOP || vars.EMERGENCY_STOP || 'false' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m mir_media.cli run
+
+      - name: Persist state (always, even on partial error)
+        if: always()
+        run: bash scripts/sync_state.sh push

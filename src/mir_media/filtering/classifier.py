@@ -1,0 +1,315 @@
+"""Определение рубрики, оценка значимости и интереса аудитории (эвристики + пакетный LLM)."""
+
+from __future__ import annotations
+
+import json
+import logging
+import re
+from typing import Dict, List, Optional, Tuple
+
+from mir_media.config import AppConfig
+from mir_media.filtering.quality import (
+    check_content_safety_and_quality,
+    check_freshness,
+    detect_scientific_caution,
+)
+from mir_media.models import FilterAssessment, NewsItem
+from mir_media.security import wrap_untrusted_block
+
+logger = logging.getLogger("mir_media.filtering.classifier")
+
+
+RUBRIC_KEYWORDS: Dict[str, List[str]] = {
+    "ai_news": [
+        "llm", "gpt", "claude", "gemini", "openai", "anthropic", "deepmind", "hugging face",
+        "huggingface", "ai agent", "agents", "open-source model", "open weights", "neural",
+        "machine learning", "transformer", "diffusion", "vibe coding", "copilot", "cursor",
+        "ollama", "pytorch", "inference", "benchmark", "multimodal", "нейросет", "искусственн",
+        "ии-агент", "вайбкодинг", "языков", "модел", "bedrock", "nemotron", "mistral", "llama",
+    ],
+    "innovations": [
+        "robot", "robotic", "humanoid", "nasa", "esa", "space", "rocket", "satellite", "orbit",
+        "mars", "moon", "telescope", "fusion", "battery", "solid-state", "solar", "wind power",
+        "clean energy", "electric vehicle", "ev ", "quantum", "chip", "semiconductor", "drone",
+        "hyperloop", "autonomous", "startup", "invention", "engineering", "material", "ammonia",
+        "робот", "космос", "ракет", "энергетик", "аккумулятор", "квантов", "изобрет", "транспорт",
+    ],
+    "good_news": [
+        "breakthrough", "cure", "vaccine", "therapy", "patients", "medical", "health", "hospital",
+        "saved", "rescue", "wildlife", "endangered", "species", "coral", "forest", "reforestation",
+        "conservation", "clean water", "renewable", "plastic", "ocean", "community", "literacy",
+        "education", "longevity", "recovered", "milestone", "record low", "poverty", "accessible",
+        "медицин", "спас", "животн", "эколог", "лечен", "здоров", "природ", "заповедник",
+    ],
+}
+
+HIGH_SIGNAL_TERMS = [
+    "breakthrough", "first-ever", "world's first", "milestone", "approved", "launched",
+    "open-source", "open source", "free", "clinical trial", "saved", "record", "released",
+    "introduces", "announces", "unveils", "discovers", "прорыв", "вышел", "запустил", "открыл",
+]
+
+
+def classify_rubric_heuristic(item: NewsItem) -> str:
+    """Определяет наиболее подходящую рубрику по ключевым словам и подсказке источника."""
+    text = f"{item.title} {item.summary[:400]}".lower()
+    scores = {"good_news": 0.0, "innovations": 0.0, "ai_news": 0.0}
+
+    if item.rubric_hint in scores:
+        scores[item.rubric_hint] += 2.2
+
+    for rubric, keywords in RUBRIC_KEYWORDS.items():
+        for kw in keywords:
+            if kw in text:
+                scores[rubric] += 1.0 if kw in item.summary[:400].lower() else 0.0
+                if kw in item.title.lower():
+                    scores[rubric] += 1.6
+
+    best = max(scores.items(), key=lambda pair: pair[1])[0]
+    return best
+
+
+def score_item_heuristic(item: NewsItem) -> FilterAssessment:
+    """Быстрая бесплатная детерминированная оценка кандидата до вызова LLM."""
+    ok_safety, safety_reason = check_content_safety_and_quality(item)
+    if not ok_safety:
+        return FilterAssessment(
+            item_id=item.id,
+            accepted=False,
+            rubric=item.rubric_hint,
+            significance_score=0.0,
+            interest_score=0.0,
+            quality_score=0.0,
+            reject_reason=safety_reason,
+        )
+
+    evidence_level, caution_note = detect_scientific_caution(item)
+    if evidence_level == "unverified":
+        return FilterAssessment(
+            item_id=item.id,
+            accepted=False,
+            rubric=item.rubric_hint,
+            significance_score=20.0,
+            interest_score=30.0,
+            quality_score=25.0,
+            evidence_level=evidence_level,
+            caution_note=caution_note,
+            reject_reason="unverified_claim",
+        )
+
+    rubric = classify_rubric_heuristic(item)
+    text_lower = f"{item.title} {item.summary}".lower()
+
+    # Базовая значимость от приоритета источника (5..10 -> 45..68)
+    significance = 30.0 + min(10, max(1, item.source_priority)) * 3.6
+    if item.is_primary_source:
+        significance += 8.0
+
+    # Сигнальные слова
+    signal_hits = sum(1 for term in HIGH_SIGNAL_TERMS if term in text_lower)
+    significance += min(16.0, signal_hits * 4.0)
+
+    # Бонус от живых метрик HN / GitHub
+    hn_score = int(item.extra.get("hn_score", 0) or 0)
+    if hn_score >= 250:
+        significance += 10.0
+    elif hn_score >= 120:
+        significance += 5.0
+    gh_stars = int(item.extra.get("stars", 0) or 0)
+    if gh_stars >= 1000:
+        significance += 8.0
+    elif gh_stars >= 300:
+        significance += 4.0
+
+    # Оценка интереса аудитории
+    interest = 48.0 + min(10, max(1, item.source_priority)) * 2.2
+    if len(item.summary) >= 120:
+        interest += 7.0
+    if re.search(r"\b\d+(?:[.,]\d+)?\s*(%|million|billion|млн|млрд|km|mw|gw|years|лет)\b", text_lower):
+        interest += 6.0
+    if signal_hits > 0:
+        interest += min(12.0, signal_hits * 3.5)
+
+    # Для good_news требуем явный позитивный или созидательный контекст, если источник общий
+    if rubric == "good_news" and item.source_id in ("nature_news", "medicalxpress", "phys_biology"):
+        positive_markers = (
+            "improve", "cure", "treat", "protect", "save", "restore", "clean", "new",
+            "discover", "unlock", "help", "boost", "reduce", "breakthrough", "vaccine", "therapy",
+        )
+        if not any(m in text_lower for m in positive_markers):
+            interest -= 10.0
+
+    if evidence_level == "early_research":
+        significance -= 5.0
+
+    significance = max(0.0, min(100.0, round(significance, 1)))
+    interest = max(0.0, min(100.0, round(interest, 1)))
+    quality = round(significance * 0.55 + interest * 0.45, 1)
+
+    return FilterAssessment(
+        item_id=item.id,
+        accepted=True,
+        rubric=rubric,
+        significance_score=significance,
+        interest_score=interest,
+        quality_score=quality,
+        evidence_level=evidence_level,
+        caution_note=caution_note,
+    )
+
+
+def refine_batch_with_llm(
+    items: List[NewsItem],
+    base_assessments: Dict[str, FilterAssessment],
+    config: AppConfig,
+    gemini_client: Optional[object],
+) -> Dict[str, FilterAssessment]:
+    """Пакетная редакционная дооценка кандидатов через Gemini (1 запрос на пачку до 8 новостей)."""
+    if not items or gemini_client is None or not getattr(gemini_client, "is_configured", False):
+        return base_assessments
+
+    prompt_file = config.filtering.get("filter_prompt_file", "config/prompts/filter_and_score.txt")
+    system_prompt = config.read_prompt(prompt_file)
+    batch_size = max(1, int(config.filtering.get("llm_scoring_batch_size", 8)))
+    updated = dict(base_assessments)
+
+    for idx in range(0, len(items), batch_size):
+        chunk = items[idx : idx + batch_size]
+        payload_lines = []
+        for it in chunk:
+            payload_lines.append(
+                json.dumps(
+                    {
+                        "id": it.id,
+                        "source": it.source_name,
+                        "rubric_hint": it.rubric_hint,
+                        "title": it.title,
+                        "summary": it.summary[:500],
+                    },
+                    ensure_ascii=False,
+                )
+            )
+        user_msg = wrap_untrusted_block("untrusted_items", "\n".join(payload_lines))
+        cache_seed = "|".join(f"{it.id}:{it.content_hash}" for it in chunk)
+        try:
+            raw_json = gemini_client.generate_json(
+                system_prompt=system_prompt,
+                user_prompt=user_msg,
+                cache_namespace="filter_batch",
+                cache_key_seed=cache_seed,
+            )
+        except Exception as exc:
+            logger.warning("Пакетная LLM-оценка пропущена (используется эвристика): %s", exc)
+            break
+
+        if not isinstance(raw_json, list):
+            continue
+
+        for entry in raw_json:
+            if not isinstance(entry, dict):
+                continue
+            item_id = str(entry.get("id") or "")
+            if item_id not in updated:
+                continue
+            base = updated[item_id]
+            accept = bool(entry.get("accept", base.accepted))
+            rubric = str(entry.get("rubric") or base.rubric)
+            if rubric not in ("good_news", "innovations", "ai_news"):
+                rubric = base.rubric
+            sig = float(entry.get("significance", base.significance_score))
+            intr = float(entry.get("interest", base.interest_score))
+            sig = max(0.0, min(100.0, sig))
+            intr = max(0.0, min(100.0, intr))
+            evidence = str(entry.get("evidence_level") or base.evidence_level)
+            if evidence == "unverified":
+                accept = False
+            caution = str(entry.get("caution_note") or base.caution_note).strip()
+            reject_reason = str(entry.get("reject_reason") or "").strip()
+
+            # Смешиваем оценку LLM (70%) и детерминированную (30%) для стабильности
+            final_sig = round(sig * 0.7 + base.significance_score * 0.3, 1)
+            final_intr = round(intr * 0.7 + base.interest_score * 0.3, 1)
+            final_qual = round(final_sig * 0.55 + final_intr * 0.45, 1)
+
+            updated[item_id] = FilterAssessment(
+                item_id=item_id,
+                accepted=accept,
+                rubric=rubric,
+                significance_score=final_sig,
+                interest_score=final_intr,
+                quality_score=final_qual,
+                evidence_level=evidence,
+                caution_note=caution,
+                reject_reason=reject_reason if not accept else "",
+            )
+
+    return updated
+
+
+def filter_and_score_items(
+    items: List[NewsItem],
+    config: AppConfig,
+    gemini_client: Optional[object] = None,
+    skip_llm: bool = False,
+) -> Tuple[List[Tuple[NewsItem, FilterAssessment]], List[Tuple[NewsItem, FilterAssessment]]]:
+    """Полный конвейер фильтрации: свежесть -> безопасность -> эвристика -> пакетный LLM -> пороги."""
+    max_age = int(config.collection.get("max_article_age_hours", 48))
+    min_qual = float(config.filtering.get("min_quality_score", 62))
+    min_sig = float(config.filtering.get("min_significance_score", 55))
+    min_intr = float(config.filtering.get("min_interest_score", 55))
+
+    prelim_passed: List[NewsItem] = []
+    assessments: Dict[str, FilterAssessment] = {}
+    rejected: List[Tuple[NewsItem, FilterAssessment]] = []
+
+    for item in items:
+        fresh_ok, fresh_reason = check_freshness(item, max_age_hours=max_age)
+        if not fresh_ok:
+            fa = FilterAssessment(
+                item_id=item.id,
+                accepted=False,
+                rubric=item.rubric_hint,
+                significance_score=0.0,
+                interest_score=0.0,
+                quality_score=0.0,
+                reject_reason=fresh_reason,
+            )
+            rejected.append((item, fa))
+            continue
+
+        fa = score_item_heuristic(item)
+        if not fa.accepted:
+            rejected.append((item, fa))
+            continue
+
+        prelim_passed.append(item)
+        assessments[item.id] = fa
+
+    # Отправляем в пакетный LLM только когда очереди нужны новые посты (экономия бесплатных RPD!)
+    prelim_passed.sort(key=lambda it: assessments[it.id].quality_score, reverse=True)
+    if skip_llm:
+        refined = assessments
+    else:
+        batch_size = max(1, int(config.filtering.get("llm_scoring_batch_size", 10)))
+        max_batches = max(1, int(config.filtering.get("max_llm_scoring_batches_per_run", 1)))
+        max_to_llm = batch_size * max_batches
+        refined = refine_batch_with_llm(prelim_passed[:max_to_llm], assessments, config, gemini_client)
+
+    accepted: List[Tuple[NewsItem, FilterAssessment]] = []
+    for item in prelim_passed:
+        fa = refined[item.id]
+        if (
+            fa.accepted
+            and fa.quality_score >= min_qual
+            and fa.significance_score >= min_sig
+            and fa.interest_score >= min_intr
+        ):
+            accepted.append((item, fa))
+        else:
+            if not fa.reject_reason:
+                fa.reject_reason = f"below_threshold(q={fa.quality_score},s={fa.significance_score},i={fa.interest_score})"
+            fa.accepted = False
+            rejected.append((item, fa))
+
+    accepted.sort(key=lambda pair: pair[1].quality_score, reverse=True)
+    return accepted, rejected

@@ -1,0 +1,207 @@
+# ==============================================================================
+# Единый конфигурационный файл системы «Мир со знаком плюс»
+# Все параметры можно менять без правки исходного кода.
+# ==============================================================================
+
+project:
+  name: "Мир со знаком плюс"
+  language: "ru"
+  timezone: "Europe/Moscow"
+  # Экстренная остановка: true полностью запрещает публикации (сбор и диагностика могут работать)
+  emergency_stop: false
+  # По умолчанию DRY_RUN=true. Для реальной публикации смените на false И в GitHub Secret DRY_RUN=false
+  dry_run: true
+
+schedule:
+  max_posts_per_day: 20
+  active_window_start: "07:00"
+  active_window_end: "23:00"
+  min_interval_minutes: 40
+  # Защита от залповой публикации после сбоя: максимум 1 пост за один 15-минутный запуск
+  max_posts_per_run: 1
+  # Запрет публикации устаревших элементов очереди (часов)
+  max_queue_item_age_hours: 36
+  # Предпочтительное окно публикации «Бизнес-идеи дня» (Europe/Moscow)
+  business_idea_window_start: "11:00"
+  business_idea_window_end: "15:00"
+  # Равномерное распределение: целевой шаг при 20 постах за 16 часов ~ 48 минут
+  even_distribution: true
+
+rubrics:
+  good_news:
+    title: "Хорошие новости мира"
+    enabled: true
+    daily_limit: 7
+    min_daily_limit: 4
+    max_daily_limit: 9
+    prompt_file: "config/prompts/good_news.txt"
+    require_source_link: true
+    formats:
+      - "fact_story"
+      - "human_impact"
+      - "contrast_progress"
+      - "short_digest"
+  innovations:
+    title: "Инновации"
+    enabled: true
+    daily_limit: 5
+    min_daily_limit: 3
+    max_daily_limit: 7
+    prompt_file: "config/prompts/innovations.txt"
+    require_source_link: true
+    formats:
+      - "how_it_works"
+      - "future_shift"
+      - "problem_solution"
+      - "micro_breakdown"
+  ai_news:
+    title: "Новости искусственного интеллекта"
+    enabled: true
+    daily_limit: 7
+    min_daily_limit: 4
+    max_daily_limit: 9
+    prompt_file: "config/prompts/ai_news.txt"
+    require_source_link: true
+    formats:
+      - "practical_takeaway"
+      - "release_brief"
+      - "workflow_change"
+      - "open_source_spotlight"
+  business_idea:
+    title: "Бизнес-идея дня"
+    enabled: true
+    daily_limit: 1
+    min_daily_limit: 1
+    max_daily_limit: 1
+    fixed_daily_quota: true
+    prompt_file: "config/prompts/business_idea.txt"
+    require_source_link: false
+    formats:
+      - "structured_hypothesis"
+
+collection:
+  sources_file: "config/sources.yaml"
+  request_timeout_seconds: 12
+  max_retries: 2
+  retry_backoff_seconds: 1.5
+  max_article_age_hours: 48
+  verify_source_url_live: true
+  max_items_per_source_per_run: 8
+  max_candidates_per_run: 60
+  user_agent: "MirSoZnakomPlusBot/1.0 (+https://github.com/mir-so-znakom-plus)"
+
+filtering:
+  # Минимальная итоговая оценка качества (0..100), ниже — новость отбрасывается
+  min_quality_score: 62
+  min_significance_score: 55
+  min_interest_score: 55
+  # Порог смысловой близости для дедупликации (0..1, выше = строже к повторам)
+  semantic_duplicate_threshold: 0.58
+  # Максимальная длина входного текста из RSS, передаваемого в LLM (защита токенов и от injection)
+  max_source_text_chars: 1400
+  # Пакетная оценка кандидатов за один вызов LLM (экономия бесплатных лимитов)
+  llm_scoring_batch_size: 10
+  max_llm_scoring_batches_per_run: 1
+  filter_prompt_file: "config/prompts/filter_and_score.txt"
+
+style:
+  # Жёсткое ограничение Threads API — 500 символов (эмодзи считаются по UTF-8 байтам); запас 15 символов
+  max_post_length: 485
+  # Оставляем запас на ссылку, если она вставляется в текст
+  include_link_in_text: false
+  use_link_attachment: true
+  max_emojis_per_post: 1
+  forbid_generic_ctas: true
+  banned_openings:
+    - "В современном мире"
+    - "Сегодня мы поговорим"
+    - "Невероятно, но факт"
+    - "Вы не поверите"
+    - "Срочная новость"
+    - "Шок"
+
+llm:
+  provider: "gemini"
+  api_base_url: "https://generativelanguage.googleapis.com/v1beta"
+  # Актуальные бесплатные модели Gemini API (проверено в декабре 2026):
+  # - gemini-3.5-flash-lite: 15 RPM / 500 RPD на бесплатном тарифе (основная)
+  # - gemini-3.1-flash-lite: 15 RPM / 500 RPD на бесплатном тарифе (резерв 1)
+  # - gemini-3.8-flash: 5 RPM / 20 RPD на бесплатном тарифе (резерв 2)
+  # Примечание: gemini-2.5-flash устарела 01.12.2026, а доступ к 2.5 ограничен для новых проектов.
+  primary_model: "gemini-3.5-flash-lite"
+  fallback_models:
+    - "gemini-3.1-flash-lite"
+    - "gemini-3.8-flash"
+  temperature: 0.55
+  max_output_tokens: 1200
+  request_timeout_seconds: 30
+  max_retries: 3
+  min_seconds_between_calls: 2.0
+  # Строгий контроль бесплатных лимитов (0 евро — без биллинга)
+  free_tier_guards:
+    max_requests_per_day: 90
+    max_requests_per_run: 6
+    max_input_tokens_per_day: 250000
+    enable_response_cache: true
+    pause_on_quota_exhausted: true
+
+threads:
+  api_base_url: "https://graph.threads.net/v1.0"
+  refresh_base_url: "https://graph.threads.net"
+  request_timeout_seconds: 25
+  max_retries: 3
+  container_poll_interval_seconds: 3
+  container_poll_max_attempts: 10
+  # Официальный лимит Threads API: 250 постов / 24 часа; ставим защитный потолок проекта
+  hard_daily_api_cap: 20
+  # Предупреждать о скором истечении 60-дневного токена за N дней
+  token_refresh_warning_days: 14
+  token_lifetime_days: 60
+
+storage:
+  state_dir: "state"
+  keep_seen_days: 180
+  keep_error_days: 30
+  keep_daily_backups: 7
+
+analytics:
+  enabled: true
+  # Минимум постов на рубрику перед адаптацией квот (защита от выводов по малой выборке)
+  min_posts_per_rubric_for_adaptation: 10
+  # Максимальный сдвиг квоты одной рубрики за неделю (+/- 1 пост/сутки)
+  max_weekly_quota_delta: 1
+  # Количество дней в окне недельного анализа
+  lookback_days: 7
+  # Веса метрик вовлечённости
+  weights:
+    views: 0.05
+    likes: 1.0
+    replies: 3.0
+    reposts: 4.0
+    quotes: 4.5
+    shares: 2.5
+
+monetization:
+  # По умолчанию выключено. Никаких случайных или выдуманных партнёрских ссылок!
+  enabled: false
+  # Обязательная маркировка рекламного и партнёрского контента
+  affiliate_disclosure: "Партнёрская ссылка"
+  sponsored_disclosure: "Реклама"
+  max_sponsored_posts_per_day: 1
+  notify_on_first_confirmed_revenue: true
+  # Одобренные владельцем партнёрские программы (пусто до явного добавления владельцем)
+  approved_partners: []
+  # Запланированные вручную рекламные/спонсорские публикации или собственные цифровые продукты
+  scheduled_campaigns: []
+
+notifications:
+  # Уведомлять ТОЛЬКО о критических ошибках, истечении токена и первом подтверждённом доходе
+  critical_only: true
+  dedup_cooldown_hours: 6
+  create_github_issue_on_critical: true
+
+cost_control:
+  monthly_budget_eur: 0.0
+  allow_paid_services: false
+  github_actions_repo_visibility: "public"  # public = безлимит бесплатно; private = ~2000 мин/мес
+  github_actions_monthly_minute_warn_threshold: 1700

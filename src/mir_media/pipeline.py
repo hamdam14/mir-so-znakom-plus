@@ -1,0 +1,292 @@
+"""Главный автономный конвейер: сбор -> дедупликация -> фильтрация -> генерация -> планировщик -> публикация."""
+
+from __future__ import annotations
+
+import logging
+from datetime import datetime, timezone
+from typing import Any, Dict, List, Optional
+
+import requests
+
+from mir_media.budget import BudgetGuard, QuotaExhaustedError
+from mir_media.collectors.manager import CollectorManager
+from mir_media.config import AppConfig
+from mir_media.filtering.classifier import filter_and_score_items
+from mir_media.filtering.dedup import DuplicateDetector
+from mir_media.filtering.quality import check_freshness, verify_source_url_live
+from mir_media.llm.gemini_client import GeminiClient
+from mir_media.llm.generator import PostGenerator
+from mir_media.models import QueuedPost
+from mir_media.notifications import AlertNotifier
+from mir_media.scheduler import PublicationScheduler
+from mir_media.storage import StateStore, utc_now_iso
+from mir_media.threads_api import ThreadsAuthError, ThreadsClient, ThreadsRateLimitError
+
+logger = logging.getLogger("mir_media.pipeline")
+
+
+class MediaPipeline:
+    """Объединяет все подсистемы в единый безопасный цикл, запускаемый каждые 15 минут."""
+
+    def __init__(
+        self,
+        config: AppConfig,
+        store: Optional[StateStore] = None,
+        gemini: Optional[GeminiClient] = None,
+        threads: Optional[ThreadsClient] = None,
+        notifier: Optional[AlertNotifier] = None,
+    ) -> None:
+        self.config = config
+        self.store = store or StateStore(config.state_dir)
+        self.store.ensure_initialized()
+        self.budget = BudgetGuard(config, self.store)
+        self.gemini = gemini if gemini is not None else GeminiClient(config, self.budget)
+        self.threads = threads if threads is not None else ThreadsClient(config, self.store, self.budget)
+        self.notifier = notifier if notifier is not None else AlertNotifier(config, self.store)
+        self.collector = CollectorManager(config, self.store)
+        self.generator = PostGenerator(config, self.store, self.gemini)
+        self.scheduler = PublicationScheduler(config, self.store)
+
+    def collect_and_enqueue(
+        self,
+        max_generate_per_run: int = 4,
+        verify_live_urls: Optional[bool] = None,
+    ) -> Dict[str, Any]:
+        """Собирает свежие новости, отсеивает дубли/шум и добавляет лучшие посты в очередь."""
+        raw_items, collect_stats = self.collector.collect_all()
+
+        seen_state = self.store.load_seen()
+        threshold = float(self.config.filtering.get("semantic_duplicate_threshold", 0.58))
+        detector = DuplicateDetector(seen_state, threshold=threshold)
+
+        max_age = int(self.config.collection.get("max_article_age_hours", 48))
+        unique_items = []
+        dup_count = 0
+        stale_skipped = 0
+        for item in raw_items:
+            fresh_ok, _ = check_freshness(item, max_age_hours=max_age)
+            if not fresh_ok:
+                stale_skipped += 1
+                continue
+            is_dup, _ = detector.check_duplicate(item)
+            if is_dup:
+                dup_count += 1
+                continue
+            detector.remember(item)
+            unique_items.append(item)
+
+        # Балансируем кандидатов по рубрикам перед ограничением max_candidates, чтобы ни одна рубрика не вытесняла остальные
+        max_candidates = int(self.config.collection.get("max_candidates_per_run", 60))
+        by_hint: Dict[str, List[Any]] = {}
+        for it in unique_items:
+            by_hint.setdefault(it.rubric_hint, []).append(it)
+        balanced_items = []
+        while len(balanced_items) < max_candidates and any(by_hint.values()):
+            for hint in ("good_news", "innovations", "ai_news"):
+                bucket = by_hint.get(hint)
+                if bucket and len(balanced_items) < max_candidates:
+                    balanced_items.append(bucket.pop(0))
+            for hint, bucket in list(by_hint.items()):
+                if hint not in ("good_news", "innovations", "ai_news") and bucket and len(balanced_items) < max_candidates:
+                    balanced_items.append(bucket.pop(0))
+        unique_items = balanced_items
+
+        # Сначала проверяем потребность очереди по рубрикам: если буфер уже полон, НЕ тратим запросы к LLM!
+        existing_queue = [p for p in self.store.load_queue() if p.status == "queued"]
+        queued_by_rubric: Dict[str, int] = {}
+        for qp in existing_queue:
+            queued_by_rubric[qp.rubric] = queued_by_rubric.get(qp.rubric, 0) + 1
+
+        quotas = self.scheduler.get_effective_quotas()
+        rubrics_needing_news = {
+            r for r in ("good_news", "innovations", "ai_news")
+            if quotas.get(r, 0) > 0 and queued_by_rubric.get(r, 0) < quotas.get(r, 0) + 2
+        }
+        skip_llm_scoring = len(rubrics_needing_news) == 0
+
+        accepted, rejected = filter_and_score_items(
+            unique_items,
+            self.config,
+            self.gemini,
+            skip_llm=skip_llm_scoring,
+        )
+
+        # Сохраняем историю просмотренных новостей сразу, чтобы не обрабатывать их повторно
+        statuses: Dict[str, str] = {}
+        for it, fa in rejected:
+            statuses[it.id] = f"rejected:{fa.reject_reason}"
+        for it, _ in accepted:
+            statuses[it.id] = "accepted"
+        self.store.save_seen_items(unique_items, statuses=statuses)
+
+        should_verify_url = (
+            bool(self.config.collection.get("verify_source_url_live", True))
+            if verify_live_urls is None
+            else verify_live_urls
+        )
+
+        # Выбираем лучших кандидатов равномерно по рубрикам с учётом текущей заполненности очереди
+        accepted_by_rubric: Dict[str, List[Any]] = {}
+        for pair in accepted:
+            accepted_by_rubric.setdefault(pair[1].rubric, []).append(pair)
+        ordered_candidates = []
+        while any(accepted_by_rubric.values()):
+            rubric_order = sorted(
+                [r for r, lst in accepted_by_rubric.items() if lst],
+                key=lambda r: queued_by_rubric.get(r, 0) / max(1, quotas.get(r, 1)),
+            )
+            for r in rubric_order:
+                if accepted_by_rubric[r]:
+                    ordered_candidates.append(accepted_by_rubric[r].pop(0))
+
+        new_posts: List[QueuedPost] = []
+        generated_count = 0
+        quota_paused = False
+        sess = requests.Session()
+        try:
+            for item, assessment in ordered_candidates:
+                if generated_count >= max_generate_per_run:
+                    break
+                rubric = assessment.rubric
+                rubric_quota = quotas.get(rubric, 0)
+                if rubric_quota <= 0:
+                    continue
+                # Не копим в очереди больше дневного лимита рубрики + 2 запасных поста
+                if queued_by_rubric.get(rubric, 0) >= rubric_quota + 2:
+                    continue
+
+                if should_verify_url:
+                    live_ok, live_msg = verify_source_url_live(item.url, session=sess)
+                    if not live_ok:
+                        self.store.mark_seen_status(item.id, "rejected_dead_url", live_msg)
+                        continue
+
+                try:
+                    post = self.generator.generate_news_post(item, assessment)
+                except QuotaExhaustedError as exc:
+                    logger.warning("Генерация приостановлена из-за бесплатного лимита LLM: %s", exc)
+                    quota_paused = True
+                    break
+                except Exception as exc:
+                    self.store.record_error("generator", f"Ошибка генерации {item.id}: {exc}")
+                    continue
+
+                if post is not None:
+                    new_posts.append(post)
+                    queued_by_rubric[rubric] = queued_by_rubric.get(rubric, 0) + 1
+                    generated_count += 1
+                    self.store.mark_seen_status(item.id, "queued")
+        finally:
+            sess.close()
+
+        # Генерируем 1 ежедневную «Бизнес-идею дня», если её ещё нет сегодня
+        biz_generated = False
+        if not quota_paused and self.scheduler.needs_business_idea_today():
+            try:
+                biz_post = self.generator.generate_business_idea()
+                if biz_post is not None:
+                    new_posts.append(biz_post)
+                    biz_generated = True
+            except QuotaExhaustedError as exc:
+                logger.warning("Генерация бизнес-идеи отложена (бесплатный лимит LLM): %s", exc)
+                quota_paused = True
+            except Exception as exc:
+                self.store.record_error("generator", f"Ошибка генерации бизнес-идеи: {exc}")
+
+        enqueued = self.store.enqueue_posts(new_posts, include_dry_run_keys=self.config.dry_run)
+        return {
+            "collect": collect_stats,
+            "stale_skipped": stale_skipped,
+            "duplicates_skipped": dup_count,
+            "llm_scoring_skipped_queue_full": skip_llm_scoring,
+            "accepted_candidates": len(accepted),
+            "rejected_candidates": len(rejected),
+            "generated_news_posts": generated_count,
+            "business_idea_generated": biz_generated,
+            "enqueued": enqueued,
+            "quota_paused": quota_paused,
+        }
+
+    def publish_due(self, now_utc: Optional[datetime] = None) -> Dict[str, Any]:
+        """Публикует максимум 1 пост за цикл (защита от залпа), если расписание и лимиты позволяют."""
+        decision = self.scheduler.select_next_post(now_utc=now_utc)
+        if not decision.can_publish or decision.selected_post is None:
+            return {
+                "published": False,
+                "reason": decision.reason,
+                "published_today_total": decision.published_today_total,
+            }
+
+        post = decision.selected_post
+        try:
+            record = self.threads.publish_queued_post(post)
+            return {
+                "published": True,
+                "reason": decision.reason,
+                "media_id": record.media_id,
+                "permalink": record.permalink,
+                "rubric": record.rubric,
+                "dry_run": record.dry_run,
+                "text_preview": record.text[:140],
+            }
+        except ThreadsAuthError as exc:
+            post.last_error = str(exc)
+            self.store.update_queued_post(post)
+            self.store.record_error("threads_api", str(exc), severity="critical")
+            self.notifier.send_critical(
+                alert_key="threads_auth_error",
+                title=f"[{self.config.project_name}] Ошибка авторизации Threads API",
+                body=f"Публикация остановлена из-за ошибки токена/разрешений:\n{exc}",
+            )
+            return {"published": False, "reason": "threads_auth_error", "error": str(exc)}
+        except ThreadsRateLimitError as exc:
+            post.last_error = str(exc)
+            self.store.update_queued_post(post)
+            self.store.record_error("threads_api", str(exc), severity="warning")
+            return {"published": False, "reason": "threads_rate_limit", "error": str(exc)}
+        except Exception as exc:
+            post.last_error = str(exc)
+            if post.attempts >= 3:
+                post.status = "failed"
+            self.store.update_queued_post(post)
+            self.store.record_error("threads_api", f"Ошибка публикации {post.id}: {exc}", severity="error")
+            return {"published": False, "reason": "publish_error", "error": str(exc)}
+
+    def run_full_cycle(self, now_utc: Optional[datetime] = None) -> Dict[str, Any]:
+        """Полный 15-минутный автономный цикл работы."""
+        ref_utc = now_utc or datetime.now(timezone.utc)
+        gh_usage = self.budget.record_gh_actions_run(estimated_minutes=1)
+        if gh_usage.get("private_limit_warning"):
+            self.notifier.send_critical(
+                alert_key="gh_actions_private_minutes_warning",
+                title=f"[{self.config.project_name}] Приближение к бесплатному лимиту минут GitHub Actions",
+                body=(
+                    f"За месяц {gh_usage['month']} израсходовано ~{gh_usage['estimated_minutes']} мин "
+                    f"в приватном репозитории. Чтобы гарантировать бюджет 0 €, переведите репозиторий в public "
+                    f"или уменьшите частоту cron в .github/workflows/pipeline.yml."
+                ),
+            )
+
+        collect_res = self.collect_and_enqueue()
+        publish_res = self.publish_due(now_utc=ref_utc)
+
+        # Раз в сутки создаём бэкап и чистим устаревшие записи
+        meta = self.store.load_meta()
+        today_str = ref_utc.strftime("%Y-%m-%d")
+        if meta.get("last_maintenance_date") != today_str:
+            self.store.create_daily_backup(keep_days=int(self.config.storage.get("keep_daily_backups", 7)))
+            self.store.prune_old_records(
+                keep_seen_days=int(self.config.storage.get("keep_seen_days", 180)),
+                keep_error_days=int(self.config.storage.get("keep_error_days", 30)),
+            )
+            self.store.update_meta({"last_maintenance_date": today_str})
+
+        self.store.update_meta({"last_run_at": utc_now_iso()})
+        return {
+            "run_at": utc_now_iso(),
+            "dry_run": self.config.dry_run,
+            "emergency_stop": self.config.emergency_stop,
+            "collect_and_enqueue": collect_res,
+            "publish": publish_res,
+            "budget": self.budget.daily_summary(),
+        }

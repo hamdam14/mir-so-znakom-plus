@@ -1,0 +1,546 @@
+# ==============================================================================
+# Конфигурация источников новостей для проекта «Мир со знаком плюс»
+# Все включённые (enabled: true) источники проверены на фактическую доступность
+# (HTTP 200 и валидные свежие записи) 21.12.2026.
+#
+# Чтобы добавить, отключить или изменить приоритет источника — отредактируйте
+# этот файл. Изменения в коде не требуются.
+# ==============================================================================
+
+sources:
+  # --------------------------------------------------------------------------
+  # РУБРИКА: ХОРОШИЕ НОВОСТИ МИРА (good_news) — 13 активных проверенных источников
+  # --------------------------------------------------------------------------
+  - id: goodnewsnetwork
+    name: "Good News Network"
+    type: rss
+    url: "https://www.goodnewsnetwork.org/feed/"
+    rubric_hint: good_news
+    language: en
+    priority: 10
+    is_primary_source: false
+    enabled: true
+
+  - id: reasons_to_be_cheerful
+    name: "Reasons to be Cheerful"
+    type: rss
+    url: "https://reasonstobecheerful.world/feed/"
+    rubric_hint: good_news
+    language: en
+    priority: 10
+    is_primary_source: false
+    enabled: true
+
+  - id: goodgoodgood
+    name: "Good Good Good"
+    type: rss
+    url: "https://www.goodgoodgood.co/articles/rss.xml"
+    rubric_hint: good_news
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: happy_eco_news
+    name: "Happy Eco News"
+    type: rss
+    url: "https://happyeconews.com/feed/"
+    rubric_hint: good_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: optimist_daily
+    name: "The Optimist Daily"
+    type: rss
+    url: "https://www.optimistdaily.com/feed/"
+    rubric_hint: good_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: guardian_upside
+    name: "The Guardian — The Upside"
+    type: rss
+    url: "https://www.theguardian.com/world/series/the-upside/rss"
+    rubric_hint: good_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: our_world_in_data
+    name: "Our World in Data"
+    type: rss
+    url: "https://ourworldindata.org/atom.xml"
+    rubric_hint: good_news
+    language: en
+    priority: 10
+    is_primary_source: true
+    enabled: true
+
+  - id: who_news
+    name: "World Health Organization (WHO)"
+    type: rss
+    url: "https://www.who.int/rss-feeds/news-english.xml"
+    rubric_hint: good_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: mongabay
+    name: "Mongabay Conservation News"
+    type: rss
+    url: "https://news.mongabay.com/feed/"
+    rubric_hint: good_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: sciencedaily_health
+    name: "ScienceDaily — Health & Medicine"
+    type: rss
+    url: "https://www.sciencedaily.com/rss/health_medicine.xml"
+    rubric_hint: good_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: sciencedaily_env
+    name: "ScienceDaily — Earth & Climate"
+    type: rss
+    url: "https://www.sciencedaily.com/rss/earth_climate.xml"
+    rubric_hint: good_news
+    language: en
+    priority: 8
+    is_primary_source: true
+    enabled: true
+
+  - id: phys_biology
+    name: "Phys.org — Biology & Nature"
+    type: rss
+    url: "https://phys.org/rss-feed/biology-news/"
+    rubric_hint: good_news
+    language: en
+    priority: 8
+    is_primary_source: true
+    enabled: true
+
+  - id: medicalxpress
+    name: "Medical Xpress"
+    type: rss
+    url: "https://medicalxpress.com/rss-feed/"
+    rubric_hint: good_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: nature_news
+    name: "Nature Journal"
+    type: rss
+    url: "https://www.nature.com/nature.rss"
+    rubric_hint: good_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  # Отключённый источник: при проверке 21.12.2026 сервер возвращает HTTP 403 (защита Cloudflare)
+  - id: positive_news
+    name: "Positive News (временно недоступен: HTTP 403)"
+    type: rss
+    url: "https://www.positive.news/feed/"
+    rubric_hint: good_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: false
+
+  # --------------------------------------------------------------------------
+  # РУБРИКА: ИННОВАЦИИ (innovations) — 16 активных проверенных источников
+  # --------------------------------------------------------------------------
+  - id: nasa_news
+    name: "NASA News Releases"
+    type: rss
+    url: "https://www.nasa.gov/news-release/feed/"
+    rubric_hint: innovations
+    language: en
+    priority: 10
+    is_primary_source: true
+    enabled: true
+
+  - id: nasa_tech
+    name: "NASA Technology"
+    type: rss
+    url: "https://www.nasa.gov/technology/feed/"
+    rubric_hint: innovations
+    language: en
+    priority: 10
+    is_primary_source: true
+    enabled: true
+
+  - id: esa_top
+    name: "European Space Agency (ESA)"
+    type: rss
+    url: "https://www.esa.int/rssfeed/TopNews"
+    rubric_hint: innovations
+    language: en
+    priority: 10
+    is_primary_source: true
+    enabled: true
+
+  - id: mit_news
+    name: "MIT News"
+    type: rss
+    url: "https://news.mit.edu/rss/feed"
+    rubric_hint: innovations
+    language: en
+    priority: 10
+    is_primary_source: true
+    enabled: true
+
+  - id: mit_tech_review
+    name: "MIT Technology Review"
+    type: rss
+    url: "https://www.technologyreview.com/feed/"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: phys_tech
+    name: "Phys.org — Technology"
+    type: rss
+    url: "https://phys.org/rss-feed/technology-news/"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: phys_space
+    name: "Phys.org — Space"
+    type: rss
+    url: "https://phys.org/rss-feed/space-news/"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: techxplore
+    name: "Tech Xplore"
+    type: rss
+    url: "https://techxplore.com/rss-feed/"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: new_atlas
+    name: "New Atlas"
+    type: rss
+    url: "https://newatlas.com/index.rss"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: ieee_spectrum
+    name: "IEEE Spectrum"
+    type: rss
+    url: "https://spectrum.ieee.org/feeds/feed.rss"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: sciencedaily_tech
+    name: "ScienceDaily — Matter & Energy"
+    type: rss
+    url: "https://www.sciencedaily.com/rss/matter_energy.xml"
+    rubric_hint: innovations
+    language: en
+    priority: 8
+    is_primary_source: true
+    enabled: true
+
+  - id: cleantechnica
+    name: "CleanTechnica"
+    type: rss
+    url: "https://cleantechnica.com/feed/"
+    rubric_hint: innovations
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: electrek
+    name: "Electrek"
+    type: rss
+    url: "https://electrek.co/feed/"
+    rubric_hint: innovations
+    language: en
+    priority: 7
+    is_primary_source: false
+    enabled: false
+
+  - id: interesting_eng
+    name: "Interesting Engineering"
+    type: rss
+    url: "https://interestingengineering.com/rss"
+    rubric_hint: innovations
+    language: en
+    priority: 7
+    is_primary_source: false
+    enabled: false
+
+  - id: space_com
+    name: "Space.com"
+    type: rss
+    url: "https://www.space.com/feeds/all"
+    rubric_hint: innovations
+    language: en
+    priority: 7
+    is_primary_source: false
+    enabled: true
+
+  - id: ars_science
+    name: "Ars Technica — Science"
+    type: rss
+    url: "https://feeds.arstechnica.com/arstechnica/science"
+    rubric_hint: innovations
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: nplus1
+    name: "N+1 (Наука и технологии)"
+    type: rss
+    url: "https://nplus1.ru/rss"
+    rubric_hint: innovations
+    language: ru
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  # --------------------------------------------------------------------------
+  # РУБРИКА: НОВОСТИ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА (ai_news) — 18 активных источников
+  # --------------------------------------------------------------------------
+  - id: openai_news
+    name: "OpenAI News"
+    type: rss
+    url: "https://openai.com/news/rss.xml"
+    rubric_hint: ai_news
+    language: en
+    priority: 10
+    is_primary_source: true
+    enabled: true
+
+  - id: anthropic_news_feed
+    name: "Anthropic News (RSS-зеркало официального сайта)"
+    type: rss
+    url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"
+    rubric_hint: ai_news
+    language: en
+    priority: 10
+    is_primary_source: true
+    enabled: true
+
+  - id: anthropic_research_feed
+    name: "Anthropic Research (RSS-зеркало)"
+    type: rss
+    url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml"
+    rubric_hint: ai_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: deepmind_blog
+    name: "Google DeepMind Blog"
+    type: rss
+    url: "https://deepmind.google/blog/rss.xml"
+    rubric_hint: ai_news
+    language: en
+    priority: 10
+    is_primary_source: true
+    enabled: true
+
+  - id: google_ai_blog
+    name: "Google AI Blog"
+    type: rss
+    url: "https://blog.google/technology/ai/rss/"
+    rubric_hint: ai_news
+    language: en
+    priority: 10
+    is_primary_source: true
+    enabled: true
+
+  - id: huggingface_blog
+    name: "Hugging Face Blog"
+    type: rss
+    url: "https://huggingface.co/blog/feed.xml"
+    rubric_hint: ai_news
+    language: en
+    priority: 10
+    is_primary_source: true
+    enabled: true
+
+  - id: ollama_blog
+    name: "Ollama Blog"
+    type: rss
+    url: "https://ollama.com/blog/rss.xml"
+    rubric_hint: ai_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: microsoft_research
+    name: "Microsoft Research Blog"
+    type: rss
+    url: "https://www.microsoft.com/en-us/research/feed/"
+    rubric_hint: ai_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: nvidia_ai
+    name: "NVIDIA Blog"
+    type: rss
+    url: "https://blogs.nvidia.com/feed/"
+    rubric_hint: ai_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: aws_ml
+    name: "AWS Machine Learning Blog"
+    type: rss
+    url: "https://aws.amazon.com/blogs/machine-learning/feed/"
+    rubric_hint: ai_news
+    language: en
+    priority: 8
+    is_primary_source: true
+    enabled: true
+
+  - id: meta_engineering
+    name: "Meta Engineering"
+    type: rss
+    url: "https://engineering.fb.com/feed/"
+    rubric_hint: ai_news
+    language: en
+    priority: 8
+    is_primary_source: true
+    enabled: true
+
+  - id: bair_blog
+    name: "Berkeley AI Research (BAIR)"
+    type: rss
+    url: "https://bair.berkeley.edu/blog/feed.xml"
+    rubric_hint: ai_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: github_blog_ai
+    name: "GitHub Blog — AI & ML"
+    type: rss
+    url: "https://github.blog/ai-and-ml/feed/"
+    rubric_hint: ai_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: simon_willison
+    name: "Simon Willison's Weblog"
+    type: rss
+    url: "https://simonwillison.net/atom/everything/"
+    rubric_hint: ai_news
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: techcrunch_ai
+    name: "TechCrunch — AI"
+    type: rss
+    url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+    rubric_hint: ai_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: theverge_ai
+    name: "The Verge — AI"
+    type: rss
+    url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    rubric_hint: ai_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: product_hunt
+    name: "Product Hunt"
+    type: rss
+    url: "https://www.producthunt.com/feed"
+    rubric_hint: ai_news
+    language: en
+    priority: 7
+    is_primary_source: false
+    enabled: true
+
+  - id: habr_ai
+    name: "Хабр — Искусственный интеллект"
+    type: rss
+    url: "https://habr.com/ru/rss/hubs/artificial_intelligence/articles/all/"
+    rubric_hint: ai_news
+    language: ru
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: hacker_news_api
+    name: "Hacker News (Official Firebase API)"
+    type: hn_api
+    url: "https://hacker-news.firebaseio.com/v0/topstories.json"
+    rubric_hint: ai_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+    params:
+      min_score: 120
+      max_scan: 35
+
+  - id: github_trending_ai
+    name: "GitHub Open-Source AI (Official Search API)"
+    type: github_api
+    url: "https://api.github.com/search/repositories"
+    rubric_hint: ai_news
+    language: en
+    priority: 8
+    is_primary_source: true
+    enabled: true
+    params:
+      query: "topic:ai stars:>200"
+      lookback_days: 14
+      per_page: 8

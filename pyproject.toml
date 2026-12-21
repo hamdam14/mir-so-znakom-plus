@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mir-so-znakom-plus"
+version = "1.0.0"
+description = "Автономное русскоязычное медиа в Threads — «Мир со знаком плюс»"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31.0,<3.0.0",
+    "feedparser>=6.0.11,<7.0.0",
+    "PyYAML>=6.0.1,<7.0.0",
+    "python-dateutil>=2.8.2,<4.0.0",
+    "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0,<9.0.0",
+]
+gh-secrets = [
+    "PyNaCl>=1.5.0,<2.0.0",
+]
+
+[project.scripts]
+mir-media = "mir_media.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v"

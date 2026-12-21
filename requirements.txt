@@ -1,0 +1,5 @@
+requests>=2.31.0,<3.0.0
+feedparser>=6.0.11,<7.0.0
+PyYAML>=6.0.1,<7.0.0
+python-dateutil>=2.8.2,<4.0.0
+tzdata>=2024.1
