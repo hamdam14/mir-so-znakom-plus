@@ -1,0 +1,10 @@
+{
+  "daily": {},
+  "llm_cache": {},
+  "gh_runs": {
+    "2026-12": {
+      "runs": 1,
+      "estimated_minutes": 1
+    }
+  }
+}
