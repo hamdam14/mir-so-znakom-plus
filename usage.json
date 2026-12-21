@@ -6,7 +6,7 @@
       "llm_output_tokens": 1360,
       "llm_cache_hits": 0,
       "threads_publish_calls": 0,
-      "threads_read_calls": 0,
+      "threads_read_calls": 2,
       "quota_pauses": 0
     }
   },
