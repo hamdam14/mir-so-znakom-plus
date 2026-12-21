@@ -1,10 +1,41 @@
 {
-  "daily": {},
-  "llm_cache": {},
+  "daily": {
+    "2026-12-21": {
+      "llm_requests": 5,
+      "llm_input_tokens": 4506,
+      "llm_output_tokens": 1360,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 0,
+      "threads_read_calls": 0,
+      "quota_pauses": 0
+    }
+  },
+  "llm_cache": {
+    "b94a3c624375924570eec1d39d35641e": {
+      "value": "[\n  {\n    \"id\": \"3dd8b72454c3de58\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Инструменты для пентеста (хайкинга) связаны с информационной безопасностью и атаками, что не совсем укладывается в позитивный концепт медиа.\"\n  },\n  {\n    \"id\": \"55087fc12580a071\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"61ff5363be5824fb\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 90,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ee89bde319cda1fb\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"667c1e4b9dcbf5b4\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3a16445ced6c25b3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"eb21df17ea03d7da\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 90,\n    \"interest\": 92,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8cd603121aff936a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Проект находится на ранней стадии разработки (WIP)\",\n    \"reject_reason\": \"Слишком узкоспециализированный инструмент для бинарного анализа (WIP).\"\n  },\n  {\n    \"id\": \"3e75a8cfc2bdd8ea\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8cebe99f82e5893e\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал представляет собой академическое исследование рынка и экономики энергетики, мало практического интереса для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-21T12:22:05+00:00"
+    },
+    "a3d8a6659475dfa64941aeb9882a3f25": {
+      "value": "{\"text\": \"Точная диагностика рака простаты стала ещё эффективнее. Учёные выяснили, что метод PSMA ПЭТ/КТ при первичном обследовании помогает заметно увеличить общую продолжительность жизни пациентов и отсрочить рецидивы. Это важный шаг к более персонализированному лечению.\", \"format\": \"fact_story\"}",
+      "cached_at": "2026-12-21T12:22:06+00:00"
+    },
+    "f07b7de34a73100b167aa691c40b593e": {
+      "value": "{\"text\": \"В США одобрили первый комбинированный препарат для похудения нового поколения, объединяющий пептиды GLP-1 и амилин. Это инъекция раз в неделю, которая помогает эффективнее бороться с лишним весом за счет двойного воздействия на организм. Препарат успешно прошел финальные клинические испытания и появится в продаже в США уже в ближайшие недели.\", \"format\": \"how_it_works\"}",
+      "cached_at": "2026-12-21T12:22:08+00:00"
+    },
+    "0ff4541ef9ad3071b1ce1bcf279cc6d9": {
+      "value": "{\"text\": \"Популярный open-source инструмент Unsloth получил обновление с поддержкой локального обучения и запуска моделей вроде DeepSeek-V4.1, Qwen4 и FLUX. Он оптимизирует дообучение языковых и диффузионных моделей, существенно снижая требования к видеопамяти. Это отличный выбор для разработчиков и исследователей, которым нужно кастомизировать ИИ-модели прямо на своём железе без аренды дорогих облачных серверов.\", \"format\": \"practical_takeaway\"}",
+      "cached_at": "2026-12-21T12:22:12+00:00"
+    },
+    "ce050f886407a445dbbe55fc2460d448": {
+      "value": "{\"text\": \"Учёные нашли способ вычислять скрытые источники загрязнения питьевой воды с помощью анализа митохондриальной ДНК. Новый метод позволяет точно определить, откуда именно попадают стоки из неисправных септиков. Это поможет вовремя находить и устранять протечки, защищая водоёмы и здоровье людей.\", \"format\": \"fact_story\"}",
+      "cached_at": "2026-12-21T12:22:13+00:00"
+    }
+  },
   "gh_runs": {
     "2026-12": {
-      "runs": 1,
-      "estimated_minutes": 1
+      "runs": 2,
+      "estimated_minutes": 2
     }
   }
 }
