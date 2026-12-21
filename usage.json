@@ -2,12 +2,12 @@
   "daily": {
     "2026-12-21": {
       "llm_cache_hits": 0,
-      "llm_input_tokens": 158443,
-      "threads_publish_calls": 12,
-      "llm_output_tokens": 31683,
-      "llm_requests": 123,
-      "threads_read_calls": 27,
-      "quota_pauses": 33
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "threads_read_calls": 30,
+      "llm_input_tokens": 169042,
+      "llm_requests": 130,
+      "llm_output_tokens": 33605
     }
   },
   "llm_cache": {
@@ -502,12 +502,40 @@
     "a65332eaba0b4b28846c874cda01b107": {
       "value": "{\"text\": \"Раньше полезные свойства пальм в Бенине знали лишь местные жители, а теперь ученые составили полный каталог из 12 видов.\\n\\nИсследователи зафиксировали 246 способов применения этих деревьев — от медицины до строительства. Главный результат: власти получили точные данные для защиты редких видов от исчезновения к 2026 году.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-21T19:32:11+00:00"
+    },
+    "a57227091874103935eb66080eeeb7bf": {
+      "value": "[\n  {\n    \"id\": \"544ee52d09de21ca\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1736f295ac7fedba\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Академическая дискуссия о социальной справедливости, мало подходит под формат вдохновляющих позитивных новостей\"\n  },\n  {\n    \"id\": \"c5dea7ba7c8ae1b1\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b68454750a1faac5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"70fa93f4996486f0\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c1e2154bf73280be\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока лабораторное исследование, до промышленного внедрения нужно время\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e180e0bab236fd1f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 72,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Ранняя стадия научной работы\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5d9b44463b86483d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Экспериментальный метод на стадии лабораторного изучения\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"448ae1b4afa6fabb\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Гипотезы сгенерированы ИИ и требуют проверки учеными\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e3ba1d4c8beafef7\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-21T19:46:14+00:00"
+    },
+    "f1645838d4c044f8c354fb29f713f1ac": {
+      "value": "{\"text\": \"В Огайо запустили плавающую солнечную электростанцию прямо на городском водохранилище.\\n\\nРаньше очистные тратили много энергии на обычное электричество, а теперь двухмегаваттная станция полностью обеспечивает их работу и экономит 3,5 гектара земли.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:46:18+00:00"
+    },
+    "0705c64ffa09bf328cd7208e79cf369e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"В Огайо запустили плавающую солнечную электростанцию на городском водохранилище. Двухмегаваттная установка обеспечивает энергией местную станцию водоочистки и экономит 3,5 гектара земли, которая могла бы потребоваться под обычные наземные панели.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:46:20+00:00"
+    },
+    "196dde7770668500756d781bcf9050ae": {
+      "value": "{\"text\": \"В Праге вместо привычных гирлянд улицы украсили светящиеся фигуры по рисункам детей из детских садов. В этом году к пяти прошлогодним арт-объектам добавили еще семь новых световых инсталляций. \\n\\nТеперь район украшают ровно 12 праздничных проектов, созданных по эскизам местных воспитанников.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:46:28+00:00"
+    },
+    "9e199b825e222e95b147b68a5700ddb7": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Общество\", \"corrected_text\": \"В Праге улицы украсили светящиеся фигуры по рисункам воспитанников детских садов. В этом году к пяти прошлогодним арт-объектам добавили семь новых световых инсталляций.\\n\\nТеперь третий район чешской столицы украшают двенадцать праздничных проектов, созданных по эскизам местных детей.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:46:31+00:00"
+    },
+    "79eac8b9c083f9798e3d6445adc1a48f": {
+      "value": "{\"text\": \"Раньше засухи уничтожали целые стада: только у одной жительницы Танзании погибло почти 50 коров. Женская финансовая группа решила дать отпор климату и занялась масштабным восстановлением саванны около Серенгети.\\n\\nЗа последние два года экосистему региона удалось оживить: выжженные земли снова покрылись травой, сохранив воду для животных.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:46:35+00:00"
+    },
+    "37ffc262e10fe8625ee550757c94c6c2": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Засухи уничтожали стада в Танзании: у местной жительницы погибло почти 50 коров. Женская финансовая группа занялась восстановлением саванны у Серенгети.\\n\\nЗа два года выжженные земли вновь покрылись травой, сохранив влагу для животных и защитив пастбища.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:46:42+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 17,
-      "estimated_minutes": 17
+      "runs": 18,
+      "estimated_minutes": 18
     }
   }
 }

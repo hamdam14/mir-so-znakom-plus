@@ -119,6 +119,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "6ed08e543e3962a4",
+      "idempotency_key": "b414b7a5446d8719d2353348",
+      "media_id": "17870930562678294",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhOQyJmjz_E",
+      "rubric": "innovations",
+      "title": "Next-generation AI vision sensor sees and processes information like the human eye",
+      "text": "🚀 Инновации\n\nИнженеры создали умный фотодиод, который не просто фиксирует свет, но и обрабатывает картинку прямо на сенсоре, подобно сетчатке человеческого глаза.\n\nУстройство объединяет захват кадра и вычисления в одной точке, исключая передачу лишних данных на внешний чип. Технология проходит лабораторные тесты.\n\nИсточник: https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html",
+      "source_url": "https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-21T19:46:51+00:00",
+      "published_local_hour": 22,
+      "format_name": "how_it_works",
+      "content_hash": "38c26f9f688f19b54f7b45c12e82fac6",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -156,6 +176,12 @@
       "media_id": "18130982131672216",
       "published_at": "2026-12-21T19:01:44+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "b414b7a5446d8719d2353348": {
+      "media_id": "17870930562678294",
+      "published_at": "2026-12-21T19:46:51+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
