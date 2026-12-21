@@ -550,9 +550,19 @@ def merge_state_directories(remote_dir: Path, local_dir: Path) -> Dict[str, Any]
             else:
                 merged_day[k] = lv if lv is not None else rv
         merged_daily[day] = merged_day
-    merged_gh: Dict[str, int] = {}
+    merged_gh: Dict[str, Any] = {}
     for m in set(r_u.get("gh_runs", {})) | set(l_u.get("gh_runs", {})):
-        merged_gh[m] = max(int(r_u.get("gh_runs", {}).get(m, 0)), int(l_u.get("gh_runs", {}).get(m, 0)))
+        rv = r_u.get("gh_runs", {}).get(m)
+        lv = l_u.get("gh_runs", {}).get(m)
+        if isinstance(rv, dict) or isinstance(lv, dict):
+            rd = rv if isinstance(rv, dict) else {}
+            ld = lv if isinstance(lv, dict) else {}
+            merged_gh[m] = {
+                "runs": max(int(rd.get("runs", 0)), int(ld.get("runs", 0))),
+                "estimated_minutes": max(int(rd.get("estimated_minutes", 0)), int(ld.get("estimated_minutes", 0))),
+            }
+        else:
+            merged_gh[m] = max(int(rv or 0), int(lv or 0))
     write_local(
         "usage.json",
         {
