@@ -2,10 +2,9 @@ name: Autonomous Media Pipeline (15 min)
 
 on:
   schedule:
-    # Каждые 15 минут круглосуточно (для public-репозитория — 0 евро, безлимитно).
-    # Если используете PRIVATE-репозиторий (бесплатный лимит ~2000 мин/мес),
-    # замените на: '*/15 3-20 * * *' (06:00-23:45 МСК, ~1980 мин/мес) или '*/20 * * * *'.
-    - cron: '*/15 * * * *'
+    # Каждые 15 минут со сдвигом от пиковых минут (:00/:15/:30/:45), чтобы избежать задержек
+    # и пропусков планировщика GitHub Actions (для public-репозитория — 0 евро, безлимитно).
+    - cron: '9,24,39,54 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -53,7 +52,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python -m mir_media.cli run
+        run: |
+          echo "Effective DRY_RUN=${DRY_RUN} EMERGENCY_STOP=${EMERGENCY_STOP}"
+          python -m mir_media.cli run
 
       - name: Persist state (always, even on partial error)
         if: always()

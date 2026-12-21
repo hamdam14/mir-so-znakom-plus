@@ -111,13 +111,15 @@ class MediaPipeline:
             skip_llm=skip_llm_scoring,
         )
 
-        # Сохраняем историю просмотренных новостей сразу, чтобы не обрабатывать их повторно
-        statuses: Dict[str, str] = {}
-        for it, fa in rejected:
-            statuses[it.id] = f"rejected:{fa.reject_reason}"
-        for it, _ in accepted:
-            statuses[it.id] = "accepted"
-        self.store.save_seen_items(unique_items, statuses=statuses)
+        # Сохраняем в seen_items ТОЛЬКО отклонённые фильтром новости.
+        # Принятые кандидаты, до которых не дошла очередь из-за max_generate_per_run, НЕ сжигаем,
+        # чтобы следующий 15-минутный цикл мог обработать их без потери свежих новостей!
+        rejected_items = [it for it, _ in rejected]
+        rejected_statuses: Dict[str, str] = {
+            it.id: f"rejected:{fa.reject_reason}" for it, fa in rejected
+        }
+        if rejected_items:
+            self.store.save_seen_items(rejected_items, statuses=rejected_statuses)
 
         should_verify_url = (
             bool(self.config.collection.get("verify_source_url_live", True))
@@ -193,6 +195,7 @@ class MediaPipeline:
                 if should_verify_url:
                     live_ok, live_msg = verify_source_url_live(item.url, session=sess)
                     if not live_ok:
+                        self.store.save_seen_items([item], statuses={item.id: "rejected_dead_url"})
                         self.store.mark_seen_status(item.id, "rejected_dead_url", live_msg)
                         continue
 
@@ -206,20 +209,24 @@ class MediaPipeline:
                     self.store.record_error("generator", f"Ошибка генерации {item.id}: {exc}")
                     continue
 
+                if post is None:
+                    self.store.save_seen_items([item], statuses={item.id: "rejected_by_quality_gate"})
+                    continue
+
                 if post is not None:
                     # Повторная проверка GitHub по готовому тексту публикации
                     post_is_gh = is_gh or is_github_content(post.text, post.source_url or "", item.source_id)
                     if rubric == "innovations" and post_is_gh:
-                        self.store.mark_seen_status(item.id, "rejected_github_in_innovations")
+                        self.store.save_seen_items([item], statuses={item.id: "rejected_github_in_innovations"})
                         continue
                     if rubric == "ai_news" and post_is_gh and gh_in_ai_queue >= max_gh_posts:
-                        self.store.mark_seen_status(item.id, "rejected_github_quota_exceeded")
+                        self.store.save_seen_items([item], statuses={item.id: "rejected_github_quota_exceeded"})
                         continue
                     # Ограничение однообразных тем внутри рубрики (кроме общего тега «Искусственный интеллект» в ai_news)
                     if post.topic_tag and not (rubric == "ai_news" and post.topic_tag.lower() == "искусственный интеллект"):
                         tk = f"{rubric}:{post.topic_tag.lower()}"
                         if topic_counts.get(tk, 0) >= 3:
-                            self.store.mark_seen_status(item.id, "rejected_topic_saturation")
+                            self.store.save_seen_items([item], statuses={item.id: "rejected_topic_saturation"})
                             continue
                         topic_counts[tk] = topic_counts.get(tk, 0) + 1
 
@@ -230,7 +237,7 @@ class MediaPipeline:
                         used_canonical_urls.add(canon_key)
                     if rubric == "ai_news" and post_is_gh:
                         gh_in_ai_queue += 1
-                    self.store.mark_seen_status(item.id, "queued")
+                    self.store.save_seen_items([item], statuses={item.id: "queued"})
         finally:
             sess.close()
 
@@ -259,6 +266,7 @@ class MediaPipeline:
                         biz_generated = True
                         if c_key:
                             used_canonical_urls.add(c_key)
+                        self.store.save_seen_items([cand_item], statuses={cand_item.id: "queued_business_idea"})
                         break
                 except QuotaExhaustedError as exc:
                     logger.warning("Генерация бизнес-идеи отложена (бесплатный лимит LLM): %s", exc)

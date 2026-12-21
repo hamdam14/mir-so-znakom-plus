@@ -641,4 +641,37 @@ def test_threads_topic_tag_fallback_on_400(app_config, store) -> None:
     assert "topic_tag" not in calls[1]
 
 
+def test_pipeline_does_not_burn_deferred_accepted_items_in_seen_store(app_config, store) -> None:
+    """Принятые новости, не попавшие в max_generate_per_run, НЕ должны сжигаться в seen_items.json."""
+    from mir_media.pipeline import MediaPipeline
+
+    now_iso = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+    sample_items = [
+        NewsItem(
+            id=f"it{i}",
+            source_id="mit_news",
+            source_name="MIT News",
+            rubric_hint="innovations",
+            title=f"MIT engineers unveil battery breakthrough prototype number {i} with 300% longer cycle life",
+            url=f"https://news.mit.edu/2026/battery-breakthrough-{i}",
+            canonical_url=f"https://news.mit.edu/2026/battery-breakthrough-{i}",
+            summary=f"Researchers built solid-state prototype {i} delivering 300% cycle life improvement in laboratory tests.",
+            published_at=now_iso,
+            fetched_at=now_iso,
+            source_priority=10,
+            is_primary_source=True,
+        )
+        for i in range(5)
+    ]
+
+    pipeline = MediaPipeline(app_config, store=store)
+    pipeline.collector.collect_all = lambda: (sample_items, {"ok_sources": 1, "total_sources": 1})
+    pipeline.collect_and_enqueue(max_generate_per_run=1, verify_live_urls=False)
+
+    seen_items = store.load_seen().get("items", {})
+    # Только 1 сгенерированный кандидат попал в seen_items — остальные 4 доступны для следующего цикла!
+    assert len(seen_items) == 1
+
+
+
 
