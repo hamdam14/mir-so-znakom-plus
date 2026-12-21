@@ -40,7 +40,7 @@ jobs:
           from mir_media.collectors.manager import CollectorManager
           from mir_media.config import load_config
           from mir_media.filtering.classifier import filter_and_score_items
-          from mir_media.filtering.dedup import enrich_dedup_fields
+          from mir_media.filtering.dedup import enrich_dedup_fields, is_duplicate_against_corpus
           from mir_media.filtering.quality import verify_source_url_live
           from mir_media.llm.gemini_client import GeminiClient
           from mir_media.llm.generator import PostGenerator
@@ -49,9 +49,9 @@ jobs:
           config = load_config()
           with tempfile.TemporaryDirectory() as td:
               config.raw["storage"]["state_dir"] = td
-              config.raw["llm"]["free_tier_guards"]["max_requests_per_run"] = 85
-              config.raw["llm"]["free_tier_guards"]["max_requests_per_day"] = 120
-              config.raw["llm"]["min_seconds_between_calls"] = 1.2
+              config.raw["llm"]["free_tier_guards"]["max_requests_per_run"] = 110
+              config.raw["llm"]["free_tier_guards"]["max_requests_per_day"] = 150
+              config.raw["llm"]["min_seconds_between_calls"] = 1.0
 
               store = StateStore(Path(td))
               store.ensure_initialized()
@@ -87,6 +87,7 @@ jobs:
               results = {"good_news": [], "innovations": [], "ai_news": [], "business_idea": []}
               rejected_counts = Counter()
               used_urls = set()
+              used_corpus = []
 
               for rubric in ("good_news", "innovations", "ai_news"):
                   gh_used = 0
@@ -96,6 +97,9 @@ jobs:
                           break
                       canon = (it.canonical_url or it.url or "").split("?")[0].rstrip("/")
                       if canon in used_urls:
+                          continue
+                      is_dup, _ = is_duplicate_against_corpus(it, used_corpus, similarity_threshold=0.45)
+                      if is_dup:
                           continue
                       is_gh = it.source_id == "github_trending_ai" or "github.com/" in canon.lower()
                       # Жёстко: GitHub <= 15% в ai_news (в выборке из 5 максимум 1 — или 0, если хватает СМИ) и 0 в innovations
@@ -122,6 +126,7 @@ jobs:
                           "text": post.text,
                       })
                       used_urls.add(canon)
+                      used_corpus.append({"url": it.url, "canonical_url": canon, "title": it.title, "content_hash": it.content_hash, "simhash": it.simhash})
                       source_used[it.source_id] += 1
                       if is_gh:
                           gh_used += 1
@@ -134,6 +139,9 @@ jobs:
                       break
                   canon = (it.canonical_url or it.url or "").split("?")[0].rstrip("/")
                   if canon in used_urls:
+                      continue
+                  is_dup, _ = is_duplicate_against_corpus(it, used_corpus, similarity_threshold=0.45)
+                  if is_dup:
                       continue
                   if biz_source_used[it.source_id] >= 1:
                       continue
@@ -156,6 +164,7 @@ jobs:
                       "text": post.text,
                   })
                   used_urls.add(canon)
+                  used_corpus.append({"url": it.url, "canonical_url": canon, "title": it.title, "content_hash": it.content_hash, "simhash": it.simhash})
                   biz_source_used[it.source_id] += 1
 
               print("BATCH_STATS=" + json.dumps({

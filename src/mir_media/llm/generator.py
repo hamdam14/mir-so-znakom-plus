@@ -401,12 +401,16 @@ class PostGenerator:
                 f"Краткое описание: {item.summary}"
             )
             user_prompt = wrap_untrusted_block("untrusted_source_data", raw_source)
-            payload = self.gemini.generate_json(
-                system_prompt=system_prompt,
-                user_prompt=user_prompt,
-                cache_namespace=f"post_{rubric}",
-                cache_key_seed=f"{item.content_hash}:{format_name}",
-            )
+            try:
+                payload = self.gemini.generate_json(
+                    system_prompt=system_prompt,
+                    user_prompt=user_prompt,
+                    cache_namespace=f"post_{rubric}",
+                    cache_key_seed=f"{item.content_hash}:{format_name}",
+                )
+            except Exception as exc:
+                logger.warning("Ошибка разбора JSON от Gemini для %s: %s", item.id, exc)
+                return None
             if isinstance(payload, dict) and payload.get("text"):
                 generated_text = clean_post_text(str(payload["text"]), self.config)
                 valid, v_err = validate_generated_post(generated_text, rubric=rubric, max_chars=500)
@@ -545,13 +549,17 @@ class PostGenerator:
                 f"Уже использованные ранее идеи (НЕ повторяй их):\n{past_block}\n\n"
                 f"{trend_block}"
             )
-            payload = self.gemini.generate_json(
-                system_prompt=system_prompt,
-                user_prompt=user_prompt,
-                cache_namespace="business_idea",
-                cache_key_seed=cache_seed,
-                temperature=0.65,
-            )
+            try:
+                payload = self.gemini.generate_json(
+                    system_prompt=system_prompt,
+                    user_prompt=user_prompt,
+                    cache_namespace="business_idea",
+                    cache_key_seed=cache_seed,
+                    temperature=0.65,
+                )
+            except Exception as exc:
+                logger.warning("Ошибка разбора JSON для бизнес-идеи дня: %s", exc)
+                return None
             if not isinstance(payload, dict) or not payload.get("text"):
                 logger.warning("Некорректный JSON для бизнес-идеи дня")
                 return None
