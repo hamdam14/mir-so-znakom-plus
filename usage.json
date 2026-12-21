@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_requests": 5,
-      "llm_input_tokens": 4506,
-      "llm_output_tokens": 1360,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 0,
+      "llm_input_tokens": 9247,
       "threads_read_calls": 2,
-      "quota_pauses": 0
+      "llm_requests": 10,
+      "llm_output_tokens": 2816,
+      "threads_publish_calls": 0,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -30,12 +30,32 @@
     "ce050f886407a445dbbe55fc2460d448": {
       "value": "{\"text\": \"Учёные нашли способ вычислять скрытые источники загрязнения питьевой воды с помощью анализа митохондриальной ДНК. Новый метод позволяет точно определить, откуда именно попадают стоки из неисправных септиков. Это поможет вовремя находить и устранять протечки, защищая водоёмы и здоровье людей.\", \"format\": \"fact_story\"}",
       "cached_at": "2026-12-21T12:22:13+00:00"
+    },
+    "55fbf437bb71d5e41ecf74f23e6e2ec0": {
+      "value": "[\n  {\n    \"id\": \"376d84766af0b451\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный инструмент для системных администраторов, не подходит для широкой аудитории.\"\n  },\n  {\n    \"id\": \"451dfef0a25c3ed2\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструментарий для разработчиков, работающих с ИИ-агентами.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2b8ae6a56392af4e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Удобная платформа с открытым исходным кодом для подключения локальных и облачных моделей.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8e3aa3ac9c71b2bd\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практичный проект для образования и самоподготовки с использованием ИИ.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"66d32cc52e2d8006\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкотехническая документация и наборы навыков для кодинга, малоинтересно широкому читателю.\"\n  },\n  {\n    \"id\": \"2d47e6dbf5b5baf7\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Исследование нейронной модели находится на ранней лабораторной стадии.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f395ae73c80c4566\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обсуждение регуляторных мер и мнений исследователей без конкретного технологического прорыва.\"\n  },\n  {\n    \"id\": \"3f7d4c0cfe1f9d87\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о росте заболеваемости раком является негативной, не подходит по правилам позитивного медиа.\"\n  },\n  {\n    \"id\": \"a2a25dba768e24e7\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d0eb9ddf7b64df8e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Медицинское исследование методов терапии нейроэндокринных опухолей.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-21T13:05:00+00:00"
+    },
+    "d3ef2f06b3344d5da5b1c684bf4d329b": {
+      "value": "{\"text\": \"Астрономы открыли пульсар с удивительно вытянутой орбитой — редчайшую космическую лабораторию для проверки гравитации.\\n\\nПлотные остатки звезд вращаются и шлют во Вселенную лучи излучения, как космические маяки.\\n\\nОткрытие подтверждено данными наблюдений.\", \"format\": \"how_it_works\"}",
+      "cached_at": "2026-12-21T13:05:01+00:00"
+    },
+    "e369a0451702dff79a8d8acc9bf8fa1c": {
+      "value": "{\"text\": \"Ученые научили виртуальную нейромодель управлять цифровой рукой.\\n\\nЭксперимент на ранней стадии помог смоделировать, как двигательная кора мозга мгновенно превращает сигналы мышц и глаз в точные команды.\\n\\nЭто важный шаг к разгадке работы моторной коры.\", \"format\": \"fact_story\"}",
+      "cached_at": "2026-12-21T13:05:04+00:00"
+    },
+    "f71d3383051a2b13db4495844e26e58f": {
+      "value": "{\"text\": \"Вышел open-source проект metadist/synaplan — открытая платформа для объединения ваших знаний, моделей и каналов связи.\\n\\nИнструмент позволяет использовать локальные и облачные ИИ-модели прямо в веб-интерфейсе, WhatsApp, почте и облачных хранилищах.\\n\\nИдеально для сборки единого личного ассистента под свои задачи.\", \"format\": \"practical_takeaway\"}",
+      "cached_at": "2026-12-21T13:05:07+00:00"
+    },
+    "15e214f81afea392b6e912b3765effc5": {
+      "value": "{\"text\": \"Растение резуховидка научилось точечно выключать гены своего паразита с помощью метилирования ДНК.\\n\\nКлетки растения внедряют специальные метки прямо в чужой генетический код, блокируя инструкцию по созданию вредоносного белка.\\n\\nЭто природный механизм защиты, который сейчас изучают в лабораторных условиях для создания устойчивых сельхозкультур.\", \"format\": \"how_it_works\"}",
+      "cached_at": "2026-12-21T13:05:12+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 2,
-      "estimated_minutes": 2
+      "runs": 3,
+      "estimated_minutes": 3
     }
   }
 }
