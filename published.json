@@ -39,6 +39,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "be33bc065a9ce148",
+      "idempotency_key": "2248869b73dbd02ad90efa14",
+      "media_id": "18136564120775310",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhN8PHpnCLC",
+      "rubric": "ai_news",
+      "title": "The next generation of game development",
+      "text": "🤖 Новости ИИ\n\nOpenAI создала две игры за две недели с помощью экспериментальной модели GPT-Ada. Команда адаптировала проект CRITTERZ и собрала с нуля симулятор Bite Size Town.\n\nТехнология автоматизирует рутинные задачи в геймдеве, ускоряя прототипирование виртуальных миров. Доступ к модели пока ограничен внутренними тестами компании.\n\nИсточник: https://openai.com/index/next-generation-game-development",
+      "source_url": "https://openai.com/index/next-generation-game-development",
+      "source_name": "OpenAI News",
+      "published_at": "2026-12-21T16:47:20+00:00",
+      "published_local_hour": 19,
+      "format_name": "practical_takeaway",
+      "content_hash": "26bb2135f06fce35a11f0b585d90846a",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -52,6 +72,12 @@
       "media_id": "18076966007780833",
       "published_at": "2026-12-21T15:07:02+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "2248869b73dbd02ad90efa14": {
+      "media_id": "18136564120775310",
+      "published_at": "2026-12-21T16:47:20+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

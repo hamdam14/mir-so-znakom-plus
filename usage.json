@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 30351,
-      "threads_read_calls": 13,
-      "llm_output_tokens": 6712,
-      "llm_requests": 28,
+      "llm_input_tokens": 47128,
+      "llm_requests": 40,
+      "threads_publish_calls": 6,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 4
+      "quota_pauses": 0,
+      "llm_output_tokens": 9343,
+      "threads_read_calls": 17
     }
   },
   "llm_cache": {
@@ -122,12 +122,60 @@
     "24ce179408358a58e0ae65c4aa74eec3": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"OpenAI создала две игры за две недели с помощью экспериментальной модели GPT-Ada. Команда адаптировала проект CRITTERZ и собрала с нуля симулятор Bite Size Town.\\n\\nТехнология автоматизирует рутинные задачи в геймдеве, ускоряя прототипирование виртуальных миров. Доступ к модели пока ограничен внутренними тестами компании.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-21T15:06:51+00:00"
+    },
+    "9acad3b34c3b7cfaf0bd0631d398c025": {
+      "value": "[\n  {\n    \"id\": \"4574d647adeebbc6\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0bb042864cee7f8e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"26d5151dfb18219b\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d7dec67408d92d63\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2cbec5d4371e3c5a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dff6d529d1dbcf75\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c78a89def2e4c84f\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e50659735dd99302\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dae0cd51190ffc2c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5b05f28f6d238c71\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 68,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока теоретическое исследование\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-21T16:46:12+00:00"
+    },
+    "829f72c395956ed781e6ef1bcc1cacd0": {
+      "value": "{\"text\": \"Обычное всплывающее окно в электронной карте пациента помогло врачам снизить число выписываемых опиоидных препаратов.\\n\\nИсследование в JAMA Internal Medicine показало: когда медиков попросили просто обосновать назначение, объем рецептов заметно сократился.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T16:46:13+00:00"
+    },
+    "eb126c8da98b53ea9635073796e1dff4": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Обычное всплывающее окно в электронной карте пациента помогло врачам снизить число выписываемых опиоидных препаратов.\\n\\nИсследование в JAMA Internal Medicine показало: когда медиков попросили просто обосновать назначение, объем рецептов заметно сократился.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T16:46:15+00:00"
+    },
+    "b7930f615df68a785b2be611819259e5": {
+      "value": "{\"text\": \"Европейское космическое агентство запускает второе поколение спутников Galileo с принципиально новым цифровым генератором сигнала на борту.\\n\\nУстройство работает как сверхточный метроном в космосе. Оно корректирует погрешности координат на Земле до нескольких сантиметров.\\n\\nШстнадцать новых аппаратов отправятся на орбиту в ближайшие годы.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T16:46:33+00:00"
+    },
+    "80f157696f04d831d06ece2b20bb31c4": {
+      "value": "{\"text\": \"Инженеры GitHub поделились реальными сценариями использования кастомных навыков Copilot для автоматизации ежедневных задач.\\n\\nВ материале описано, как сотрудники настраивают ИИ под свои рабочие процессы и создают собственные скрипты под конкретные технические задачи.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T16:46:36+00:00"
+    },
+    "eb3204e5644ca2890726c3bbfac965b8": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является обзорной статьей-подборкой опыта сотрудников (как они работают и что автоматизируют), а не конкретным продуктовым релизом, запуском или измеримым научным/техническим прорывом.\"}",
+      "cached_at": "2026-12-21T16:46:38+00:00"
+    },
+    "92f7b032b85d32c646059b2c5b15c8b7": {
+      "value": "{\"text\": \"Парикмахер из Сан-Паулу Франсиско Оливейра уже девять лет создает бесплатные индивидуальные накладки для волос.\\n\\nМастер помогает детям, потерявшим волосы из-за ожогов и травм, вернуть уверенность в себе. Специальные протезы получили уже более 200 ребят.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T16:46:46+00:00"
+    },
+    "dfbfb34ba2f6972b155c969253f2e3ef": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Общество\", \"corrected_text\": \"Парикмахер из Сан-Паулу Франсиско Оливейра девять лет создает индивидуальные накладки для волос. Мастер помогает детям, потерявшим волосы из-за ожогов и травм, вернуть уверенность в себе.\\n\\nСпециальные протезы получили уже более 200 ребят.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T16:46:47+00:00"
+    },
+    "143db0745cfad912e57ff74edd4ff510": {
+      "value": "{\"text\": \"Китайские производители памяти заняли 10% мирового рынка оперативной памяти DRAM. Смартфон Xiaomi 18 Fold стал первым серийным устройством с новым стандартом памяти LPDDR6 от локального разработчика CXMT.\\n\\nКомпании потратили более десяти лет на создание собственных производств, а мировой бум систем искусственного интеллекта помог им выйти на глобальный уровень. Доля YMTC на рынке флеш-памяти NAND достигла 14%.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T16:46:50+00:00"
+    },
+    "07f0500e9d2b09941b0c1203cc9ff1b6": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"Китайские производители памяти заняли 10% глобального рынка DRAM. Смартфон Xiaomi 18 Fold впервые в мире получил передовую оперативную память стандарта LPDDR6 от компании CXMT.\\n\\nЗа десятилетие инвестиций в технологии доля рынка флеш-памяти NAND от еще одного локального игрока YMTC выросла до 14%.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T16:46:57+00:00"
+    },
+    "1a2e41748501e4c43be1717dead66adf": {
+      "value": "{\"text\": \"Исследователи представили ИИ-агентов Dorothy, Karen и Travis, созданных для автоматической борьбы с телефонными мошенниками. Система способна вести диалог со злоумышленниками круглосуточно на любых языках.\\n\\nКаждый агент имитирует поведение потенциальной жертвы, отвлекая мошенников и собирая данные об их схемах. Проект запущен для масштабируемого противодействия скамерам.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T16:46:58+00:00"
+    },
+    "afc71d3b72260f3cc2430ce8d01da976": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Исследователи представили ИИ-агентов Dorothy, Karen и Travis для борьбы с телефонными мошенниками. Система ведет диалог со злоумышленниками круглосуточно на разных языках.\\n\\nКаждый агент имитирует поведение потенциальной жертвы, надолго отвлекая скамеров и собирая данные об их схемах для масштабного противодействия мошенничеству.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T16:47:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 5,
-      "estimated_minutes": 5
+      "runs": 6,
+      "estimated_minutes": 6
     }
   }
 }
