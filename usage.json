@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_requests": 95,
-      "quota_pauses": 33,
-      "threads_publish_calls": 8,
+      "llm_input_tokens": 126402,
+      "threads_publish_calls": 10,
+      "threads_read_calls": 23,
+      "llm_output_tokens": 23760,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 22137,
-      "llm_input_tokens": 119744,
-      "threads_read_calls": 20
+      "llm_requests": 100,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -390,12 +390,32 @@
     "299cedc80895a08291d0036781b5d1a0": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Карликовая планета Хаумеа имеет форму вытянутого яйца из-за быстрого вращения и совершает оборот вокруг оси всего за 4 часа.\\n\\nАстрономы применили архивные данные телескопа Hubble, чтобы построить модель внутреннего строения объекта на основе плотности и динамики движения его ледяных спутников.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-21T18:02:23+00:00"
+    },
+    "954ff0bff2834c75c399b4e61058e227": {
+      "value": "[\n  {\n    \"id\": \"bf7043a6e15d6f88\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a1ba80b2e458bdb9\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a411ed837f2c37cf\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Криминальная хроника и негатив\"\n  },\n  {\n    \"id\": \"86957a3e63deb646\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Спорный контракт и жалобы, мало технологической пользы\"\n  },\n  {\n    \"id\": \"c69685e7c03b5c78\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8e68d7792b7c377f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Вредоносное ПО, киберугроза (негатив)\"\n  },\n  {\n    \"id\": \"a6142e5fe57511f2\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f2be21a0788b72b9\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Экологическая катастрофа / загрязнение воды (негатив)\"\n  },\n  {\n    \"id\": \"5476e7bdd2397ed7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие советы по бизнесу, мало конкретных новостей\"\n  },\n  {\n    \"id\": \"b00baf3205060d43\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Уход сотрудника и дискуссия о рисках (полуновости/негативный оттенок)\"\n  }\n]",
+      "cached_at": "2026-12-21T18:16:36+00:00"
+    },
+    "85bff6c0208b6727d695cc73828c6994": {
+      "value": "{\"text\": \"OpenAI ищет партнеров для закрытого тестирования неанонсированной модели GPT-Ada. Компания привлекает сторонних разработчиков и исследователей для проверки возможностей системы перед полноценным релизом.\\n\\nУсловия участия и сроки запуска пока держатся в секрете.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T18:16:44+00:00"
+    },
+    "013503f04459db2e9f602fad90b91e15": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"OpenAI начала привлекать партнеров для закрытого тестирования новой неанонсированной модели под названием GPT-Ada. Исследователи и разработчики смогут протестировать систему перед ее официальным релизом.\\n\\nУсловия участия и точные сроки запуска компания пока держит в секрете.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T18:16:47+00:00"
+    },
+    "d2e005827d19562d9c8c2d8f6ef9fa38": {
+      "value": "{\"text\": \"Вышла новая версия модели LFM3 с поддержкой алгоритма ускорения DFlash2. На обычных ноутбуках и смартфонах генерация текста стала работать до 4,5 раз быстрее.\\n\\nОбновление оптимизировано для работы прямо на пользовательских устройствах без обращения к удаленным серверам. Технология доступна в открытом доступе на платформе Hugging Face.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T18:16:51+00:00"
+    },
+    "6da9c40fa1352d20cfb0cda2b583d946": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышла новая версия языковой модели LFM3 с поддержкой алгоритма ускорения DFlash2. На обычных ноутбуках и смартфонах генерация текста стала работать до 4,5 раз быстрее.\\n\\nОбновление полностью оптимизировано для работы на пользовательских устройствах без отправки данных на удаленные серверы. Исходный код и модель доступны в открытом доступе на Hugging Face.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T18:16:53+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 11,
-      "estimated_minutes": 11
+      "runs": 12,
+      "estimated_minutes": 12
     }
   }
 }

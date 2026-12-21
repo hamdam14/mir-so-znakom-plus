@@ -79,6 +79,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "cd61d46b73bcfaf2",
+      "idempotency_key": "6fd6cd3a9c6c213e3224c682",
+      "media_id": "18354128074253676",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhOGgQ7mZ-h",
+      "rubric": "ai_news",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "text": "🤖 Новости ИИ\n\nРазработчики системы Pi привлекли $25 млн инвестиций и выпустили Pi Roam — открытую агентную операционную систему.\n\nПлатформа координирует работу ИИ-агентов для автоматизации задач прямо на устройстве. Исходный код проекта уже опубликован в репозитории.\n\nИсточник: https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source_name": "TechCrunch — AI",
+      "published_at": "2026-12-21T18:17:01+00:00",
+      "published_local_hour": 21,
+      "format_name": "release_brief",
+      "content_hash": "1dde52bec0be69477a4129d2e627b0eb",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -104,6 +124,12 @@
       "media_id": "18001096617113155",
       "published_at": "2026-12-21T17:32:16+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "6fd6cd3a9c6c213e3224c682": {
+      "media_id": "18354128074253676",
+      "published_at": "2026-12-21T18:17:01+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
