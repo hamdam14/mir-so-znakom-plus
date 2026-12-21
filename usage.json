@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_input_tokens": 47128,
-      "llm_requests": 40,
-      "threads_publish_calls": 6,
-      "llm_cache_hits": 0,
+      "llm_requests": 51,
+      "threads_read_calls": 17,
+      "llm_input_tokens": 61938,
       "quota_pauses": 0,
-      "llm_output_tokens": 9343,
-      "threads_read_calls": 17
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 11994,
+      "threads_publish_calls": 6
     }
   },
   "llm_cache": {
@@ -170,12 +170,56 @@
     "afc71d3b72260f3cc2430ce8d01da976": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Исследователи представили ИИ-агентов Dorothy, Karen и Travis для борьбы с телефонными мошенниками. Система ведет диалог со злоумышленниками круглосуточно на разных языках.\\n\\nКаждый агент имитирует поведение потенциальной жертвы, надолго отвлекая скамеров и собирая данные об их схемах для масштабного противодействия мошенничеству.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-21T16:47:10+00:00"
+    },
+    "e9d35f297dff9f550ae310f6503cec14": {
+      "value": "[\n  {\n    \"id\": \"4574d647adeebbc6\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Завершение долгосрочной миссии космического аппарата\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dff6d529d1dbcf75\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9a8e6dcf0d2db266\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c78a89def2e4c84f\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 78,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d605c7a2f6ffac05\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Описание медицинского осложнения при лечении рака, не подходит под формат позитивных новостей\"\n  },\n  {\n    \"id\": \"690d8a9711e6c2ce\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал описывает негативные механизмы выживания раковых клеток, мало позитива для аудитории\"\n  },\n  {\n    \"id\": \"5b05f28f6d238c71\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 78,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Теоретическое исследование\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a0be6086e8d97778\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Лабораторная разработка сенсора\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"324829b3251bef31\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Технология на стадии исследования и прототипа\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f9d0de8098559abb\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 68,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-21T17:01:12+00:00"
+    },
+    "8d9e852b3fa6e17bb26c8caa5ec742d3": {
+      "value": "{\"text\": \"Разработчики системы Pi привлекли $25 млн инвестиций и выпустили Pi Roam — открытую агентную операционную систему.\\n\\nПлатформа координирует работу ИИ-агентов для автоматизации сложных задач прямо на вашем устройстве.\\n\\nКод проекта уже доступен в открытом репозитории.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:01:14+00:00"
+    },
+    "85c5d105bb18d7a3e73f2a35bebcb9e9": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Разработчики системы Pi привлекли $25 млн инвестиций и выпустили Pi Roam — открытую агентную операционную систему.\\n\\nПлатформа координирует работу ИИ-агентов для автоматизации задач прямо на устройстве. Исходный код проекта уже опубликован в репозитории.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:01:16+00:00"
+    },
+    "e287fdb0240e41849bc4d453356a6249": {
+      "value": "{\"text\": \"Врачи нашли способ реже применять сильные антибиотики при тяжелых инфекциях кишечной палочки. Оказалось, забытый препарат цефметазол справляется с резистентными штаммами не хуже дорогих аналогов.\\n\\nЭто позволяет сохранить резервные лекарства для сложных случаев и снизить риск супербактерий.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Нет четкого измеримого результата лечения на людях прямо сейчас, препарат пока не возвращен на рынок США, новость носит скорее дискуссионный медицинский характер.\"}",
+      "cached_at": "2026-12-21T17:01:22+00:00"
+    },
+    "c0f332f00559aa402a514d494fc6cde7": {
+      "value": "{\"text\": \"Инженеры создали умный фотодиод, который не просто фиксирует свет, но и обрабатывает картинку прямо на сенсоре, подобно сетчатке человеческого глаза.\\n\\nУстройство объединяет захват кадра и вычисления в одной точке, исключая передачу лишних данных на внешний процессор.\\n\\nТехнология пока тестируется в лаборатории.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:01:25+00:00"
+    },
+    "ff11e96cba04b46612da01507c53939e": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-21\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Робототехника\",\n  \"corrected_text\": \"Инженеры создали умный фотодиод, который не просто фиксирует свет, но и обрабатывает картинку прямо на сенсоре, подобно сетчатке человеческого глаза.\\n\\nУстройство объединяет захват кадра и вычисления в одной точке, исключая передачу лишних данных на внешний чип. Технология проходит лабораторные тесты.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-21T17:01:28+00:00"
+    },
+    "9950877816c860c640bdfe919bc09169": {
+      "value": "{\"text\": \"ИИ-агент Instinct получил официальный доступ к каталогу товаров Amazon для персональных рекомендаций. Ранее маркетплейс блокировал сторонние ассистенты на своей платформе.\\n\\nИнтеграция позволяет агенту подбирать товары напрямую из базы Amazon. Доступно пользователям сервиса в последнем обновлении.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:01:33+00:00"
+    },
+    "32ac031f7207386c3368071fd9fedfda": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"ИИ-агент Instinct получил официальный доступ к каталогу Amazon для персональных рекомендаций. Это первый случай интеграции стороннего ассистента с маркетплейсом после блокировки аналогичных сервисов.\\n\\nНовая функция уже стала доступна пользователям в последнем обновлении платформы.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:01:36+00:00"
+    },
+    "52155431e8594acc7c40404e7aca5abf": {
+      "value": "{\"text\": \"Британские ученые теоретически обосновали связь между тактильными зонами мозга и нашими мыслительными процессами. Исследователи предполагают, что мозг адаптирует телесные ощущения под текущие задачи для улучшения восприятия памяти.\\n\\nРабота носит теоретический характер и требует дальнейших практических проверок.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 7}, \"reject_reason\": \"Нейтральное теоретическое исследование без конкретного позитивного результата и пользы для человека\"}",
+      "cached_at": "2026-12-21T17:01:37+00:00"
+    },
+    "48c1f8c69ecd8367c13f1a6cb91104cf": {
+      "value": "{\"text\": \"Инженеры научили специальный сплав с защитным покрытием вытягивать чистый водород прямо из неочищенных газовых смесей.\\n\\nОбычно топливным элементам требуется дорогое оборудование для очистки газа до 99,97%. Новая пленка действует как селективный фильтр: она пропускает только атомы водорода и сразу запирает их в структуре металла, минуя этап сложной фильтрации.\\n\\nТехнология пока находится на стадии лабораторного прототипа.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:01:42+00:00"
+    },
+    "239ba6b3d64be0b6704f6f8e87b8c29e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"Инженеры разработали защитное покрытие для сплава, которое позволяет вытягивать водород прямо из неочищенных газовых смесей. Обычно топливным элементам требуется дорогое оборудование для глубокой очистки газа.\\n\\nНовая пленка работает как селективный фильтр: она пропускает только атомы водорода и сразу аккумулирует их в структуре металла, минуя этап сложной фильтрации. Разработка находится на стадии прототипа.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:01:47+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 6,
-      "estimated_minutes": 6
+      "runs": 7,
+      "estimated_minutes": 7
     }
   }
 }
