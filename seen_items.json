@@ -8976,6 +8976,81 @@
       "published_at": "2026-12-21T21:19:08+00:00",
       "fetched_at": "2026-12-21T21:31:00+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "49e6db5fc21fe250": {
+      "id": "49e6db5fc21fe250",
+      "source_id": "entrepreneur",
+      "title": "How Meta Can Help B2B Companies Reach More Buyers at a Lower Cost",
+      "canonical_url": "https://entrepreneur.com/building-a-business/how-meta-can-help-b2b-companies-reach-more-buyers-at-a-lower-cost",
+      "content_hash": "c0f95cb0108034531c8c73cd5968d0f6",
+      "simhash": 2625625147414516101,
+      "tokens": [
+        "meta",
+        "help",
+        "b2b",
+        "compani",
+        "reach",
+        "buyers",
+        "lower",
+        "cost",
+        "learn",
+        "become",
+        "powerfu",
+        "counter",
+        "linkedi",
+        "paid",
+        "social",
+        "strateg"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-21T19:30:00+00:00",
+      "fetched_at": "2026-12-21T21:46:09+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "c1f24def27510fc7": {
+      "id": "c1f24def27510fc7",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект hevnsnt/CVEngine: AI-first external attack surface assessment with continuous discovery, evidence-based vulnerability validation, and deve",
+      "canonical_url": "https://github.com/hevnsnt/CVEngine",
+      "content_hash": "d81468a03d5a37d0a239cee55f2e302f",
+      "simhash": 13127622872451019612,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "hevnsnt",
+        "cvengin",
+        "externa",
+        "attack",
+        "surface",
+        "assessm",
+        "continu",
+        "discove",
+        "evidenc",
+        "based",
+        "vulnera",
+        "validat",
+        "deve",
+        "репозит",
+        "github",
+        "877",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "gpl",
+        "описани",
+        "develop",
+        "agent",
+        "mcp",
+        "integra",
+        "темы",
+        "attac"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-21T21:41:53+00:00",
+      "fetched_at": "2026-12-21T21:46:08+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -9331,7 +9406,9 @@
     "https://github.com/DeHor-Labs/mcp-fiscal-brasil": "4b73f7d7529ff578",
     "https://github.com/anasfik/openai": "c0e01f66ae9f3925",
     "https://github.com/1jehuang/jcode": "af371529a689c7e6",
-    "https://space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86": "66a063bf453f18ec"
+    "https://space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86": "66a063bf453f18ec",
+    "https://entrepreneur.com/building-a-business/how-meta-can-help-b2b-companies-reach-more-buyers-at-a-lower-cost": "49e6db5fc21fe250",
+    "https://github.com/hevnsnt/CVEngine": "c1f24def27510fc7"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -9686,6 +9763,8 @@
     "1da00fd33c8f95208a0a89179dcd0293": "4b73f7d7529ff578",
     "8ceecce9e7ad33df9475b94fca374942": "c0e01f66ae9f3925",
     "1828ce98732849006b48e3c1994c00c6": "af371529a689c7e6",
-    "03e2af3c982d123ac5e5466f38e4ff1e": "66a063bf453f18ec"
+    "03e2af3c982d123ac5e5466f38e4ff1e": "66a063bf453f18ec",
+    "c0f95cb0108034531c8c73cd5968d0f6": "49e6db5fc21fe250",
+    "d81468a03d5a37d0a239cee55f2e302f": "c1f24def27510fc7"
   }
 }

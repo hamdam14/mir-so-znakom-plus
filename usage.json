@@ -1,12 +1,12 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_input_tokens": 192354,
       "threads_read_calls": 38,
+      "llm_input_tokens": 195151,
+      "llm_cache_hits": 12,
+      "llm_requests": 147,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 37093,
-      "llm_cache_hits": 8,
-      "llm_requests": 145,
+      "llm_output_tokens": 37444,
       "quota_pauses": 33
     }
   },
@@ -590,12 +590,20 @@
     "bf6634ee31c276dc982d7a320f2e7374": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 4, \"grammar\": 5}, \"reject_reason\": \"Черновик подменяет новость об изменении минимальной зарплаты в США искусственной бизнес-идеей про мобильное приложение, выдавая рыночные домыслы за проверенную бизнес-модель.\"}",
       "cached_at": "2026-12-21T21:31:09+00:00"
+    },
+    "3abf75d4c1c98f65ddb446e53238a9ff": {
+      "value": "{\"title\": \"Консалтинг трансформационного маркетинга\", \"text\": \"Компании часто объясняют суть продукта, но упускают реальные изменения в жизни клиента. Возникает ниша для аудита сайтов и презентаций.\\n\\nПродукт: сервисный пакет для малого бизнеса по переупаковке смыслов от функции к пользе. Модель: разовая оплата за аудит плюс процент за настройку воронки.\\n\\nГлавный риск — доказать ценность услуги скептикам.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T21:46:15+00:00"
+    },
+    "c051a49fc003934606e6c29d07eb956b": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 5, \"interest\": 4, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Первоисточник описывает общую концепцию и фреймворк из статьи Entrepreneur, а не конкретную бизнес-модель, подтвержденный спрос или запуск реального продукта. Это скорее колонка обнинского толка, поэтому событие не подходит под строгие критерии рубрики business_idea.\"}",
+      "cached_at": "2026-12-21T21:46:16+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 25,
-      "estimated_minutes": 25
+      "runs": 26,
+      "estimated_minutes": 26
     }
   }
 }
