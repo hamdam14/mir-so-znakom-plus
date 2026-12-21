@@ -1,4 +1,32 @@
 {
-  "posts": [],
-  "idempotency_keys": {}
+  "posts": [
+    {
+      "id": "792b8bbaa8f724b1",
+      "idempotency_key": "a951b7db597608fabefdfc6d",
+      "media_id": "18051987377834169",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhNjhdqEY9e",
+      "rubric": "business_idea",
+      "title": "Аудит промптов для корпоративных баз знаний",
+      "text": "Бизнес внедряет ИИ, но сотрудники пишут слабые запросы и не получают пользы. 🤖\n\nПроблема: падение эффективности нейросетей из-за плохих промптов.\nАудитория: SMB с внутренними ИИ-ассистентами.\nMVP: Телеграм-бот, который оценивает запросы сотрудников и предлагает шаблоны.\nМонетизация: подписка на разбор запросов команды.\nСложность: низкая, интеграция с OpenAI API занимает пару вечеров.",
+      "source_url": null,
+      "source_name": "Редакция «Мир со знаком плюс»",
+      "published_at": "2026-12-21T13:11:28+00:00",
+      "published_local_hour": 16,
+      "format_name": "structured_hypothesis",
+      "content_hash": "f68c0059dacb14d9e5ccdf012fd05aa0",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
+    }
+  ],
+  "idempotency_keys": {
+    "a951b7db597608fabefdfc6d": {
+      "media_id": "18051987377834169",
+      "published_at": "2026-12-21T13:11:28+00:00",
+      "rubric": "business_idea",
+      "dry_run": false
+    }
+  }
 }
