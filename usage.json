@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_requests": 51,
       "threads_read_calls": 17,
-      "llm_input_tokens": 61938,
-      "quota_pauses": 0,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 11994,
-      "threads_publish_calls": 6
+      "llm_output_tokens": 15003,
+      "threads_publish_calls": 6,
+      "quota_pauses": 26,
+      "llm_input_tokens": 79658,
+      "llm_requests": 65
     }
   },
   "llm_cache": {
@@ -214,12 +214,68 @@
     "239ba6b3d64be0b6704f6f8e87b8c29e": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"Инженеры разработали защитное покрытие для сплава, которое позволяет вытягивать водород прямо из неочищенных газовых смесей. Обычно топливным элементам требуется дорогое оборудование для глубокой очистки газа.\\n\\nНовая пленка работает как селективный фильтр: она пропускает только атомы водорода и сразу аккумулирует их в структуре металла, минуя этап сложной фильтрации. Разработка находится на стадии прототипа.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-21T17:01:47+00:00"
+    },
+    "9acbf055fdddf052ef9d57fd9b1322ec": {
+      "value": "[\n  {\n    \"id\": \"fa22686e230b27be\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 68,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Исследование проведено на клетках плодовых мушек и млекопитающих, до практической медицины пройдет время\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f9d0de8098559abb\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b07106c48a432775\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока выявлена сигнатура, до создания вакцины или лекарства необходимы дальнейшие исследования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"28283923b89ac959\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d7c1b42aafb8b863\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 82,\n    \"interest\": 79,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d826669fbd0d4d6a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзорная или дискуссионная статья без конкретного нового прорывного открытия\"\n  },\n  {\n    \"id\": \"76543395b1f96db9\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Военный конфликт, жертвы и гуманитарный кризис (негатив, запрещено правилами)\"\n  },\n  {\n    \"id\": \"a63a9ec94ec6aa69\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Первые наблюдения на небе, инструмент вступает в фазу активного использования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9f8b3659376a9c49\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4ae3e9476a928bcd\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Технология переносится из лаборатории в полевые условия\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-21T17:16:21+00:00"
+    },
+    "e5076978efbc7d313864932caaf2cbf9": {
+      "value": "{\"text\": \"Ученые из Калифорнийского университета в Сан-Диего нашли способ выявлять риск тяжелой формы аутизма у детей в возрасте от года до трех лет.\\n\\nМетод объединяет анализ реакции мозга на разговорную речь и клиническую оценку навыков общения. Это позволяет точнее прогнозировать развитие расстройства и вовремя начинать поддержку.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:16:25+00:00"
+    },
+    "38b914bd186c598d2796b76c59895d40": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Ученые из Калифорнийского университета в Сан-Диего нашли способ выявлять риск тяжелой формы аутизма у детей от одного до трех лет.\\n\\nМетод объединяет анализ реакции мозга на разговорную речь и оценку адаптивных навыков, позволяя отличать глубокие формы расстройства от более мягких.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:16:34+00:00"
+    },
+    "c954cbda8b730de14cf44c57a4325899": {
+      "value": "{\"text\": \"Исследователи обучили нейросеть классифицировать эмоции не по строгим категориям, а по непрерывным шкалам приятности и интенсивности, копируя человеческое восприятие.\\n\\nМодель успешно выделяет тонкие оттенки чувств от радости до тревоги. Доступна в виде открытого кода для научных и прикладных задач.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:16:36+00:00"
+    },
+    "6797b5c0fe8a363a4250a1a28cd67c61": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-21\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 5,\n    \"credibility\": 7,\n    \"interest\": 6,\n    \"usefulness\": 6,\n    \"naturalness\": 7,\n    \"grammar\": 8\n  },\n  \"reject_reason\": \"В источнике описаны общие психологические теории эмоций и концепция, но нет конкретного релиза продукта, запуска или измеримого прорыва — материал носит обзорный теоретический характер.\"\n}",
+      "cached_at": "2026-12-21T17:16:44+00:00"
+    },
+    "ccfaab010a1072e43847720337059b45": {
+      "value": "{\"text\": \"Инженеры из MIT создали квантовый магнитный датчик, который позволяет ориентироваться на местности без спутников GPS. Устройство с алмазным чипом улавливает малейшие колебания магнитного поля Земли и сравнивает их с цифровой картой местности.\\n\\nСейчас систему переносят из лаборатории на реальные испытания в полевых условиях.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:16:45+00:00"
+    },
+    "191ec54fd32af945409145b2bde8240c": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"Инженеры из MIT создали квантовый магнитный датчик, который позволяет ориентироваться на местности без спутников GPS. Устройство с алмазным чипом улавливает малейшие колебания магнитного поля Земли и сверяет их с цифровой картой.\\n\\nСистему уже переносят из лаборатории на реальные полевые испытания совместно с военными.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:16:47+00:00"
+    },
+    "80485caf8bc3835d65e9e6a6b605d935": {
+      "value": "{\"text\": \"Ученые нашли ключевую иммунную особенность, связывающую вирус Эпштейна-Барр с развитием рассеянного склероза.\\n\\nЭто открытие объясняет аномальную реакцию организма на инфекцию и открывает путь к созданию вакцин и методов ранней профилактики заболевания в будущем.\\n\\nКлинические испытания новых подходов начнутся после завершения детального анализа сигнатур.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Раннее исследование на стадии поиска сигнатур без конкретного позитивного результата для пациентов прямо сейчас. Вакцины и лекарства еще не созданы.\"}",
+      "cached_at": "2026-12-21T17:16:49+00:00"
+    },
+    "df0a434a76b29f9c4f44316204ef1f86": {
+      "value": "{\"text\": \"Вышел новый фреймворк для управления роботами Microduck через текстовые команды в симуляторе Isaac Sim с поддержкой Jetson Orin Nano. Система переводит промпты в физические действия агента на базе локальных моделей.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:16:52+00:00"
+    },
+    "817a7ba0ac1af9d1cc15d22ffab88bb2": {
+      "value": "{\"text\":6000 открытых планет у других звезд изучать трудно, потому что их свет полностью тонет в сиянии родных светил.\\n\\nИнженеры из Берна создали прибор PLACID с жидкими кристаллами, который работает как темные очки для телескопа. Он гасит яркий свет звезды, чтобы рассмотреть планеты рядом с ней.\\n\\nАстрономы уже начали первые тестовые наблюдения неба на 400-метровом телескопе.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:17:16+00:00"
+    },
+    "1e2cf9e6b350dba458793d162b85a234": {
+      "value": "{\"text\": \"ВОЗ заявила об угрозе вспышки лихорадки Эбола в ДР Конго из-за продолжающихся вооруженных столкновений в регионе.\\n\\nБоевые действия блокируют работу медиков и не позволяют доставить вакцины в пострадавшие районы для помощи местным жителям.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 8}, \"reject_reason\": \"Событие носит негативный характер (война, угроза эпидемии, отсутствие доступа помощи), что нарушает жесткое правило рубрики о наличии конкретного позитивного результата.\"}",
+      "cached_at": "2026-12-21T17:17:27+00:00"
+    },
+    "96867c281395c63e1e7df72fd4cbfb1d": {
+      "value": "{\"text\": \"Вышел релиз программы для обработки фотографий Darktable 5.8.0. Обновление включает в себя исправления ошибок, улучшение производительности при обработке RAW-файлов и доработку интерфейса.\\n\\nПрограмма доступна бесплатно для всех основных настольных операционных систем.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 5, \"naturalness\": 9}, \"reject_reason\": \"Новость о релизе фоторедактора Darktable не относится к тематике искусственного интеллекта.\"}",
+      "cached_at": "2026-12-21T17:17:29+00:00"
+    },
+    "b1ca8e232800f94988cbabba2a6d97e2": {
+      "value": "{\"text\": \"Инженеры улучшили накопители энергии с помощью многослойного дизайна диэлектриков. Это решает проблему одновременного роста плотности и эффективности хранения заряда. Сейчас технология проходит лабораторные испытания на макетах.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:17:39+00:00"
+    },
+    "2490af4b314cd371fce3e278c2d26bf8": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"Инженеры разработали многослойный дизайн диэлектриков для накопителей энергии. Подход решает проблему одновременного роста плотности и эффективности хранения заряда.\\n\\nТехнология уже проходит лабораторные испытания на макетах.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:17:41+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 7,
-      "estimated_minutes": 7
+      "runs": 8,
+      "estimated_minutes": 8
     }
   }
 }
