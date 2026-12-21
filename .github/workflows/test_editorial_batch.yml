@@ -40,7 +40,7 @@ jobs:
           from mir_media.collectors.manager import CollectorManager
           from mir_media.config import load_config
           from mir_media.filtering.classifier import filter_and_score_items
-          from mir_media.filtering.dedup import enrich_dedup_fields, is_duplicate_against_corpus
+          from mir_media.filtering.dedup import enrich_dedup_fields, extract_semantic_tokens, jaccard_similarity, overlap_coefficient
           from mir_media.filtering.quality import verify_source_url_live
           from mir_media.llm.gemini_client import GeminiClient
           from mir_media.llm.generator import PostGenerator
@@ -87,7 +87,14 @@ jobs:
               results = {"good_news": [], "innovations": [], "ai_news": [], "business_idea": []}
               rejected_counts = Counter()
               used_urls = set()
-              used_corpus = []
+              used_tokens = []
+
+              def is_sem_dup(it):
+                  toks = extract_semantic_tokens(it.title, it.summary)
+                  for prev in used_tokens:
+                      if jaccard_similarity(toks, prev) >= 0.38 or overlap_coefficient(toks, prev) >= 0.58:
+                          return True
+                  return False
 
               for rubric in ("good_news", "innovations", "ai_news"):
                   gh_used = 0
@@ -96,10 +103,7 @@ jobs:
                       if len(results[rubric]) >= 5:
                           break
                       canon = (it.canonical_url or it.url or "").split("?")[0].rstrip("/")
-                      if canon in used_urls:
-                          continue
-                      is_dup, _ = is_duplicate_against_corpus(it, used_corpus, similarity_threshold=0.45)
-                      if is_dup:
+                      if canon in used_urls or is_sem_dup(it):
                           continue
                       is_gh = it.source_id == "github_trending_ai" or "github.com/" in canon.lower()
                       # Жёстко: GitHub <= 15% в ai_news (в выборке из 5 максимум 1 — или 0, если хватает СМИ) и 0 в innovations
@@ -126,7 +130,7 @@ jobs:
                           "text": post.text,
                       })
                       used_urls.add(canon)
-                      used_corpus.append({"url": it.url, "canonical_url": canon, "title": it.title, "content_hash": it.content_hash, "simhash": it.simhash})
+                      used_tokens.append(extract_semantic_tokens(it.title, it.summary))
                       source_used[it.source_id] += 1
                       if is_gh:
                           gh_used += 1
@@ -138,10 +142,7 @@ jobs:
                   if len(results["business_idea"]) >= 5:
                       break
                   canon = (it.canonical_url or it.url or "").split("?")[0].rstrip("/")
-                  if canon in used_urls:
-                      continue
-                  is_dup, _ = is_duplicate_against_corpus(it, used_corpus, similarity_threshold=0.45)
-                  if is_dup:
+                  if canon in used_urls or is_sem_dup(it):
                       continue
                   if biz_source_used[it.source_id] >= 1:
                       continue
@@ -164,7 +165,7 @@ jobs:
                       "text": post.text,
                   })
                   used_urls.add(canon)
-                  used_corpus.append({"url": it.url, "canonical_url": canon, "title": it.title, "content_hash": it.content_hash, "simhash": it.simhash})
+                  used_tokens.append(extract_semantic_tokens(it.title, it.summary))
                   biz_source_used[it.source_id] += 1
 
               print("BATCH_STATS=" + json.dumps({
