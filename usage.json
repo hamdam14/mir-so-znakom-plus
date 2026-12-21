@@ -2,12 +2,12 @@
   "daily": {
     "2026-12-21": {
       "llm_input_tokens": 9247,
-      "threads_read_calls": 2,
       "llm_requests": 10,
-      "llm_output_tokens": 2816,
       "threads_publish_calls": 0,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0
+      "llm_output_tokens": 2816,
+      "threads_read_calls": 4,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
