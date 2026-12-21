@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_output_tokens": 37795,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_cache_hits": 46,
-      "llm_input_tokens": 198386,
       "threads_read_calls": 38,
-      "llm_requests": 149
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -606,12 +606,20 @@
     "46520e62bc1586065cf21ef95ca6cfbd": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-09-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик предлагает абстрактную бизнес-идею (консалтинговое бюро), опираясь на макроэкономические новости региона, без подтвержденного практического спроса на данный сервис и четкой бизнес-модели конкретного стартапа в источнике.\"}",
       "cached_at": "2026-12-21T23:16:12+00:00"
+    },
+    "3567f17afae5c6eba957fa79997b7bef": {
+      "value": "{\"title\": \"Мониторинг сбоев нишевых ИИ-агентов\",\t\"text\": \"Внезапный пятитысячный рост интереса к малоизвестному кодинг-агенту IBM Bob из-за трехдневного сбоя показал, что за корпоративными ИИ-инструментами никто не следит.\\n\\nМожно запустить B2B-сервис независимого мониторинга доступности и производительности редких ИИ-агентов с оплатой по подписке.\\n\\nГлавный риск — корпорации предпочитают решать такие проблемы силами штатного IT-отдела.\",\t\"format\": \"trend_hypothesis\",\t\"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10},\t\"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T23:46:08+00:00"
+    },
+    "57bc61d4290c80951f8233dbb13f3982": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Бизнес-идея построена на спекулятивном предположении о спросе, а сам кейс с падением малоизвестного инструмента — это новость об инциденте, а не подтвержденная бизнес-модель.\"}",
+      "cached_at": "2026-12-21T23:46:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 32,
-      "estimated_minutes": 32
+      "runs": 33,
+      "estimated_minutes": 33
     }
   }
 }
