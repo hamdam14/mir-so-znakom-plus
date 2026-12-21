@@ -21,6 +21,7 @@ venv/
 # Runtime state on main branch (persistent state lives on dedicated `state` branch in GitHub)
 state/*.json
 state/*.lock
+state/.pulled_ok
 state/backups/
 logs/
 *.log
