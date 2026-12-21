@@ -179,11 +179,21 @@ class MediaPipeline:
         finally:
             sess.close()
 
-        # Генерируем 1 ежедневную «Бизнес-идею дня», если её ещё нет сегодня
+        # Генерируем 1 ежедневную «Бизнес-идею дня» на базе реального свежего тренда/источника
         biz_generated = False
         if not quota_paused and self.scheduler.needs_business_idea_today():
+            trend_item = None
+            for cand_item, cand_assess in accepted:
+                if cand_assess.rubric in ("ai_news", "innovations", "good_news"):
+                    if not should_verify_url:
+                        trend_item = cand_item
+                        break
+                    ok_url, _ = verify_source_url_live(cand_item.url)
+                    if ok_url:
+                        trend_item = cand_item
+                        break
             try:
-                biz_post = self.generator.generate_business_idea()
+                biz_post = self.generator.generate_business_idea(trend_item=trend_item)
                 if biz_post is not None:
                     new_posts.append(biz_post)
                     biz_generated = True

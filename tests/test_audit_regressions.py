@@ -396,3 +396,35 @@ def test_news_post_always_includes_canonical_source_link_within_500_chars(app_co
     assert post.source_url == item.url
     assert threads_char_count(post.text) <= 500
 
+
+def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> None:
+    """Новая редакционная политика: отклоняет оценки < 8/10, ИИ-штампы и старый шаблон бизнес-идеи."""
+    from mir_media.llm.generator import evaluate_editorial_quality
+
+    ok_low, score_low, _ = evaluate_editorial_quality(
+        "Короткий пост.\n\nВторой абзац.",
+        rubric="good_news",
+        payload_scores={"relevance": 7, "credibility": 8, "interest": 7, "usefulness": 7, "naturalness": 8},
+    )
+    assert ok_low is False
+    assert score_low < 8.0
+
+    ok_tpl, _, reason_tpl = evaluate_editorial_quality(
+        "Проблема: сложно.\nАудитория: все.\nMVP: бот.\nМонетизация: подписка.\nСложность: низкая.",
+        rubric="business_idea",
+        payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 9, "naturalness": 9},
+    )
+    assert ok_tpl is False
+    assert reason_tpl == "banned_business_idea_template"
+
+    ok_good, score_good, _ = evaluate_editorial_quality(
+        "В Испании запустили плавучую солнечную электростанцию на водохранилище.\n\n"
+        "Панели охлаждаются водой и одновременно уменьшают испарение в засушливый сезон.\n\n"
+        "Станция уже подключена к локальной сети.",
+        rubric="innovations",
+        payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 8, "naturalness": 9},
+    )
+    assert ok_good is True
+    assert score_good >= 8.0
+
+

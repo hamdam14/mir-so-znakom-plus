@@ -1,0 +1,123 @@
+name: Editorial Quality Batch Preview (5 per rubric, NO Threads publish)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preview-batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: 'requirements.txt'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install --no-deps -e .
+
+      - name: Generate 5 preview posts per rubric (zero Threads API calls, zero state writes)
+        env:
+          DRY_RUN: "true"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, tempfile
+          from pathlib import Path
+          from mir_media.budget import BudgetGuard
+          from mir_media.collectors.manager import CollectorManager
+          from mir_media.config import load_config
+          from mir_media.filtering.classifier import filter_and_score_items
+          from mir_media.filtering.dedup import enrich_dedup_fields
+          from mir_media.filtering.quality import verify_source_url_live
+          from mir_media.llm.gemini_client import GeminiClient
+          from mir_media.llm.generator import PostGenerator
+          from mir_media.storage import StateStore
+
+          config = load_config()
+          # Временное изолированное хранилище — НЕ трогаем ветку state и ничего не шлём в Threads
+          with tempfile.TemporaryDirectory() as td:
+              config.raw["storage"]["state_dir"] = td
+              config.raw["llm"]["free_tier_guards"]["max_requests_per_run"] = 35
+              config.raw["llm"]["free_tier_guards"]["max_requests_per_day"] = 90
+              config.raw["llm"]["min_seconds_between_calls"] = 1.5
+
+              store = StateStore(Path(td))
+              store.ensure_initialized()
+              budget = BudgetGuard(config, store)
+              gemini = GeminiClient(config, budget)
+              collector = CollectorManager(config, store)
+              generator = PostGenerator(config, store, gemini=gemini)
+
+              items, stats = collector.collect_all()
+              enriched = [enrich_dedup_fields(it) for it in items]
+              accepted, _ = filter_and_score_items(enriched, config, gemini_client=None, skip_llm=True)
+
+              by_rubric = {"good_news": [], "innovations": [], "ai_news": []}
+              for it, fa in accepted:
+                  if fa.rubric in by_rubric:
+                      by_rubric[fa.rubric].append((it, fa))
+
+              results = {"good_news": [], "innovations": [], "ai_news": [], "business_idea": []}
+              used_urls = set()
+
+              for rubric in ("good_news", "innovations", "ai_news"):
+                  for it, fa in by_rubric[rubric]:
+                      if len(results[rubric]) >= 5:
+                          break
+                      ok_url, _ = verify_source_url_live(it.url)
+                      if not ok_url:
+                          continue
+                      post = generator.generate_news_post(it, fa)
+                      if post is not None:
+                          results[rubric].append({
+                              "title": post.title,
+                              "source_url": post.source_url,
+                              "len": len(post.text),
+                              "text": post.text,
+                          })
+                          used_urls.add(it.canonical_url)
+
+              # 5 тестовых бизнес-идей на основе 5 разных свежих проверенных трендов/источников
+              trend_pool = []
+              for r in ("ai_news", "innovations", "good_news"):
+                  for it, _ in by_rubric[r]:
+                      if it.canonical_url not in used_urls:
+                          trend_pool.append(it)
+              # Если свободных не хватило, добавим оставшиеся из принятых
+              for it, _ in accepted:
+                  if it not in trend_pool:
+                      trend_pool.append(it)
+
+              day_idx = 1
+              for it in trend_pool:
+                  if len(results["business_idea"]) >= 5:
+                      break
+                  ok_url, _ = verify_source_url_live(it.url)
+                  if not ok_url:
+                      continue
+                  post = generator.generate_business_idea(local_date_str=f"2026-12-{10+day_idx:02d}", trend_item=it)
+                  day_idx += 1
+                  if post is not None:
+                      results["business_idea"].append({
+                          "title": post.title,
+                          "source_url": post.source_url,
+                          "score_10": round(post.quality_score / 10.0, 1),
+                          "len": len(post.text),
+                          "text": post.text,
+                      })
+
+              print("BATCH_USAGE=" + json.dumps(budget.daily_summary(), ensure_ascii=False))
+              print("BATCH_RESULTS_JSON=" + json.dumps(results, ensure_ascii=False))
+          PY

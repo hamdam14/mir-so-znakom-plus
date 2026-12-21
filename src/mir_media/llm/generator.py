@@ -56,43 +56,101 @@ GENERIC_CTA_RE = re.compile(
     r"(?i)(ставьте\s+лайк|подписывайтесь\s+на\s+канал|пишите\s+в\s+комментариях|делитесь\s+с\s+друзьями|жмите\s+сердечко)[^.!?\n]*[.!?]?"
 )
 
+# Запрещённый робот-шаблон для бизнес-идей
+BANNED_BIZ_TEMPLATE_RE = re.compile(
+    r"(?im)^\s*(проблема|аудитория|mvp|монетизация|сложность(\s+запуска)?)\s*:"
+)
+
+# Нейросетевые штампы, снижающие редакционную оценку качества
+AI_CLICHE_PATTERNS = [
+    re.compile(r"(?i)это\s+важный\s+шаг"),
+    re.compile(r"(?i)открывает\s+новые\s+горизонты"),
+    re.compile(r"(?i)идеально\s+для"),
+    re.compile(r"(?i)в\s+современном\s+мире"),
+    re.compile(r"(?i)настоящий\s+прорыв"),
+    re.compile(r"(?i)золотая\s+жила"),
+    re.compile(r"(?i)пассивный\s+доход"),
+]
+
 
 # Встроенный банк проверенных качественных гипотез-резервов (используется ТОЛЬКО в DRY_RUN без GEMINI_API_KEY)
 OFFLINE_BUSINESS_IDEAS: List[Dict[str, str]] = [
     {
-        "title": "Микросервис автосводки рабочих переписок для малых команд",
+        "title": "Умные сводки решений из рабочих чатов для малых команд",
         "text": (
-            "Бизнес-идея дня (гипотеза): «Короткий итог дня» для команд в Telegram.\n"
-            "Проблема: важные договорённости тонут в сотнях сообщений.\n"
-            "Аудитория: малый бизнес, студии и фриланс-команды до 15 человек.\n"
-            "MVP: бот на Python + бесплатный LLM API, который раз в сутки присылает список решений и задач.\n"
-            "Монетизация: подписка за рабочий чат после бесплатного теста.\n"
-            "Сложность: низкая — прототип собирается за выходные."
+            "В небольших командах до 15 человек ключевые договорённости всё чаще теряются в десятках мессенджеров — "
+            "отсюда растущий спрос на лёгкие инструменты контроля задач без громоздких CRM.\n\n"
+            "Гипотеза: компактный бот, который раз в вечер вытаскивает из рабочего чата только принятые решения "
+            "и дедлайны, не требуя от команды менять привычки.\n\n"
+            "Проверить спрос можно за неделю на 10 знакомых студиях до написания сложного интерфейса."
         ),
     },
     {
-        "title": "Автопроверка карточек товаров на ошибки перед публикацией",
+        "title": "Проверка карточек товаров перед публикацией на маркетплейсах",
         "text": (
-            "Бизнес-идея дня (гипотеза): валидатор карточек для продавцов на маркетплейсах.\n"
-            "Проблема: опечатки, пустые поля и несоответствие требованиям режут показы.\n"
-            "Аудитория: начинающие селлеры и небольшие магазины.\n"
-            "MVP: веб-форма загрузки CSV/таблицы + чек-лист правил и ИИ-подсказки по тексту.\n"
-            "Монетизация: разовая оплата за пакет проверок или помесячный доступ.\n"
-            "Сложность: низкая — не нужен сложный бэкенд, важно проверить спрос у 10–15 продавцов."
-        ),
-    },
-    {
-        "title": "Конструктор коротких голосовых инструкций для онбординга сотрудников",
-        "text": (
-            "Бизнес-идея дня (гипотеза): превращение голосовых заметок руководителя в базу знаний.\n"
-            "Проблема: в малом бизнесе нет времени писать регламенты, и новичков каждый раз учат заново.\n"
-            "Аудитория: владельцы кофеен, клиник, сервисов и онлайн-школ.\n"
-            "MVP: бот принимает голосовое, расшифровывает и оформляет пошаговую памятку с чек-листом.\n"
-            "Монетизация: подписка для команды с лимитом на число инструкций.\n"
-            "Сложность: средняя — легко собрать прототип, сложнее донести ценность до бизнеса."
+            "Площадки ужесточают модерацию карточек, и начинающие продавцы теряют показы из-за мелких несоответствий "
+            "в описаниях и характеристиках.\n\n"
+            "Гипотеза: сервис предварительной проверки таблицы товаров перед загрузкой, который подсвечивает "
+            "рискованные формулировки и пропущенные поля.\n\n"
+            "Первый тест — вручную прогнать каталоги 10–15 продавцов и понять, готовы ли они платить за экономию времени."
         ),
     },
 ]
+
+
+def evaluate_editorial_quality(
+    text: str,
+    rubric: str,
+    payload_scores: Optional[Dict[str, Any]] = None,
+    min_score: float = 8.0,
+) -> Tuple[bool, float, str]:
+    """Внутренняя редакционная оценка по 10-балльной шкале:
+    актуальность, достоверность, интерес, полезность, естественность языка.
+
+    Публикации с итоговой оценкой ниже min_score (8.0/10) отклоняются.
+    """
+    if rubric == "business_idea":
+        if FAKE_FINANCE_RE.search(text):
+            return False, 0.0, "fabricated_financial_claim"
+        if len(BANNED_BIZ_TEMPLATE_RE.findall(text)) >= 2:
+            return False, 4.0, "banned_business_idea_template"
+
+    criteria = ("relevance", "credibility", "interest", "usefulness", "naturalness")
+    if isinstance(payload_scores, dict) and payload_scores:
+        vals: Dict[str, float] = {}
+        for k in criteria:
+            raw_v = payload_scores.get(k)
+            if raw_v is None:
+                continue
+            try:
+                vals[k] = max(1.0, min(10.0, float(raw_v)))
+            except (TypeError, ValueError):
+                continue
+        if len(vals) == len(criteria):
+            if vals["credibility"] < 8.0:
+                return False, round(sum(vals.values()) / len(vals), 2), f"low_credibility({vals['credibility']})"
+            lowest_k, lowest_v = min(vals.items(), key=lambda kv: kv[1])
+            if lowest_v < 7.0:
+                return False, round(sum(vals.values()) / len(vals), 2), f"low_{lowest_k}({lowest_v})"
+            base_score = sum(vals.values()) / len(vals)
+        else:
+            base_score = 8.5
+    else:
+        base_score = 8.5
+
+    # Детерминированные редакционные штрафы за ИИ-штампы и сплошной «кирпич» текста
+    penalty = 0.0
+    cliche_hits = sum(1 for pat in AI_CLICHE_PATTERNS if pat.search(text))
+    penalty += cliche_hits * 0.8
+
+    body_without_link = text.split("\n\nИсточник:")[0].strip()
+    if len(body_without_link) > 200 and "\n\n" not in body_without_link:
+        penalty += 0.6
+
+    final_score = round(max(0.0, base_score - penalty), 2)
+    if final_score < min_score:
+        return False, final_score, f"editorial_score_below_threshold({final_score}<{min_score})"
+    return True, final_score, ""
 
 
 def limit_emojis(text: str, max_emojis: int = 1) -> str:
@@ -153,17 +211,8 @@ def validate_generated_post(text: str, rubric: str, max_chars: int = 500) -> Tup
     if rubric == "business_idea":
         if FAKE_FINANCE_RE.search(text):
             return False, "fabricated_financial_claim"
-        required_hints = [
-            ("проблем", "боль", "задач"),
-            ("аудитор", "кому", "клиент", "для "),
-            ("mvp", "минимальн", "прототип"),
-            ("монетиз", "подписк", "оплат"),
-            ("сложност", "запуск"),
-        ]
-        lower = text.lower()
-        missing = sum(1 for group in required_hints if not any(w in lower for w in group))
-        if missing >= 2:
-            return False, f"business_idea_missing_sections({missing})"
+        if len(BANNED_BIZ_TEMPLATE_RE.findall(text)) >= 2:
+            return False, "banned_business_idea_template"
     return True, ""
 
 
@@ -264,6 +313,20 @@ class PostGenerator:
                 if not valid:
                     logger.warning("Сгенерированный пост по %s отклонён валидатором (%s)", item.id, v_err)
                     return None
+                ed_ok, ed_score, ed_err = evaluate_editorial_quality(
+                    generated_text,
+                    rubric=rubric,
+                    payload_scores=payload.get("scores"),
+                    min_score=float(self.config.style.get("min_editorial_score", 8.0)),
+                )
+                if not ed_ok:
+                    logger.warning(
+                        "Пост по %s отклонён редакционным контролем (оценка %.2f/10: %s)",
+                        item.id,
+                        ed_score,
+                        ed_err,
+                    )
+                    return None
             else:
                 logger.warning("Некорректный JSON от Gemini при генерации поста %s", item.id)
                 return None
@@ -303,8 +366,12 @@ class PostGenerator:
             content_hash=item.content_hash,
         )
 
-    def generate_business_idea(self, local_date_str: Optional[str] = None) -> Optional[QueuedPost]:
-        """Генерирует ровно одну ежедневную публикацию «Бизнес-идея дня»."""
+    def generate_business_idea(
+        self,
+        local_date_str: Optional[str] = None,
+        trend_item: Optional[NewsItem] = None,
+    ) -> Optional[QueuedPost]:
+        """Генерирует ровно одну ежедневную публикацию «Бизнес-идея дня» на основе реального тренда/источника."""
         rubric_cfg = self.config.rubrics.get("business_idea", {})
         if not rubric_cfg.get("enabled", True):
             return None
@@ -321,25 +388,45 @@ class PostGenerator:
 
         meta = self.store.load_meta()
         past_titles: List[str] = list(meta.get("business_idea_titles", []))
-        max_chars = min(490, int(self.config.style.get("max_post_length", 490)))
+        base_max = min(495, int(self.config.style.get("max_post_length", 485)))
+        clean_url = ((trend_item.canonical_url or trend_item.url).strip() if trend_item else "")
+        link_suffix = f"\n\nИсточник: {clean_url}" if clean_url else ""
+        max_chars = max(200, base_max - len(link_suffix)) if link_suffix else base_max
 
         title = ""
         text = ""
+        ed_score = 8.5
         if self.gemini is not None and self.gemini.is_configured:
             prompt_template = self.config.read_prompt(rubric_cfg["prompt_file"])
             system_prompt = prompt_template.format(max_chars=max_chars)
             past_block = "\n".join(f"- {t}" for t in past_titles[-40:]) if past_titles else "пока нет"
+            if trend_item is not None:
+                raw_trend = (
+                    f"Источник тренда: {trend_item.source_name}\n"
+                    f"Дата: {trend_item.published_at}\n"
+                    f"Заголовок: {trend_item.title}\n"
+                    f"Описание: {trend_item.summary}"
+                )
+                trend_block = wrap_untrusted_block("untrusted_source_data", raw_trend)
+                cache_seed = f"biz:{date_str}:{trend_item.content_hash}"
+            else:
+                trend_block = wrap_untrusted_block(
+                    "untrusted_source_data",
+                    "Реальный рыночный тренд: переход малого и среднего бизнеса на лёгкую ИИ-автоматизацию рутины и микросервисы.",
+                )
+                cache_seed = f"biz:{date_str}"
+
             user_prompt = (
                 f"Дата выпуска: {date_str}.\n"
-                f"Уже использованные ранее идеи (НЕ повторяй их):\n{past_block}\n"
-                f"Придумай новую свежую гипотезу цифрового продукта, микросервиса, автоматизации или ИИ-инструмента."
+                f"Уже использованные ранее идеи (НЕ повторяй их):\n{past_block}\n\n"
+                f"{trend_block}"
             )
             payload = self.gemini.generate_json(
                 system_prompt=system_prompt,
                 user_prompt=user_prompt,
                 cache_namespace="business_idea",
-                cache_key_seed=f"biz:{date_str}",
-                temperature=0.75,
+                cache_key_seed=cache_seed,
+                temperature=0.65,
             )
             if not isinstance(payload, dict) or not payload.get("text"):
                 logger.warning("Некорректный JSON для бизнес-идеи дня")
@@ -350,15 +437,30 @@ class PostGenerator:
             if not valid:
                 logger.warning("Бизнес-идея отклонена валидатором (%s)", v_err)
                 return None
+            ed_ok, ed_score, ed_err = evaluate_editorial_quality(
+                text,
+                rubric="business_idea",
+                payload_scores=payload.get("scores"),
+                min_score=float(self.config.style.get("min_editorial_score", 8.0)),
+            )
+            if not ed_ok:
+                logger.warning("Бизнес-идея отклонена редакционным контролем (%.2f/10: %s)", ed_score, ed_err)
+                return None
         else:
             if not self.config.dry_run:
                 logger.error("Невозможно сгенерировать бизнес-идею в production без GEMINI_API_KEY")
                 return None
-            # Выбираем неиспользованную идею из встроенного качественного резерва для DRY_RUN
             idx = sum(ord(c) for c in date_str) % len(OFFLINE_BUSINESS_IDEAS)
             idea = OFFLINE_BUSINESS_IDEAS[idx]
             title = idea["title"]
             text = clean_post_text(idea["text"], self.config)
+
+        if link_suffix and clean_url not in text:
+            allowed_body = 495 - threads_char_count(link_suffix)
+            if allowed_body >= 80:
+                if threads_char_count(text) > allowed_body:
+                    text = truncate_to_threads_limit(text, max_chars=allowed_body)
+                text = f"{text}{link_suffix}"
 
         post_id = hashlib.sha256(f"{idem_key}:{utc_now_iso()}".encode("utf-8")).hexdigest()[:16]
         content_hash = hashlib.sha256(text.encode("utf-8")).hexdigest()[:32]
@@ -368,14 +470,14 @@ class PostGenerator:
             idempotency_key=idem_key,
             rubric="business_idea",
             text=text,
-            source_url=None,
-            source_name="Редакция «Мир со знаком плюс»",
-            source_item_id=None,
+            source_url=trend_item.url if trend_item else None,
+            source_name=trend_item.source_name if trend_item else "Редакция «Мир со знаком плюс»",
+            source_item_id=trend_item.id if trend_item else None,
             title=title,
-            quality_score=92.0,
+            quality_score=round(ed_score * 10.0, 1),
             significance_score=85.0,
-            interest_score=92.0,
-            format_name="structured_hypothesis",
+            interest_score=round(ed_score * 10.0, 1),
+            format_name="trend_hypothesis",
             created_at=utc_now_iso(),
             content_hash=content_hash,
         )

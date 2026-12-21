@@ -53,16 +53,22 @@ def test_post_generator_with_mocked_gemini_news_and_business_idea(app_config, st
     )
     biz_post_json = json.dumps(
         {
-            "title": "Бот проверки договоров для фрилансеров",
+            "title": "Проверка договоров для фрилансеров",
             "text": (
-                "Бизнес-идея дня (гипотеза): экспресс-проверка договоров для фрилансеров.\n"
-                "Проблема: исполнители часто подписывают контракты со скрытыми штрафами.\n"
-                "Аудитория: дизайнеры, разработчики и копирайтеры.\n"
-                "MVP: Telegram-бот, который выделяет рискованные пункты с пометкой, что это не юрконсультация.\n"
-                "Монетизация: оплата за пакет проверок или подписка.\n"
-                "Сложность: низкая — гипотезу легко проверить на 20 знакомых фрилансерах."
+                "Всё больше дизайнеров и разработчиков работают напрямую с зарубежными и локальными заказчиками без юриста, "
+                "из-за чего регулярно попадают на скрытые штрафы в договорах.\n\n"
+                "Гипотеза: простой сервис предварительной проверки контракта перед подписью, который подсвечивает "
+                "рискованные пункты понятным языком с честной пометкой, что это не юридическая консультация.\n\n"
+                "Спрос легко проверить вручную на 20 знакомых исполнителях до написания кода."
             ),
-            "format": "structured_hypothesis",
+            "format": "trend_hypothesis",
+            "scores": {
+                "relevance": 9,
+                "credibility": 9,
+                "interest": 9,
+                "usefulness": 9,
+                "naturalness": 9,
+            },
         },
         ensure_ascii=False,
     )
@@ -114,11 +120,12 @@ def test_post_generator_with_mocked_gemini_news_and_business_idea(app_config, st
     assert threads_char_count(post.text) <= 500
     assert post.source_url == "https://news.mit.edu/filter"
 
-    biz = gen.generate_business_idea(local_date_str="2026-12-21")
+    biz = gen.generate_business_idea(local_date_str="2026-12-21", trend_item=item)
     assert biz is not None
     assert biz.rubric == "business_idea"
     assert threads_char_count(biz.text) <= 500
-    assert "MVP" in biz.text
+    assert "Источник: https://news.mit.edu/filter" in biz.text
+    assert "MVP:" not in biz.text
 
     # Проверяем, что использовался заголовок x-goog-api-key (а не ключ в URL)
     call_kwargs = session.post.call_args_list[0].kwargs
