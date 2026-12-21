@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
+      "quota_pauses": 33,
       "threads_publish_calls": 12,
-      "threads_read_calls": 27,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 145375,
-      "llm_output_tokens": 28646,
-      "llm_requests": 114,
-      "quota_pauses": 33
+      "llm_input_tokens": 154272,
+      "threads_read_calls": 27,
+      "llm_output_tokens": 30423,
+      "llm_requests": 120
     }
   },
   "llm_cache": {
@@ -466,12 +466,36 @@
     "4e929e76c207a6ef14d5b3f7dc0ac011": {
       "value": "{\"text\": \"Биологи впервые обнаружили у мечехвоста редкое сочетание мужских и женских признаков одновременно. Несмотря на уникальную анатомию, особь успешно выносила жизнеспособные эмбрионы.\\n\\nНаходка зафиксирована в декабре 2026 года.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное биологическое наблюдение без масштабного позитивного результата для экологии или общества.\"}",
       "cached_at": "2026-12-21T19:01:33+00:00"
+    },
+    "a7a8228e541823ad872976492a978786": {
+      "value": "[\n  {\n    \"id\": \"b68454750a1faac5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"786a2e487075ed78\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Лабораторные испытания для зеленого водорода\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a60af28e2e6fd5d2\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 74,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Раннее исследование в рамках научной публикации\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c420e6518e1691eb\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 76,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Метод исследован на лабораторном этапе\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"15aec32c499deb79\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический релиз облачной инфраструктуры AWS\"\n  },\n  {\n    \"id\": \"d20db566c1cfc72e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ee30069ed529820f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Корпоративный кейс оптимизации производительности ИИ-моделей\"\n  },\n  {\n    \"id\": \"839b33b855d0c278\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4a3eb0a616782eb4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это обсуждение на форуме/дискуссия, не содержащая проверяемого события\"\n  },\n  {\n    \"id\": \"05d05ba91b9f561c\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-21T19:16:15+00:00"
+    },
+    "fe19faafd658708605dd375d8d7ed106": {
+      "value": "{\"text\": \"Почти 90 лет в США не открывали новых видов наземных млекопитающих — пока ученые не описали крошечную бурозубку из гор Колорадо.\\n\\nЗверек размером с указательный палец и весом меньше мяча для пинг-понга долгое время скрывался в высокогорных лесах, пока ДНК-анализ не подтвердил его уникальность.\\n\\nЭто первый новый вид американского наземного зверя с 1938 года.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:16:19+00:00"
+    },
+    "708914ccb6c2ccbec6ecf69cff042ca6": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Почти 90 лет в США не открывали новых видов наземных млекопитающих — пока ученые не описали крошечную бурозубку из гор Колорадо.\\n\\nЗверек размером с указательный палец и весом меньше мяча для пинг-понга скрывался в высокогорных лесах, пока ДНК-анализ не подтвердил его уникальность.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:16:25+00:00"
+    },
+    "046fe8570dc40634e83905b4611ecb57": {
+      "value": "{\"text\": \"Редкая птица брухо на Галапагосах была на грани исчезновения из-за вырубки лесов на острове Санта-Крус.\\n\\nЭкологи восстановили естественную среду обитания, и популяция начала расти.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:16:34+00:00"
+    },
+    "5f81ba92977f3e0e1e3a6d56bfc10f2d": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Редкая птица брухо на Галапагосах была на грани исчезновения из-за потери среды обитания на острове Санта-Крус.\\n\\nУченые и экологи смогли восстановить экосистему, благодаря чему популяция эндемичного вида начала постепенно восстанавливаться.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T19:16:35+00:00"
+    },
+    "898c67216430e513bf45012c42cd0df2": {
+      "value": "{\"text\": \"Раньше рыбаки на Филиппинах боялись потерять жилье и промысел из-за масштабной стройки ветряков на море.\\n\\nТеперь власти и разработчики начали открытые консультации с общинами, чтобы учесть их интересы и сохранить рыбные места.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Конфликтная ситуация и тревога местных жителей, нет однозначного позитивного результата.\"}",
+      "cached_at": "2026-12-21T19:16:42+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 15,
-      "estimated_minutes": 15
+      "runs": 16,
+      "estimated_minutes": 16
     }
   }
 }
