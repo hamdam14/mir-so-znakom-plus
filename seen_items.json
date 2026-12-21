@@ -9051,6 +9051,48 @@
       "published_at": "2026-12-21T21:41:53+00:00",
       "fetched_at": "2026-12-21T21:46:08+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "08211fb0660e17d7": {
+      "id": "08211fb0660e17d7",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers",
+      "canonical_url": "https://github.com/crewAIInc/crewAI",
+      "content_hash": "24b4bfa96ae62ef3b63705ee84d996be",
+      "simhash": 3939636901941109583,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "crewaii",
+        "crewai",
+        "framewo",
+        "orchest",
+        "role",
+        "playing",
+        "autonom",
+        "agents",
+        "fosteri",
+        "collabo",
+        "intelli",
+        "empower",
+        "репозит",
+        "github",
+        "62106",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "mit",
+        "описани",
+        "work",
+        "togethe",
+        "seamles",
+        "tacklin"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-21T22:14:56+00:00",
+      "fetched_at": "2026-12-21T22:16:05+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -9408,7 +9450,8 @@
     "https://github.com/1jehuang/jcode": "af371529a689c7e6",
     "https://space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86": "66a063bf453f18ec",
     "https://entrepreneur.com/building-a-business/how-meta-can-help-b2b-companies-reach-more-buyers-at-a-lower-cost": "49e6db5fc21fe250",
-    "https://github.com/hevnsnt/CVEngine": "c1f24def27510fc7"
+    "https://github.com/hevnsnt/CVEngine": "c1f24def27510fc7",
+    "https://github.com/crewAIInc/crewAI": "08211fb0660e17d7"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -9765,6 +9808,7 @@
     "1828ce98732849006b48e3c1994c00c6": "af371529a689c7e6",
     "03e2af3c982d123ac5e5466f38e4ff1e": "66a063bf453f18ec",
     "c0f95cb0108034531c8c73cd5968d0f6": "49e6db5fc21fe250",
-    "d81468a03d5a37d0a239cee55f2e302f": "c1f24def27510fc7"
+    "d81468a03d5a37d0a239cee55f2e302f": "c1f24def27510fc7",
+    "24b4bfa96ae62ef3b63705ee84d996be": "08211fb0660e17d7"
   }
 }
