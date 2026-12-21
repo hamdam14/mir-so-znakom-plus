@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "threads_read_calls": 23,
-      "llm_requests": 107,
-      "llm_cache_hits": 0,
-      "quota_pauses": 33,
-      "llm_output_tokens": 25748,
       "threads_publish_calls": 10,
-      "llm_input_tokens": 135629
+      "llm_requests": 111,
+      "quota_pauses": 33,
+      "llm_input_tokens": 141094,
+      "threads_read_calls": 23,
+      "llm_output_tokens": 27327,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -438,12 +438,28 @@
     "e21d5ba87bc70fd6c9656e228daddc73": {
       "value": "{\"text\": \"Разработчик в шутку предложил компании Anthropic удалить их собственный язык программирования Rattle. Этот пулл-реквест набрал рекордное число одобрений в истории GitHub.\\n\\nБолее полутора тысяч специалистов официально поддержали шутку на ревью. Из-за огромного наплыва пользователей страница репозитория временами перестает загружаться без авторизации.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 6, \"credibility\": 9, \"interest\": 7, \"usefulness\": 5, \"naturalness\": 9}, \"reject_reason\": \"Мелкий курьез без практической пользы для работы или учебы, низкий балл релевантности для полезного ИИ-медиа.\"}",
       "cached_at": "2026-12-21T18:31:25+00:00"
+    },
+    "c0a761b0b58e541f5ad99ba1e13e5445": {
+      "value": "[\n  {\n    \"id\": \"a60af28e2e6fd5d2\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторное исследование, до коммерческих аккумуляторов далеко\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c420e6518e1691eb\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Метод исследован в лабораторных условиях\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e6457d3464e88f71\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ea8ce173892f10df\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f96c07ba45d7f983\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a230664c9c7316d5\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком общие рассуждения о питании и культуре, нет конкретного научного прорыва или позитивной новости\"\n  },\n  {\n    \"id\": \"72812363aefe434a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 55,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Маркетинговая колонка/промо-статья с рекламой подхода к CRM\"\n  },\n  {\n    \"id\": \"991bf65e8ad32768\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость связана с жалобой и конфликтом вокруг атомной станции, содержит элементы негатива/спора\"\n  },\n  {\n    \"id\": \"9137b2201115496c\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Фокус на аномальной жаре и климатическом негативе, не подходит по тональности\"\n  },\n  {\n    \"id\": \"f95db0bf5f1f424d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 55,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический пост с Хабра для разработчиков конкретного движка\"\n  }\n]",
+      "cached_at": "2026-12-21T18:46:22+00:00"
+    },
+    "63df95a48ca4e452ba162b20e343968d": {
+      "value": "{\"text\": \"Экологи выяснили, как именно дождевые леса восстанавливаются после вырубки. Оказалось, экосистемы возвращаются к исходному разнообразию видов строго по цепочке: сначала восстанавливаются растения, за ними насекомые, а последними возвращаются крупные птицы и звери.\\n\\nНаблюдения охватили 40 участков тропических лесов в Южной Америке возрастом от года до полувека.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Это научное исследование без конкретного позитивного результата здесь и сейчас, описание процесса восстановления лесов в целом, а не событие с готовым результатом.\"}",
+      "cached_at": "2026-12-21T18:46:23+00:00"
+    },
+    "e9e97b365bc95d845e0f4d62a2cc8185": {
+      "value": "{\"text\": \"Разработчики Anthropic обновили внутреннюю конституцию модели Claude. Документ определяет базовые принципы поведения, ценности и правила безопасности при обучении ассистента.\\n\\nНовые правила направлены на снижение предвзятости и более точное следование запросам пользователей без потери этических норм.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T18:46:25+00:00"
+    },
+    "cdfb68cbbeb47d43b3c2e5eee286bc9e": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-21\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Компания Anthropic обновила внутреннюю конституцию языковой модели Claude. Документ задает базовые принципы поведения и правила безопасности, закладываемые при обучении ассистента.\\n\\nИзменения призваны снизить предвзятость алгоритмов и обеспечить более точное следование пользовательским инструкциям при сохранении строгих этических норм.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-21T18:46:27+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 13,
-      "estimated_minutes": 13
+      "runs": 14,
+      "estimated_minutes": 14
     }
   }
 }

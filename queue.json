@@ -745,6 +745,36 @@
       "event_date": "2026-12-21",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "a6732fb7ea2a7c0f",
+      "idempotency_key": "3c256e73e9cdaac143065ced",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nКомпания Anthropic обновила внутреннюю конституцию языковой модели Claude. Документ задает базовые принципы поведения и правила безопасности, закладываемые при обучении ассистента.\n\nИзменения призваны снизить предвзятость алгоритмов и обеспечить более точное следование пользовательским инструкциям при сохранении строгих этических норм.\n\nИсточник: https://anthropic.com/news/updating-claudes-constitution",
+      "source_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source_name": "Anthropic News (RSS-зеркало официального сайта)",
+      "source_item_id": "ea8ce173892f10df",
+      "title": "Updating Claude’s constitution",
+      "quality_score": 88.3,
+      "significance_score": 76.8,
+      "interest_score": 78.4,
+      "format_name": "workflow_change",
+      "created_at": "2026-12-21T18:46:27+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "4f8306c8644bef8e9eb3378294768ee6",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-21",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
