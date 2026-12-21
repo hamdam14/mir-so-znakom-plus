@@ -1,0 +1,18 @@
+name = "mir-so-znakom-plus-cron"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Бесплатный тариф Cloudflare Workers Free (0 €/мес, без привязки карты):
+# - 100 000 запросов/сутки (используем ~96 запусков/сутки = 0.1% лимита)
+# - до 5 Cron Triggers на аккаунт (используем ровно 1)
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+GITHUB_OWNER = "hamdam14"
+GITHUB_REPO = "mir-so-znakom-plus"
+GITHUB_REF = "main"
+MIN_GAP_MINUTES = "10"
+
+[observability]
+enabled = true
