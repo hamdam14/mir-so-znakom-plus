@@ -8753,6 +8753,44 @@
       "published_at": "2026-12-21T20:28:54+00:00",
       "fetched_at": "2026-12-21T20:31:06+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "571c83779dee2a80": {
+      "id": "571c83779dee2a80",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект microsoft/TypeChat: TypeChat is a library that makes it easy to build natural language interfaces using types.",
+      "canonical_url": "https://github.com/microsoft/TypeChat",
+      "content_hash": "a1939ce8fc9920eab3f20287c13645f1",
+      "simhash": 3227007750778480396,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "microso",
+        "typecha",
+        "library",
+        "makes",
+        "easy",
+        "build",
+        "natural",
+        "languag",
+        "interfa",
+        "types",
+        "репозит",
+        "github",
+        "8693",
+        "звёзд",
+        "язык",
+        "javascr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "llm"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-21T20:45:50+00:00",
+      "fetched_at": "2026-12-21T20:46:06+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -9102,7 +9140,8 @@
     "https://cleantechnica.com/2026/12/21/recyclable-plastics-from-carbon-dioxide-are-scientists-christmas-present-to-the-world": "1cfa8f86137bdd49",
     "https://github.com/BaaRai/ARTEX": "b9fd50ecb4243ba3",
     "https://github.com/superiorlu/AITreasureBox": "c148135c185e8d61",
-    "https://github.com/strands-agents/harness-sdk": "2f8cd78a169c237e"
+    "https://github.com/strands-agents/harness-sdk": "2f8cd78a169c237e",
+    "https://github.com/microsoft/TypeChat": "571c83779dee2a80"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -9451,6 +9490,7 @@
     "d243681cdd905eeaa8a13ab30568c9ed": "1cfa8f86137bdd49",
     "8f7e077c5ad6f832cec21b4ebe523b3c": "b9fd50ecb4243ba3",
     "5338121830415b207acef57314a5fd30": "c148135c185e8d61",
-    "5f67c41b200811c2612d22b417e0d66a": "2f8cd78a169c237e"
+    "5f67c41b200811c2612d22b417e0d66a": "2f8cd78a169c237e",
+    "a1939ce8fc9920eab3f20287c13645f1": "571c83779dee2a80"
   }
 }
