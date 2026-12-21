@@ -95,4 +95,3 @@ jobs:
           if result.get("gh_secrets_pat", {}).get("public_key_status") != 200:
               raise SystemExit(1)
           PY
-YAML
