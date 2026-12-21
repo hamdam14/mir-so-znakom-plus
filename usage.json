@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_cache_hits": 0,
       "quota_pauses": 0,
-      "threads_publish_calls": 2,
-      "llm_output_tokens": 3973,
-      "llm_requests": 16,
-      "llm_input_tokens": 13934,
-      "threads_read_calls": 10
+      "llm_input_tokens": 30351,
+      "threads_read_calls": 13,
+      "llm_output_tokens": 6712,
+      "llm_requests": 28,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 4
     }
   },
   "llm_cache": {
@@ -74,12 +74,60 @@
     "84e15e677be67f2440de45234d0e106b": {
       "value": "{\"title\": \"Аудит промптов для корпоративных баз знаний\", \"text\": \"Бизнес внедряет ИИ, но сотрудники пишут слабые запросы и не получают пользы. 🤖\\n\\nПроблема: падение эффективности нейросетей из-за плохих промптов.\\nАудитория: SMB с внутренними ИИ-ассистентами.\\nMVP: Телеграм-бот, который оценивает запросы сотрудников и предлагает шаблоны.\\nМонетизация: подписка на разбор запросов команды.\\nСложность: низкая, интеграция с OpenAI API занимает пару вечеров.\", \"format\": \"structured_hypothesis\"}",
       "cached_at": "2026-12-21T13:11:13+00:00"
+    },
+    "b40a8802cef91b7d60766b4406ca45ac": {
+      "value": "[\n  {\n    \"id\": \"8ab5506744161f56\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d7dec67408d92d63\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3a71bc8c2ea70445\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока раннее клиническое испытание, требуются масштабные проверки\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2cbec5d4371e3c5a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"00044eaee0cab633\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d9084b8391693902\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d5a387028136562d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 88,\n    \"interest\": 84,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Основано на препринтах\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e65dac97d0c83fbe\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 76,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6106bd5ed7190ece\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Кинобизнес и сборы не соответствуют профилю научно-технологического и позитивного медиа\"\n  },\n  {\n    \"id\": \"0595bd1f4bb7b9f6\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 90,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-21T15:05:44+00:00"
+    },
+    "5605793a8ef7a028e5f247c82c56dc39": {
+      "value": "{\"text\": \"OpenAI представила Voyager — новую программу раннего доступа для компаний и исследователей. Она открывает прямой доступ к продвинутым технологиям для решения масштабных задач и создания сложных ИИ-агентов.\\n\\nЗаявки на участие уже принимаются на официальном сайте разработчика.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T15:05:46+00:00"
+    },
+    "a3941cf767b2d7c275125bf61ef3f622": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"OpenAI представила Voyager — новую программу раннего доступа для компаний и исследователей. Она открывает прямой доступ к передовым технологиям для решения масштабных задач и создания сложных ИИ-агентов. Заявки на участие уже принимаются на официальном сайте разработчика.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T15:05:55+00:00"
+    },
+    "5e771dc9d96be8b9f9a7ffed10717c3a": {
+      "value": "{\"text\": \"Новая клеточная терапия показала высокий результат в лечении тяжелой формы рака крови. В клиническом исследовании с участием 117 пациентов общий ответ составил 96 процентов, а полная ремиссия была достигнута в 76 процентах случаев.\\n\\nУченые зафиксировали редкие тяжелые побочные эффекты. Данные второй фазы испытаний опубликованы в ведущем медицинском журнале.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T15:05:56+00:00"
+    },
+    "323f910adf5fa9a87e55be5fe0553ac0": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Новая CAR-T терапия показала высокую эффективность во второй фазе клинических испытаний при рецидивирующей множественной миеломе.\\n\\nВ исследовании с участием 117 пациентов общий ответ составил 96%, а полная ремиссия была зафиксирована в 76% случаев при редких тяжелых побочных эффектах.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T15:05:58+00:00"
+    },
+    "c04c76babc0b105d4bd9f298e632f1f3": {
+      "value": "{\"text\": \"Аппарат ESA Hera у двойного астероида заметил рои мелких валунов, которые кружат вокруг тел как пчелы.\\n\\nУченые исследуют эти обломки, чтобы понять механику их удержания на орбите без падения на поверхность.\\n\\nДистанция до объектов составляет около миллиона километров.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T15:06:00+00:00"
+    },
+    "75803bfe6cc24e1978dcdaab54a3dd32": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Аппарат ESA Hera у двойного астероида зафиксировал рои мелких валунов, кружащих вокруг тел подобно пчелам.\\n\\nУченые анализируют эти обломки, чтобы раскрыть механику их удержания на орбите на дистанции около миллиона километров.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T15:06:02+00:00"
+    },
+    "923e1be61c3ae3fc1d58ad6ad039d744": {
+      "value": "{\"text\": \"Физики применили специализированную модель GPT-Ada для моделирования расширяющейся Вселенной и приближения к симуляции Стандартной модели в реальном времени. Инструмент помог исследователям сдвинуть с мертвой точки задачи, которые не решались десятилетиями. Результаты описаны в двух свежих препринтах.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Ранние препринты, низкий уровень практической применимости для широкой аудитории.\"}",
+      "cached_at": "2026-12-21T15:06:12+00:00"
+    },
+    "9dc35f8002efc58d607184a84cf1c47b": {
+      "value": "{\"text\": \"Инженеры создали полностью скрытый кохлеарный имплант, который прячется под кожей и не требует внешних процессоров на ухе.\\n\\nУстройство улавливает звуки через встроенный микрофон и напрямую стимулирует слуховой нерв электрическими сигналами, минуя поврежденные клетки уха.\\n\\nПервый пациент получил такой экспериментальный имплант в январе 2026 года в ходе клинических испытаний.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T15:06:45+00:00"
+    },
+    "87dcf611b03879cc59c9e6149d3bcecb": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Компания Envoy Medical начала клинические испытания полностью имплантируемого кохлеарного аппарата, который скрывается под кожей и не требует внешних процессоров на ухе.\\n\\nУстройство улавливает звуки через встроенный микрофон и напрямую стимулирует слуховой нерв, минуя поврежденные клетки. Первый пациент получил такой экспериментальный прибор.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T15:06:47+00:00"
+    },
+    "49bacb1f60af2cdea50e583b9f8767dc": {
+      "value": "{\"text\": \"OpenAI создала две игры за две недели с помощью экспериментальной модели GPT-Ada. Разработчики адаптировали проект CRITTERZ и собрали с нуля симулятор Bite Size Town.\\n\\nТехнология автоматизирует рутинные задачи в геймдеве, ускоряя прототипирование виртуальных миров и персонажей. Доступ к модели пока ограничен внутренними тестами компании.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T15:06:49+00:00"
+    },
+    "24ce179408358a58e0ae65c4aa74eec3": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"OpenAI создала две игры за две недели с помощью экспериментальной модели GPT-Ada. Команда адаптировала проект CRITTERZ и собрала с нуля симулятор Bite Size Town.\\n\\nТехнология автоматизирует рутинные задачи в геймдеве, ускоряя прототипирование виртуальных миров. Доступ к модели пока ограничен внутренними тестами компании.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T15:06:51+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 4,
-      "estimated_minutes": 4
+      "runs": 5,
+      "estimated_minutes": 5
     }
   }
 }

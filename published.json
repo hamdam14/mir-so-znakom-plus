@@ -19,6 +19,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "4fc220afd2676cf4",
+      "idempotency_key": "e8e1dbda9c5c94eb3176a611",
+      "media_id": "18076966007780833",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhNwwgOEftL",
+      "rubric": "good_news",
+      "title": "Phase 2 trial of novel multiple myeloma CAR-T therapy finds high rate of complete response",
+      "text": "🌍 Хорошие новости\n\nНовая CAR-T терапия показала высокую эффективность во второй фазе клинических испытаний при рецидивирующей множественной миеломе.\n\nВ исследовании с участием 117 пациентов общий ответ составил 96%, а полная ремиссия была зафиксирована в 76% случаев при редких тяжелых побочных эффектах.\n\nИсточник: https://medicalxpress.com/news/2026-12-phase-trial-multiple-myeloma-car.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-phase-trial-multiple-myeloma-car.html",
+      "source_name": "Medical Xpress",
+      "published_at": "2026-12-21T15:07:02+00:00",
+      "published_local_hour": 18,
+      "format_name": "fact_story",
+      "content_hash": "8a58133004fb3739f09e70a2d147bdd7",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -26,6 +46,12 @@
       "media_id": "18051987377834169",
       "published_at": "2026-12-21T13:11:28+00:00",
       "rubric": "business_idea",
+      "dry_run": false
+    },
+    "e8e1dbda9c5c94eb3176a611": {
+      "media_id": "18076966007780833",
+      "published_at": "2026-12-21T15:07:02+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
