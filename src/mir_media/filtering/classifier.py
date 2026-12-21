@@ -8,6 +8,7 @@ import re
 from typing import Dict, List, Optional, Tuple
 
 from mir_media.config import AppConfig
+from mir_media.filtering.dedup import extract_semantic_tokens, jaccard_similarity, overlap_coefficient
 from mir_media.filtering.quality import (
     check_content_safety_and_quality,
     check_freshness,
@@ -17,6 +18,107 @@ from mir_media.models import FilterAssessment, NewsItem
 from mir_media.security import wrap_untrusted_block
 
 logger = logging.getLogger("mir_media.filtering.classifier")
+
+# Исключение авторских мнений, колонок, Q&A, эссе и обзоров из новостных рубрик
+OPINION_QA_URL_RE = re.compile(
+    r"(?i)(/opinion/|/opinions/|/column/|/columns/|/editorial/|/essay/|/essays/|/q-?a/|-qa-|/qa-|/commentary/|/perspective/|/podcast/)"
+)
+OPINION_QA_TITLE_RE = re.compile(
+    r"(?i)(^\s*(q\s*&\s*a|opinion|editorial|commentary|column|essay|interview|review|my\s+thoughts|why\s+i\s+)\b|"
+    r"\bq\s*&\s*a\s*:|авторская\s+колонка|личное\s+мнение|интервью\s*:)"
+)
+
+# Определение GitHub-проектов не только по домену, но и по содержанию публикации
+GITHUB_CONTENT_RE = re.compile(
+    r"(?i)(github\.com/|gitlab\.com/|\bна\s+github\b|\bgithub[-\s]?репозитор|\bopen[-\s]?source\s+репозитор|"
+    r"выложил\s+в\s+открытый\s+доступ\s+репозитор|опубликовал\s+репозитор|\bрепозиторий\s+[a-z0-9_.-]+|"
+    r"\b\d+\s*(k|тыс)?\s*зв[её]зд\s+на\s+github|\bgithub\s+stars\b)"
+)
+
+# Сенсационные, медицинские, необычные научные и крупные корпоративные заявления, требующие подтверждения
+SENSITIVE_CORROBORATION_RE = re.compile(
+    r"(?i)(\b(cure|cures|cancer|tumor|alzheimer|diabetes|clinical\s+trial|vaccine|drug|fda|who|patient|patients|therapy|medical|health|hospital|pregnancy|lung|heart)\b|"
+    r"\b(breakthrough|world'?s\s+first|first[-\s]ever|room[-\s]temperature\s+superconductor|alien|life\s+on\s+mars|quantum\s+supremacy|agi|sentient)\b|"
+    r"\b(openai|anthropic|google\s+deepmind|meta\s+ai|apple|tesla|spacex)\s+(claims|announced|shut\s+down|disabled|fired|acquired|bought)\b|"
+    r"(лечени|рак[ауе]?|опухол|вакцин|клиническ|пациент|препарат|медицин|сенсац|впервые\s+в\s+мире))"
+)
+
+
+def is_opinion_or_qa_article(item: NewsItem) -> Tuple[bool, str]:
+    """Отсекает авторские мнения, колонки, Q&A, эссе и личные размышления для новостных рубрик."""
+    if item.rubric_hint == "business_idea":
+        return False, ""
+    url = (item.canonical_url or item.url or "").strip()
+    if OPINION_QA_URL_RE.search(url):
+        return True, "opinion_or_qa_url"
+    if OPINION_QA_TITLE_RE.search(item.title or ""):
+        return True, "opinion_or_qa_title"
+    return False, ""
+
+
+def is_github_content(text: str = "", url: str = "", source_id: str = "") -> bool:
+    """Определяет, посвящена ли публикация GitHub-репозиторию (по источнику, URL ИЛИ содержанию)."""
+    if source_id == "github_trending_ai":
+        return True
+    if "github.com/" in (url or "").lower():
+        return True
+    if GITHUB_CONTENT_RE.search(text or ""):
+        return True
+    return False
+
+
+def requires_corroboration(item: NewsItem, assessment: FilterAssessment) -> bool:
+    """Определяет, требует ли материал официального первоисточника или >=2 независимых источников."""
+    if assessment.rubric == "business_idea":
+        return False
+    if assessment.evidence_level in ("early_research", "unverified"):
+        return True
+    combined = f"{item.title} {item.summary[:400]}"
+    return bool(SENSITIVE_CORROBORATION_RE.search(combined))
+
+
+def apply_corroboration_gate(
+    accepted: List[Tuple[NewsItem, FilterAssessment]],
+    all_items: List[NewsItem],
+    config: AppConfig,
+) -> Tuple[List[Tuple[NewsItem, FilterAssessment]], List[Tuple[NewsItem, FilterAssessment]]]:
+    """Для медицинских, сенсационных и крупных заявлений требует официальный первоисточник
+    (is_primary_source=True) ЛИБО подтверждение >=2 независимыми источниками (разные source_id).
+    """
+    if not config.filtering.get("require_corroboration_for_sensitive_claims", True):
+        return accepted, []
+
+    token_index = [
+        (it.source_id, extract_semantic_tokens(it.title, it.summary[:300]))
+        for it in all_items
+    ]
+
+    passed: List[Tuple[NewsItem, FilterAssessment]] = []
+    rejected_corrob: List[Tuple[NewsItem, FilterAssessment]] = []
+
+    for item, fa in accepted:
+        if not requires_corroboration(item, fa) or item.is_primary_source:
+            passed.append((item, fa))
+            continue
+
+        item_tokens = extract_semantic_tokens(item.title, item.summary[:300])
+        corroborating_sources = {item.source_id}
+        for other_sid, other_tokens in token_index:
+            if other_sid in corroborating_sources:
+                continue
+            if jaccard_similarity(item_tokens, other_tokens) >= 0.35 or overlap_coefficient(item_tokens, other_tokens) >= 0.55:
+                corroborating_sources.add(other_sid)
+                if len(corroborating_sources) >= 2:
+                    break
+
+        if len(corroborating_sources) >= 2:
+            passed.append((item, fa))
+        else:
+            fa.accepted = False
+            fa.reject_reason = "uncorroborated_sensitive_claim"
+            rejected_corrob.append((item, fa))
+
+    return passed, rejected_corrob
 
 
 RUBRIC_KEYWORDS: Dict[str, List[str]] = {
@@ -54,8 +156,8 @@ def classify_rubric_heuristic(item: NewsItem) -> str:
     """Определяет наиболее подходящую рубрику по ключевым словам и подсказке источника."""
     if item.rubric_hint == "business_idea":
         return "business_idea"
-    # GitHub-репозитории не должны попадать в рубрику «Инновации» — только в ai_news (в пределах лимита 15%)
-    if item.source_id == "github_trending_ai" or "github.com/" in (item.canonical_url or item.url or "").lower():
+    # GitHub-репозитории (по домену ИЛИ содержанию) не должны попадать в рубрику «Инновации»
+    if is_github_content(f"{item.title} {item.summary[:400]}", item.canonical_url or item.url or "", item.source_id):
         return "ai_news"
     text = f"{item.title} {item.summary[:400]}".lower()
     scores = {"good_news": 0.0, "innovations": 0.0, "ai_news": 0.0}
@@ -76,6 +178,18 @@ def classify_rubric_heuristic(item: NewsItem) -> str:
 
 def score_item_heuristic(item: NewsItem) -> FilterAssessment:
     """Быстрая бесплатная детерминированная оценка кандидата до вызова LLM."""
+    is_op, op_reason = is_opinion_or_qa_article(item)
+    if is_op:
+        return FilterAssessment(
+            item_id=item.id,
+            accepted=False,
+            rubric=item.rubric_hint,
+            significance_score=0.0,
+            interest_score=0.0,
+            quality_score=0.0,
+            reject_reason=op_reason,
+        )
+
     ok_safety, safety_reason = check_content_safety_and_quality(item)
     if not ok_safety:
         return FilterAssessment(
@@ -312,6 +426,9 @@ def filter_and_score_items(
                 fa.reject_reason = f"below_threshold(q={fa.quality_score},s={fa.significance_score},i={fa.interest_score})"
             fa.accepted = False
             rejected.append((item, fa))
+
+    accepted, rejected_corrob = apply_corroboration_gate(accepted, items, config)
+    rejected.extend(rejected_corrob)
 
     accepted.sort(key=lambda pair: pair[1].quality_score, reverse=True)
     return accepted, rejected

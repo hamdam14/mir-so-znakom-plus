@@ -445,3 +445,200 @@ def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> N
     assert reason_typo == "russian_grammar_or_typo_detected"
 
 
+def test_rubric_headers_event_date_and_500_char_limit(app_config) -> None:
+    """Постоянные шапки рубрик + строгий лимит 500 символов Threads + запрет подстановки сегодняшней даты."""
+    from mir_media.llm.generator import assemble_post_text, get_rubric_header, normalize_event_date
+    from mir_media.security import threads_char_count
+
+    assert get_rubric_header(app_config, "good_news") == "🌍 Хорошие новости"
+    assert get_rubric_header(app_config, "innovations") == "🚀 Инновации"
+    assert get_rubric_header(app_config, "ai_news") == "🤖 Новости ИИ"
+    assert get_rubric_header(app_config, "business_idea") == "💡 Бизнес-идея дня"
+
+    assert normalize_event_date("unknown") is None
+    assert normalize_event_date("") is None
+    assert normalize_event_date("2026-12-21") == "2026-12-21"
+
+    long_body = ("Первый абзац с важными фактами о новом открытии. " * 6) + "\n\n" + ("Второй абзац с деталями. " * 6)
+    assembled = assemble_post_text(
+        "🚀 Инновации",
+        long_body,
+        "\n\nИсточник: https://example.com/very-long-article-slug-2026",
+        max_total=498,
+    )
+    assert assembled.startswith("🚀 Инновации\n\n")
+    assert "Источник: https://example.com/very-long-article-slug-2026" in assembled
+    assert threads_char_count(assembled) <= 500
+
+
+def test_opinion_qa_and_content_github_detection() -> None:
+    """Отсечение Q&A/мнений и определение GitHub-проектов по содержанию текста (не только по домену)."""
+    from mir_media.filtering.classifier import is_github_content, is_opinion_or_qa_article
+
+    qa_item = NewsItem(
+        id="qa1",
+        source_id="phys_biology",
+        source_name="Phys.org",
+        rubric_hint="good_news",
+        title="Q&A: How genome architecture impacts health",
+        url="https://phys.org/news/2026-12-qa-genome-architecture.html",
+        canonical_url="https://phys.org/news/2026-12-qa-genome-architecture.html",
+        summary="An interview discussing DNA folding.",
+        published_at="2026-12-21T10:00:00+00:00",
+        fetched_at="2026-12-21T10:05:00+00:00",
+    )
+    is_op, reason = is_opinion_or_qa_article(qa_item)
+    assert is_op is True
+    assert reason in ("opinion_or_qa_url", "opinion_or_qa_title")
+
+    # Даже если ссылка на habr.com, содержание про открытый репозиторий должно распознаваться как GitHub-проект
+    assert is_github_content(
+        text="Разработчик выложил в открытый доступ репозиторий gost-doc-templates с 18 шаблонами.",
+        url="https://habr.com/ru/articles/1123096",
+        source_id="habr_ai",
+    ) is True
+    assert is_github_content(
+        text="Компания представила обновлённый голосовой режим в мобильном приложении.",
+        url="https://techcrunch.com/2026/12/21/voice-update",
+        source_id="techcrunch_ai",
+    ) is False
+
+
+def test_corroboration_gate_for_sensitive_claims(app_config) -> None:
+    """Медицинские/сенсационные новости от вторичного источника без подтверждения отклоняются,
+    но проходят от официального первоисточника либо при подтверждении >=2 независимыми источниками.
+    """
+    from mir_media.filtering.classifier import apply_corroboration_gate
+    from mir_media.models import FilterAssessment
+
+    sec_item = NewsItem(
+        id="m1",
+        source_id="blog_a",
+        source_name="Blog A",
+        rubric_hint="good_news",
+        title="New cancer therapy clinical trial eliminates tumors in patients",
+        url="https://blog-a.example/cancer-trial",
+        canonical_url="https://blog-a.example/cancer-trial",
+        summary="Early clinical trial claims dramatic cure for cancer patients.",
+        published_at="2026-12-21T10:00:00+00:00",
+        fetched_at="2026-12-21T10:05:00+00:00",
+        is_primary_source=False,
+    )
+    fa1 = FilterAssessment(item_id="m1", accepted=True, rubric="good_news", significance_score=80, interest_score=80, quality_score=80)
+    passed, rej = apply_corroboration_gate([(sec_item, fa1)], [sec_item], app_config)
+    assert len(passed) == 0
+    assert len(rej) == 1
+    assert rej[0][1].reject_reason == "uncorroborated_sensitive_claim"
+
+    # С вторым независимым источником — проходит
+    sec_item2 = NewsItem(
+        id="m2",
+        source_id="media_b",
+        source_name="Media B",
+        rubric_hint="good_news",
+        title="Cancer therapy clinical trial eliminates tumors in patients across hospitals",
+        url="https://media-b.example/cancer-trial",
+        canonical_url="https://media-b.example/cancer-trial",
+        summary="Independent report on the same cancer therapy clinical trial.",
+        published_at="2026-12-21T11:00:00+00:00",
+        fetched_at="2026-12-21T11:05:00+00:00",
+        is_primary_source=False,
+    )
+    fa1_retry = FilterAssessment(item_id="m1", accepted=True, rubric="good_news", significance_score=80, interest_score=80, quality_score=80)
+    passed2, rej2 = apply_corroboration_gate([(sec_item, fa1_retry)], [sec_item, sec_item2], app_config)
+    assert len(passed2) == 1
+    assert len(rej2) == 0
+
+
+def test_business_idea_30_day_semantic_dedup(app_config, store) -> None:
+    """Семантическая дедупликация готовых бизнес-идей за последние 30 дней отклоняет повтор той же ниши."""
+    from mir_media.llm.generator import PostGenerator
+
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    store.update_meta({
+        "business_idea_history": [
+            {
+                "date": today,
+                "title": "Выездная диагностика батарей подержанных электромобилей",
+                "topic_tag": "Электромобили",
+                "text_snippet": "Сервис выездной диагностики тяговых батарей и подержанных электромобилей перед покупкой для частных покупателей.",
+                "tokens": [],
+            }
+        ]
+    })
+
+    class FakeGeminiBiz:
+        is_configured = True
+
+        def generate_json(self, **kwargs):
+            ns = kwargs.get("cache_namespace", "")
+            if ns.startswith("editor_review"):
+                return {
+                    "approved": True,
+                    "is_fresh_event": True,
+                    "event_date": today,
+                    "medical_safe": True,
+                    "grammar_ok": True,
+                    "topic_tag": "Транспорт",
+                    "corrected_text": (
+                        "Продажи электромобилей растут, и покупатели на вторичном рынке опасаются износа батареи.\n\n"
+                        "Гипотеза: сервис выездной диагностики тяговых батарей подержанных электромобилей перед покупкой с разовой оплатой за отчёт.\n\n"
+                        "Главный риск — высокая цена профессионального диагностического сканера."
+                    ),
+                    "scores": {"relevance": 9, "credibility": 9, "interest": 8, "usefulness": 9, "naturalness": 9, "grammar": 10},
+                }
+            return {
+                "title": "Выездная проверка батарей подержанных электромобилей",
+                "text": (
+                    "Продажи электромобилей растут, и покупатели на вторичном рынке опасаются износа батареи.\n\n"
+                    "Гипотеза: сервис выездной диагностики тяговых батарей подержанных электромобилей перед покупкой с разовой оплатой за отчёт.\n\n"
+                    "Главный риск — высокая цена профессионального диагностического сканера."
+                ),
+                "scores": {"relevance": 9, "credibility": 9, "interest": 8, "usefulness": 9, "naturalness": 9, "grammar": 10},
+            }
+
+    gen = PostGenerator(app_config, store, gemini=FakeGeminiBiz())
+    dup_post = gen.generate_business_idea(local_date_str="2026-12-22")
+    assert dup_post is None
+
+
+def test_threads_topic_tag_fallback_on_400(app_config, store) -> None:
+    """Если Threads API возвращает HTTP 400 на topic_tag, клиент безопасно повторяет запрос без topic_tag."""
+    from mir_media.budget import BudgetGuard
+    from mir_media.threads_api import ThreadsClient
+
+    calls = []
+
+    class FakeResp:
+        def __init__(self, status_code, body):
+            self.status_code = status_code
+            self._body = body
+            self.content = b"x"
+            self.text = str(body)
+
+        def json(self):
+            return self._body
+
+    class FakeSession:
+        def request(self, method, url, params=None, data=None, headers=None, timeout=25):
+            calls.append(dict(data or {}))
+            if "topic_tag" in (data or {}):
+                return FakeResp(400, {"error": {"code": 100, "message": "Invalid topic_tag"}})
+            return FakeResp(200, {"id": "container_fallback_123"})
+
+    client = ThreadsClient(
+        app_config,
+        store,
+        BudgetGuard(app_config, store),
+        user_id="12345",
+        access_token="tok_valid",
+        session=FakeSession(),
+    )
+    cid = client.create_text_container("🚀 Инновации\n\nТестовый пост для проверки fallback.", topic_tag="НекорректныйТег")
+    assert cid == "container_fallback_123"
+    assert len(calls) == 2
+    assert "topic_tag" in calls[0]
+    assert "topic_tag" not in calls[1]
+
+
+

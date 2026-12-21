@@ -60,6 +60,27 @@ jobs:
                   result["threads"]["publishing_limit_status"] = st_lim
                   result["threads"]["publishing_limit"] = lim
                   result["threads"]["insights_status"] = st_ins
+                  # 1b. Live topic_tag container test (NO threads_publish call — draft container expires in 24h, ZERO posts published!)
+                  import urllib.parse
+                  form_data = urllib.parse.urlencode({
+                      "media_type": "TEXT",
+                      "text": "🤖 Новости ИИ\n\nТехническая проверка параметра topic_tag (черновик, не публикуется).",
+                      "topic_tag": "Технологии",
+                  }).encode("utf-8")
+                  req_tag = urllib.request.Request(
+                      f"https://graph.threads.net/v1.0/{uid}/threads",
+                      data=form_data,
+                      headers=th_hdrs,
+                      method="POST",
+                  )
+                  try:
+                      with urllib.request.urlopen(req_tag, timeout=20) as resp:
+                          tag_body = json.loads(resp.read().decode("utf-8"))
+                          result["threads"]["topic_tag_container_status"] = resp.status
+                          result["threads"]["topic_tag_container_id_present"] = bool(tag_body.get("id"))
+                  except urllib.error.HTTPError as e:
+                      result["threads"]["topic_tag_container_status"] = e.code
+                      result["threads"]["topic_tag_container_error"] = e.read().decode("utf-8", errors="replace")[:300]
           else:
               result["threads"] = {"configured": False}
 

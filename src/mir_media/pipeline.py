@@ -11,7 +11,7 @@ import requests
 from mir_media.budget import BudgetGuard, QuotaExhaustedError
 from mir_media.collectors.manager import CollectorManager
 from mir_media.config import AppConfig
-from mir_media.filtering.classifier import filter_and_score_items
+from mir_media.filtering.classifier import filter_and_score_items, is_github_content
 from mir_media.filtering.dedup import DuplicateDetector
 from mir_media.filtering.quality import check_freshness, verify_source_url_live
 from mir_media.llm.gemini_client import GeminiClient
@@ -149,15 +149,21 @@ class MediaPipeline:
             for p in existing_queue
             if p.source_url
         }
-        # Контроль лимита GitHub-проектов в ai_news (не более 15% дневной квоты -> max 1 в очереди/сутки)
+        # Контроль лимита GitHub-проектов в ai_news по ДОМЕНУ И СОДЕРЖАНИЮ (не более 15% дневной квоты -> max 1 в очереди/сутки)
         ai_quota = max(1, int(quotas.get("ai_news", 7)))
         max_gh_share = float(self.config.style.get("max_github_share_in_ai_news", 0.15))
         max_gh_posts = max(1, int(ai_quota * max_gh_share))
         gh_in_ai_queue = sum(
             1 for p in existing_queue
             if p.rubric == "ai_news" and p.status in ("queued", "container_created")
-            and "github.com/" in (p.source_url or "").lower()
+            and is_github_content(p.text, p.source_url or "", "")
         )
+        # Контроль тематического разнообразия по topic_tag внутри очереди
+        topic_counts: Dict[str, int] = {}
+        for p in existing_queue:
+            if p.topic_tag:
+                k = f"{p.rubric}:{p.topic_tag.lower()}"
+                topic_counts[k] = topic_counts.get(k, 0) + 1
 
         new_posts: List[QueuedPost] = []
         generated_count = 0
@@ -178,7 +184,9 @@ class MediaPipeline:
                 if canon_key and canon_key in used_canonical_urls:
                     continue
 
-                is_gh = item.source_id == "github_trending_ai" or "github.com/" in canon_key.lower()
+                is_gh = is_github_content(f"{item.title} {item.summary[:400]}", canon_key, item.source_id)
+                if rubric == "innovations" and is_gh:
+                    continue
                 if rubric == "ai_news" and is_gh and gh_in_ai_queue >= max_gh_posts:
                     continue
 
@@ -199,12 +207,28 @@ class MediaPipeline:
                     continue
 
                 if post is not None:
+                    # Повторная проверка GitHub по готовому тексту публикации
+                    post_is_gh = is_gh or is_github_content(post.text, post.source_url or "", item.source_id)
+                    if rubric == "innovations" and post_is_gh:
+                        self.store.mark_seen_status(item.id, "rejected_github_in_innovations")
+                        continue
+                    if rubric == "ai_news" and post_is_gh and gh_in_ai_queue >= max_gh_posts:
+                        self.store.mark_seen_status(item.id, "rejected_github_quota_exceeded")
+                        continue
+                    # Ограничение однообразных тем внутри рубрики (кроме общего тега «Искусственный интеллект» в ai_news)
+                    if post.topic_tag and not (rubric == "ai_news" and post.topic_tag.lower() == "искусственный интеллект"):
+                        tk = f"{rubric}:{post.topic_tag.lower()}"
+                        if topic_counts.get(tk, 0) >= 3:
+                            self.store.mark_seen_status(item.id, "rejected_topic_saturation")
+                            continue
+                        topic_counts[tk] = topic_counts.get(tk, 0) + 1
+
                     new_posts.append(post)
                     queued_by_rubric[rubric] = queued_by_rubric.get(rubric, 0) + 1
                     generated_count += 1
                     if canon_key:
                         used_canonical_urls.add(canon_key)
-                    if rubric == "ai_news" and is_gh:
+                    if rubric == "ai_news" and post_is_gh:
                         gh_in_ai_queue += 1
                     self.store.mark_seen_status(item.id, "queued")
         finally:
@@ -213,31 +237,41 @@ class MediaPipeline:
         # Генерируем 1 ежедневную «Бизнес-идею дня» преимущественно из профильных бизнес/e-commerce/потребительских источников
         biz_generated = False
         if not quota_paused and self.scheduler.needs_business_idea_today():
-            trend_item = None
             biz_pool = [it for it, _ in business_trend_candidates] + [
                 it for it, fa in accepted if fa.rubric in ("innovations", "good_news", "ai_news")
             ]
+            biz_attempts = 0
             for cand_item in biz_pool:
+                if biz_attempts >= 3:
+                    break
                 c_key = (cand_item.canonical_url or cand_item.url or "").split("?")[0].rstrip("/")
                 if c_key and c_key in used_canonical_urls:
                     continue
-                if not should_verify_url:
-                    trend_item = cand_item
+                if should_verify_url:
+                    ok_url, _ = verify_source_url_live(cand_item.url)
+                    if not ok_url:
+                        continue
+                biz_attempts += 1
+                try:
+                    biz_post = self.generator.generate_business_idea(trend_item=cand_item)
+                    if biz_post is not None:
+                        new_posts.append(biz_post)
+                        biz_generated = True
+                        if c_key:
+                            used_canonical_urls.add(c_key)
+                        break
+                except QuotaExhaustedError as exc:
+                    logger.warning("Генерация бизнес-идеи отложена (бесплатный лимит LLM): %s", exc)
+                    quota_paused = True
                     break
-                ok_url, _ = verify_source_url_live(cand_item.url)
-                if ok_url:
-                    trend_item = cand_item
-                    break
-            try:
-                biz_post = self.generator.generate_business_idea(trend_item=trend_item)
+                except Exception as exc:
+                    self.store.record_error("generator", f"Ошибка генерации бизнес-идеи: {exc}")
+            # Если в DRY_RUN без ключа Gemini нет кандидатов из RSS — допускаем офлайн-превью
+            if not biz_generated and not quota_paused and biz_attempts == 0 and self.config.dry_run and not self.gemini.is_configured:
+                biz_post = self.generator.generate_business_idea(trend_item=None)
                 if biz_post is not None:
                     new_posts.append(biz_post)
                     biz_generated = True
-            except QuotaExhaustedError as exc:
-                logger.warning("Генерация бизнес-идеи отложена (бесплатный лимит LLM): %s", exc)
-                quota_paused = True
-            except Exception as exc:
-                self.store.record_error("generator", f"Ошибка генерации бизнес-идеи: {exc}")
 
         enqueued = self.store.enqueue_posts(new_posts, include_dry_run_keys=self.config.dry_run)
         return {

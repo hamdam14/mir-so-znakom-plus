@@ -224,13 +224,28 @@ class ThreadsClient:
             clean_tag = topic_tag.strip().lstrip("#").replace(".", "").replace("&", "").strip()[:50]
             if clean_tag:
                 payload["topic_tag"] = clean_tag
-        res = self._request(
-            "POST",
-            f"{self.base_url}/{self.user_id}/threads",
-            data=payload,
-            is_publish=True,
-            retry_on_read_timeout=False,
-        )
+        try:
+            res = self._request(
+                "POST",
+                f"{self.base_url}/{self.user_id}/threads",
+                data=payload,
+                is_publish=True,
+                retry_on_read_timeout=False,
+            )
+        except ThreadsAPIError as exc:
+            # Безопасный fallback: если Threads API отклонил topic_tag (HTTP 400), повторяем создание контейнера без него
+            if "topic_tag" in payload and not isinstance(exc, (ThreadsAuthError, ThreadsRateLimitError)) and exc.status_code == 400:
+                logger.warning("Threads API отклонил topic_tag='%s' (%s) — повторяю без topic_tag", payload["topic_tag"], exc)
+                payload.pop("topic_tag", None)
+                res = self._request(
+                    "POST",
+                    f"{self.base_url}/{self.user_id}/threads",
+                    data=payload,
+                    is_publish=True,
+                    retry_on_read_timeout=False,
+                )
+            else:
+                raise
         creation_id = str(res.get("id") or "").strip()
         if not creation_id:
             raise ThreadsAPIError(f"Threads API не вернул creation_id: {res}")

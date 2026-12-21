@@ -55,3 +55,14 @@ jobs:
       - name: Persist state
         if: always()
         run: bash scripts/sync_state.sh push
+
+      - name: Repository activity keepalive on main (prevents 60-day GitHub Actions cron disable)
+        run: |
+          git config user.name "mir-so-znakom-plus-bot"
+          git config user.email "bot@mir-so-znakom-plus.local"
+          date -u +"keepalive_utc=%Y-%m-%dT%H:%M:%SZ" > .github/keepalive.txt
+          git add .github/keepalive.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(keepalive): refresh scheduled workflows activity"
+            git push origin main
+          fi

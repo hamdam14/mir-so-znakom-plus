@@ -30,6 +30,7 @@ schedule:
 rubrics:
   good_news:
     title: "Хорошие новости мира"
+    header: "🌍 Хорошие новости"
     enabled: true
     daily_limit: 7
     min_daily_limit: 4
@@ -43,6 +44,7 @@ rubrics:
       - "short_digest"
   innovations:
     title: "Инновации"
+    header: "🚀 Инновации"
     enabled: true
     daily_limit: 5
     min_daily_limit: 3
@@ -56,6 +58,7 @@ rubrics:
       - "micro_breakdown"
   ai_news:
     title: "Новости искусственного интеллекта"
+    header: "🤖 Новости ИИ"
     enabled: true
     daily_limit: 7
     min_daily_limit: 4
@@ -69,6 +72,7 @@ rubrics:
       - "open_source_spotlight"
   business_idea:
     title: "Бизнес-идея дня"
+    header: "💡 Бизнес-идея дня"
     enabled: true
     daily_limit: 1
     min_daily_limit: 1
@@ -97,6 +101,10 @@ filtering:
   min_interest_score: 55
   # Порог смысловой близости для дедупликации (0..1, выше = строже к повторам)
   semantic_duplicate_threshold: 0.58
+  # Семантическая дедупликация готовых бизнес-идей за последние 30 дней
+  business_idea_dedup_days: 30
+  # Для медицинских/сенсационных/крупных заявлений требовать официальный первоисточник или >=2 независимых источника
+  require_corroboration_for_sensitive_claims: true
   # Максимальная длина входного текста из RSS, передаваемого в LLM (защита токенов и от injection)
   max_source_text_chars: 1400
   # Пакетная оценка кандидатов за один вызов LLM (экономия бесплатных лимитов)
@@ -147,11 +155,11 @@ llm:
   request_timeout_seconds: 30
   max_retries: 3
   min_seconds_between_calls: 2.0
-  # Строгий контроль бесплатных лимитов (0 евро — без биллинга)
+  # Строгий контроль бесплатных лимитов (0 евро — без биллинга; лимит Flash-Lite = 500 RPD, запас > 60% на ретраи и аудит)
   free_tier_guards:
-    max_requests_per_day: 90
-    max_requests_per_run: 6
-    max_input_tokens_per_day: 250000
+    max_requests_per_day: 180
+    max_requests_per_run: 14
+    max_input_tokens_per_day: 450000
     enable_response_cache: true
     pause_on_quota_exhausted: true
 

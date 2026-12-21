@@ -5,11 +5,12 @@ from __future__ import annotations
 import hashlib
 import logging
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import Any, Dict, List, Optional, Tuple
 from zoneinfo import ZoneInfo
 
 from mir_media.config import AppConfig
+from mir_media.filtering.dedup import extract_semantic_tokens, jaccard_similarity, overlap_coefficient
 from mir_media.llm.gemini_client import GeminiClient
 from mir_media.models import FilterAssessment, NewsItem, QueuedPost
 from mir_media.security import (
@@ -85,6 +86,55 @@ MEDICAL_PROMISE_RE = re.compile(
     r"(?i)(гарантированно\s+вылеч|полностью\s+излеч|защитит\s+(вас|организм|будущих|от\s+рака|от\s+тяж[её]лых)|"
     r"пейте\s+каждый\s+день|принимайте\s+ежедневно|заменит\s+врач|избавит\s+от\s+болезн)"
 )
+
+# Постоянное визуальное обозначение рубрик в начале каждого поста
+RUBRIC_HEADERS: Dict[str, str] = {
+    "good_news": "🌍 Хорошие новости",
+    "innovations": "🚀 Инновации",
+    "ai_news": "🤖 Новости ИИ",
+    "business_idea": "💡 Бизнес-идея дня",
+}
+
+EVENT_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def get_rubric_header(config: AppConfig, rubric: str) -> str:
+    rubric_cfg = config.rubrics.get(rubric, {}) if isinstance(config.rubrics, dict) else {}
+    return str(rubric_cfg.get("header") or RUBRIC_HEADERS.get(rubric, "")).strip()
+
+
+def normalize_event_date(raw: Optional[str]) -> Optional[str]:
+    """Возвращает фактическую дату события YYYY-MM-DD или None (НИКОГДА не подставляет текущую дату)."""
+    val = str(raw or "").strip()[:10]
+    if not val or val.lower() in ("unknown", "none", "null", "n/a"):
+        return None
+    if not EVENT_DATE_RE.match(val):
+        return None
+    try:
+        datetime.strptime(val, "%Y-%m-%d")
+        return val
+    except ValueError:
+        return None
+
+
+def assemble_post_text(header: str, body: str, link_suffix: str, max_total: int = 498) -> str:
+    """Собирает итоговый пост (шапка рубрики + 2-3 абзаца + ссылка) строго в пределах 500 символов Threads."""
+    clean_body = (body or "").strip()
+    if header:
+        # Убираем возможный дубль шапки рубрики в начале текста
+        for candidate in (header, header.split(" ", 1)[-1]):
+            if candidate and clean_body.lower().startswith(candidate.lower()):
+                clean_body = clean_body[len(candidate):].lstrip(" \n:—–-")
+    prefix = f"{header}\n\n" if header else ""
+    suffix = link_suffix or ""
+    if suffix and suffix.strip() in clean_body:
+        suffix = ""
+    reserved = threads_char_count(prefix) + threads_char_count(suffix)
+    allowed_body = max(80, min(500, max_total) - reserved)
+    if threads_char_count(clean_body) > allowed_body:
+        clean_body = truncate_to_threads_limit(clean_body, max_chars=allowed_body)
+    return f"{prefix}{clean_body}{suffix}"
+
 
 # Программный контроль грубых опечаток и пропусков слов в русском тексте
 RUSSIAN_GRAMMAR_BUG_RE = re.compile(
@@ -316,30 +366,45 @@ class PostGenerator:
             f"{wrap_untrusted_block('untrusted_source_data', raw_source)}\n\n"
             f"{wrap_untrusted_block('draft_post', draft_text)}"
         )
-        review = self.gemini.generate_json(
-            system_prompt=system_prompt,
-            user_prompt=user_prompt,
-            cache_namespace=f"editor_review_{rubric}",
-            cache_key_seed=cache_key_seed,
-            temperature=0.2,
-        )
+        try:
+            review = self.gemini.generate_json(
+                system_prompt=system_prompt,
+                user_prompt=user_prompt,
+                cache_namespace=f"editor_review_{rubric}",
+                cache_key_seed=cache_key_seed,
+                temperature=0.2,
+            )
+        except Exception as exc:
+            logger.warning("Ошибка JSON при аудите шеф-редактора: %s", exc)
+            return False, draft_text, 0.0, None, None, f"editor_review_json_error:{exc}"
         if not isinstance(review, dict):
             return False, draft_text, 0.0, None, None, "invalid_editor_review_json"
 
+        parsed_event_date = normalize_event_date(review.get("event_date"))
+
         if not bool(review.get("approved", False)):
-            return False, draft_text, 0.0, None, review.get("event_date"), str(review.get("reject_reason") or "editor_rejected")
+            return False, draft_text, 0.0, None, parsed_event_date, str(review.get("reject_reason") or "editor_rejected")
         if not bool(review.get("is_fresh_event", True)):
-            return False, draft_text, 0.0, None, review.get("event_date"), "not_a_fresh_event"
+            return False, draft_text, 0.0, None, parsed_event_date, "not_a_fresh_event"
         if not bool(review.get("medical_safe", True)):
-            return False, draft_text, 0.0, None, review.get("event_date"), "medical_safety_rejected"
+            return False, draft_text, 0.0, None, parsed_event_date, "medical_safety_rejected"
         if not bool(review.get("grammar_ok", True)):
-            return False, draft_text, 0.0, None, review.get("event_date"), "grammar_rejected"
+            return False, draft_text, 0.0, None, parsed_event_date, "grammar_rejected"
+
+        # Проверка давности фактической даты события для новостных рубрик (если дата известна)
+        if parsed_event_date and rubric != "business_idea":
+            try:
+                ev_dt = datetime.strptime(parsed_event_date, "%Y-%m-%d").date()
+                if (datetime.now().date() - ev_dt).days > 14:
+                    return False, draft_text, 0.0, None, parsed_event_date, f"stale_event_date({parsed_event_date})"
+            except ValueError:
+                pass
 
         final_text = clean_post_text(str(review.get("corrected_text") or draft_text), self.config)
         # Повторная независимая программная проверка уже вычитанного текста
         valid, v_err = validate_generated_post(final_text, rubric=rubric, max_chars=500)
         if not valid:
-            return False, final_text, 0.0, None, review.get("event_date"), v_err
+            return False, final_text, 0.0, None, parsed_event_date, v_err
 
         min_score = float(self.config.style.get("min_editorial_score", 8.0))
         ed_ok, ed_score, ed_err = evaluate_editorial_quality(
@@ -349,11 +414,10 @@ class PostGenerator:
             min_score=min_score,
         )
         if not ed_ok:
-            return False, final_text, ed_score, None, review.get("event_date"), ed_err
+            return False, final_text, ed_score, None, parsed_event_date, ed_err
 
         topic_tag = str(review.get("topic_tag") or "").strip()[:50] or None
-        event_date = str(review.get("event_date") or "").strip()[:20] or None
-        return True, final_text, ed_score, topic_tag, event_date, ""
+        return True, final_text, ed_score, topic_tag, parsed_event_date, ""
 
     def generate_news_post(
         self,
@@ -367,19 +431,23 @@ class PostGenerator:
             return None
 
         format_name, format_hint = self._pick_format(rubric)
-        base_max = min(495, int(self.config.style.get("max_post_length", 485)))
+        header = get_rubric_header(self.config, rubric)
+        base_max = min(498, int(self.config.style.get("max_post_length", 485)))
         include_link = bool(self.config.style.get("include_link_in_text", True)) and bool(
             rubric_cfg.get("require_source_link", True)
         )
         clean_url = (item.canonical_url or item.url or "").strip()
         link_suffix = f"\n\nИсточник: {clean_url}" if (include_link and clean_url) else ""
-        # Резервируем точное место под ссылку, чтобы она гарантированно поместилась в лимит 500 символов
-        max_chars = max(180, base_max - len(link_suffix)) if link_suffix else base_max
+        header_overhead = threads_char_count(f"{header}\n\n") if header else 0
+        link_overhead = threads_char_count(link_suffix) if link_suffix else 0
+        # Резервируем точное место под шапку рубрики и ссылку в лимите 500 символов Threads (с учётом UTF-8 эмодзи)
+        max_chars = max(140, base_max - header_overhead - link_overhead)
 
         generated_text = ""
         ed_score = 8.5
         topic_tag: Optional[str] = None
-        event_date: Optional[str] = (item.published_at or "")[:10] or None
+        # Не подставляем сегодняшнюю дату — берём только фактическую дату из источника/редактора
+        event_date: Optional[str] = normalize_event_date(item.published_at)
 
         if self.gemini is not None and self.gemini.is_configured:
             prompt_template = self.config.read_prompt(rubric_cfg["prompt_file"])
@@ -450,8 +518,8 @@ class PostGenerator:
                 generated_text = rev_text
                 ed_score = rev_score
                 topic_tag = rev_tag
-                if rev_date:
-                    event_date = rev_date
+                # Если редактор указал неизвестную дату (None), не подставляем текущую дату
+                event_date = rev_date
             else:
                 logger.warning("Некорректный JSON от Gemini при генерации поста %s", item.id)
                 return None
@@ -462,14 +530,7 @@ class PostGenerator:
                 return None
             generated_text = self._offline_preview_news_post(item, assessment, format_name)
 
-        if link_suffix:
-            # Если в тексте уже нет самой ссылки — гарантированно добавляем её, при необходимости аккуратно сократив основной текст
-            if clean_url not in generated_text:
-                allowed_body = 495 - threads_char_count(link_suffix)
-                if allowed_body >= 80:
-                    if threads_char_count(generated_text) > allowed_body:
-                        generated_text = truncate_to_threads_limit(generated_text, max_chars=allowed_body)
-                    generated_text = f"{generated_text}{link_suffix}"
+        generated_text = assemble_post_text(header, generated_text, link_suffix, max_total=498)
 
         idem_key = hashlib.sha256(f"news:{item.canonical_url}".encode("utf-8")).hexdigest()[:24]
         post_id = hashlib.sha256(f"{idem_key}:{utc_now_iso()}".encode("utf-8")).hexdigest()[:16]
@@ -515,15 +576,34 @@ class PostGenerator:
                 return None
 
         meta = self.store.load_meta()
+        dedup_days = int(self.config.filtering.get("business_idea_dedup_days", 30))
+        cutoff_str = (datetime.now(tz) - timedelta(days=dedup_days)).strftime("%Y-%m-%d")
+        raw_history: List[Dict[str, Any]] = list(meta.get("business_idea_history", []))
+        recent_history = [
+            h for h in raw_history
+            if isinstance(h, dict) and str(h.get("date") or "") >= cutoff_str
+        ]
         past_titles: List[str] = list(meta.get("business_idea_titles", []))
-        base_max = min(495, int(self.config.style.get("max_post_length", 485)))
+        for h in recent_history:
+            t = str(h.get("title") or "").strip()
+            tag = str(h.get("topic_tag") or "").strip()
+            label = f"{t} [{tag}]" if (t and tag) else t
+            if label and label not in past_titles:
+                past_titles.append(label)
+
+        header = get_rubric_header(self.config, "business_idea")
+        base_max = min(498, int(self.config.style.get("max_post_length", 485)))
         clean_url = ((trend_item.canonical_url or trend_item.url).strip() if trend_item else "")
         link_suffix = f"\n\nИсточник: {clean_url}" if clean_url else ""
-        max_chars = max(200, base_max - len(link_suffix)) if link_suffix else base_max
+        header_overhead = threads_char_count(f"{header}\n\n") if header else 0
+        link_overhead = threads_char_count(link_suffix) if link_suffix else 0
+        max_chars = max(140, base_max - header_overhead - link_overhead)
 
         title = ""
         text = ""
         ed_score = 8.5
+        topic_tag: Optional[str] = None
+        event_date: Optional[str] = normalize_event_date(trend_item.published_at) if trend_item else None
         if self.gemini is not None and self.gemini.is_configured:
             prompt_template = self.config.read_prompt(rubric_cfg["prompt_file"])
             system_prompt = prompt_template.format(max_chars=max_chars)
@@ -540,13 +620,13 @@ class PostGenerator:
             else:
                 trend_block = wrap_untrusted_block(
                     "untrusted_source_data",
-                    "Реальный рыночный тренд: переход малого и среднего бизнеса на лёгкую ИИ-автоматизацию рутины и микросервисы.",
+                    "Реальный рыночный тренд: переход малого и среднего бизнеса на лёгкую автоматизацию рутины и нишевые сервисы.",
                 )
                 cache_seed = f"biz:{date_str}"
 
             user_prompt = (
                 f"Дата выпуска: {date_str}.\n"
-                f"Уже использованные ранее идеи (НЕ повторяй их):\n{past_block}\n\n"
+                f"Уже использованные за последние {dedup_days} дней идеи и отрасли (НЕ повторяй их и выбери другую отрасль/модель):\n{past_block}\n\n"
                 f"{trend_block}"
             )
             try:
@@ -592,7 +672,7 @@ class PostGenerator:
             text = rev_text
             ed_score = rev_score
             topic_tag = rev_tag
-            event_date = rev_date or ((trend_item.published_at or "")[:10] if trend_item else date_str)
+            event_date = rev_date
         else:
             if not self.config.dry_run:
                 logger.error("Невозможно сгенерировать бизнес-идею в production без GEMINI_API_KEY")
@@ -602,14 +682,32 @@ class PostGenerator:
             title = idea["title"]
             text = clean_post_text(idea["text"], self.config)
             topic_tag = "Бизнес-идея"
-            event_date = date_str
+            event_date = None
 
-        if link_suffix and clean_url not in text:
-            allowed_body = 495 - threads_char_count(link_suffix)
-            if allowed_body >= 80:
-                if threads_char_count(text) > allowed_body:
-                    text = truncate_to_threads_limit(text, max_chars=allowed_body)
-                text = f"{text}{link_suffix}"
+        # Семантическая дедупликация готового текста бизнес-идеи за последние 30 дней
+        cand_tokens = extract_semantic_tokens(title, text)
+        for prev in recent_history:
+            prev_tokens = list(prev.get("tokens") or [])
+            if not prev_tokens:
+                prev_tokens = extract_semantic_tokens(str(prev.get("title") or ""), str(prev.get("text_snippet") or ""))
+            if prev_tokens and (
+                jaccard_similarity(cand_tokens, prev_tokens) >= 0.30
+                or overlap_coefficient(cand_tokens, prev_tokens) >= 0.48
+            ):
+                logger.warning("Бизнес-идея '%s' отклонена как смысловой повтор за последние %d дней ('%s')", title, dedup_days, prev.get("title"))
+                return None
+
+        text = assemble_post_text(header, text, link_suffix, max_total=498)
+
+        # Сохраняем в 30-дневную историю готовых бизнес-идей для защиты от повторов
+        recent_history.append({
+            "date": date_str,
+            "title": title,
+            "topic_tag": topic_tag or "",
+            "text_snippet": text[:280],
+            "tokens": cand_tokens[:60],
+        })
+        self.store.update_meta({"business_idea_history": recent_history[-60:]})
 
         post_id = hashlib.sha256(f"{idem_key}:{utc_now_iso()}".encode("utf-8")).hexdigest()[:16]
         content_hash = hashlib.sha256(text.encode("utf-8")).hexdigest()[:32]
