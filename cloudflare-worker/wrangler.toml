@@ -1,6 +1,7 @@
 name = "mir-so-znakom-plus-cron"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
+preview_urls = false
 
 # Бесплатный тариф Cloudflare Workers Free (0 €/мес, без привязки карты):
 # - 100 000 запросов/сутки (используем ~96 запусков/сутки = 0.1% лимита)
