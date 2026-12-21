@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_cache_hits": 42,
-      "llm_input_tokens": 195151,
-      "llm_output_tokens": 37444,
+      "llm_output_tokens": 37795,
       "threads_publish_calls": 14,
       "quota_pauses": 33,
-      "llm_requests": 147,
-      "threads_read_calls": 38
+      "llm_cache_hits": 46,
+      "llm_input_tokens": 198386,
+      "threads_read_calls": 38,
+      "llm_requests": 149
     }
   },
   "llm_cache": {
@@ -598,12 +598,20 @@
     "c051a49fc003934606e6c29d07eb956b": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 5, \"interest\": 4, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Первоисточник описывает общую концепцию и фреймворк из статьи Entrepreneur, а не конкретную бизнес-модель, подтвержденный спрос или запуск реального продукта. Это скорее колонка обнинского толка, поэтому событие не подходит под строгие критерии рубрики business_idea.\"}",
       "cached_at": "2026-12-21T21:46:16+00:00"
+    },
+    "8834d871d5dafc27f490b7c226ac97f9": {
+      "value": "{\"title\": \"Инфраструктурный консалтинг для дата-центров\", \"text\": \"На фоне масштабных инвестиций Абу-Даби в создание суверенной вычислительной инфраструктуры растет спрос на локализацию облачных сервисов.\\n\\nМожно запустить консалтинговое бюро для региональных компаний, помогающее переносить критические данные в локальные закрытые облака. Модель дохода — проектный аудит и абонентская техподдержка.\\n\\nГлавный риск — высокая конкуренция со стороны крупных системных интеграторов.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T23:16:11+00:00"
+    },
+    "46520e62bc1586065cf21ef95ca6cfbd": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-09-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик предлагает абстрактную бизнес-идею (консалтинговое бюро), опираясь на макроэкономические новости региона, без подтвержденного практического спроса на данный сервис и четкой бизнес-модели конкретного стартапа в источнике.\"}",
+      "cached_at": "2026-12-21T23:16:12+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 31,
-      "estimated_minutes": 31
+      "runs": 32,
+      "estimated_minutes": 32
     }
   }
 }
