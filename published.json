@@ -59,6 +59,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "66d88470307c6955",
+      "idempotency_key": "e46349fbb3393aed50879fc4",
+      "media_id": "18001096617113155",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhOBYtLm3Ni",
+      "rubric": "innovations",
+      "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+      "text": "🚀 Инновации\n\nИнженеры из MIT создали квантовый магнитный датчик, который позволяет ориентироваться на местности без спутников GPS. Устройство с алмазным чипом улавливает малейшие колебания магнитного поля Земли и сверяет их с цифровой картой.\n\nСистему уже переносят из лаборатории на реальные полевые испытания совместно с военными.\n\nИсточник: https://techxplore.com/news/2026-12-quantum-magnetic-sensor-enables-gps.html",
+      "source_url": "https://techxplore.com/news/2026-12-quantum-magnetic-sensor-enables-gps.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-21T17:32:16+00:00",
+      "published_local_hour": 20,
+      "format_name": "how_it_works",
+      "content_hash": "df1df47bb21df6fd082fe12d2d74e5ff",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -78,6 +98,12 @@
       "media_id": "18136564120775310",
       "published_at": "2026-12-21T16:47:20+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "e46349fbb3393aed50879fc4": {
+      "media_id": "18001096617113155",
+      "published_at": "2026-12-21T17:32:16+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

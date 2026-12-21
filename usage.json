@@ -1,13 +1,13 @@
 {
   "daily": {
     "2026-12-21": {
-      "threads_read_calls": 17,
+      "threads_read_calls": 20,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 15003,
-      "threads_publish_calls": 6,
+      "threads_publish_calls": 8,
       "quota_pauses": 26,
-      "llm_input_tokens": 79658,
-      "llm_requests": 65
+      "llm_requests": 72,
+      "llm_input_tokens": 88741,
+      "llm_output_tokens": 16924
     }
   },
   "llm_cache": {
@@ -270,12 +270,40 @@
     "2490af4b314cd371fce3e278c2d26bf8": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"Инженеры разработали многослойный дизайн диэлектриков для накопителей энергии. Подход решает проблему одновременного роста плотности и эффективности хранения заряда.\\n\\nТехнология уже проходит лабораторные испытания на макетах.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-21T17:17:41+00:00"
+    },
+    "e0ee398b90a6ef6f6d5139b2bd514320": {
+      "value": "[\n  {\n    \"id\": \"4574d647adeebbc6\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Миссия аппарата завершена.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dff6d529d1dbcf75\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"369b51652b4866fc\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная тематика (война и инфекционные заболевания)\"\n  },\n  {\n    \"id\": \"e11e4621c6e6fc92\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная и тревожная новость (смерти из-за челленджей)\"\n  },\n  {\n    \"id\": \"9dc3158cd61a73d3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c4730016506f1cd3\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Чистый ритейл и бизнес-планы, мало созидательного технологического контента\"\n  },\n  {\n    \"id\": \"54f2e2d602a77194\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b81cc49c92113fc3\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f4e0a974af406ad4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0998ab76f89fb208\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная новость для IT-профессионалов\"\n  }\n]",
+      "cached_at": "2026-12-21T17:31:11+00:00"
+    },
+    "4a14ab087ba7ff779b0c058bddac24d8": {
+      "value": "{\"text\": \"В Австралии разработали точную модель для поиска мест кормления дюгоней. Это редкие морские млекопитающие, чья популяция считается уязвимой.\\n\\nНовый метод уже помогает находить и защищать ключевые луга морской травы, обеспечивая безопасность редких животных.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:31:14+00:00"
+    },
+    "babeb4d91a7b13300500cef806895255": {
+      "value": "{\"text\": \"В Канаде за первые три квартала продажи электрокаров выросли почти на 50 процентов по сравнению с прошлым годом.\\n\\nТеперь каждый седьмой новый автомобиль на дорогах страны работает на батарейках. Рекорд зафиксирован в нескольких провинциях.\\n\\nДоля электрокаров в общих продажах новых машин достигла 14 процентов.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-21T17:31:22+00:00"
+    },
+    "8d14152c5502a783581ac5bc39c90cfb": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-21\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Транспорт\",\n  \"corrected_text\": \"В Канаде за первые три квартала продажи электрокаров выросли почти на 50% по сравнению с прошлым годом. Теперь каждый седьмой новый автомобиль в стране работает на батарейках.\\n\\nРекорды по переходу на нулевые выбросы зафиксированы сразу в нескольких провинциях.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-21T17:31:42+00:00"
+    },
+    "36d4de30621722b4c97a479d3e06eda5": {
+      "value": "{\"text\": \"В Лондоне открылся первый бесплатный круглосуточный центр психологической помощи для подростков. За первую неделю работы квалифицированную поддержку уже получили более ста семей.\\n\\nПроект полностью финансируется за счет благотворительных взносов.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5}, \"reject_reason\": \"Исходные данные содержат лишь общее описание биологической работы генов без конкретного позитивного события, результата или новости. Новость выдумана для соответствия формату, что недопустимо.\"}",
+      "cached_at": "2026-12-21T17:31:49+00:00"
+    },
+    "7c4ec8fedbbb8d04d75005698e33f740": {
+      "value": "{\"text\": \"Ученые расшифровали геном редкой золотистой микроводоросли Chromophyton sp., плавающей на поверхности воды.\\n\\nИсследователи выяснили, как этот организм усваивает азот прямо с поверхности водоемов, что помогает лучше понять водные экосистемы.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 7}, \"reject_reason\": \"Нейтральное фундаментальное исследование биологии без конкретного позитивного результата для людей или экологии (нет спасения, лечения или улучшения качества жизни)\"}",
+      "cached_at": "2026-12-21T17:31:50+00:00"
+    },
+    "fb03d1083024cddd431e88f50919ce6c": {
+      "value": "{\n  \"text\": \"Новости из Антарктики не проходят проверку по критериям рубрики. Исследование описывает общие климатические процессы и влияние таяния льдов на экосистему, но не содержит конкретного позитивного события, спасения или улучшения ситуации. Мы публикуем только истории с измеримым положительным результатом для людей или природы.\",\n  \"format\": \"human_impact\",\n  \"scores\": {\n    \"relevance\": 3,\n    \"credibility\": 9,\n    \"interest\": 4,\n    \"usefulness\": 2,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"Отсутствие позитивного события или конкретного результата. Текст носит описательный характер о климатических изменениях.\"\n}",
+      "cached_at": "2026-12-21T17:32:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 8,
-      "estimated_minutes": 8
+      "runs": 9,
+      "estimated_minutes": 9
     }
   }
 }
