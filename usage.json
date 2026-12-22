@@ -1,22 +1,22 @@
 {
   "daily": {
-    "2026-12-22": {
-      "threads_read_calls": 45,
-      "threads_publish_calls": 20,
-      "llm_output_tokens": 16425,
-      "llm_cache_hits": 258,
-      "quota_pauses": 0,
-      "llm_input_tokens": 76956,
-      "llm_requests": 54
-    },
     "2026-12-21": {
-      "threads_read_calls": 38,
       "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
       "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
-      "quota_pauses": 33,
       "llm_input_tokens": 201798,
       "llm_requests": 151
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 20,
+      "quota_pauses": 0,
+      "threads_read_calls": 45,
+      "llm_output_tokens": 17699,
+      "llm_cache_hits": 264,
+      "llm_input_tokens": 81089,
+      "llm_requests": 57
     }
   },
   "llm_cache": {
@@ -839,12 +839,24 @@
     "cb9c6e221b8d48dd81edbcc6c697b0da": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Архитектура\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик описывает слишком раннюю и рискованную рыночную предположение, а не подтвержденную бизнес-модель с реальным спросом (рыночные гипотезы выдаются за проверенный бизнес).\" }",
       "cached_at": "2026-12-22T10:31:13+00:00"
+    },
+    "dafd85d0094463d5440470b22ca4906d": {
+      "value": "[\n  {\n    \"id\": \"48ecfee9cc591e41\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"45eda66eed3a97aa\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d6f0ee9cb5ee1128\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"83a74f620364df16\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"571e00e56f36c91d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e180e0bab236fd1f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 79,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока результаты опубликованы в научном журнале, до коммерческих батарей требуется время\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0f0e94dbf2f436df\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8018d1faa1c212a5\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 82,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"исследование на ранней стадии связи микробиома и диеты\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"75e965f0af91efa3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 84,\n    \"interest\": 83,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"разработка лабораторная, идет работа над масштабированием\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6ae346f56874e210\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-22T10:50:48+00:00"
+    },
+    "8e6bd7133036d94553f80c7b7589a2d6": {
+      "value": "{\"text\": \"Раньше подводные тайны веками оставались недоступными, а теперь ученые находят целые античные флотилии с идеальной сохранностью груза.\\n\\nЗа прошедший год исследователи подняли со дна редкие артефакты и открыли новые частицы, расширив наши знания о прошлом.\\n\\nВсего за год было описано семь крупнейших научных прорывов.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Обзорная статья-итог года без конкретного локального события и измеримого результата.\"}",
+      "cached_at": "2026-12-22T10:50:50+00:00"
+    },
+    "12d9ee7dcc74f33a6b87b0562673ff6b": {
+      "value": "{\"text\": \"Раньше проект ГЭС в индийских Западных Гатах угрожал уникальным лесам и местным жителям. Теперь власти пересмотрели планы и нашли компромиссное решение для защиты биоразнообразия региона без ущерба для экологии.\\n\\nНовые правила строительства позволили сохранить ключевые природные зоны заповедника.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 3, \"credibility\": 4, \"interest\": 3, \"usefulness\": 2, \"naturalness\": 5}, \"reject_reason\": \"Исходная новость говорит об угрозе экологии от гидроэнергетики, а не о хороших новостях или решении проблемы. Новость искажена ради соответствия рубрике.\"}",
+      "cached_at": "2026-12-22T10:50:52+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 77,
-      "estimated_minutes": 77
+      "runs": 78,
+      "estimated_minutes": 78
     }
   }
 }
