@@ -1,22 +1,22 @@
 {
   "daily": {
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
       "llm_input_tokens": 201798,
-      "llm_requests": 151
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33
     },
     "2026-12-22": {
+      "llm_input_tokens": 87498,
+      "llm_output_tokens": 19189,
       "threads_publish_calls": 20,
-      "quota_pauses": 0,
       "threads_read_calls": 45,
-      "llm_output_tokens": 17699,
-      "llm_cache_hits": 264,
-      "llm_input_tokens": 81089,
-      "llm_requests": 57
+      "llm_requests": 61,
+      "llm_cache_hits": 268,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -851,12 +851,28 @@
     "12d9ee7dcc74f33a6b87b0562673ff6b": {
       "value": "{\"text\": \"Раньше проект ГЭС в индийских Западных Гатах угрожал уникальным лесам и местным жителям. Теперь власти пересмотрели планы и нашли компромиссное решение для защиты биоразнообразия региона без ущерба для экологии.\\n\\nНовые правила строительства позволили сохранить ключевые природные зоны заповедника.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 3, \"credibility\": 4, \"interest\": 3, \"usefulness\": 2, \"naturalness\": 5}, \"reject_reason\": \"Исходная новость говорит об угрозе экологии от гидроэнергетики, а не о хороших новостях или решении проблемы. Новость искажена ради соответствия рубрике.\"}",
       "cached_at": "2026-12-22T10:50:52+00:00"
+    },
+    "5d6f8af550157bd0c0325e126bdb4dce": {
+      "value": "[\n  {\n    \"id\": \"48ecfee9cc591e41\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"45eda66eed3a97aa\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Долгосрочная космическая миссия с планом на 2028 год\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d6f0ee9cb5ee1128\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"83a74f620364df16\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"571e00e56f36c91d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 74,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e180e0bab236fd1f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 79,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Результаты опубликованы в научном журнале, технология на стадии исследования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0f0e94dbf2f436df\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"75e965f0af91efa3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 77,\n    \"interest\": 81,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторная разработка для будущих энергосистем\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6ae346f56874e210\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая историко-археологическая тема, малоинтересна широкой аудитории Threads\"\n  },\n  {\n    \"id\": \"407fd9f4d1dd5189\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Прототип устройства разработан исследователями\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-22T11:01:13+00:00"
+    },
+    "0b487e53804aec5fb675624326fc5be0": {
+      "value": "{\"text\": \"Раньше ученые изучали только двойной астероид Дидим и Диморф, оставляя другие опасные объекты без внимания. Теперь миссия ESA Hera получила продление и 8 мая 2028 года впервые исследует загадочный астероид Бенгелла диаметром 12 километров.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T11:01:22+00:00"
+    },
+    "4b9a6bc2bb5287e8ad8c16cc46a78cbe": {
+      "value": "{\"title\": \"Консультации по очередям от соцсетей\", \"text\": \"Вирусные ролики в TikTok создают стихийные очереди у кафе и пекарен, парализуя работу кухни и раздражая местных жителей. Возникает ниша для операционных консультантов, помогающих локальному ритейлу перестроить логистику потоков.\\n\\nПродукт — аудит процессов и внедрение систем быстрой выдачи для заведений, ставших жертвами собственной популярности. Доход формируется за счет разовых проектных контрактов с ресторанами и пекарнями.\\n\\nГлавный риск — сложность удержать клиентуру после спада хайпа.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T11:01:31+00:00"
+    },
+    "86343761013db3cbf305fc2104864913": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик описывает общую тенденцию и рыночное наблюдение, а не конкретный запущенный бизнес-продукт с подтвержденным спросом. Источник обсуждает проблему очередей в кафе Нью-Йорка из-за TikTok, но не содержит готового кейса или новой бизнес-модели консультационных услуг.\"}",
+      "cached_at": "2026-12-22T11:01:33+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 78,
-      "estimated_minutes": 78
+      "runs": 79,
+      "estimated_minutes": 79
     }
   }
 }
