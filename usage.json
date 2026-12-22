@@ -1,22 +1,22 @@
 {
   "daily": {
+    "2026-12-22": {
+      "llm_input_tokens": 31899,
+      "threads_read_calls": 26,
+      "llm_requests": 22,
+      "llm_output_tokens": 7722,
+      "llm_cache_hits": 178,
+      "quota_pauses": 0,
+      "threads_publish_calls": 10
+    },
     "2026-12-21": {
       "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
       "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
       "quota_pauses": 33,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 27017,
-      "llm_cache_hits": 172,
-      "llm_requests": 19,
-      "threads_publish_calls": 10,
-      "threads_read_calls": 26,
-      "quota_pauses": 0,
-      "llm_output_tokens": 6359
+      "threads_publish_calls": 14
     }
   },
   "llm_cache": {
@@ -699,12 +699,24 @@
     "c10a948c241776c0a98e6ea066fd4214": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Ученые из Университета Кюсю предложили использовать микроволны для быстрого высвобождения углекислого газа из материалов улавливания.\\n\\nВ отличие от традиционного нагрева всей установки, микроволны действуют точечно и экономят энергию. Метод уже протестирован на лабораторных образцах.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-22T06:32:40+00:00"
+    },
+    "72068632ac4244b48eadbb4a542dd8a1": {
+      "value": "[\n  {\n    \"id\": \"3a62a002a8f933b8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4c132c0c4fc4b5d9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"предложен метод защиты нейросетей, пока на этапе исследований\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"571e00e56f36c91d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"80daea5e0ed7da14\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 74,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"предложен новый подход к инференсу, тестируется в лабораторных условиях\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"521c836c1d0d151c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a60af28e2e6fd5d2\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 72,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"лабораторные исследования новых типов батарей\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e9b72c3408769b48\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"материал больше относится к экономической и страховой политике США, малоинтересен широкой аудитории\"\n  },\n  {\n    \"id\": \"2b6733694042cd1b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"это подборка советов и промптов, рекламный или промо-материал без конкретного научного прорыва\"\n  },\n  {\n    \"id\": \"4a3023e4e9ba253e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"56382a2a37898860\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"новость о медицинских осложнениях при беременности, не подходит под критерий позитивного и вдохновляющего контента\"\n  }\n]",
+      "cached_at": "2026-12-22T07:16:10+00:00"
+    },
+    "0691bf1c76c5ea26ac8cec60f695fcf8": {
+      "value": "{\"text\": \"Исследователи из BAIR предложили метод непрерывного обучения моделей прямо во время работы с пользователями.\\n\\nСистема создает популяцию из слегка измененных версий базовой модели, направляет на них реальный трафик, оценивает результаты и периодически объединяет лучшие варианты в единую версию.\\n\\nПодход позволяет обновлять модель за счет уже задействованных вычислительных ресурсов.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T07:16:17+00:00"
+    },
+    "df6b97774d90209d41ce02e6de278c82": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Исследователи из BAIR предложили метод непрерывного обучения моделей прямо во время работы с пользователями. Система создает популяцию из слегка измененных версий базовой версии, распределяет на них реальный трафик и периодически объединяет лучшие варианты.\\n\\nПодход позволяет обновлять алгоритмы за счет уже задействованных вычислительных ресурсов без дополнительных затрат на обучение.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T07:16:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 62,
-      "estimated_minutes": 62
+      "runs": 63,
+      "estimated_minutes": 63
     }
   }
 }
