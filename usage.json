@@ -1,22 +1,22 @@
 {
   "daily": {
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_read_calls": 62,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 24751,
+      "llm_requests": 75,
+      "llm_input_tokens": 108478
+    },
     "2026-12-21": {
       "llm_cache_hits": 50,
+      "threads_read_calls": 38,
       "quota_pauses": 33,
       "threads_publish_calls": 14,
       "llm_output_tokens": 38160,
       "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 23529,
-      "llm_requests": 72,
-      "llm_input_tokens": 103864,
-      "threads_read_calls": 62
+      "llm_input_tokens": 201798
     }
   },
   "llm_cache": {
@@ -911,12 +911,24 @@
     "1f290e8eeb38249ea6c427ca4d614bf3": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"Инженеры из MIT обучили искусственный интеллект управлять электролизерами для получения зеленого водорода с минимальным износом деталей.\\n\\nАлгоритм подстраивается под скачки мощности возобновляемых источников энергии. Технология уже испытана на компьютерных моделях.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-22T13:16:23+00:00"
+    },
+    "78ad176c43cb44edb136459bde551975": {
+      "value": "[\n  {\n    \"id\": \"8dbdf5e8bd8114f3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d6f0ee9cb5ee1128\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"010c429fb9df3a87\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"061e07379f7488ab\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"daab94d10894ddb3\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"cef7c50e500e0770\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 78,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ded67e8bb7acf52f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 84,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"99994711ac26b12e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторные испытания и демонстрация уязвимостей\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"156887a29df97c12\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Ранняя стадия академических исследований\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"83a74f620364df16\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 79,\n    \"interest\": 83,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-22T14:01:22+00:00"
+    },
+    "f90752362557e70f77808eeb6f3289b2": {
+      "value": "{\"text\": \"Новая телемедицинская программа помогает пациентам с долгим ковидом справляться с тяжелыми психологическими последствиями и возвращаться к обычной жизни.\\n\\nКурс сосредоточен на восстановлении утраченных из-за болезни привычек, работы и повседневной активности, а не только на снятии симптомов.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T14:01:23+00:00"
+    },
+    "9285c62c6676407e0e9c4981618f8b46": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Новая телемедицинская программа помогает пациентам с долгим ковидом справляться с психологическими последствиями и возвращаться к привычной жизни.\\n\\nКурс сосредоточен на восстановлении утраченной из-за болезни активности и работы, а не только на симптоматическом лечении.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T14:01:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 90,
-      "estimated_minutes": 90
+      "runs": 91,
+      "estimated_minutes": 91
     }
   }
 }

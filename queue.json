@@ -1345,6 +1345,36 @@
       "event_date": "2026-12-22",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "7798a187ff02ed61",
+      "idempotency_key": "fcd6da11fb3b0d0c89b1bbc2",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nНовая телемедицинская программа помогает пациентам с долгим ковидом справляться с психологическими последствиями и возвращаться к привычной жизни.\n\nКурс сосредоточен на восстановлении утраченной из-за болезни активности и работы, а не только на симптоматическом лечении.\n\nИсточник: https://medicalxpress.com/news/2026-12-telehealth-mental-health-symptoms-covid.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-telehealth-mental-health-symptoms-covid.html",
+      "source_name": "Medical Xpress",
+      "source_item_id": "cef7c50e500e0770",
+      "title": "Telehealth program reduces mental health symptoms of long COVID",
+      "quality_score": 88.3,
+      "significance_score": 75.7,
+      "interest_score": 81.9,
+      "format_name": "fact_story",
+      "created_at": "2026-12-22T14:01:25+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "d7bf0e711b71c0606d5582bf7f85104f",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Медицина",
+      "event_date": "2026-12-22",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
