@@ -1,22 +1,22 @@
 {
   "daily": {
+    "2026-12-22": {
+      "threads_publish_calls": 4,
+      "threads_read_calls": 16,
+      "llm_requests": 7,
+      "quota_pauses": 0,
+      "llm_cache_hits": 126,
+      "llm_input_tokens": 9969,
+      "llm_output_tokens": 2733
+    },
     "2026-12-21": {
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
       "quota_pauses": 33,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "llm_requests": 151
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 120,
-      "threads_read_calls": 16,
-      "llm_output_tokens": 1287,
-      "threads_publish_calls": 4,
-      "llm_input_tokens": 4195,
-      "llm_requests": 3
+      "llm_output_tokens": 38160
     }
   },
   "llm_cache": {
@@ -635,12 +635,28 @@
     "24d3213b64c0794b9285755725b59b13": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Инженеры из MIT создали наночастицы для доставки РНК, которые потенциально помогут при мышечной дистрофии Дюшенна. Частицы доставляют инструкции в мышечные клетки для восстановления мутированного белка.\\n\\nТехнология прошла первые лабораторные испытания.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-22T04:17:10+00:00"
+    },
+    "af1f2511e6a57b5dfb9a5c3a81959640": {
+      "value": "[\n  {\n    \"id\": \"8dbdf5e8bd8114f3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"010c429fb9df3a87\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2d47c489c42cf66\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Маркетинговый пиар-кейс конкретного стороннего продукта, малоинтересный широкой аудитории\"\n  },\n  {\n    \"id\": \"061e07379f7488ab\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3734fe4415b5c58e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b68454750a1faac5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 79,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3a62a002a8f933b8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 68,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d5755c882596a3cb\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Специфичные налоговые правила США, нерелевантно для широкой русскоязычной аудитории\"\n  },\n  {\n    \"id\": \"8083102db198c319\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика здоровья и рисков от алкоголя не соответствует формату позитивного медиа\"\n  },\n  {\n    \"id\": \"4c132c0c4fc4b5d9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 76,\n    \"interest\": 73,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока на стадии академического исследования и тестирования методов защиты\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-22T05:01:11+00:00"
+    },
+    "b69274028b882da4cb7b1e6bb0ae56ef": {
+      "value": "{\"text\": \"В Запорожье за последние три дня в результате атак погибли более 10 человек, еще свыше 70 получили ранения, сообщает ООН.\\n\\nГуманитарные организации координируют помощь пострадавшим жителям города.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 2, \"credibility\": 9, \"interest\": 1, \"usefulness\": 1, \"naturalness\": 5}, \"reject_reason\": \"Событие носит исключительно негативный и трагический характер (гибель и ранения людей), что противоречит жесткому правилу рубрики 'Хорошие новости'.\"}",
+      "cached_at": "2026-12-22T05:01:13+00:00"
+    },
+    "4178f07f52afacb8bc3ba7e9d4190175": {
+      "value": "{\"text\": \"Совет Безопасности ООН рекомендовал Генеральной Ассамблее назначить Кэтрин Поллард временным Генеральным секретарем организации.\\n\\nЭто решение принято на фоне продолжения процедуры выбора постоянного преемника Антониу Гутерриша.\\n\\nКандидатуру Поллард официально одобрила резолюция Совбеза ООН.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T05:01:15+00:00"
+    },
+    "77eb7a1e3d813ad5c2cf73ab892eb991": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Политика\", \"corrected_text\": \"Совет Безопасности ООН рекомендовал Генеральной Ассамблее назначить Кэтрин Поллард временным Генеральным секретарем организации.\\n\\nЭто решение принято на фоне продолжения процедуры выбора постоянного преемника Антониу Гутерриша.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T05:01:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 53,
-      "estimated_minutes": 53
+      "runs": 54,
+      "estimated_minutes": 54
     }
   }
 }

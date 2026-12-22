@@ -985,6 +985,36 @@
       "event_date": "2026-12-21",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "1564896a950e7390",
+      "idempotency_key": "9c6461d9e2fa0086a6ba2a4a",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nСовет Безопасности ООН рекомендовал Генеральной Ассамблее назначить Кэтрин Поллард временным Генеральным секретарем организации.\n\nЭто решение принято на фоне продолжения процедуры выбора постоянного преемника Антониу Гутерриша.\n\nИсточник: https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "source_name": "UN News",
+      "source_item_id": "790e3691b042a9ad",
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "quality_score": 93.3,
+      "significance_score": 70.4,
+      "interest_score": 74.8,
+      "format_name": "fact_story",
+      "created_at": "2026-12-22T05:01:19+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "0a8fd4e9f363a11a6c0572d4a85eff5e",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Политика",
+      "event_date": "2026-12-21",
+      "editorial_score": 9.33,
+      "editorial_notes": ""
     }
   ]
 }
