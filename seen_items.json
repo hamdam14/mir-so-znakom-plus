@@ -14296,6 +14296,33 @@
       "published_at": "2026-12-21T19:08:42+00:00",
       "fetched_at": "2026-12-22T17:31:05+00:00",
       "status": "rejected:below_threshold(q=58.9,s=55.2,i=63.4)"
+    },
+    "1eea3f86b983bc29": {
+      "id": "1eea3f86b983bc29",
+      "source_id": "bbc_science_env",
+      "title": "At least 23 killed in second deadly mudslide in Peru",
+      "canonical_url": "https://bbc.co.uk/news/articles/c8755641ylxeo?at_campaign=rss&at_medium=RSS",
+      "content_hash": "a10c36bbe6da569bfe26fc6d9adf1f1d",
+      "simhash": 12808627469359498145,
+      "tokens": [
+        "least",
+        "killed",
+        "second",
+        "deadly",
+        "mudslid",
+        "peru",
+        "comes",
+        "five",
+        "days",
+        "people",
+        "another",
+        "landsli",
+        "country"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-22T17:43:13+00:00",
+      "fetched_at": "2026-12-22T17:46:08+00:00",
+      "status": "rejected:negative_or_tragedy"
     }
   },
   "url_index": {
@@ -14795,7 +14822,8 @@
     "https://entrepreneur.com/business-news/a-reporter-gave-ai-agents-1000-to-trade-stocks-they-lost-a-third-of-it": "e401f76bc5f8f2b9",
     "https://habr.com/ru/articles/1123726": "7faeb76ff4d9f352",
     "https://habr.com/ru/articles/1123596": "4c695244aea73ea6",
-    "https://producthunt.com/products/google-antigravity": "5d3542aea6ed7465"
+    "https://producthunt.com/products/google-antigravity": "5d3542aea6ed7465",
+    "https://bbc.co.uk/news/articles/c8755641ylxeo?at_campaign=rss&at_medium=RSS": "1eea3f86b983bc29"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -15294,6 +15322,7 @@
     "278dd3d30faa5a05a8d28a80bcee20f4": "e401f76bc5f8f2b9",
     "f1071d86206e30b9188e42964e3e83d7": "7faeb76ff4d9f352",
     "c8592db292949d8e7cbbc1a503d06815": "4c695244aea73ea6",
-    "1e6af01c8c59e196e87c62ec6c5a47da": "5d3542aea6ed7465"
+    "1e6af01c8c59e196e87c62ec6c5a47da": "5d3542aea6ed7465",
+    "a10c36bbe6da569bfe26fc6d9adf1f1d": "1eea3f86b983bc29"
   }
 }

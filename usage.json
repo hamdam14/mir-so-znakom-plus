@@ -1,22 +1,22 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_requests": 75,
-      "threads_read_calls": 75,
-      "llm_input_tokens": 108478,
-      "llm_output_tokens": 24751
-    },
     "2026-12-21": {
       "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
       "llm_requests": 151,
       "threads_read_calls": 38,
+      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_requests": 75,
+      "threads_read_calls": 76,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 108478,
+      "llm_output_tokens": 24751,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -927,8 +927,8 @@
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 105,
-      "estimated_minutes": 105
+      "runs": 106,
+      "estimated_minutes": 106
     }
   }
 }
