@@ -14272,6 +14272,30 @@
       "published_at": "2026-12-22T16:25:35+00:00",
       "fetched_at": "2026-12-22T16:46:17+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "5d3542aea6ed7465": {
+      "id": "5d3542aea6ed7465",
+      "source_id": "product_hunt",
+      "title": "Google Antigravity Mobile",
+      "canonical_url": "https://producthunt.com/products/google-antigravity",
+      "content_hash": "1e6af01c8c59e196e87c62ec6c5a47da",
+      "simhash": 7503067996484249869,
+      "tokens": [
+        "google",
+        "antigra",
+        "mobile",
+        "build",
+        "monitor",
+        "control",
+        "agents",
+        "phone",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-21T19:08:42+00:00",
+      "fetched_at": "2026-12-22T17:31:05+00:00",
+      "status": "rejected:below_threshold(q=58.9,s=55.2,i=63.4)"
     }
   },
   "url_index": {
@@ -14770,7 +14794,8 @@
     "https://entrepreneur.com/building-a-business/culture-is-the-only-advantage-you-cant-buy-heres-how-my-company-built-it": "b209309a2a91b0de",
     "https://entrepreneur.com/business-news/a-reporter-gave-ai-agents-1000-to-trade-stocks-they-lost-a-third-of-it": "e401f76bc5f8f2b9",
     "https://habr.com/ru/articles/1123726": "7faeb76ff4d9f352",
-    "https://habr.com/ru/articles/1123596": "4c695244aea73ea6"
+    "https://habr.com/ru/articles/1123596": "4c695244aea73ea6",
+    "https://producthunt.com/products/google-antigravity": "5d3542aea6ed7465"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -15268,6 +15293,7 @@
     "d3302b6e1a885c1630c460841be0d144": "b209309a2a91b0de",
     "278dd3d30faa5a05a8d28a80bcee20f4": "e401f76bc5f8f2b9",
     "f1071d86206e30b9188e42964e3e83d7": "7faeb76ff4d9f352",
-    "c8592db292949d8e7cbbc1a503d06815": "4c695244aea73ea6"
+    "c8592db292949d8e7cbbc1a503d06815": "4c695244aea73ea6",
+    "1e6af01c8c59e196e87c62ec6c5a47da": "5d3542aea6ed7465"
   }
 }
