@@ -12954,6 +12954,48 @@
       "published_at": "2026-12-22T11:00:00+00:00",
       "fetched_at": "2026-12-22T11:31:03+00:00",
       "status": "queued_business_idea"
+    },
+    "362e9896547abecb": {
+      "id": "362e9896547abecb",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект openchamber/openchamber: Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your ow",
+      "canonical_url": "https://github.com/openchamber/openchamber",
+      "content_hash": "b6f50b7a0a939b9d37ecc40601ae88f4",
+      "simhash": 13118223028752950089,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "opencha",
+        "workspa",
+        "coding",
+        "agents",
+        "work",
+        "one",
+        "agent",
+        "coordin",
+        "dozens",
+        "choose",
+        "models",
+        "run",
+        "репозит",
+        "github",
+        "13957",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "mit",
+        "описани",
+        "own",
+        "machine",
+        "pick",
+        "lef"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T11:44:13+00:00",
+      "fetched_at": "2026-12-22T11:45:59+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -13417,7 +13459,8 @@
     "https://bbc.co.uk/news/articles/c85yy395w999o?at_campaign=rss&at_medium=RSS": "b6fa37daa9118a13",
     "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal": "ad710acd985e48ae",
     "https://habr.com/ru/companies/piter/articles/1121502": "0a281679a7f7dffa",
-    "https://fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs": "8a4d3e8b207032db"
+    "https://fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs": "8a4d3e8b207032db",
+    "https://github.com/openchamber/openchamber": "362e9896547abecb"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -13880,6 +13923,7 @@
     "a57adc3625336306e6aa4b0f7ab359e6": "b6fa37daa9118a13",
     "38d2800f28ecc8b07ac77eed999820bc": "ad710acd985e48ae",
     "4e07cea2e976d5e39a9898d7e5f4f898": "0a281679a7f7dffa",
-    "cc1d4c1a7f8d6338fda46840b2d3b1ad": "8a4d3e8b207032db"
+    "cc1d4c1a7f8d6338fda46840b2d3b1ad": "8a4d3e8b207032db",
+    "b6f50b7a0a939b9d37ecc40601ae88f4": "362e9896547abecb"
   }
 }
