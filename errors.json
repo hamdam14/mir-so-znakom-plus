@@ -468,6 +468,20 @@
       "severity": "warning",
       "message": "Источник robot_report (The Robot Report) недоступен 69 раз(а) подряд: HTTP 403",
       "details": {}
+    },
+    {
+      "timestamp": "2026-12-22T14:31:07+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 70 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-22T14:31:08+00:00",
+      "component": "threads_api",
+      "severity": "critical",
+      "message": "Threads API HTTP 400 (code=200): API access blocked.",
+      "details": {}
     }
   ]
 }

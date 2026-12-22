@@ -1097,7 +1097,7 @@
       "published_at": null,
       "content_hash": "e0ae8847fcc662f92265d6fd9f314a78",
       "attempts": 0,
-      "last_error": "",
+      "last_error": "Threads API HTTP 400 (code=200): API access blocked.",
       "is_sponsored": false,
       "disclosure_label": "",
       "partner_id": null,
