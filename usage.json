@@ -1,22 +1,22 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
       "llm_cache_hits": 50,
       "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
       "llm_input_tokens": 201798,
       "threads_read_calls": 38
     },
     "2026-12-22": {
-      "llm_output_tokens": 23529,
-      "threads_publish_calls": 28,
-      "llm_requests": 72,
       "llm_cache_hits": 274,
       "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 23529,
+      "llm_requests": 72,
       "llm_input_tokens": 103864,
-      "threads_read_calls": 60
+      "threads_read_calls": 62
     }
   },
   "llm_cache": {
