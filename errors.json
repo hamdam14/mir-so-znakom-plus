@@ -776,6 +776,27 @@
       "severity": "critical",
       "message": "Threads API HTTP 400 (code=200): API access blocked.",
       "details": {}
+    },
+    {
+      "timestamp": "2026-12-22T19:46:26+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 92 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-22T19:46:30+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник who_news (World Health Organization (WHO)) недоступен 3 раз(а) подряд: HTTP 500",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-22T19:46:30+00:00",
+      "component": "threads_api",
+      "severity": "critical",
+      "message": "Threads API HTTP 400 (code=200): API access blocked.",
+      "details": {}
     }
   ]
 }
