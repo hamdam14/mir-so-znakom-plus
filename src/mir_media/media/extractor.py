@@ -157,8 +157,10 @@ def verify_wikimedia_license(
 
 
 # Подпись конкретного кадра. Голое слово copyright в футере политики не считаем кредитом.
+# Только явные подписи к кадру; не путать с CSS-классами вроде credits-and-details.
 _CREDIT_RE = re.compile(
-    r"(?i)(?:image\s*credits?|photo\s*credits?|picture\s*credits?|media\s*credits?|credits?)\s*[:\-–]\s*([^<\n]{2,140})"
+    r"(?i)(?:image\s*credits?|photo\s*credits?|picture\s*credits?|media\s*credits?|"
+    r"(?<![a-z0-9_-])credits?)\s*[:：]\s*([^<\n]{2,140})"
 )
 _RESTRICTION_RE = re.compile(
     r"(?i)(all rights reserved|все права защищены|do not (?:reproduce|reuse)|not for (?:re-?use|republication)|"
