@@ -11927,6 +11927,69 @@
       "published_at": "2026-12-21T21:30:00+00:00",
       "fetched_at": "2026-12-22T09:31:04+00:00",
       "status": "queued"
+    },
+    "6deabf8b7b7931bf": {
+      "id": "6deabf8b7b7931bf",
+      "source_id": "new_atlas",
+      "title": "'Really exciting' Alzheimer's jab advances to first dementia trial",
+      "canonical_url": "https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial",
+      "content_hash": "0595460d5d0d2842a827d11efc0eb2c5",
+      "simhash": 12675760100308795683,
+      "tokens": [
+        "really",
+        "excitin",
+        "alzheim",
+        "jab",
+        "advance",
+        "dementi",
+        "trial",
+        "promisi",
+        "injecta",
+        "drug",
+        "targets",
+        "tau",
+        "product",
+        "green",
+        "light",
+        "tested",
+        "people",
+        "early",
+        "stages",
+        "disease",
+        "comes",
+        "followi",
+        "results",
+        "human",
+        "shown",
+        "reduce",
+        "levels"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-22T09:33:07+00:00",
+      "fetched_at": "2026-12-22T09:46:05+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "bcb3498fe7f346e3": {
+      "id": "bcb3498fe7f346e3",
+      "source_id": "nplus1",
+      "title": "Традиционная китайская медицина немного помогла при бессоннице, депрессии и тревожности",
+      "canonical_url": "https://nplus1.ru/news/2026/12/22/psycho-tcm",
+      "content_hash": "5025df8989cc015f3c4532930f7e255c",
+      "simhash": 14495408818868026258,
+      "tokens": [
+        "традици",
+        "китайск",
+        "медицин",
+        "немного",
+        "помогла",
+        "бессонн",
+        "депресс",
+        "тревожн"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-22T09:34:00+00:00",
+      "fetched_at": "2026-12-22T09:46:06+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -12363,7 +12426,9 @@
     "https://simonwillison.net/2026/Dec/21/claude-5-6": "8afcb7ac37f44693",
     "https://habr.com/ru/articles/1123280": "240a7bc7c29f1d70",
     "https://techxplore.com/news/2026-12-partners-thought-ai-humans-memory.html": "be5802e17ba1fc9b",
-    "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence": "4c132c0c4fc4b5d9"
+    "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence": "4c132c0c4fc4b5d9",
+    "https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial": "6deabf8b7b7931bf",
+    "https://nplus1.ru/news/2026/12/22/psycho-tcm": "bcb3498fe7f346e3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -12799,6 +12864,8 @@
     "3df0266a34dfa4c09e113d1f2015e812": "8afcb7ac37f44693",
     "58f5cd157674060462aa54b424e2dbd0": "240a7bc7c29f1d70",
     "f5248ddee5fd544b61231d2f5c11f1b9": "be5802e17ba1fc9b",
-    "eec5d2625a009efc8c6fbb3c3f0b9599": "4c132c0c4fc4b5d9"
+    "eec5d2625a009efc8c6fbb3c3f0b9599": "4c132c0c4fc4b5d9",
+    "0595460d5d0d2842a827d11efc0eb2c5": "6deabf8b7b7931bf",
+    "5025df8989cc015f3c4532930f7e255c": "bcb3498fe7f346e3"
   }
 }
