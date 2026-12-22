@@ -1,22 +1,22 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
       "llm_requests": 151,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "quota_pauses": 33
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_read_calls": 38
     },
     "2026-12-22": {
-      "llm_cache_hits": 190,
-      "llm_requests": 22,
+      "llm_input_tokens": 37784,
+      "llm_output_tokens": 9155,
+      "llm_requests": 26,
       "threads_publish_calls": 12,
-      "llm_output_tokens": 7722,
-      "llm_input_tokens": 31899,
-      "threads_read_calls": 29,
-      "quota_pauses": 0
+      "llm_cache_hits": 196,
+      "quota_pauses": 0,
+      "threads_read_calls": 29
     }
   },
   "llm_cache": {
@@ -711,12 +711,28 @@
     "df6b97774d90209d41ce02e6de278c82": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Исследователи из BAIR предложили метод непрерывного обучения моделей прямо во время работы с пользователями. Система создает популяцию из слегка измененных версий базовой версии, распределяет на них реальный трафик и периодически объединяет лучшие варианты.\\n\\nПодход позволяет обновлять алгоритмы за счет уже задействованных вычислительных ресурсов без дополнительных затрат на обучение.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-22T07:16:18+00:00"
+    },
+    "0e28f803934a234e8c57167ebd42c196": {
+      "value": "[\n  {\n    \"id\": \"3a62a002a8f933b8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"83a74f620364df16\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4c132c0c4fc4b5d9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока на стадии исследовательской концепции для космоса.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"bc4c8f40955ed303\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 92,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"571e00e56f36c91d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"be5802e17ba1fc9b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e180e0bab236fd1f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторные исследования.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4a3023e4e9ba253e\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Коммерческий тюнинг автомобиля, слишком узкая тема для общего технологического медиа.\"\n  },\n  {\n    \"id\": \"178082baaac752ad\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Метод описан в препринте, ждет рецензирования.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"748a182e284e33da\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальное обсуждение частной проблемы с интерфейсом ИИ, нет законченной новости.\"\n  }\n]",
+      "cached_at": "2026-12-22T08:01:57+00:00"
+    },
+    "46a8cad9e247f5401b54f9defa28c057": {
+      "value": "{\"text\": \"Японские ученые выяснили, как древнейшие гинкго строят свою водопроводящую систему.\\n\\nОказалось, эти живые ископаемые используют генетическую программу, общую с цветковыми растениями. Новый метод выращивания тканей помог впервые точно проследить за формированием древесины.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное научное исследование без конкретного позитивного результата для людей или экологии, relevance и interest ниже пороговых значений.\"}",
+      "cached_at": "2026-12-22T08:02:37+00:00"
+    },
+    "5069f877de47589f954e7dee00a68ce4": {
+      "value": "{\"text\": \"В Мюнхене создали мини-лабораторию для быстрой диагностики инфаркта и воспалений всего по одной стеклянной капиллярной трубке.\\n\\nУстройство без громоздкого оборудования точно определяет маркеры заболеваний даже при их минимальной концентрации.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T08:02:42+00:00"
+    },
+    "3e7d432435e5868afec83a8c2660ce1a": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"В Мюнхенском техническом университете создали мини-лабораторию для быстрой диагностики. Ученые поместили реакционные камеры в тонкую стеклянную капиллярную трубку.\\n\\nУстройство без сложного оборудования точно определяет маркеры воспалений и сердечной недостаточности даже при их минимальной концентрации.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T08:02:47+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 65,
-      "estimated_minutes": 65
+      "runs": 66,
+      "estimated_minutes": 66
     }
   }
 }
