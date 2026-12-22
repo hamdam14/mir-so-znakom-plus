@@ -1255,6 +1255,36 @@
       "event_date": "2026-12-22",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "af87bc9a1b50f671",
+      "idempotency_key": "c51dca8b9da1d209a2524cbd",
+      "rubric": "business_idea",
+      "text": "💡 Бизнес-идея дня\n\nИИ начал решать сложные математические задачи, а ученые проверяют результаты через язык программирования Lean. Растет спрос на валидацию такого кода.\n\nБизнес-идея: агентство технического аудита математических моделей на Lean для лабораторий и техкомпаний. Модель монетизации — оплата за проект или по часам.\n\nИсточник: https://fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs",
+      "source_url": "https://www.fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs",
+      "source_name": "Fast Company",
+      "source_item_id": "8a4d3e8b207032db",
+      "title": "Услуги верификации математического кода",
+      "quality_score": 86.7,
+      "significance_score": 85.0,
+      "interest_score": 86.7,
+      "format_name": "trend_hypothesis",
+      "created_at": "2026-12-22T11:31:07+00:00",
+      "status": "published",
+      "creation_id": "18102680558139099",
+      "published_media_id": "17919044124591219",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhP83SVG28X",
+      "published_at": "2026-12-22T11:31:19+00:00",
+      "content_hash": "a1f0918d4a88298f9a9a31051db0fac1",
+      "attempts": 1,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-22",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }

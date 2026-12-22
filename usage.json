@@ -1,22 +1,22 @@
 {
   "daily": {
     "2026-12-22": {
-      "threads_publish_calls": 20,
-      "threads_read_calls": 45,
-      "llm_input_tokens": 92172,
-      "llm_requests": 64,
-      "llm_cache_hits": 274,
       "quota_pauses": 0,
-      "llm_output_tokens": 20498
+      "threads_publish_calls": 22,
+      "threads_read_calls": 49,
+      "llm_input_tokens": 95432,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 20905,
+      "llm_requests": 66
     },
     "2026-12-21": {
+      "quota_pauses": 33,
       "threads_publish_calls": 14,
       "threads_read_calls": 38,
       "llm_input_tokens": 201798,
-      "llm_requests": 151,
       "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160
+      "llm_output_tokens": 38160,
+      "llm_requests": 151
     }
   },
   "llm_cache": {
@@ -879,12 +879,20 @@
     "deabb328d01015477dbee1fcece5ef46": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Старинное поместье Наннау в Уэльсе площадью почти триста гектаров было закрыто для публики и постепенно разрушалось.\\n\\nБританский фонд собрал 13 миллионов фунтов на его выкуп. Экологи восстановят древние леса и тропы, открыв уникальную природу для свободного посещения.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-22T11:16:14+00:00"
+    },
+    "3e1d56bf4bc32397421a9ed74ca7df91": {
+      "value": "{\n  \"title\": \"Услуги верификации математического кода\",\n  \"text\": \"ИИ все чаще генерирует сложные математические доказательства, которые исследователи проверяют с помощью нишевого языка Lean. Возникает спрос на экспертов по валидации такого кода.\\n\\nИдея: создать агентство технического аудита для проверки корректности математических моделей на языке Lean. Клиенты — научные лаборатории и техкомпании, оплата почасовая или за проект.\\n\\nГлавный риск — дефицит квалифицированных кадров, способных работать с этим редким языком.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-22T11:31:05+00:00"
+    },
+    "25a69371f00032514db0a61638a6942d": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"ИИ начал решать сложные математические задачи, а ученые проверяют результаты через язык программирования Lean. Растет спрос на валидацию такого кода.\\n\\nБизнес-идея: агентство технического аудита математических моделей на Lean для лабораторий и техкомпаний. Модель монетизации — оплата за проект или по часам.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T11:31:07+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 80,
-      "estimated_minutes": 80
+      "runs": 81,
+      "estimated_minutes": 81
     }
   }
 }
