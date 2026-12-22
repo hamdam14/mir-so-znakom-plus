@@ -1135,6 +1135,36 @@
       "event_date": "2026-12-22",
       "editorial_score": 9.17,
       "editorial_notes": ""
+    },
+    {
+      "id": "79dc97f3e77511d8",
+      "idempotency_key": "38c8e1f6adc10dd73dbf1194",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nУченые выяснили, как растения защищаются от жары. Оказалось, что специальные белковые капли внутри клеток не являются признаком повреждения, а помогают культурам переносить экстремальные условия.\n\nОткрытие позволит селекционерам выводить устойчивые сорта сельхозкультур для стабильных урожаев при глобальном потеплении.\n\nИсточник: https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html",
+      "source_url": "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html",
+      "source_name": "Phys.org — Biology & Nature",
+      "source_item_id": "56c363b4ba702c71",
+      "title": "Protein-driven heat response in plants could bolster crop production",
+      "quality_score": 88.3,
+      "significance_score": 66.8,
+      "interest_score": 62.6,
+      "format_name": "human_impact",
+      "created_at": "2026-12-22T08:48:12+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "1ad8cfa5acdb9349cb31406f49b2f1bb",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Биология",
+      "event_date": "2026-12-21",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
