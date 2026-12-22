@@ -1315,6 +1315,36 @@
       "event_date": "2026-12-22",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "a6264df96366ba27",
+      "idempotency_key": "1a2f9de01e805bf148baf0f6",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nИнженеры из MIT обучили искусственный интеллект управлять электролизерами для получения зеленого водорода с минимальным износом деталей.\n\nАлгоритм подстраивается под скачки мощности возобновляемых источников энергии. Технология уже испытана на компьютерных моделях.\n\nИсточник: https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "source_url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "source_name": "MIT News",
+      "source_item_id": "48ecfee9cc591e41",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "quality_score": 88.3,
+      "significance_score": 79.6,
+      "interest_score": 75.6,
+      "format_name": "future_shift",
+      "created_at": "2026-12-22T13:16:23+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "898c2db178e27efc61bfc42457960a2a",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Энергетика",
+      "event_date": "2026-12-22",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
