@@ -14226,6 +14226,52 @@
       "published_at": "2026-12-22T16:12:41+00:00",
       "fetched_at": "2026-12-22T16:31:04+00:00",
       "status": "rejected:spam_or_promo"
+    },
+    "4c695244aea73ea6": {
+      "id": "4c695244aea73ea6",
+      "source_id": "habr_ai",
+      "title": "Как я создавал ADE для Pi с помощью локальных LLM",
+      "canonical_url": "https://habr.com/ru/articles/1123596",
+      "content_hash": "c8592db292949d8e7cbbc1a503d06815",
+      "simhash": 10346836149568239385,
+      "tokens": [
+        "создава",
+        "ade",
+        "помощью",
+        "локальн",
+        "llm",
+        "удивите",
+        "время",
+        "однако",
+        "живём",
+        "месяц",
+        "два",
+        "назад",
+        "восхища",
+        "тем",
+        "rea",
+        "reverse",
+        "enginee",
+        "anythin",
+        "claude",
+        "code",
+        "codex",
+        "можно",
+        "воссозд",
+        "практич",
+        "любое",
+        "были",
+        "пригодн",
+        "небольш",
+        "задачек",
+        "написан",
+        "кода",
+        "отладк"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T16:25:35+00:00",
+      "fetched_at": "2026-12-22T16:46:17+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -14723,7 +14769,8 @@
     "https://entrepreneur.com/building-a-business/speed-in-business-is-overrated-heres-what-actually-wins-long-term": "3b3eddf2be35c081",
     "https://entrepreneur.com/building-a-business/culture-is-the-only-advantage-you-cant-buy-heres-how-my-company-built-it": "b209309a2a91b0de",
     "https://entrepreneur.com/business-news/a-reporter-gave-ai-agents-1000-to-trade-stocks-they-lost-a-third-of-it": "e401f76bc5f8f2b9",
-    "https://habr.com/ru/articles/1123726": "7faeb76ff4d9f352"
+    "https://habr.com/ru/articles/1123726": "7faeb76ff4d9f352",
+    "https://habr.com/ru/articles/1123596": "4c695244aea73ea6"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -15220,6 +15267,7 @@
     "6f5d64b0858b1abc536afb4f649e4dfc": "3b3eddf2be35c081",
     "d3302b6e1a885c1630c460841be0d144": "b209309a2a91b0de",
     "278dd3d30faa5a05a8d28a80bcee20f4": "e401f76bc5f8f2b9",
-    "f1071d86206e30b9188e42964e3e83d7": "7faeb76ff4d9f352"
+    "f1071d86206e30b9188e42964e3e83d7": "7faeb76ff4d9f352",
+    "c8592db292949d8e7cbbc1a503d06815": "4c695244aea73ea6"
   }
 }
