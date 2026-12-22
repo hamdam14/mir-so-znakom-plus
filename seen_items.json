@@ -14353,6 +14353,46 @@
       "published_at": "2026-12-22T18:00:00+00:00",
       "fetched_at": "2026-12-22T19:01:08+00:00",
       "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "e01378e204c23169": {
+      "id": "e01378e204c23169",
+      "source_id": "habr_business",
+      "title": "Представлен проект Open UI — каталог из лучших UI‑решений для дизайнеров и ИИ-агентов",
+      "canonical_url": "https://habr.com/ru/articles/1123720",
+      "content_hash": "a6a48cec9613b42cc66d26bcc127c762",
+      "simhash": 771600538761309477,
+      "tokens": [
+        "предста",
+        "проект",
+        "open",
+        "каталог",
+        "лучших",
+        "решений",
+        "дизайне",
+        "агентов",
+        "github",
+        "вышел",
+        "500",
+        "реальны",
+        "приложе",
+        "внутри",
+        "каждому",
+        "дизайну",
+        "есть",
+        "инструк",
+        "которым",
+        "агенты",
+        "адаптир",
+        "существ",
+        "нового",
+        "сайта",
+        "читать",
+        "дале"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T16:03:08+00:00",
+      "fetched_at": "2026-12-22T21:01:08+00:00",
+      "status": "queued_business_idea"
     }
   },
   "url_index": {
@@ -14854,7 +14894,8 @@
     "https://habr.com/ru/articles/1123596": "4c695244aea73ea6",
     "https://producthunt.com/products/google-antigravity": "5d3542aea6ed7465",
     "https://bbc.co.uk/news/articles/c8755641ylxeo?at_campaign=rss&at_medium=RSS": "1eea3f86b983bc29",
-    "https://entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes": "1ea0034bf8ba9c6c"
+    "https://entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes": "1ea0034bf8ba9c6c",
+    "https://habr.com/ru/articles/1123720": "e01378e204c23169"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -15355,6 +15396,7 @@
     "c8592db292949d8e7cbbc1a503d06815": "4c695244aea73ea6",
     "1e6af01c8c59e196e87c62ec6c5a47da": "5d3542aea6ed7465",
     "a10c36bbe6da569bfe26fc6d9adf1f1d": "1eea3f86b983bc29",
-    "286f864ff35de1a6b7adc1edf885b556": "1ea0034bf8ba9c6c"
+    "286f864ff35de1a6b7adc1edf885b556": "1ea0034bf8ba9c6c",
+    "a6a48cec9613b42cc66d26bcc127c762": "e01378e204c23169"
   }
 }
