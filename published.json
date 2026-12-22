@@ -428,6 +428,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "f84bfd3aa9384b73",
+      "idempotency_key": "ae575ddcc3fd069f2cc0ef83",
+      "media_id": "18187540780428624",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhQHMnyG4r7",
+      "rubric": "innovations",
+      "title": "Protective coating lets alloy pull hydrogen from gas mixtures and store it directly",
+      "text": "🚀 Инновации\n\nИнженеры разработали защитное покрытие для сплава, которое позволяет вытягивать водород прямо из неочищенных газовых смесей. Обычно топливным элементам требуется дорогое оборудование для глубокой очистки газа. Новая пленка работает как селективный фильтр: она пропускает только атомы водорода и сразу аккумулирует их в структуре металла, минуя этап сложной фильтрации.\n\nИсточник: https://techxplore.com/news/2026-12-coating-alloy-hydrogen-gas-mixtures.html",
+      "source_url": "https://techxplore.com/news/2026-12-coating-alloy-hydrogen-gas-mixtures.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-22T13:01:34+00:00",
+      "published_local_hour": 16,
+      "format_name": "how_it_works",
+      "content_hash": "f3a6bc8b9ab5b556695204e77d641351",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -543,6 +563,12 @@
       "media_id": "17983401273150144",
       "published_at": "2026-12-22T12:16:20+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "ae575ddcc3fd069f2cc0ef83": {
+      "media_id": "18187540780428624",
+      "published_at": "2026-12-22T13:01:34+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

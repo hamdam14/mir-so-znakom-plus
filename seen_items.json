@@ -13424,6 +13424,54 @@
       "published_at": "2026-12-22T12:45:56+00:00",
       "fetched_at": "2026-12-22T12:46:11+00:00",
       "status": "rejected:below_threshold(q=60.4,s=50.0,i=73.0)"
+    },
+    "ec4b08a3b40d9bb5": {
+      "id": "ec4b08a3b40d9bb5",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект ChrisChen667788/wind-comic: Multi-agent AI pipeline that turns one line of text into a finished short-form drama: script, cinematic storyboards, cha",
+      "canonical_url": "https://github.com/ChrisChen667788/wind-comic",
+      "content_hash": "25cb4812b8f0a1aab4560897152eb571",
+      "simhash": 3895001728928467210,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "chrisch",
+        "wind",
+        "comic",
+        "multi",
+        "agent",
+        "pipelin",
+        "turns",
+        "one",
+        "line",
+        "text",
+        "finishe",
+        "short",
+        "form",
+        "drama",
+        "script",
+        "cinemat",
+        "storybo",
+        "cha",
+        "репозит",
+        "github",
+        "777",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "mit",
+        "описани",
+        "charact",
+        "consist",
+        "video",
+        "provide"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T13:00:33+00:00",
+      "fetched_at": "2026-12-22T13:01:24+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -13899,7 +13947,8 @@
     "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding": "c6a536533d9de7df",
     "https://techxplore.com/news/2026-12-czech-team-app-fatigue-speech.html": "2f3d94e82d2c3aaf",
     "https://naked-science.ru/article/column/membrany-nakopitelej": "944d67260f066ddb",
-    "https://github.com/mnfst/awesome-free-llm-apis": "00bf48be5b2797db"
+    "https://github.com/mnfst/awesome-free-llm-apis": "00bf48be5b2797db",
+    "https://github.com/ChrisChen667788/wind-comic": "ec4b08a3b40d9bb5"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -14374,6 +14423,7 @@
     "c80c325783414ab94f6bdaf6fc45cade": "c6a536533d9de7df",
     "317ed71d03eaa6cafd876f3c68f3608d": "2f3d94e82d2c3aaf",
     "f67786619a48595f12b3fbbc2cc6c3f0": "944d67260f066ddb",
-    "c1aedc05a99c88c5f31c933e39e44474": "00bf48be5b2797db"
+    "c1aedc05a99c88c5f31c933e39e44474": "00bf48be5b2797db",
+    "25cb4812b8f0a1aab4560897152eb571": "ec4b08a3b40d9bb5"
   }
 }
