@@ -12269,6 +12269,49 @@
       "published_at": "2026-12-21T23:00:06+00:00",
       "fetched_at": "2026-12-22T10:16:19+00:00",
       "status": "queued"
+    },
+    "3b995a03fafe2398": {
+      "id": "3b995a03fafe2398",
+      "source_id": "fast_company",
+      "title": "Who gets to be an irreplaceable CEO? It depends on gender",
+      "canonical_url": "https://fastcompany.com/91660334/who-gets-to-be-an-irreplaceable-ceo-it-depends-on-gender",
+      "content_hash": "271327f63b8832daa7788dbdf8741e77",
+      "simhash": 10858419290439189984,
+      "tokens": [
+        "gets",
+        "irrepla",
+        "ceo",
+        "depends",
+        "gender",
+        "broke",
+        "early",
+        "novembe",
+        "general",
+        "motors",
+        "working",
+        "executi",
+        "search",
+        "firm",
+        "identif",
+        "potenti",
+        "outside",
+        "candida",
+        "succeed",
+        "mary",
+        "barra",
+        "specula",
+        "immedia",
+        "began",
+        "swirlin",
+        "she",
+        "step",
+        "down",
+        "been"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "fetched_at": "2026-12-22T10:31:07+00:00",
+      "status": "rejected:unverified_claim"
     }
   },
   "url_index": {
@@ -12714,7 +12757,8 @@
     "https://github.com/TNT-Likely/BeeCount": "2ad98eac927f5f7b",
     "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead": "448ae1b4afa6fabb",
     "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html": "bc4c8f40955ed303",
-    "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html": "178082baaac752ad"
+    "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html": "178082baaac752ad",
+    "https://fastcompany.com/91660334/who-gets-to-be-an-irreplaceable-ceo-it-depends-on-gender": "3b995a03fafe2398"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -13159,6 +13203,7 @@
     "0334fe55912f8dbeb3dfc6fbf02c8f4d": "2ad98eac927f5f7b",
     "cee6ac5529aa436c0cdb547090335136": "448ae1b4afa6fabb",
     "c92e584d29d6c2940e57e582db4a68d4": "bc4c8f40955ed303",
-    "28e4986257c2c97cb1087603d2a44c4d": "178082baaac752ad"
+    "28e4986257c2c97cb1087603d2a44c4d": "178082baaac752ad",
+    "271327f63b8832daa7788dbdf8741e77": "3b995a03fafe2398"
   }
 }

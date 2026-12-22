@@ -2,20 +2,20 @@
   "daily": {
     "2026-12-22": {
       "threads_publish_calls": 18,
-      "threads_read_calls": 41,
-      "llm_output_tokens": 16071,
-      "llm_cache_hits": 248,
-      "llm_requests": 52,
+      "llm_cache_hits": 252,
+      "llm_output_tokens": 16425,
       "quota_pauses": 0,
-      "llm_input_tokens": 73670
+      "threads_read_calls": 41,
+      "llm_requests": 54,
+      "llm_input_tokens": 76956
     },
     "2026-12-21": {
       "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
-      "llm_requests": 151,
+      "llm_output_tokens": 38160,
       "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
       "llm_input_tokens": 201798
     }
   },
@@ -831,12 +831,20 @@
     "d974ad8efa051faffcc4eea7b1184b8a": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Первоисточник является колонкой с психологическими рассуждениями о склонности брать на себя вину (эгоцентрический bias), а не конкретным продуктом, свежим событием или подтвержденным бизнес-кейсом. Идея сервиса аудита полностью нафантазирована автором черновика.\"}",
       "cached_at": "2026-12-22T10:16:47+00:00"
+    },
+    "9ae8007071037fedc6c5405079e66850": {
+      "value": "{\n  \"title\": \"Инженерная подготовка офисов для квантовых систем\",\n  \"text\": \"Квантовые компьютеры выходят из секретных лабораторий в обычные офисные здания, создавая спрос на особую защиту пространства от помех.\\n\\nМожно предложить архитектурный консалтинг для офисов под запуск сложного железа. Доход идет от разового проектирования систем экранирования для технологических компаний.\\n\\nГлавный риск — узкий рынок и высокая сложность инженерии.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-22T10:31:12+00:00"
+    },
+    "cb9c6e221b8d48dd81edbcc6c697b0da": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Архитектура\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик описывает слишком раннюю и рискованную рыночную предположение, а не подтвержденную бизнес-модель с реальным спросом (рыночные гипотезы выдаются за проверенный бизнес).\" }",
+      "cached_at": "2026-12-22T10:31:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 75,
-      "estimated_minutes": 75
+      "runs": 76,
+      "estimated_minutes": 76
     }
   }
 }
