@@ -1,21 +1,21 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
       "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
       "llm_requests": 151,
       "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
       "quota_pauses": 33
     },
     "2026-12-22": {
-      "llm_input_tokens": 95432,
-      "threads_publish_calls": 24,
-      "llm_output_tokens": 20905,
-      "llm_cache_hits": 274,
-      "llm_requests": 66,
+      "llm_output_tokens": 22237,
+      "llm_requests": 69,
       "threads_read_calls": 53,
+      "threads_publish_calls": 24,
+      "llm_input_tokens": 99652,
+      "llm_cache_hits": 274,
       "quota_pauses": 0
     }
   },
@@ -887,12 +887,24 @@
     "25a69371f00032514db0a61638a6942d": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"ИИ начал решать сложные математические задачи, а ученые проверяют результаты через язык программирования Lean. Растет спрос на валидацию такого кода.\\n\\nБизнес-идея: агентство технического аудита математических моделей на Lean для лабораторий и техкомпаний. Модель монетизации — оплата за проект или по часам.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-22T11:31:07+00:00"
+    },
+    "9d898ae3764e4ea9798565aa891a3887": {
+      "value": "[\n  {\n    \"id\": \"8b224c0ca75057e1\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальные правила университетов США о доставке табачных изделий не подходят для широкой международной аудитории.\"\n  },\n  {\n    \"id\": \"48ecfee9cc591e41\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d6f0ee9cb5ee1128\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"10d86c5325e2f687\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 78,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Результаты требуют дальнейших клинических подтверждений\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e66c0686a4778b14\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"739e9c581fc75dfd\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал основан на диссертации, слишком узкая академическая тема.\"\n  },\n  {\n    \"id\": \"15e1dc40a55b4e55\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость связана с погодными аномалиями и потенциальным негативом (El Niño), не соответствует формату позитивного медиа.\"\n  },\n  {\n    \"id\": \"2f3d94e82d2c3aaf\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Проект находится в стадии разработки\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"83a74f620364df16\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 76,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"571e00e56f36c91d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Академическое исследование алгоритмов\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-22T12:31:12+00:00"
+    },
+    "2949fc6156bb26d0b50621030084bf5b": {
+      "value": "{\"text\": \"Чешские исследователи создают мобильное приложение, которое анализирует голос пилота и определяет уровень его усталости или стресса до того, как ситуация станет критической.\\n\\nАлгоритм улавливает изменения в интонациях и тембре речи. Проект находится на стадии ранней разработки, сроки релиза и доступность пока не объявлены.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T12:31:13+00:00"
+    },
+    "9fdd34da3ed94cbe3f52f660f4ae055e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Чешские исследователи создают мобильное приложение, которое анализирует голос пилота и определяет уровень его усталости или стресса до того, как ситуация станет критической.\\n\\nАлгоритм улавливает скрытые изменения в интонациях и тембре речи. Проект находится на стадии ранней разработки, сроки релиза пока не объявлены.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T12:31:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 84,
-      "estimated_minutes": 84
+      "runs": 85,
+      "estimated_minutes": 85
     }
   }
 }
