@@ -1,22 +1,22 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
       "threads_read_calls": 38,
+      "llm_requests": 151,
       "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
       "llm_output_tokens": 38160,
-      "quota_pauses": 33
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798
     },
     "2026-12-22": {
-      "llm_input_tokens": 55510,
-      "llm_cache_hits": 226,
-      "llm_requests": 40,
       "threads_read_calls": 37,
+      "llm_requests": 45,
       "threads_publish_calls": 16,
-      "llm_output_tokens": 12341,
-      "quota_pauses": 0
+      "llm_cache_hits": 232,
+      "llm_output_tokens": 13976,
+      "quota_pauses": 0,
+      "llm_input_tokens": 63155
     }
   },
   "llm_cache": {
@@ -783,12 +783,32 @@
     "a67f5fa0a9ff42badeb0103be54647cb": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Биология\", \"corrected_text\": \"Ученые выяснили, как растения защищаются от жары. Оказалось, что специальные белковые капли внутри клеток не являются признаком повреждения, а помогают культурам переносить экстремальные условия.\\n\\nОткрытие позволит селекционерам выводить устойчивые сорта сельхозкультур для стабильных урожаев при глобальном потеплении.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-22T08:48:12+00:00"
+    },
+    "449a355e6e4f8201c1a1c4fb086ddb0f": {
+      "value": "[\n  {\n    \"id\": \"83a74f620364df16\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4c132c0c4fc4b5d9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Метод пока на стадии научной разработки и тестирования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"bc4c8f40955ed303\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"571e00e56f36c91d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Метод описан в студенческом исследовании\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"be5802e17ba1fc9b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e180e0bab236fd1f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"178082baaac752ad\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Результаты представлены в препринте и научной статье\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"78acbbd98237e51c\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Спекулятивное обсуждение на форуме, политическая подоплёка\"\n  },\n  {\n    \"id\": \"8afcb7ac37f44693\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Неподтвержденный слух/обсуждение на форуме\"\n  },\n  {\n    \"id\": \"240a7bc7c29f1d70\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мнение/анализ бизнес-кейса, больше подходит для бизнес-медиа, а не для научно-технологического\"\n  }\n]",
+      "cached_at": "2026-12-22T09:31:08+00:00"
+    },
+    "5fcd156b775818a701c4999fd6cfa2d2": {
+      "value": "{\"text\": \"Исследование фонда Шампалимо и NYU показало, что ИИ может работать как когнитивный партнер человека, помогая эффективнее искать нужную информацию в памяти.\\n\\nНейросети выступают катализатором ассоциативного мышления, стимулируя генерацию идей по аналогии с совместной творческой работой двух людей.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T09:31:09+00:00"
+    },
+    "6dcf1cdaa7103ec60775c1fbfb9169e7": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Описание носит концептуальный и академический характер из PNAS, без конкретного прикладного продукта, релиза или измеримого пользовательского сценария для новостной ленты.\"}",
+      "cached_at": "2026-12-22T09:31:19+00:00"
+    },
+    "344954155d793a75929ed3ebec571ee6": {
+      "value": "{\"text\": \"Исследователи из BAIR представили метод Projection Healing для защиты нейросетей от космической радиации. Высокоэнергетические частицы могут менять биты в памяти, повреждая модель прямо во время работы.\\n\\nНовый подход исправляет веса и активации во время инференса без хранения резервных копий сети. На стандартном оборудовании это удваивает живучесть системы в условиях жесткого излучения.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T09:31:21+00:00"
+    },
+    "d8477d6eb391505a2db6a6bf17f00f38": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Исследователи из BAIR представили метод Projection Healing для защиты нейросетей от космической радиации. Высокоэнергетические частицы могут менять биты в памяти, повреждая модель прямо во время работы.\\n\\nНовый подход исправляет веса и активации во время инференса без хранения резервных копий сети. На стандартном оборудовании разработка удваивает живучесть систем в условиях жесткого излучения.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T09:31:23+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 71,
-      "estimated_minutes": 71
+      "runs": 72,
+      "estimated_minutes": 72
     }
   }
 }

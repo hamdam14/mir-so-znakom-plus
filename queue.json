@@ -1165,6 +1165,36 @@
       "event_date": "2026-12-21",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "ff9f94fb4401f174",
+      "idempotency_key": "500d81e92283baaf2f4b5290",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nИсследователи из BAIR представили метод Projection Healing для защиты нейросетей от космической радиации. Высокоэнергетические частицы могут менять биты в памяти, повреждая модель прямо во время работы.\n\nНовый подход исправляет веса и активации во время инференса без хранения резервных копий сети. На стандартном оборудовании разработка удваивает живучесть систем в условиях жесткого излучения.\n\nИсточник: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "source_url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "source_name": "Berkeley AI Research (BAIR)",
+      "source_item_id": "4c132c0c4fc4b5d9",
+      "title": "Hardening Neural Networks for Space",
+      "quality_score": 88.3,
+      "significance_score": 73.6,
+      "interest_score": 71.4,
+      "format_name": "release_brief",
+      "created_at": "2026-12-22T09:31:23+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "eec5d2625a009efc8c6fbb3c3f0b9599",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-21",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
