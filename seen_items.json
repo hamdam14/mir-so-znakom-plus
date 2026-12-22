@@ -9906,6 +9906,42 @@
       "published_at": "2026-12-22T05:58:31+00:00",
       "fetched_at": "2026-12-22T06:01:08+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "92c9f40690c1c0f5": {
+      "id": "92c9f40690c1c0f5",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект udecode/plate: Rich-text editor with AI and shadcn/ui",
+      "canonical_url": "https://github.com/udecode/plate",
+      "content_hash": "6789bf727676b2815f6c81fba2eb34ac",
+      "simhash": 2659968719311488328,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "udecode",
+        "plate",
+        "rich",
+        "text",
+        "editor",
+        "shadcn",
+        "репозит",
+        "github",
+        "16749",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "noasser",
+        "описани",
+        "темы",
+        "mcp",
+        "react",
+        "slate"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T06:15:34+00:00",
+      "fetched_at": "2026-12-22T06:16:02+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -10288,7 +10324,8 @@
     "https://commontraces.org/": "2d09ce9e5596a85e",
     "https://phys.org/news/2026-12-early-universe-machines-theoretical.html": "1fd6ac40ff5b5860",
     "https://techxplore.com/news/2026-12-amazon-site-external-ai.html": "70fa93f4996486f0",
-    "https://github.com/zylos-ai/zylos-core": "8cc4d8388e83f1fd"
+    "https://github.com/zylos-ai/zylos-core": "8cc4d8388e83f1fd",
+    "https://github.com/udecode/plate": "92c9f40690c1c0f5"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -10670,6 +10707,7 @@
     "8857f82258c72dc61124f6f31953a121": "2d09ce9e5596a85e",
     "477bbc8e505aab4acd8655e13828e131": "1fd6ac40ff5b5860",
     "199cfe23b387a4e434281c6a6b439202": "70fa93f4996486f0",
-    "152f95e434a8e699f2d7d2918f12aac9": "8cc4d8388e83f1fd"
+    "152f95e434a8e699f2d7d2918f12aac9": "8cc4d8388e83f1fd",
+    "6789bf727676b2815f6c81fba2eb34ac": "92c9f40690c1c0f5"
   }
 }
