@@ -11990,6 +11990,30 @@
       "published_at": "2026-12-22T09:34:00+00:00",
       "fetched_at": "2026-12-22T09:46:06+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "fac751a8cb88f040": {
+      "id": "fac751a8cb88f040",
+      "source_id": "product_hunt",
+      "title": "Higgsfield Anime Studio",
+      "canonical_url": "https://producthunt.com/products/higgsfield",
+      "content_hash": "921682425923182a25692fa28a500c56",
+      "simhash": 12123867700502605892,
+      "tokens": [
+        "higgsfi",
+        "anime",
+        "studio",
+        "turn",
+        "scripts",
+        "manga",
+        "origina",
+        "series",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-21T18:31:03+00:00",
+      "fetched_at": "2026-12-22T10:01:03+00:00",
+      "status": "rejected:below_threshold(q=58.9,s=55.2,i=63.4)"
     }
   },
   "url_index": {
@@ -12428,7 +12452,8 @@
     "https://techxplore.com/news/2026-12-partners-thought-ai-humans-memory.html": "be5802e17ba1fc9b",
     "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence": "4c132c0c4fc4b5d9",
     "https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial": "6deabf8b7b7931bf",
-    "https://nplus1.ru/news/2026/12/22/psycho-tcm": "bcb3498fe7f346e3"
+    "https://nplus1.ru/news/2026/12/22/psycho-tcm": "bcb3498fe7f346e3",
+    "https://producthunt.com/products/higgsfield": "fac751a8cb88f040"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -12866,6 +12891,7 @@
     "f5248ddee5fd544b61231d2f5c11f1b9": "be5802e17ba1fc9b",
     "eec5d2625a009efc8c6fbb3c3f0b9599": "4c132c0c4fc4b5d9",
     "0595460d5d0d2842a827d11efc0eb2c5": "6deabf8b7b7931bf",
-    "5025df8989cc015f3c4532930f7e255c": "bcb3498fe7f346e3"
+    "5025df8989cc015f3c4532930f7e255c": "bcb3498fe7f346e3",
+    "921682425923182a25692fa28a500c56": "fac751a8cb88f040"
   }
 }
