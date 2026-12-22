@@ -448,6 +448,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "b835644121f40182",
+      "idempotency_key": "7c54915145ac6c08d52a9010",
+      "media_id": "18112338748968903",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhQMTbYG1wM",
+      "rubric": "good_news",
+      "title": "Newly identified brain signature could signal profound autism risk in toddlers",
+      "text": "🌍 Хорошие новости\n\nУченые из Калифорнийского университета в Сан-Диего нашли способ выявлять риск тяжелой формы аутизма у детей от одного до трех лет.\n\nМетод объединяет анализ реакции мозга на разговорную речь и оценку адаптивных навыков, позволяя отличать глубокие формы расстройства от более мягких.\n\nИсточник: https://medicalxpress.com/news/2026-12-newly-brain-signature-profound-autism.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-newly-brain-signature-profound-autism.html",
+      "source_name": "Medical Xpress",
+      "published_at": "2026-12-22T13:46:08+00:00",
+      "published_local_hour": 16,
+      "format_name": "human_impact",
+      "content_hash": "569bc68262d299583be2362bb0e37e33",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -569,6 +589,12 @@
       "media_id": "18187540780428624",
       "published_at": "2026-12-22T13:01:34+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "7c54915145ac6c08d52a9010": {
+      "media_id": "18112338748968903",
+      "published_at": "2026-12-22T13:46:08+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
