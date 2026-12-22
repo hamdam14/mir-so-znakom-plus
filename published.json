@@ -368,6 +368,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "cc744349f2a5169d",
+      "idempotency_key": "30a9c900191c6daffeda5ac1",
+      "media_id": "18081218537731548",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhP3uMGFTO4",
+      "rubric": "good_news",
+      "title": "How 3D-printed guides make kneecap dislocation surgery safer and faster",
+      "text": "🌍 Хорошие новости\n\nХирурги начали применять индивидуальные 3D-шаблоны для операций при хронических вывихах коленной чашечки.\n\nТехнология по точным 3D-снимкам ускоряет вмешательство и повышает точность выравнивания сустава во время сложной коррекции.\n\nИсточник: https://medicalxpress.com/news/2026-12-3d-kneecap-dislocation-surgery-safer.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-3d-kneecap-dislocation-surgery-safer.html",
+      "source_name": "Medical Xpress",
+      "published_at": "2026-12-22T10:46:29+00:00",
+      "published_local_hour": 13,
+      "format_name": "human_impact",
+      "content_hash": "14d90a1b6fd738ac152b404e7eb42b6c",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -465,6 +485,12 @@
       "media_id": "18140169019765000",
       "published_at": "2026-12-22T10:01:15+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "30a9c900191c6daffeda5ac1": {
+      "media_id": "18081218537731548",
+      "published_at": "2026-12-22T10:46:29+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
