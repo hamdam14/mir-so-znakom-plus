@@ -268,6 +268,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "282b42a974298979",
+      "idempotency_key": "ad8a1c9013675f388fe31e41",
+      "media_id": "18107352338640664",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhPd9TikRcy",
+      "rubric": "ai_news",
+      "title": "In a first, Amazon opens site to external AI",
+      "text": "🤖 Новости ИИ\n\nAmazon впервые разрешила стороннему стартапу Instinct подключить ИИ-агентов к своей платформе для автоматизации покупок.\n\nИнтеграция работает через закрытый API. Условия запуска и доступность для других разработчиков компания пока не раскрывает.\n\nИсточник: https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
+      "source_url": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-22T07:01:12+00:00",
+      "published_local_hour": 10,
+      "format_name": "practical_takeaway",
+      "content_hash": "199cfe23b387a4e434281c6a6b439202",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -335,6 +355,12 @@
       "media_id": "18119057753131441",
       "published_at": "2026-12-22T06:16:11+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "ad8a1c9013675f388fe31e41": {
+      "media_id": "18107352338640664",
+      "published_at": "2026-12-22T07:01:12+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
