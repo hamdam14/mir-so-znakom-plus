@@ -10412,6 +10412,50 @@
       "published_at": "2026-12-21T20:54:00+00:00",
       "fetched_at": "2026-12-22T07:16:06+00:00",
       "status": "queued"
+    },
+    "bc31ead9d30250f8": {
+      "id": "bc31ead9d30250f8",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект GuqierMcl/MailX: The local-first, AI-native email client—lightweight, fast, and built to unite all your inboxes effortlessly.",
+      "canonical_url": "https://github.com/GuqierMcl/MailX",
+      "content_hash": "cb261119faf81b6a4b48a62f233f8be7",
+      "simhash": 3930127840664770380,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "guqierm",
+        "mailx",
+        "local",
+        "native",
+        "email",
+        "client",
+        "lightwe",
+        "fast",
+        "built",
+        "unite",
+        "inboxes",
+        "effortl",
+        "репозит",
+        "github",
+        "678",
+        "звёзд",
+        "язык",
+        "rust",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "cross",
+        "platfor",
+        "desktop",
+        "app",
+        "cli"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T07:43:33+00:00",
+      "fetched_at": "2026-12-22T07:46:04+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -10807,7 +10851,8 @@
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": "2b6733694042cd1b",
     "https://medicalxpress.com/news/2026-12-neurodevelopmental-outcomes-worse-early-onset.html": "56382a2a37898860",
     "https://optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks": "bd11b9f1d91d58bb",
-    "https://bair.berkeley.edu/blog/2026/12/21/population-serving": "80daea5e0ed7da14"
+    "https://bair.berkeley.edu/blog/2026/12/21/population-serving": "80daea5e0ed7da14",
+    "https://github.com/GuqierMcl/MailX": "bc31ead9d30250f8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -11202,6 +11247,7 @@
     "0d9c638bdbfa02a9926fe58209d75d5e": "2b6733694042cd1b",
     "d5ddd16ed667cdc16bac9eab59e7a260": "56382a2a37898860",
     "600d964368ab9a2dbba8af39cdca23b4": "bd11b9f1d91d58bb",
-    "e0ae8847fcc662f92265d6fd9f314a78": "80daea5e0ed7da14"
+    "e0ae8847fcc662f92265d6fd9f314a78": "80daea5e0ed7da14",
+    "cb261119faf81b6a4b48a62f233f8be7": "bc31ead9d30250f8"
   }
 }
