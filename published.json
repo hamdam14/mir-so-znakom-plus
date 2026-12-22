@@ -208,6 +208,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "8c01c8e41c9cf1c2",
+      "idempotency_key": "4872859359c15fb518bba1e5",
+      "media_id": "17963239821289525",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhPOg2yle4e",
+      "rubric": "good_news",
+      "title": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
+      "text": "🌍 Хорошие новости\n\nПочти 90 лет в США не открывали новых видов наземных млекопитающих — пока ученые не описали крошечную бурозубку из гор Колорадо.\n\nЗверек размером с указательный палец и весом меньше мяча для пинг-понга скрывался в высокогорных лесах, пока ДНК-анализ не подтвердил его уникальность.\n\nИсточник: https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years",
+      "source_url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+      "source_name": "Mongabay Conservation News",
+      "published_at": "2026-12-22T04:46:17+00:00",
+      "published_local_hour": 7,
+      "format_name": "contrast_progress",
+      "content_hash": "c5f73fc07cffa1eb3b1fef3a45af55bd",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -257,6 +277,12 @@
       "media_id": "18461011444123188",
       "published_at": "2026-12-22T04:01:17+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "4872859359c15fb518bba1e5": {
+      "media_id": "17963239821289525",
+      "published_at": "2026-12-22T04:46:17+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
