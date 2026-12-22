@@ -1,0 +1,47 @@
+name: M1R NEWS 2.0 — isolated dry-run (15 posts, NO publish)
+
+on:
+  workflow_dispatch:
+  # Same-repo PR runs this from the feature branch without merging to main.
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - ".github/workflows/dry_run_m1r_2_0.yml"
+      - "scripts/dry_run_15_posts.py"
+      - "src/mir_media/**"
+      - "config/**"
+
+permissions:
+  contents: read
+
+jobs:
+  dry-run-15:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          pip install --no-deps -e .
+
+      - name: Generate 15 posts via Gemini (DRY_RUN, no Threads)
+        env:
+          DRY_RUN: "true"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 scripts/dry_run_15_posts.py
+
+      - name: Upload preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: m1r-news-2-0-dry-run-15
+          path: state/media_preview/
+          if-no-files-found: warn
