@@ -308,6 +308,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "1564896a950e7390",
+      "idempotency_key": "9c6461d9e2fa0086a6ba2a4a",
+      "media_id": "18139098424708802",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhPoQtAkfvx",
+      "rubric": "good_news",
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "text": "🌍 Хорошие новости\n\nСовет Безопасности ООН рекомендовал Генеральной Ассамблее назначить Кэтрин Поллард временным Генеральным секретарем организации.\n\nЭто решение принято на фоне продолжения процедуры выбора постоянного преемника Антониу Гутерриша.\n\nИсточник: https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "source_name": "UN News",
+      "published_at": "2026-12-22T08:31:18+00:00",
+      "published_local_hour": 11,
+      "format_name": "fact_story",
+      "content_hash": "0a8fd4e9f363a11a6c0572d4a85eff5e",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -386,6 +406,12 @@
     "ea68dbad9600f129883270ac": {
       "media_id": "18121129241127085",
       "published_at": "2026-12-22T07:46:16+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "9c6461d9e2fa0086a6ba2a4a": {
+      "media_id": "18139098424708802",
+      "published_at": "2026-12-22T08:31:18+00:00",
       "rubric": "good_news",
       "dry_run": false
     }

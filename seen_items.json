@@ -10851,6 +10851,76 @@
       "published_at": "2026-12-22T08:10:01+00:00",
       "fetched_at": "2026-12-22T08:16:04+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "83662a2d0ee8c8ee": {
+      "id": "83662a2d0ee8c8ee",
+      "source_id": "product_hunt",
+      "title": "Eleven Lipsync",
+      "canonical_url": "https://producthunt.com/products/elevencreative-by-elevenlabs",
+      "content_hash": "2ab5b5b1b14f898d34c146791d1c5553",
+      "simhash": 18000000249241946497,
+      "tokens": [
+        "eleven",
+        "lipsync",
+        "match",
+        "each",
+        "speaker",
+        "lip",
+        "movemen",
+        "dubbed",
+        "audio",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-21T12:58:41+00:00",
+      "fetched_at": "2026-12-22T08:31:03+00:00",
+      "status": "rejected:below_threshold(q=58.9,s=55.2,i=63.4)"
+    },
+    "da074311dc6ee168": {
+      "id": "da074311dc6ee168",
+      "source_id": "nplus1",
+      "title": "В храме Геракла обнаружили драгоценное кольцо с символом рукопожатия",
+      "canonical_url": "https://nplus1.ru/news/2026/12/22/ring-with-clasped-hands",
+      "content_hash": "f060fdb253752b306c3d1d81538e35a4",
+      "simhash": 7992221068010738423,
+      "tokens": [
+        "храме",
+        "геракла",
+        "обнаруж",
+        "драгоце",
+        "кольцо",
+        "символо",
+        "рукопож",
+        "болгарс",
+        "археоло",
+        "главе",
+        "людмило",
+        "вагалин",
+        "lyudmil",
+        "vagalin",
+        "национа",
+        "институ",
+        "музея",
+        "академи",
+        "наук",
+        "2026",
+        "году",
+        "продолж",
+        "исследо",
+        "остатко",
+        "древнег",
+        "греческ",
+        "римског",
+        "города",
+        "геракле",
+        "синтика",
+        "которые"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-22T08:17:00+00:00",
+      "fetched_at": "2026-12-22T08:31:02+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -11258,7 +11328,9 @@
     "https://github.com/electerm/electerm": "f8c163099cdc3414",
     "https://producthunt.com/products/claude": "a10af5924f1b314b",
     "https://producthunt.com/products/kimi-ai-assistant": "d74fc1f72e8fcef1",
-    "https://naked-science.ru/article/cosmonautics/shestnadtsatyj-polet-starship": "2c905e0ca4ac5079"
+    "https://naked-science.ru/article/cosmonautics/shestnadtsatyj-polet-starship": "2c905e0ca4ac5079",
+    "https://producthunt.com/products/elevencreative-by-elevenlabs": "83662a2d0ee8c8ee",
+    "https://nplus1.ru/news/2026/12/22/ring-with-clasped-hands": "da074311dc6ee168"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -11665,6 +11737,8 @@
     "c1a26b1df7e5455561a37d9fa290d08f": "f8c163099cdc3414",
     "d52a1735b9d83a3141f77f16e5aa4c18": "a10af5924f1b314b",
     "d8db3c537a03362410d0ad7550782373": "d74fc1f72e8fcef1",
-    "5889fb35c281076ef9c885d55c6825db": "2c905e0ca4ac5079"
+    "5889fb35c281076ef9c885d55c6825db": "2c905e0ca4ac5079",
+    "2ab5b5b1b14f898d34c146791d1c5553": "83662a2d0ee8c8ee",
+    "f060fdb253752b306c3d1d81538e35a4": "da074311dc6ee168"
   }
 }
