@@ -14035,6 +14035,30 @@
       "published_at": "2026-12-22T15:00:00+00:00",
       "fetched_at": "2026-12-22T15:01:15+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "82ab5e02fbcc065b": {
+      "id": "82ab5e02fbcc065b",
+      "source_id": "hacker_news_api",
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "canonical_url": "https://intechopen.com/chapters/1241764",
+      "content_hash": "3795cc6f609e70b57da333fc5929f96d",
+      "simhash": 2891508894910288904,
+      "tokens": [
+        "endomet",
+        "cancer",
+        "like",
+        "phenome",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "145",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T14:08:25+00:00",
+      "fetched_at": "2026-12-22T15:31:02+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -14526,7 +14550,8 @@
     "https://goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert": "173ea854af0d286a",
     "https://sifted.eu/articles/all-the-decacorns-in-europe-listed": "5c0659aed4b12d6c",
     "https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd": "5f939b368e28780f",
-    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war": "fa1115058f66ea47"
+    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war": "fa1115058f66ea47",
+    "https://intechopen.com/chapters/1241764": "82ab5e02fbcc065b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -15017,6 +15042,7 @@
     "4191b8d311af6e91ae0dfa6c32a85699": "173ea854af0d286a",
     "a9c8c598501a479421729db69b0f0a06": "5c0659aed4b12d6c",
     "b77e97d6c94598af341fe02e48659e22": "5f939b368e28780f",
-    "8e5670ef5ac016255e5a60d92ce3a908": "fa1115058f66ea47"
+    "8e5670ef5ac016255e5a60d92ce3a908": "fa1115058f66ea47",
+    "3795cc6f609e70b57da333fc5929f96d": "82ab5e02fbcc065b"
   }
 }
