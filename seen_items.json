@@ -9648,6 +9648,83 @@
       "published_at": "2026-12-21T12:00:00+00:00",
       "fetched_at": "2026-12-22T05:01:03+00:00",
       "status": "queued"
+    },
+    "0d6b77f353b61835": {
+      "id": "0d6b77f353b61835",
+      "source_id": "sifted_eu",
+      "title": "15 people in European tech who mattered in 2026",
+      "canonical_url": "https://sifted.eu/articles/people-who-mattered-2026",
+      "content_hash": "bc3ac2cc4a9afb5f51896dcb0e39711b",
+      "simhash": 15616251510141543750,
+      "tokens": [
+        "people",
+        "europea",
+        "tech",
+        "mattere",
+        "2026"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T05:00:48+00:00",
+      "fetched_at": "2026-12-22T05:16:04+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "b0aaee9f9d2f7ce2": {
+      "id": "b0aaee9f9d2f7ce2",
+      "source_id": "sifted_eu",
+      "title": "17 AI manufacturing startups to watch, according to VCs",
+      "canonical_url": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs",
+      "content_hash": "f9a26f868bba69cfa55e0327bda87396",
+      "simhash": 15398899516982999033,
+      "tokens": [
+        "manufac",
+        "startup",
+        "watch",
+        "accordi",
+        "vcs"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T05:00:42+00:00",
+      "fetched_at": "2026-12-22T05:16:04+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "c86c0525c41559ed": {
+      "id": "c86c0525c41559ed",
+      "source_id": "sifted_eu",
+      "title": "The investors behind Europe’s 2026 unicorns",
+      "canonical_url": "https://sifted.eu/articles/the-investors-behind-europes-2026-unicorns",
+      "content_hash": "ea96afb817cc72e00080a0322fa23ff2",
+      "simhash": 15610243986687586780,
+      "tokens": [
+        "investo",
+        "behind",
+        "europe",
+        "2026",
+        "unicorn"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T05:00:34+00:00",
+      "fetched_at": "2026-12-22T05:16:04+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "93f29e302e4e2c5c": {
+      "id": "93f29e302e4e2c5c",
+      "source_id": "sifted_eu",
+      "title": "The most active robotics investors in Europe in 2026",
+      "canonical_url": "https://sifted.eu/articles/the-most-active-robotics-investors-in-europe-in-2026",
+      "content_hash": "c5e1c5ea0cbfd34e071a35a7a3a823c3",
+      "simhash": 15420967238968341058,
+      "tokens": [
+        "most",
+        "active",
+        "robotic",
+        "investo",
+        "europe",
+        "2026"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T05:00:13+00:00",
+      "fetched_at": "2026-12-22T05:16:04+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
     }
   },
   "url_index": {
@@ -10021,7 +10098,11 @@
     "https://fastcompany.com/91661460/the-irs-just-changed-the-rules-for-a-tax-form-millions-of-americans-use": "d5755c882596a3cb",
     "https://medicalxpress.com/news/2026-12-hangover-isnt-holiday.html": "8083102db198c319",
     "https://news.un.org/feed/view/en/story/2026/12/1169043": "e45472412cc94d7e",
-    "https://news.un.org/feed/view/en/story/2026/12/1169042": "790e3691b042a9ad"
+    "https://news.un.org/feed/view/en/story/2026/12/1169042": "790e3691b042a9ad",
+    "https://sifted.eu/articles/people-who-mattered-2026": "0d6b77f353b61835",
+    "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs": "b0aaee9f9d2f7ce2",
+    "https://sifted.eu/articles/the-investors-behind-europes-2026-unicorns": "c86c0525c41559ed",
+    "https://sifted.eu/articles/the-most-active-robotics-investors-in-europe-in-2026": "93f29e302e4e2c5c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -10394,6 +10475,10 @@
     "94a67231926f01179ac5b87a8022333b": "d5755c882596a3cb",
     "c0b530d717c412ad89189fecd4440ecb": "8083102db198c319",
     "3763e5391994519c6c883e66503fd644": "e45472412cc94d7e",
-    "0a8fd4e9f363a11a6c0572d4a85eff5e": "790e3691b042a9ad"
+    "0a8fd4e9f363a11a6c0572d4a85eff5e": "790e3691b042a9ad",
+    "bc3ac2cc4a9afb5f51896dcb0e39711b": "0d6b77f353b61835",
+    "f9a26f868bba69cfa55e0327bda87396": "b0aaee9f9d2f7ce2",
+    "ea96afb817cc72e00080a0322fa23ff2": "c86c0525c41559ed",
+    "c5e1c5ea0cbfd34e071a35a7a3a823c3": "93f29e302e4e2c5c"
   }
 }
