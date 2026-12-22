@@ -328,6 +328,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "a6732fb7ea2a7c0f",
+      "idempotency_key": "3c256e73e9cdaac143065ced",
+      "media_id": "18007088342808332",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhPtiEjmwlh",
+      "rubric": "ai_news",
+      "title": "Updating Claude’s constitution",
+      "text": "🤖 Новости ИИ\n\nКомпания Anthropic обновила внутреннюю конституцию языковой модели Claude. Документ задает базовые принципы поведения и правила безопасности, закладываемые при обучении ассистента.\n\nИзменения призваны снизить предвзятость алгоритмов и обеспечить более точное следование пользовательским инструкциям при сохранении строгих этических норм.\n\nИсточник: https://anthropic.com/news/updating-claudes-constitution",
+      "source_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source_name": "Anthropic News (RSS-зеркало официального сайта)",
+      "published_at": "2026-12-22T09:17:18+00:00",
+      "published_local_hour": 12,
+      "format_name": "workflow_change",
+      "content_hash": "4f8306c8644bef8e9eb3378294768ee6",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -413,6 +433,12 @@
       "media_id": "18139098424708802",
       "published_at": "2026-12-22T08:31:18+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "3c256e73e9cdaac143065ced": {
+      "media_id": "18007088342808332",
+      "published_at": "2026-12-22T09:17:18+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

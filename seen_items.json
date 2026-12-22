@@ -11658,6 +11658,80 @@
       "published_at": "2026-12-22T09:00:33+00:00",
       "fetched_at": "2026-12-22T09:01:11+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "2d2819bb96f57b3b": {
+      "id": "2d2819bb96f57b3b",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект uu201/character-arc: CharacterArc(弧光) AI 小说创作应用，集项目设定、角色关系、剧情大纲、章节写作与多模型 AI 协作于一体",
+      "canonical_url": "https://github.com/uu201/character-arc",
+      "content_hash": "1fc55284409d097029ba20cebe17cdf4",
+      "simhash": 3894086609602409736,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "uu201",
+        "charact",
+        "arc",
+        "репозит",
+        "github",
+        "623",
+        "звёзд",
+        "язык",
+        "javascr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "agent",
+        "tools",
+        "cross",
+        "platfor",
+        "fiction",
+        "writing"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T09:16:11+00:00",
+      "fetched_at": "2026-12-22T09:16:30+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "8fa5000fbdc64d4d": {
+      "id": "8fa5000fbdc64d4d",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект TencentCloud/Octop: A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+      "canonical_url": "https://github.com/TencentCloud/Octop",
+      "content_hash": "ebd3c9c7cca983cad3a75b86c2a9f82a",
+      "simhash": 2859350303897188168,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "tencent",
+        "octop",
+        "smarter",
+        "self",
+        "hosted",
+        "assista",
+        "multi",
+        "user",
+        "agent",
+        "репозит",
+        "github",
+        "13788",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "agentic",
+        "agents"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T09:14:50+00:00",
+      "fetched_at": "2026-12-22T09:16:30+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -12087,7 +12161,9 @@
     "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html": "56c363b4ba702c71",
     "https://producthunt.com/products/pitchpop": "b5a5cd1b3c9363fc",
     "https://producthunt.com/products/lfm2": "42fb6e3252a4685f",
-    "https://github.com/CaviraOSS/LongMemory": "c92e8150e6a24279"
+    "https://github.com/CaviraOSS/LongMemory": "c92e8150e6a24279",
+    "https://github.com/uu201/character-arc": "2d2819bb96f57b3b",
+    "https://github.com/TencentCloud/Octop": "8fa5000fbdc64d4d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -12516,6 +12592,8 @@
     "1ad8cfa5acdb9349cb31406f49b2f1bb": "56c363b4ba702c71",
     "59c86c772ff11da2305a936cb1c2d77b": "b5a5cd1b3c9363fc",
     "d0a46f1e1486ce6a827ed84503c0ce23": "42fb6e3252a4685f",
-    "06ac5e185f97c4d357f6e3661a2d2666": "c92e8150e6a24279"
+    "06ac5e185f97c4d357f6e3661a2d2666": "c92e8150e6a24279",
+    "1fc55284409d097029ba20cebe17cdf4": "2d2819bb96f57b3b",
+    "ebd3c9c7cca983cad3a75b86c2a9f82a": "8fa5000fbdc64d4d"
   }
 }
