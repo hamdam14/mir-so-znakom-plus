@@ -9864,6 +9864,48 @@
       "published_at": "2026-12-21T19:20:06+00:00",
       "fetched_at": "2026-12-22T05:46:01+00:00",
       "status": "queued"
+    },
+    "8cc4d8388e83f1fd": {
+      "id": "8cc4d8388e83f1fd",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект zylos-ai/zylos-core: 🐙 Give your AI a life — open-source agent infrastructure for team collaboration.",
+      "canonical_url": "https://github.com/zylos-ai/zylos-core",
+      "content_hash": "152f95e434a8e699f2d7d2918f12aac9",
+      "simhash": 12486339827746042696,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "zylos",
+        "core",
+        "give",
+        "life",
+        "agent",
+        "infrast",
+        "team",
+        "collabo",
+        "репозит",
+        "github",
+        "1163",
+        "звёзд",
+        "язык",
+        "javascr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "worker",
+        "own",
+        "data",
+        "persona",
+        "assista",
+        "self",
+        "evolvin"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T05:58:31+00:00",
+      "fetched_at": "2026-12-22T06:01:08+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -10245,7 +10287,8 @@
     "https://openai.com/index/introducing-gpt-6-2-cyber": "3734fe4415b5c58e",
     "https://commontraces.org/": "2d09ce9e5596a85e",
     "https://phys.org/news/2026-12-early-universe-machines-theoretical.html": "1fd6ac40ff5b5860",
-    "https://techxplore.com/news/2026-12-amazon-site-external-ai.html": "70fa93f4996486f0"
+    "https://techxplore.com/news/2026-12-amazon-site-external-ai.html": "70fa93f4996486f0",
+    "https://github.com/zylos-ai/zylos-core": "8cc4d8388e83f1fd"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -10626,6 +10669,7 @@
     "accdee5e81281d2525dd7463d4bf240d": "3734fe4415b5c58e",
     "8857f82258c72dc61124f6f31953a121": "2d09ce9e5596a85e",
     "477bbc8e505aab4acd8655e13828e131": "1fd6ac40ff5b5860",
-    "199cfe23b387a4e434281c6a6b439202": "70fa93f4996486f0"
+    "199cfe23b387a4e434281c6a6b439202": "70fa93f4996486f0",
+    "152f95e434a8e699f2d7d2918f12aac9": "8cc4d8388e83f1fd"
   }
 }
