@@ -9093,6 +9093,101 @@
       "published_at": "2026-12-21T22:14:56+00:00",
       "fetched_at": "2026-12-21T22:16:05+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "7e6e939f76866d45": {
+      "id": "7e6e939f76866d45",
+      "source_id": "entrepreneur",
+      "title": "AI Is Taking Over the Work That Trains Future Leaders. Here’s How to Fill the Gap.",
+      "canonical_url": "https://entrepreneur.com/building-a-business/ai-is-taking-over-the-work-that-trains-future-leaders-heres-how-to-fill-the-gap",
+      "content_hash": "0268f0082ada37c24527cfae42334ade",
+      "simhash": 7533306423128483375,
+      "tokens": [
+        "taking",
+        "work",
+        "trains",
+        "future",
+        "leaders",
+        "here",
+        "fill",
+        "gap",
+        "handles",
+        "tasks",
+        "once",
+        "built",
+        "judgmen",
+        "need",
+        "plan",
+        "develop",
+        "entry",
+        "level",
+        "employe"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "fetched_at": "2026-12-22T01:01:04+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "9b0c30d5aaa7e30c": {
+      "id": "9b0c30d5aaa7e30c",
+      "source_id": "entrepreneur",
+      "title": "Our Christmas Experience Had a Million-Person Waitlist This Season. Here’s How We Turned Demand Into Growth.",
+      "canonical_url": "https://entrepreneur.com/building-a-business/our-christmas-experience-had-a-million-person-waitlist-this-season-heres-how-we-turned-demand-into-growth",
+      "content_hash": "65dade0baca5ad6da1e6a5143829f377",
+      "simhash": 9216908298526885930,
+      "tokens": [
+        "christm",
+        "experie",
+        "million",
+        "person",
+        "waitlis",
+        "season",
+        "here",
+        "turned",
+        "demand",
+        "growth",
+        "outgrow",
+        "capacit",
+        "answer",
+        "isn",
+        "always",
+        "bigger",
+        "venue"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "fetched_at": "2026-12-22T01:01:04+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "1db1c8a351b24b03": {
+      "id": "1db1c8a351b24b03",
+      "source_id": "entrepreneur",
+      "title": "What More Grads Are Doing Instead of Waiting for a Job Offer",
+      "canonical_url": "https://entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer",
+      "content_hash": "1ac59d087716833cdc13a34b4ccdc564",
+      "simhash": 15431961827366758840,
+      "tokens": [
+        "grads",
+        "doing",
+        "instead",
+        "waiting",
+        "job",
+        "offer",
+        "graduat",
+        "startin",
+        "busines",
+        "testing",
+        "idea",
+        "six",
+        "months",
+        "doesn",
+        "mean",
+        "giving",
+        "search"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-21T22:00:00+00:00",
+      "fetched_at": "2026-12-22T01:01:04+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
     }
   },
   "url_index": {
@@ -9451,7 +9546,10 @@
     "https://space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86": "66a063bf453f18ec",
     "https://entrepreneur.com/building-a-business/how-meta-can-help-b2b-companies-reach-more-buyers-at-a-lower-cost": "49e6db5fc21fe250",
     "https://github.com/hevnsnt/CVEngine": "c1f24def27510fc7",
-    "https://github.com/crewAIInc/crewAI": "08211fb0660e17d7"
+    "https://github.com/crewAIInc/crewAI": "08211fb0660e17d7",
+    "https://entrepreneur.com/building-a-business/ai-is-taking-over-the-work-that-trains-future-leaders-heres-how-to-fill-the-gap": "7e6e939f76866d45",
+    "https://entrepreneur.com/building-a-business/our-christmas-experience-had-a-million-person-waitlist-this-season-heres-how-we-turned-demand-into-growth": "9b0c30d5aaa7e30c",
+    "https://entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer": "1db1c8a351b24b03"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -9809,6 +9907,9 @@
     "03e2af3c982d123ac5e5466f38e4ff1e": "66a063bf453f18ec",
     "c0f95cb0108034531c8c73cd5968d0f6": "49e6db5fc21fe250",
     "d81468a03d5a37d0a239cee55f2e302f": "c1f24def27510fc7",
-    "24b4bfa96ae62ef3b63705ee84d996be": "08211fb0660e17d7"
+    "24b4bfa96ae62ef3b63705ee84d996be": "08211fb0660e17d7",
+    "0268f0082ada37c24527cfae42334ade": "7e6e939f76866d45",
+    "65dade0baca5ad6da1e6a5143829f377": "9b0c30d5aaa7e30c",
+    "1ac59d087716833cdc13a34b4ccdc564": "1db1c8a351b24b03"
   }
 }
