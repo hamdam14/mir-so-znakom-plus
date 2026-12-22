@@ -1,21 +1,21 @@
 {
   "daily": {
     "2026-12-22": {
-      "llm_input_tokens": 17373,
-      "threads_publish_calls": 8,
-      "llm_requests": 12,
+      "llm_cache_hits": 160,
+      "llm_requests": 19,
       "threads_read_calls": 23,
-      "llm_output_tokens": 4445,
-      "llm_cache_hits": 154,
+      "threads_publish_calls": 8,
+      "llm_input_tokens": 27017,
+      "llm_output_tokens": 6359,
       "quota_pauses": 0
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
       "llm_requests": 151,
       "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
       "quota_pauses": 33
     }
   },
@@ -671,12 +671,40 @@
     "25684259c855241d9e58e04673913ecc": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Amazon впервые разрешила стороннему стартапу Instinct подключить ИИ-агентов к своей платформе для автоматизации покупок.\\n\\nИнтеграция работает через закрытый API. Условия запуска и доступность для других разработчиков компания пока не раскрывает.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-22T05:46:27+00:00"
+    },
+    "44692c120338a2357b16fe7ddecc8aa4": {
+      "value": "[\n  {\n    \"id\": \"2d3917dcdb642f95\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока на стадии разработки прототипов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3a62a002a8f933b8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4c132c0c4fc4b5d9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"80daea5e0ed7da14\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"исследовательский метод\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"571e00e56f36c91d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"be5802e17ba1fc9b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c1e2154bf73280be\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e180e0bab236fd1f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 78,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"лабораторные испытания\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d47661aaf45e24a4\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"негативная новость о потенциальных военных угрозах и выводе миротворцев\"\n  },\n  {\n    \"id\": \"5d9b44463b86483d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 76,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"лабораторное исследование\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-22T06:32:03+00:00"
+    },
+    "7abcb8b7b4e14ccfd7de11f12b9aad8d": {
+      "value": "{\"text\": \"Инженеры из MIT создали мягкую электронику, которая тянется вместе с кожей и плотно прилегает к телу для точной диагностики.\\n\\nУстройство работает как временная татуировка: датчики из гибких полимеров фиксируют показатели организма и передают данные без сковывания движений.\\n\\nСейчас технология проходит лабораторные тесты на прототипах толщиной менее миллиметра.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T06:32:09+00:00"
+    },
+    "3be0a66573bc4ea2e97182bae10b3ce9": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8, \"grammar\": 9}, \"reject_reason\": \"В источнике описывается общая деятельность исследователя и текущие лабораторные разработки без привязки к конкретному свежему релизу, запуску или измеримому прорыву (просто профильный материал-описание лаборатории MIT).\"}",
+      "cached_at": "2026-12-22T06:32:13+00:00"
+    },
+    "43e68c43a5b4a6c5956d326b8f6b0e2d": {
+      "value": "{\"text\": \"Электроды из высокоэнтропийных сплавов научились перестраивать свою атомную структуру прямо во время работы в электролизерах воды.\\n\\nИсследователи из института IMDEA Materials доказали, что материал динамически залечивает микродефекты под нагрузкой, не теряя эффективности при получении водорода.\\n\\nЛабораторные испытания на прочность уже идут.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T06:32:17+00:00"
+    },
+    "0f9938c3830561270ddf64cd5160789a": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал не подходит под рубрику innovations из-за слишком ранней стадии лабораторных испытаний (лабораторный этап без готового внедрения или прототипа на рынке), а также слабой прикладной ценности для широкой аудитории Threads.\"}",
+      "cached_at": "2026-12-22T06:32:26+00:00"
+    },
+    "5cce9300def3f9ecbfb30266e8f0a674": {
+      "value": "{\"text\": \"Ученые из Университета Кюсю предложили очищать материалы для улавливания углекислого газа с помощью направленных микроволн. Обычный нагрев тратит много энергии на прогрев всей установки, а микроволны воздействуют точечно. Пока это лабораторный эксперимент, снижающий энергозатраты на высвобождение CO2.\\n\\nЭффективность метода проверили на образцах в лабораторных условиях.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T06:32:34+00:00"
+    },
+    "c10a948c241776c0a98e6ea066fd4214": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Ученые из Университета Кюсю предложили использовать микроволны для быстрого высвобождения углекислого газа из материалов улавливания.\\n\\nВ отличие от традиционного нагрева всей установки, микроволны действуют точечно и экономят энергию. Метод уже протестирован на лабораторных образцах.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T06:32:40+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 59,
-      "estimated_minutes": 59
+      "runs": 60,
+      "estimated_minutes": 60
     }
   }
 }
