@@ -9188,6 +9188,86 @@
       "published_at": "2026-12-21T22:00:00+00:00",
       "fetched_at": "2026-12-22T01:01:04+00:00",
       "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "6336a305f8ba64f4": {
+      "id": "6336a305f8ba64f4",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект debpalash/VoiceStudio: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictati",
+      "canonical_url": "https://github.com/debpalash/VoiceStudio",
+      "content_hash": "6a36dd1154cedf1f7f727bbfa6a91707",
+      "simhash": 2728125158075618634,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "debpala",
+        "voicest",
+        "fully",
+        "local",
+        "elevenl",
+        "alterna",
+        "voice",
+        "cloning",
+        "design",
+        "video",
+        "dubbing",
+        "dictati",
+        "репозит",
+        "github",
+        "133199",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "agpl",
+        "описани",
+        "transcr",
+        "audiobo",
+        "creati"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T01:31:03+00:00",
+      "fetched_at": "2026-12-22T01:31:23+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "2d679e052e1c7b34": {
+      "id": "2d679e052e1c7b34",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект LibreChat-AI/docs: Official documentation, blog, and changelog for LibreChat. Built with Next.js and Fumadocs. Live at librechat.ai",
+      "canonical_url": "https://github.com/LibreChat-AI/docs",
+      "content_hash": "89992e55dfbc839abcce9ef93a8facb6",
+      "simhash": 7416014578246837612,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "librech",
+        "docs",
+        "officia",
+        "documen",
+        "blog",
+        "changel",
+        "built",
+        "next",
+        "fumadoc",
+        "live",
+        "репозит",
+        "github",
+        "711",
+        "звёзд",
+        "язык",
+        "mdx",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "chatbot",
+        "sit"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T01:28:29+00:00",
+      "fetched_at": "2026-12-22T01:31:23+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -9549,7 +9629,9 @@
     "https://github.com/crewAIInc/crewAI": "08211fb0660e17d7",
     "https://entrepreneur.com/building-a-business/ai-is-taking-over-the-work-that-trains-future-leaders-heres-how-to-fill-the-gap": "7e6e939f76866d45",
     "https://entrepreneur.com/building-a-business/our-christmas-experience-had-a-million-person-waitlist-this-season-heres-how-we-turned-demand-into-growth": "9b0c30d5aaa7e30c",
-    "https://entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer": "1db1c8a351b24b03"
+    "https://entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer": "1db1c8a351b24b03",
+    "https://github.com/debpalash/VoiceStudio": "6336a305f8ba64f4",
+    "https://github.com/LibreChat-AI/docs": "2d679e052e1c7b34"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -9910,6 +9992,8 @@
     "24b4bfa96ae62ef3b63705ee84d996be": "08211fb0660e17d7",
     "0268f0082ada37c24527cfae42334ade": "7e6e939f76866d45",
     "65dade0baca5ad6da1e6a5143829f377": "9b0c30d5aaa7e30c",
-    "1ac59d087716833cdc13a34b4ccdc564": "1db1c8a351b24b03"
+    "1ac59d087716833cdc13a34b4ccdc564": "1db1c8a351b24b03",
+    "6a36dd1154cedf1f7f727bbfa6a91707": "6336a305f8ba64f4",
+    "89992e55dfbc839abcce9ef93a8facb6": "2d679e052e1c7b34"
   }
 }
