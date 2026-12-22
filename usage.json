@@ -1,22 +1,22 @@
 {
   "daily": {
     "2026-12-22": {
-      "llm_input_tokens": 9969,
-      "llm_output_tokens": 2733,
-      "llm_requests": 7,
-      "llm_cache_hits": 132,
-      "threads_read_calls": 16,
-      "threads_publish_calls": 4,
-      "quota_pauses": 0
+      "threads_publish_calls": 6,
+      "threads_read_calls": 20,
+      "llm_requests": 9,
+      "quota_pauses": 0,
+      "llm_cache_hits": 136,
+      "llm_output_tokens": 3149,
+      "llm_input_tokens": 13075
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
       "threads_publish_calls": 14,
-      "quota_pauses": 33
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798
     }
   },
   "llm_cache": {
@@ -651,12 +651,20 @@
     "77eb7a1e3d813ad5c2cf73ab892eb991": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Политика\", \"corrected_text\": \"Совет Безопасности ООН рекомендовал Генеральной Ассамблее назначить Кэтрин Поллард временным Генеральным секретарем организации.\\n\\nЭто решение принято на фоне продолжения процедуры выбора постоянного преемника Антониу Гутерриша.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-22T05:01:19+00:00"
+    },
+    "a0671b6b2bfc8565211f8d17d445464d": {
+      "value": "{\"title\": \"Независимый аудит чат-ботов поддержки\", \"text\": \"Компании массово внедряют ИИ-агентов поддержки, но реальная экономика часто страдает из-за закрытых контуров и недоступности операторов.\\n\\nГипотеза: запустить сервис независимого аудита и стресс-тестирования клиентских ботов для среднего бизнеса. Доход формируется за счет разовых отчетов с поиском скрытых багов и сценариев потери клиентов.\\n\\nГлавный риск — быстро меняющиеся платформы, поэтому начинать стоит с узкой ниши финтеха.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T05:31:13+00:00"
+    },
+    "5033a0b830e5f24770a800e989fd682b": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-22\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Малый бизнес\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 5,\n    \"credibility\": 6,\n    \"interest\": 6,\n    \"usefulness\": 5,\n    \"naturalness\": 6,\n    \"grammar\": 8\n  },\n  \"reject_reason\": \"Источник представляет собой аналитическую статью-обзор с разбором мнений и докладов, а не запуск конкретного продукта или подтвержденной бизнес-модели. Черновик предлагает абстрактную рыночную гипотезу без опоры на измеримый результат свежего события, что не подходит под строгие критерии рубрики.\"\n}",
+      "cached_at": "2026-12-22T05:31:24+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 55,
-      "estimated_minutes": 55
+      "runs": 56,
+      "estimated_minutes": 56
     }
   }
 }
