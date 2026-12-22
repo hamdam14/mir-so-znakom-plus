@@ -1,22 +1,22 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160
-    },
     "2026-12-22": {
-      "llm_cache_hits": 102,
-      "threads_read_calls": 12,
-      "llm_input_tokens": 0,
       "threads_publish_calls": 2,
-      "llm_requests": 0,
+      "llm_output_tokens": 1287,
+      "llm_cache_hits": 108,
       "quota_pauses": 0,
-      "llm_output_tokens": 0
+      "llm_requests": 3,
+      "llm_input_tokens": 4195,
+      "threads_read_calls": 12
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38
     }
   },
   "llm_cache": {
@@ -623,12 +623,24 @@
     "57bc61d4290c80951f8233dbb13f3982": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Бизнес-идея построена на спекулятивном предположении о спросе, а сам кейс с падением малоизвестного инструмента — это новость об инциденте, а не подтвержденная бизнес-модель.\"}",
       "cached_at": "2026-12-21T23:46:10+00:00"
+    },
+    "3a6c5d091dd4641b47c9fb39f1574b30": {
+      "value": "[\n  {\n    \"id\": \"5ee714457bb6ecef\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзорный материал за год без конкретного нового прорывного события\"\n  },\n  {\n    \"id\": \"8dbdf5e8bd8114f3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9734f3dda231d4ac\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рутинный отчет марсохода, слишком узкоспециализированный материал\"\n  },\n  {\n    \"id\": \"c2d47c489c42cf66\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"aa4a0568f8478f37\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальная фотовыставка в аэропорту, мало значимости для широкой аудитории\"\n  },\n  {\n    \"id\": \"3734fe4415b5c58e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ba28f78512f341f7\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Концептуальные обсуждения и видение будущего без конкретного технологического шага\"\n  },\n  {\n    \"id\": \"010c429fb9df3a87\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6d6f4dee64de7ba3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока ранние лабораторные исследования на уровне разработки наночастиц\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"061e07379f7488ab\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-22T04:17:05+00:00"
+    },
+    "01fb28b46ba23ee79cbb7f08910750e2": {
+      "value": "{\"text\": \"Инженеры из MIT создали наночастицы для доставки РНК, которые в будущем могут помочь при мышечной дистрофии Дюшенна. Они доставляют генетические инструкции прямо в клетки мышц, чтобы запустить выработку правильного белка.\\n\\nТехнология пока прошла только ранние тесты в лабораторных условиях.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T04:17:07+00:00"
+    },
+    "24d3213b64c0794b9285755725b59b13": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Инженеры из MIT создали наночастицы для доставки РНК, которые потенциально помогут при мышечной дистрофии Дюшенна. Частицы доставляют инструкции в мышечные клетки для восстановления мутированного белка.\\n\\nТехнология прошла первые лабораторные испытания.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-22T04:17:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 50,
-      "estimated_minutes": 50
+      "runs": 51,
+      "estimated_minutes": 51
     }
   }
 }

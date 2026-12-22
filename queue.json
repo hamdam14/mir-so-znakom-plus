@@ -955,6 +955,36 @@
       "event_date": "2026-12-21",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "c8c358d9975c4e7f",
+      "idempotency_key": "7d0ab1f2530b4afbb14b8576",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nИнженеры из MIT создали наночастицы для доставки РНК, которые потенциально помогут при мышечной дистрофии Дюшенна. Частицы доставляют инструкции в мышечные клетки для восстановления мутированного белка.\n\nТехнология прошла первые лабораторные испытания.\n\nИсточник: https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221",
+      "source_url": "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221",
+      "source_name": "MIT News",
+      "source_item_id": "6d6f4dee64de7ba3",
+      "title": "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
+      "quality_score": 88.3,
+      "significance_score": 83.8,
+      "interest_score": 82.6,
+      "format_name": "problem_solution",
+      "created_at": "2026-12-22T04:17:10+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "0f6e3d8ec67a8984bcf28c761f4dcc7d",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Медицина",
+      "event_date": "2026-12-21",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
