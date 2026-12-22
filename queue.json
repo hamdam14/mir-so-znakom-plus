@@ -1225,6 +1225,36 @@
       "event_date": "2026-12-21",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "94637a4a2c5191c2",
+      "idempotency_key": "9a9170ed95399d77f6370e93",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nСтаринное поместье Наннау в Уэльсе площадью почти триста гектаров было закрыто для публики и постепенно разрушалось.\n\nБританский фонд собрал 13 миллионов фунтов на его выкуп. Экологи восстановят древние леса и тропы, открыв уникальную природу для свободного посещения.\n\nИсточник: https://bbc.co.uk/news/articles/c85yy395w999o?at_campaign=rss&at_medium=RSS",
+      "source_url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Science & Environment",
+      "source_item_id": "b6fa37daa9118a13",
+      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+      "quality_score": 88.3,
+      "significance_score": 62.4,
+      "interest_score": 67.8,
+      "format_name": "contrast_progress",
+      "created_at": "2026-12-22T11:16:14+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "a57adc3625336306e6aa4b0f7ab359e6",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2026-12-22",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
