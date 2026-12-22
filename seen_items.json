@@ -14488,6 +14488,51 @@
       "published_at": "2026-12-22T21:37:04+00:00",
       "fetched_at": "2026-12-22T21:46:07+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "1b0957791976e68e": {
+      "id": "1b0957791976e68e",
+      "source_id": "medicalxpress",
+      "title": "Q&A: 1 in 10 adults face partner gun threats; holidays add risk",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-qa-adults-partner-gun-threats.html",
+      "content_hash": "1044012fdd163565baf76defae14685b",
+      "simhash": 14720265735267627357,
+      "tokens": [
+        "adults",
+        "face",
+        "partner",
+        "gun",
+        "threats",
+        "holiday",
+        "add",
+        "risk",
+        "while",
+        "firearm",
+        "widely",
+        "known",
+        "deadlie",
+        "weapon",
+        "used",
+        "domesti",
+        "violenc",
+        "far",
+        "less",
+        "attenti",
+        "been",
+        "paid",
+        "everyda",
+        "reality",
+        "guns",
+        "threate",
+        "intimid",
+        "control",
+        "without",
+        "pulling",
+        "trigger"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-22T22:00:02+00:00",
+      "fetched_at": "2026-12-22T22:01:19+00:00",
+      "status": "rejected:opinion_or_qa_url"
     }
   },
   "url_index": {
@@ -14992,7 +15037,8 @@
     "https://entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes": "1ea0034bf8ba9c6c",
     "https://habr.com/ru/articles/1123720": "e01378e204c23169",
     "https://medicalxpress.com/news/2026-12-qa-social-factors-genetic-heart.html": "3f2bbb2aae02db4f",
-    "https://habr.com/ru/articles/1123858": "c29e42a6465306a3"
+    "https://habr.com/ru/articles/1123858": "c29e42a6465306a3",
+    "https://medicalxpress.com/news/2026-12-qa-adults-partner-gun-threats.html": "1b0957791976e68e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -15496,6 +15542,7 @@
     "286f864ff35de1a6b7adc1edf885b556": "1ea0034bf8ba9c6c",
     "a6a48cec9613b42cc66d26bcc127c762": "e01378e204c23169",
     "ce12438a52b70d72a663f0ea8bfc0851": "3f2bbb2aae02db4f",
-    "cf1193f1a1d237d179db6dd2c3f09810": "c29e42a6465306a3"
+    "cf1193f1a1d237d179db6dd2c3f09810": "c29e42a6465306a3",
+    "1044012fdd163565baf76defae14685b": "1b0957791976e68e"
   }
 }
