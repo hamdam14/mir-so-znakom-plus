@@ -14177,6 +14177,55 @@
       "published_at": "2026-12-22T14:25:00+00:00",
       "fetched_at": "2026-12-22T15:46:09+00:00",
       "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "7faeb76ff4d9f352": {
+      "id": "7faeb76ff4d9f352",
+      "source_id": "habr_ai",
+      "title": "ИИ написал 380 функций для PostgreSQL. Гонки нашлись в двух, а списания всё равно пропадали",
+      "canonical_url": "https://habr.com/ru/articles/1123726",
+      "content_hash": "f1071d86206e30b9188e42964e3e83d7",
+      "simhash": 1074243621678170668,
+      "tokens": [
+        "написал",
+        "380",
+        "функций",
+        "postgre",
+        "гонки",
+        "нашлись",
+        "двух",
+        "списани",
+        "всё",
+        "равно",
+        "пропада",
+        "три",
+        "модели",
+        "которые",
+        "легко",
+        "испорти",
+        "гонкой",
+        "промоко",
+        "лимитом",
+        "повторн",
+        "платёжн",
+        "вебхук",
+        "счётчик",
+        "просмот",
+        "счёта",
+        "каждую",
+        "функцию",
+        "запуска",
+        "восемь",
+        "потоков",
+        "гонка",
+        "нашлась",
+        "потом",
+        "взял",
+        "верных"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T16:12:41+00:00",
+      "fetched_at": "2026-12-22T16:31:04+00:00",
+      "status": "rejected:spam_or_promo"
     }
   },
   "url_index": {
@@ -14673,7 +14722,8 @@
     "https://entrepreneur.com/growing-a-business/the-7-things-i-do-every-december-to-set-my-business-up-for/500700": "1a90991d1e16bd1e",
     "https://entrepreneur.com/building-a-business/speed-in-business-is-overrated-heres-what-actually-wins-long-term": "3b3eddf2be35c081",
     "https://entrepreneur.com/building-a-business/culture-is-the-only-advantage-you-cant-buy-heres-how-my-company-built-it": "b209309a2a91b0de",
-    "https://entrepreneur.com/business-news/a-reporter-gave-ai-agents-1000-to-trade-stocks-they-lost-a-third-of-it": "e401f76bc5f8f2b9"
+    "https://entrepreneur.com/business-news/a-reporter-gave-ai-agents-1000-to-trade-stocks-they-lost-a-third-of-it": "e401f76bc5f8f2b9",
+    "https://habr.com/ru/articles/1123726": "7faeb76ff4d9f352"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -15169,6 +15219,7 @@
     "90b24220f66fb2b284e146be22ece3d1": "1a90991d1e16bd1e",
     "6f5d64b0858b1abc536afb4f649e4dfc": "3b3eddf2be35c081",
     "d3302b6e1a885c1630c460841be0d144": "b209309a2a91b0de",
-    "278dd3d30faa5a05a8d28a80bcee20f4": "e401f76bc5f8f2b9"
+    "278dd3d30faa5a05a8d28a80bcee20f4": "e401f76bc5f8f2b9",
+    "f1071d86206e30b9188e42964e3e83d7": "7faeb76ff4d9f352"
   }
 }
