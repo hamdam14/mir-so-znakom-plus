@@ -11565,6 +11565,99 @@
       "published_at": "2026-12-21T21:20:03+00:00",
       "fetched_at": "2026-12-22T08:46:02+00:00",
       "status": "queued"
+    },
+    "b5a5cd1b3c9363fc": {
+      "id": "b5a5cd1b3c9363fc",
+      "source_id": "product_hunt",
+      "title": "PitchPop",
+      "canonical_url": "https://producthunt.com/products/pitchpop",
+      "content_hash": "59c86c772ff11da2305a936cb1c2d77b",
+      "simhash": 10070123789310201311,
+      "tokens": [
+        "pitchpo",
+        "real",
+        "time",
+        "vocal",
+        "pitch",
+        "monitor",
+        "guided",
+        "singing",
+        "lessons",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-21T08:09:23+00:00",
+      "fetched_at": "2026-12-22T09:01:10+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "42fb6e3252a4685f": {
+      "id": "42fb6e3252a4685f",
+      "source_id": "product_hunt",
+      "title": "LFM3-DFlash2",
+      "canonical_url": "https://producthunt.com/products/lfm2",
+      "content_hash": "d0a46f1e1486ce6a827ed84503c0ce23",
+      "simhash": 12470758239774066089,
+      "tokens": [
+        "lfm3",
+        "dflash2",
+        "run",
+        "device",
+        "llms",
+        "faster",
+        "draft",
+        "trees",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-21T19:09:53+00:00",
+      "fetched_at": "2026-12-22T09:01:10+00:00",
+      "status": "rejected:below_threshold(q=58.9,s=55.2,i=63.4)"
+    },
+    "c92e8150e6a24279": {
+      "id": "c92e8150e6a24279",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект CaviraOSS/LongMemory: Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
+      "canonical_url": "https://github.com/CaviraOSS/LongMemory",
+      "content_hash": "06ac5e185f97c4d357f6e3661a2d2666",
+      "simhash": 12452336515155645772,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "cavirao",
+        "longmem",
+        "local",
+        "persist",
+        "memory",
+        "store",
+        "llm",
+        "applica",
+        "includi",
+        "claude",
+        "desktop",
+        "github",
+        "copilot",
+        "codex",
+        "antigra",
+        "etc",
+        "репозит",
+        "4652",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "agents",
+        "infrast"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T09:00:33+00:00",
+      "fetched_at": "2026-12-22T09:01:11+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -11991,7 +12084,10 @@
     "https://phys.org/news/2026-12-mykonos-celebrates-legacy-petros-pelican.html": "20ac2f334dfdb7d4",
     "https://phys.org/news/2026-12-oman-wild-olives-reveal-valuable.html": "2044332fe495c296",
     "https://phys.org/news/2026-12-chicken-limb-cells-cartilage-soft.html": "3f70424df46c3415",
-    "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html": "56c363b4ba702c71"
+    "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html": "56c363b4ba702c71",
+    "https://producthunt.com/products/pitchpop": "b5a5cd1b3c9363fc",
+    "https://producthunt.com/products/lfm2": "42fb6e3252a4685f",
+    "https://github.com/CaviraOSS/LongMemory": "c92e8150e6a24279"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -12417,6 +12513,9 @@
     "40d368ea32797caefa51cf0e4b5d27f9": "20ac2f334dfdb7d4",
     "a2ade2b30cafc989ece099ab17894070": "2044332fe495c296",
     "9d68f5b13987986f9f719dd19a0cef12": "3f70424df46c3415",
-    "1ad8cfa5acdb9349cb31406f49b2f1bb": "56c363b4ba702c71"
+    "1ad8cfa5acdb9349cb31406f49b2f1bb": "56c363b4ba702c71",
+    "59c86c772ff11da2305a936cb1c2d77b": "b5a5cd1b3c9363fc",
+    "d0a46f1e1486ce6a827ed84503c0ce23": "42fb6e3252a4685f",
+    "06ac5e185f97c4d357f6e3661a2d2666": "c92e8150e6a24279"
   }
 }
