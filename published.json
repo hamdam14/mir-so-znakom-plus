@@ -188,6 +188,26 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-22T02:03:15+00:00"
+    },
+    {
+      "id": "67b67a2bf3d18c31",
+      "idempotency_key": "3e1dd7f33eb67e9b48131a0e",
+      "media_id": "18461011444123188",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhPJXTEjTbU",
+      "rubric": "innovations",
+      "title": "New radio survey reveals distant parts of the universe never seen before",
+      "text": "🚀 Инновации\n\nАстрономы опубликовали четыре тысячи радиоснимков глубокого космоса, чья детализация в двадцать раз превосходит прежние аналоги. Новая технология позволила разглядеть структуру удаленных галактик и черных дыр, которые раньше сливались с фоном.\n\nПроект объединил данные радиотелескопов с разрешением, эквивалентным лучшим оптическим обсерваториям.\n\nИсточник: https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
+      "source_url": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
+      "source_name": "Phys.org — Space",
+      "published_at": "2026-12-22T04:01:17+00:00",
+      "published_local_hour": 7,
+      "format_name": "future_shift",
+      "content_hash": "35ce0d319ded603b631a66bb1ff167cc",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -230,6 +250,12 @@
     "b414b7a5446d8719d2353348": {
       "media_id": "17870930562678294",
       "published_at": "2026-12-21T19:46:51+00:00",
+      "rubric": "innovations",
+      "dry_run": false
+    },
+    "3e1dd7f33eb67e9b48131a0e": {
+      "media_id": "18461011444123188",
+      "published_at": "2026-12-22T04:01:17+00:00",
       "rubric": "innovations",
       "dry_run": false
     }
