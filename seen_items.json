@@ -14323,6 +14323,36 @@
       "published_at": "2026-12-22T17:43:13+00:00",
       "fetched_at": "2026-12-22T17:46:08+00:00",
       "status": "rejected:negative_or_tragedy"
+    },
+    "1ea0034bf8ba9c6c": {
+      "id": "1ea0034bf8ba9c6c",
+      "source_id": "entrepreneur",
+      "title": "Does Your AI Strategy Stop at the Chatbot? You’re Missing These 4 Wins Behind the Scenes.",
+      "canonical_url": "https://entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes",
+      "content_hash": "286f864ff35de1a6b7adc1edf885b556",
+      "simhash": 11529264031274281771,
+      "tokens": [
+        "does",
+        "strateg",
+        "stop",
+        "chatbot",
+        "missing",
+        "these",
+        "wins",
+        "behind",
+        "scenes",
+        "doesn",
+        "custome",
+        "facing",
+        "improve",
+        "experie",
+        "here",
+        "overloo"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T18:00:00+00:00",
+      "fetched_at": "2026-12-22T19:01:08+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
     }
   },
   "url_index": {
@@ -14823,7 +14853,8 @@
     "https://habr.com/ru/articles/1123726": "7faeb76ff4d9f352",
     "https://habr.com/ru/articles/1123596": "4c695244aea73ea6",
     "https://producthunt.com/products/google-antigravity": "5d3542aea6ed7465",
-    "https://bbc.co.uk/news/articles/c8755641ylxeo?at_campaign=rss&at_medium=RSS": "1eea3f86b983bc29"
+    "https://bbc.co.uk/news/articles/c8755641ylxeo?at_campaign=rss&at_medium=RSS": "1eea3f86b983bc29",
+    "https://entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes": "1ea0034bf8ba9c6c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -15323,6 +15354,7 @@
     "f1071d86206e30b9188e42964e3e83d7": "7faeb76ff4d9f352",
     "c8592db292949d8e7cbbc1a503d06815": "4c695244aea73ea6",
     "1e6af01c8c59e196e87c62ec6c5a47da": "5d3542aea6ed7465",
-    "a10c36bbe6da569bfe26fc6d9adf1f1d": "1eea3f86b983bc29"
+    "a10c36bbe6da569bfe26fc6d9adf1f1d": "1eea3f86b983bc29",
+    "286f864ff35de1a6b7adc1edf885b556": "1ea0034bf8ba9c6c"
   }
 }
