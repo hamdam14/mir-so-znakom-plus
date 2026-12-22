@@ -12996,6 +12996,43 @@
       "published_at": "2026-12-22T11:44:13+00:00",
       "fetched_at": "2026-12-22T11:45:59+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "d73519423543b23b": {
+      "id": "d73519423543b23b",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект tolkonepiu/best-of-mcp-servers: 🏆 A ranked list of MCP servers. Updated weekly.",
+      "canonical_url": "https://github.com/tolkonepiu/best-of-mcp-servers",
+      "content_hash": "5a942d525e901afc9839fd86937989f8",
+      "simhash": 2205249118103690856,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "tolkone",
+        "best",
+        "mcp",
+        "servers",
+        "ranked",
+        "list",
+        "updated",
+        "weekly",
+        "репозит",
+        "github",
+        "400",
+        "звёзд",
+        "язык",
+        "указан",
+        "лицензи",
+        "описани",
+        "темы",
+        "awesome",
+        "collect",
+        "lists"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T11:57:08+00:00",
+      "fetched_at": "2026-12-22T12:01:05+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -13460,7 +13497,8 @@
     "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal": "ad710acd985e48ae",
     "https://habr.com/ru/companies/piter/articles/1121502": "0a281679a7f7dffa",
     "https://fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs": "8a4d3e8b207032db",
-    "https://github.com/openchamber/openchamber": "362e9896547abecb"
+    "https://github.com/openchamber/openchamber": "362e9896547abecb",
+    "https://github.com/tolkonepiu/best-of-mcp-servers": "d73519423543b23b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -13924,6 +13962,7 @@
     "38d2800f28ecc8b07ac77eed999820bc": "ad710acd985e48ae",
     "4e07cea2e976d5e39a9898d7e5f4f898": "0a281679a7f7dffa",
     "cc1d4c1a7f8d6338fda46840b2d3b1ad": "8a4d3e8b207032db",
-    "b6f50b7a0a939b9d37ecc40601ae88f4": "362e9896547abecb"
+    "b6f50b7a0a939b9d37ecc40601ae88f4": "362e9896547abecb",
+    "5a942d525e901afc9839fd86937989f8": "d73519423543b23b"
   }
 }
