@@ -13961,6 +13961,44 @@
       "published_at": "2026-12-22T14:00:55+00:00",
       "fetched_at": "2026-12-22T14:16:01+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "5c0659aed4b12d6c": {
+      "id": "5c0659aed4b12d6c",
+      "source_id": "sifted_eu",
+      "title": "All the decacorns in Europe: listed",
+      "canonical_url": "https://sifted.eu/articles/all-the-decacorns-in-europe-listed",
+      "content_hash": "a9c8c598501a479421729db69b0f0a06",
+      "simhash": 18057294032500325233,
+      "tokens": [
+        "decacor",
+        "europe",
+        "listed"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T14:32:25+00:00",
+      "fetched_at": "2026-12-22T14:46:22+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "5f939b368e28780f": {
+      "id": "5f939b368e28780f",
+      "source_id": "sifted_eu",
+      "title": "Building for scale: why treasury infrastructure matters as startups grow",
+      "canonical_url": "https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd",
+      "content_hash": "b77e97d6c94598af341fe02e48659e22",
+      "simhash": 14783287532128422415,
+      "tokens": [
+        "buildin",
+        "scale",
+        "treasur",
+        "infrast",
+        "matters",
+        "startup",
+        "grow"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-22T14:28:47+00:00",
+      "fetched_at": "2026-12-22T14:46:22+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
     }
   },
   "url_index": {
@@ -14449,7 +14487,9 @@
     "https://github.com/blakeblackshear/frigate": "7ac8af3350ffc686",
     "https://medicalxpress.com/news/2026-12-telehealth-mental-health-symptoms-covid.html": "cef7c50e500e0770",
     "https://github.com/decocms/studio": "692e384156847f23",
-    "https://goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert": "173ea854af0d286a"
+    "https://goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert": "173ea854af0d286a",
+    "https://sifted.eu/articles/all-the-decacorns-in-europe-listed": "5c0659aed4b12d6c",
+    "https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd": "5f939b368e28780f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -14937,6 +14977,8 @@
     "f11bdd886ea867a71d37b40bcefaa68d": "7ac8af3350ffc686",
     "d7bf0e711b71c0606d5582bf7f85104f": "cef7c50e500e0770",
     "eeb9b9d63abce223d9583b9122143b9d": "692e384156847f23",
-    "4191b8d311af6e91ae0dfa6c32a85699": "173ea854af0d286a"
+    "4191b8d311af6e91ae0dfa6c32a85699": "173ea854af0d286a",
+    "a9c8c598501a479421729db69b0f0a06": "5c0659aed4b12d6c",
+    "b77e97d6c94598af341fe02e48659e22": "5f939b368e28780f"
   }
 }
