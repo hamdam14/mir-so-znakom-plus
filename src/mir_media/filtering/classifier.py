@@ -129,6 +129,13 @@ RUBRIC_KEYWORDS: Dict[str, List[str]] = {
         "ollama", "pytorch", "inference", "benchmark", "multimodal", "нейросет", "искусственн",
         "ии-агент", "вайбкодинг", "языков", "модел", "bedrock", "nemotron", "mistral", "llama",
     ],
+    "ai_tools": [
+        "free tool", "free alternative", "open source tool", "open-source tool", "self-host",
+        "how to use", "tutorial", "workflow", "automate", "automation", "no-code", "low-code",
+        "prompt library", "image generator", "video generator", "text-to-speech", "tts",
+        "transcription", "note-taking", "productivity", "бесплатн", "альтернатив", "инструмент",
+        "автоматиз", "open source", "open-source", "self hosted", "no code",
+    ],
     "innovations": [
         "robot", "robotic", "humanoid", "nasa", "esa", "space", "rocket", "satellite", "orbit",
         "mars", "moon", "telescope", "fusion", "battery", "solid-state", "solar", "wind power",
@@ -158,9 +165,13 @@ def classify_rubric_heuristic(item: NewsItem) -> str:
         return "business_idea"
     # GitHub-репозитории (по домену ИЛИ содержанию) не должны попадать в рубрику «Инновации»
     if is_github_content(f"{item.title} {item.summary[:400]}", item.canonical_url or item.url or "", item.source_id):
+        # Репозиторий-инструмент → ai_tools; новость о модели/релизе остаётся в ai_news
+        blob = f"{item.title} {item.summary[:400]}".lower()
+        if any(k in blob for k in ("tool", "cli", "library", "plugin", "extension", "app", "framework", "sdk")):
+            return "ai_tools"
         return "ai_news"
     text = f"{item.title} {item.summary[:400]}".lower()
-    scores = {"good_news": 0.0, "innovations": 0.0, "ai_news": 0.0}
+    scores = {"good_news": 0.0, "innovations": 0.0, "ai_news": 0.0, "ai_tools": 0.0}
 
     if item.rubric_hint in scores:
         scores[item.rubric_hint] += 2.2
@@ -330,7 +341,7 @@ def refine_batch_with_llm(
             base = updated[item_id]
             accept = bool(entry.get("accept", base.accepted))
             rubric = str(entry.get("rubric") or base.rubric)
-            if rubric not in ("good_news", "innovations", "ai_news"):
+            if rubric not in ("good_news", "innovations", "ai_news", "ai_tools"):
                 rubric = base.rubric
             sig = float(entry.get("significance", base.significance_score))
             intr = float(entry.get("interest", base.interest_score))

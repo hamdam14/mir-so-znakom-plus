@@ -23,6 +23,8 @@ state/*.json
 state/*.lock
 state/.pulled_ok
 state/backups/
+state/media_preview/
+cloudflare-worker/.wrangler/
 logs/
 *.log
 

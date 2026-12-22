@@ -6,7 +6,34 @@ from dataclasses import asdict, dataclass, field
 from typing import Any, Dict, List, Optional
 
 
-VALID_RUBRICS = ("good_news", "innovations", "ai_news", "business_idea")
+VALID_RUBRICS = ("good_news", "innovations", "ai_news", "ai_tools", "business_idea")
+VALID_MEDIA_KINDS = ("text", "image", "video", "carousel")
+
+
+@dataclass
+class MediaAsset:
+    """Проверенный медиафайл с обязательными метаданными лицензии и первоисточника."""
+
+    kind: str  # "image" | "video" | "brand_card"
+    url: str  # Публичный HTTPS URL (или локальный путь в DRY_RUN превью)
+    license_name: str  # e.g. "Public Domain (NASA)", "CC BY-SA 3.0 IGO (ESA)", "CC BY 4.0", "Original (M1R NEWS)"
+    license_url: str = ""
+    source_credit: str = ""
+    mime_type: str = "image/png"
+    width: int = 0
+    height: int = 0
+    size_bytes: int = 0
+    duration_seconds: Optional[float] = None
+    local_path: Optional[str] = None
+    verified: bool = False
+    is_cta_slide: bool = False
+
+    def to_dict(self) -> Dict[str, Any]:
+        return asdict(self)
+
+    @classmethod
+    def from_dict(cls, data: Dict[str, Any]) -> "MediaAsset":
+        return cls(**{k: v for k, v in data.items() if k in cls.__dataclass_fields__})
 
 
 @dataclass
@@ -97,6 +124,11 @@ class QueuedPost:
     event_date: Optional[str] = None
     editorial_score: Optional[float] = None
     editorial_notes: str = ""
+    # M1R NEWS 2.0: text | image | video | carousel (карусель — только реальные кадры)
+    media_kind: str = "text"
+    media_items: List[Dict[str, Any]] = field(default_factory=list)
+    has_discussion_question: bool = False
+    has_subscribe_cta: bool = False
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
@@ -124,8 +156,20 @@ class PublishedPostRecord:
     dry_run: bool = False
     is_sponsored: bool = False
     partner_id: Optional[str] = None
-    metrics: Dict[str, int] = field(default_factory=dict)
+    # Официальные метрики Threads; отсутствующие ключи — null, не 0
+    metrics: Dict[str, Optional[int]] = field(default_factory=dict)
     metrics_updated_at: Optional[str] = None
+    # Снимки views/взаимодействий примерно через 24 / 48 / 72 часа после публикации
+    metric_snapshots: Dict[str, Any] = field(default_factory=dict)
+    media_kind: str = "text"
+    media_items: List[Dict[str, Any]] = field(default_factory=list)
+    topic_tag: Optional[str] = None
+    has_discussion_question: bool = False
+    has_subscribe_cta: bool = False
+    # API не отдаёт unique viewers / follows с поста — явно null
+    unique_viewers: Optional[int] = None
+    follows_from_post: Optional[int] = None
+    non_follower_views: Optional[int] = None
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
