@@ -36844,6 +36844,28 @@
       "published_at": "2026-12-23T23:08:58+00:00",
       "fetched_at": "2026-12-23T23:16:14+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "8597fa91c01b81a6": {
+      "id": "8597fa91c01b81a6",
+      "source_id": "hacker_news_api",
+      "title": "C Appreciation: Curl",
+      "canonical_url": "https://aartaka.me/curl.html",
+      "content_hash": "814d44dc76b6941e0ff206fb3310b732",
+      "simhash": 9953294400040211464,
+      "tokens": [
+        "appreci",
+        "curl",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "153",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T03:05:33+00:00",
+      "fetched_at": "2026-12-23T23:31:22+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -37914,7 +37936,8 @@
     "https://habr.com/ru/articles/1124456": "8a2747ded5b22cc4",
     "https://github.com/Dokploy/dokploy": "e58a076bea40d0fb",
     "https://github.com/agentvivekkumar/dontbemichael": "9df270351e3b5265",
-    "https://habr.com/ru/articles/1124458": "cb9133be9dd6cb7e"
+    "https://habr.com/ru/articles/1124458": "cb9133be9dd6cb7e",
+    "https://aartaka.me/curl.html": "8597fa91c01b81a6"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -38984,6 +39007,7 @@
     "7f419429da3a0c7d563c7efddcb7c5f5": "8a2747ded5b22cc4",
     "dd8fe62110896ec31b3613226c552706": "e58a076bea40d0fb",
     "1871b252a8a395065c011cc9e8763455": "9df270351e3b5265",
-    "2a772a1d75af535daef86df35a15f38d": "cb9133be9dd6cb7e"
+    "2a772a1d75af535daef86df35a15f38d": "cb9133be9dd6cb7e",
+    "814d44dc76b6941e0ff206fb3310b732": "8597fa91c01b81a6"
   }
 }
