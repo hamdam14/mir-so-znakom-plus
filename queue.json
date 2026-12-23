@@ -1829,6 +1829,36 @@
       "event_date": "2026-12-22",
       "editorial_score": 9.33,
       "editorial_notes": ""
+    },
+    {
+      "id": "f8e14c8022a5abc2",
+      "idempotency_key": "09ecc9cd3d5564b22cfd9036",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nРазработчики столкнулись с неожиданной проблемой голосового ИИ-агента на живых созвонах в Яндекс Телемосте. Бот исправно слушал встречу, но за десять минут не произнес ни слова.\n\nПричиной стала пауза на размышление всего в одну секунду. В живом разговоре люди воспринимают ее как зависание, начинают говорить дальше, а детектор речи сбрасывает готовый ответ.\n\nИсточник: https://habr.com/ru/articles/1123986",
+      "source_url": "https://habr.com/ru/articles/1123986/?utm_campaign=1123986&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "151c75768a6e9549",
+      "title": "Голосовой ИИ-агент слышал весь созвон, но 10 минут молчал: LiveKit, одноразовый Chromium и движок процессов",
+      "quality_score": 90.0,
+      "significance_score": 65.2,
+      "interest_score": 77.8,
+      "format_name": "practical_takeaway",
+      "created_at": "2026-12-23T09:01:28+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "1da11b5bfd414475d8a80100c2d6bb5c",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-23",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
