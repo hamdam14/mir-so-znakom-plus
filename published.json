@@ -608,6 +608,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "e37c3f4f08a20703",
+      "idempotency_key": "31cf3df09129d273e0cff390",
+      "media_id": "18135249262699928",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhTCRjDlAxq",
+      "rubric": "good_news",
+      "title": "Barnes & Noble store openings: 60 new locations in 2026 mark third year of growth. Here’s what the bookstore has planned for 2027",
+      "text": "🌍 Хорошие новости\n\nСеть Barnes & Noble открывает 60 новых магазинов за год, завершая третий подряд период активного роста.\n\nКомпания подтверждает возрождение интереса к бумажным книгам: после многолетнего сокращения точек ритейлер третий год подряд наращивает число филиалов.\n\nИсточник: https://fastcompany.com/91658197/barnes-noble-store-openings-60-new-locations-in-2026-marks-third-year-of-growth-heres-what-the-bookstore-has-planned-for-2027",
+      "source_url": "https://www.fastcompany.com/91658197/barnes-noble-store-openings-60-new-locations-in-2026-marks-third-year-of-growth-heres-what-the-bookstore-has-planned-for-2027",
+      "source_name": "Fast Company",
+      "published_at": "2026-12-23T16:16:15+00:00",
+      "published_local_hour": 19,
+      "format_name": "fact_story",
+      "content_hash": "9e524e4786a6e02fb5e0f8b1520433c5",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -777,6 +797,12 @@
       "media_id": "17993773908065970",
       "published_at": "2026-12-23T15:31:36+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "31cf3df09129d273e0cff390": {
+      "media_id": "18135249262699928",
+      "published_at": "2026-12-23T16:16:15+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
