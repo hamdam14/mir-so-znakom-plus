@@ -34116,6 +34116,48 @@
       "published_at": "2026-12-23T19:09:58+00:00",
       "fetched_at": "2026-12-23T19:16:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "9eaf3efc26422a31": {
+      "id": "9eaf3efc26422a31",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Pipelex/pipelex: Build AI methods with your coding agent, then run them anywhere: as an MCP for chatbots, as a webapp for people, or via ",
+      "canonical_url": "https://github.com/Pipelex/pipelex",
+      "content_hash": "50eb0a634f7d3e37a5ec69330f77b5b2",
+      "simhash": 2637448533148520814,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "pipelex",
+        "build",
+        "methods",
+        "coding",
+        "agent",
+        "then",
+        "run",
+        "anywher",
+        "mcp",
+        "chatbot",
+        "webapp",
+        "people",
+        "via",
+        "репозит",
+        "github",
+        "951",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "noasser",
+        "описани",
+        "api",
+        "softwar",
+        "темы"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T19:29:05+00:00",
+      "fetched_at": "2026-12-23T19:31:30+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -35117,7 +35159,8 @@
     "https://github.com/pipecat-ai/pipecat": "26c5c1a87be47f71",
     "https://space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained": "8ce2f4fe89d9e273",
     "https://github.com/coollabsio/jean": "5408df11a0d9a518",
-    "https://habr.com/ru/articles/1124402": "c8762b0b1f9bcf9f"
+    "https://habr.com/ru/articles/1124402": "c8762b0b1f9bcf9f",
+    "https://github.com/Pipelex/pipelex": "9eaf3efc26422a31"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -36118,6 +36161,7 @@
     "d8ab1db35f6d8d29175cca95089716f9": "26c5c1a87be47f71",
     "a927fb830d3e6576d6191e2bf23a5212": "8ce2f4fe89d9e273",
     "f9217397fb1e79a1245dc18742c77a95": "5408df11a0d9a518",
-    "e8cd63a166af465100e21e97b63972d7": "c8762b0b1f9bcf9f"
+    "e8cd63a166af465100e21e97b63972d7": "c8762b0b1f9bcf9f",
+    "50eb0a634f7d3e37a5ec69330f77b5b2": "9eaf3efc26422a31"
   }
 }
