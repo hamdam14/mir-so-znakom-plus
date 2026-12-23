@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274
+    "2026-12-23": {
+      "threads_publish_calls": 0,
+      "llm_input_tokens": 55922,
+      "llm_cache_hits": 0,
+      "quota_pauses": 38,
+      "llm_output_tokens": 10868,
+      "llm_requests": 41,
+      "threads_read_calls": 31
     },
     "2026-12-21": {
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
       "llm_output_tokens": 38160,
-      "llm_cache_hits": 50
+      "llm_requests": 151,
+      "threads_read_calls": 38
     },
-    "2026-12-23": {
-      "llm_requests": 38,
-      "llm_input_tokens": 51119,
-      "quota_pauses": 38,
-      "threads_publish_calls": 0,
-      "threads_read_calls": 30,
-      "llm_output_tokens": 9596,
-      "llm_cache_hits": 0
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "threads_read_calls": 85
     }
   },
   "llm_cache": {
@@ -1108,12 +1108,24 @@
     "f226f981f3ec2481ef87beddf9352744": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-22\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"Цемент научились нагревать в микроволновке всего за 20 секунд вместо долгих часов обжига в печах на ископаемом топливе. Метод разработали исследователи из Беркли и Стэнфорда.\\n\\nЛабораторные тесты показали, что новая технология позволяет сократить выбросы углекислого газа на 90% по сравнению с традиционным производством.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-23T05:47:11+00:00"
+    },
+    "05cf7d31b16a89a259859759908cf058": {
+      "value": "[\n  {\n    \"id\": \"5eee5b646eb71d94\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"исследование на животных (лабораторный эксперимент)\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"90a64dda05bfed70\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"676ae672a75d596c\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d0352278a7b1417d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5915adcf640ae6ad\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4bc5d1d826f3a0ed\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"прототип на начальной стадии испытаний\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 78,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"066f08754d1cffeb\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"материал слишком узкий и рекламный (обзор мотоцикла)\"\n  },\n  {\n    \"id\": \"598d49e2bab33646\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"новость о ритейле и локальных ценах в США, не подходит по формату\"\n  },\n  {\n    \"id\": \"81e4001a152eba38\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T06:01:09+00:00"
+    },
+    "20c2936b168eebc77bd07155e84f4e54": {
+      "value": "{\"text\": \"Инженеры поместили полноценный дом на колесах с ванной и двуспальной кроватью в корпус компактного прицепа без поднимающейся крыши. Модель Altair от Cedar Ridge длиной умещается в стандартный гараж за счет продуманной зоны кухня-гостиная.\\n\\nПроект уже вышел на рынок, первые поставки клиентам начнутся в первом квартале.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T06:01:15+00:00"
+    },
+    "8cb2e57f87294b230370bdcf2cc66406": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Туризм\", \"corrected_text\": \"Компактный прицеп Altair от Cedar Ridge вмещает двуспальную кровать, полноценную ванную и кухню без использования поднимающейся крыши.\\n\\nКонструкция объединяет внутренние и внешние зоны, позволяя разместить полноценный дом на колесах в обычном гараже.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T06:01:20+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 155,
-      "estimated_minutes": 155
+      "runs": 156,
+      "estimated_minutes": 156
     }
   }
 }
