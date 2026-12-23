@@ -468,6 +468,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "bcdeb912648b0bf7",
+      "idempotency_key": "e4dcd7251672c36f44535cec",
+      "media_id": "18085157822568542",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhSZQxOFlCc",
+      "rubric": "innovations",
+      "title": "A 'second skin' that changes color on command: Ultrathin display stretches, bends and breathes",
+      "text": "🚀 Инновации\n\nИнженеры представили прототип гибкого дисплея, который растягивается и сгибается вместе с кожей. Устройство пропускает воздух и работает при низком напряжении, что делает его пригодным для ношения на теле.\n\nСейчас исследователи работают над стабильностью электроники: дисплей должен сохранять яркость при растяжении материала на 30% от исходной длины.\n\nИсточник: https://techxplore.com/news/2026-12-skin-ultrathin-display.html",
+      "source_url": "https://techxplore.com/news/2026-12-skin-ultrathin-display.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-23T10:17:56+00:00",
+      "published_local_hour": 13,
+      "format_name": "future_shift",
+      "content_hash": "524bd3d92bc857996375bdb255bbd3b5",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -595,6 +615,12 @@
       "media_id": "18112338748968903",
       "published_at": "2026-12-22T13:46:08+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "e4dcd7251672c36f44535cec": {
+      "media_id": "18085157822568542",
+      "published_at": "2026-12-23T10:17:56+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

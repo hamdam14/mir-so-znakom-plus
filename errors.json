@@ -1413,6 +1413,13 @@
       "severity": "critical",
       "message": "Threads API HTTP 400 (code=200): API access blocked.",
       "details": {}
+    },
+    {
+      "timestamp": "2026-12-23T10:16:06+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 150 раз(а) подряд: HTTP 403",
+      "details": {}
     }
   ]
 }
