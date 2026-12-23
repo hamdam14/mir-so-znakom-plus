@@ -19095,6 +19095,86 @@
       "published_at": "2026-12-23T06:45:31+00:00",
       "fetched_at": "2026-12-23T06:46:04+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "4b339862bdc0d545": {
+      "id": "4b339862bdc0d545",
+      "source_id": "naked_science",
+      "title": "Психологи узнали, как мужчины переживают конец отношений без обязательств",
+      "canonical_url": "https://naked-science.ru/article/psy/konets-otnoshenij-bez-obyazatelstv",
+      "content_hash": "366893251b96b6350bf1af90de8afbf6",
+      "simhash": 13569569758838872971,
+      "tokens": [
+        "психоло",
+        "узнали",
+        "мужчины",
+        "пережив",
+        "конец",
+        "отношен",
+        "обязате",
+        "эмоцион",
+        "близким",
+        "имеют",
+        "понятно",
+        "будущег",
+        "когда",
+        "один",
+        "партнер",
+        "начинае",
+        "отдалят",
+        "другому",
+        "бывает",
+        "сложно",
+        "понять",
+        "временн",
+        "кризис",
+        "связь",
+        "подходи",
+        "концу",
+        "решили",
+        "выяснит",
+        "пере"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-23T03:33:00+00:00",
+      "fetched_at": "2026-12-23T07:01:12+00:00",
+      "status": "rejected:Слишком узкая или абстрактная психологическая тема, не несущая позитивного прикладного прорыва."
+    },
+    "b2ced7b0d66e843c": {
+      "id": "b2ced7b0d66e843c",
+      "source_id": "happy_eco_news",
+      "title": "New Marine Species Discovered in Argentina: 57 Deep-Sea Finds in Just Two Weeks",
+      "canonical_url": "https://happyeconews.com/new-marine-species-discovered-in-argentina",
+      "content_hash": "2ed81d02079ee3111031f219f271ccae",
+      "simhash": 15472508032190432625,
+      "tokens": [
+        "marine",
+        "species",
+        "discove",
+        "argenti",
+        "deep",
+        "sea",
+        "finds",
+        "two",
+        "weeks",
+        "happy",
+        "eco",
+        "total",
+        "plus",
+        "five",
+        "genera",
+        "identif",
+        "samples",
+        "collect",
+        "mar",
+        "del",
+        "plata",
+        "canyon",
+        "inclu"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "fetched_at": "2026-12-23T07:01:08+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -19718,7 +19798,9 @@
     "https://habr.com/ru/companies/t2/articles/1123620": "2074fd872b5cf468",
     "https://habr.com/ru/companies/nanosoft/articles/1123580": "2d370b576275453d",
     "https://habr.com/ru/articles/1123310": "7054912f8f08445a",
-    "https://github.com/FB208/OpenBidKit_Yibiao": "03c0c29c45328dc9"
+    "https://github.com/FB208/OpenBidKit_Yibiao": "03c0c29c45328dc9",
+    "https://naked-science.ru/article/psy/konets-otnoshenij-bez-obyazatelstv": "4b339862bdc0d545",
+    "https://happyeconews.com/new-marine-species-discovered-in-argentina": "b2ced7b0d66e843c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -20341,6 +20423,8 @@
     "d8e4902a47cf6587a66d9eb61ec22b60": "2074fd872b5cf468",
     "311e23991d72ed9e23ccf69af277dcbc": "2d370b576275453d",
     "3ce60b10345b901b438a65552340a7df": "7054912f8f08445a",
-    "d0a5da9258cb3b35e46572c642bb0144": "03c0c29c45328dc9"
+    "d0a5da9258cb3b35e46572c642bb0144": "03c0c29c45328dc9",
+    "366893251b96b6350bf1af90de8afbf6": "4b339862bdc0d545",
+    "2ed81d02079ee3111031f219f271ccae": "b2ced7b0d66e843c"
   }
 }
