@@ -163,13 +163,76 @@ def _entry(post, item, media_cfg) -> dict:
     }
 
 
+def _today_key() -> str:
+    from datetime import datetime, timezone
+
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
+def _seed_usage_from_persistent(store: StateStore, persistent_state: Path) -> int:
+    """Копирует usage.json из ветки state (если есть) в изолированный store dry-run.
+
+    Редакционные queue/seen/published не трогаем — только общий счётчик Gemini.
+    """
+    src = persistent_state / "usage.json"
+    if not src.is_file():
+        return 0
+    try:
+        payload = json.loads(src.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return 0
+    store.save_usage(payload if isinstance(payload, dict) else {})
+    day = (payload.get("daily") or {}).get(_today_key(), {})
+    return int(day.get("llm_requests") or 0)
+
+
+def _persist_usage_to_shared(store: StateStore, persistent_state: Path) -> dict:
+    """Пишет обратно только usage.json (max-merge с уже лежащим файлом)."""
+    persistent_state.mkdir(parents=True, exist_ok=True)
+    local_usage = store.load_usage()
+    dest = persistent_state / "usage.json"
+    remote_usage: dict = {}
+    if dest.is_file():
+        try:
+            remote_usage = json.loads(dest.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            remote_usage = {}
+    merged_daily: dict = {}
+    for day in set((remote_usage.get("daily") or {})) | set((local_usage.get("daily") or {})):
+        rd = (remote_usage.get("daily") or {}).get(day, {})
+        ld = (local_usage.get("daily") or {}).get(day, {})
+        merged_day: dict = {}
+        for k in set(rd) | set(ld):
+            rv, lv = rd.get(k), ld.get(k)
+            if isinstance(rv, (int, float)) and isinstance(lv, (int, float)):
+                merged_day[k] = max(rv, lv)
+            else:
+                merged_day[k] = lv if lv is not None else rv
+        merged_daily[day] = merged_day
+    merged = {
+        "daily": merged_daily,
+        "llm_cache": {**(remote_usage.get("llm_cache") or {}), **(local_usage.get("llm_cache") or {})},
+        "gh_runs": {**(remote_usage.get("gh_runs") or {}), **(local_usage.get("gh_runs") or {})},
+    }
+    # Не раздуваем кэш в артефакте state сверх разумного
+    cache = merged.get("llm_cache") or {}
+    if len(cache) > 80:
+        keys = sorted(cache.keys())[-80:]
+        merged["llm_cache"] = {k: cache[k] for k in keys}
+    dest.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return merged.get("daily", {}).get(_today_key(), {})
+
+
 def main() -> None:
     preview = ROOT / "state" / "media_preview"
     preview.mkdir(parents=True, exist_ok=True)
+    persistent_state = ROOT / "state"
     cfg = load_config(root_dir=ROOT)
     cfg.raw["project"]["dry_run"] = True
-    cfg.raw["llm"]["free_tier_guards"]["max_requests_per_run"] = 220
-    cfg.raw["llm"]["free_tier_guards"]["max_requests_per_day"] = 280
+    # Общий дневной потолок с production usage.json: ниже hard-limit Google ~500 RPD
+    shared_day_cap = 400
+    cfg.raw["llm"]["free_tier_guards"]["max_requests_per_run"] = 120
+    cfg.raw["llm"]["free_tier_guards"]["max_requests_per_day"] = shared_day_cap
     cfg.raw["llm"]["min_seconds_between_calls"] = 1.1
     cfg.raw["filtering"]["max_llm_scoring_batches_per_run"] = 5
     cfg.raw["collection"]["max_candidates_per_run"] = 140
@@ -195,6 +258,19 @@ def main() -> None:
         cfg.raw["storage"]["state_dir"] = td
         store = StateStore(Path(td))
         store.ensure_initialized()
+        used_before = _seed_usage_from_persistent(store, persistent_state)
+        remaining = shared_day_cap - used_before
+        print(
+            f"gemini_quota_shared used_today={used_before} day_cap={shared_day_cap} "
+            f"remaining_soft={remaining} (Google free Flash-Lite ≈500 RPD; billing off)"
+        )
+        # Консервативно: один dry-run ≈ 70–110 запросов
+        if remaining < 80:
+            raise SystemExit(
+                f"QUOTA_LOW: осталось {remaining} soft-запросов (<80). "
+                "Дождитесь сброса суточного лимита Gemini (полночь PT) или снизьте prod-нагрузку."
+            )
+
         budget = BudgetGuard(cfg, store)
         gemini = GeminiClient(cfg, budget)
         if not gemini.is_configured:
@@ -286,10 +362,12 @@ def main() -> None:
             by_rubric[row["rubric"]] = by_rubric.get(row["rubric"], 0) + 1
             if row.get("media"):
                 with_media += 1
-        usage = store.load_usage()
-        daily = usage.get("daily") or {}
-        day_key = sorted(daily.keys())[-1] if daily else ""
-        day_usage = daily.get(day_key, {})
+        day_usage = _persist_usage_to_shared(store, persistent_state)
+        used_after = int(day_usage.get("llm_requests") or 0)
+        print(
+            f"gemini_quota_shared_after used_today={used_after} "
+            f"delta≈{max(0, used_after - used_before)} remaining_soft={shared_day_cap - used_after}"
+        )
         missing = [k for k, n in TARGETS.items() if by_rubric.get(k, 0) < n]
         shortfall = {
             k: TARGETS[k] - by_rubric.get(k, 0) for k in missing
