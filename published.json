@@ -668,6 +668,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "ccc590cba6fa3541",
+      "idempotency_key": "9823bd623609afb9b787c92c",
+      "media_id": "18085947407721534",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhTRuqhpT1Y",
+      "rubric": "ai_news",
+      "title": "Meta Muses can now talk to each other",
+      "text": "🤖 Новости ИИ\n\nАгенты Meta Muse получили возможность общаться между собой. Новая сеть Muse Network позволяет цифровым помощникам связываться с агентами коллег или близких для совместной работы. Система работает в фоновом режиме: ИИ обмениваются данными и координируют действия, чтобы синхронизировать графики или проекты без участия пользователя. Функция уже доступна на платформе.\n\nИсточник: https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source_name": "The Verge — AI",
+      "published_at": "2026-12-23T18:31:20+00:00",
+      "published_local_hour": 21,
+      "format_name": "practical_takeaway",
+      "content_hash": "bc7d7131370cc665c33d5603e14fa84c",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -855,6 +875,12 @@
       "media_id": "17997988463851305",
       "published_at": "2026-12-23T17:46:20+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "9823bd623609afb9b787c92c": {
+      "media_id": "18085947407721534",
+      "published_at": "2026-12-23T18:31:20+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
