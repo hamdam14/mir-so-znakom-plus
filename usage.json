@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151
+    "2026-12-23": {
+      "quota_pauses": 41,
+      "llm_requests": 158,
+      "threads_read_calls": 62,
+      "llm_input_tokens": 224833,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 6,
+      "llm_output_tokens": 48404
     },
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
       "quota_pauses": 0,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
       "llm_input_tokens": 118275,
-      "llm_requests": 81
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930
     },
-    "2026-12-23": {
-      "llm_cache_hits": 0,
-      "threads_read_calls": 62,
-      "threads_publish_calls": 6,
-      "llm_output_tokens": 46068,
-      "quota_pauses": 41,
-      "llm_input_tokens": 212061,
-      "llm_requests": 149
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160
     }
   },
   "llm_cache": {
@@ -1552,12 +1552,48 @@
     "c615da499372e1479872d478ab02ff09": {
       "value": "[\n  {\n    \"id\": \"15eda6c8ef277879\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"исследование поведения приматов в сравнении с алгоритмами машинного обучения\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0d8e85e3d0866cd1\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"событие слишком узкоспециализированное и не несет значимой практической пользы для широкой аудитории\"\n  }\n]",
       "cached_at": "2026-12-23T11:46:34+00:00"
+    },
+    "0003952d83f5a26410b4f249fb81e352": {
+      "value": "[\n  {\n    \"id\": \"fc980934463ae8d1\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"863cb88e141858bc\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ca35bfb97278b58f\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"политический контекст и субъективное мнение\"\n  },\n  {\n    \"id\": \"0d76cee2033f701a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6827aa3759bba7e6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"узкоспециализированный технический туториал\"\n  },\n  {\n    \"id\": \"d580ad3c44522f9f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"рекламный материал/кликбейт\"\n  },\n  {\n    \"id\": \"cb3c42f3b0e3042d\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"негативная повестка (угроза вымирания)\"\n  }\n]",
+      "cached_at": "2026-12-23T12:01:18+00:00"
+    },
+    "398fd3819cf1cfbb592def29041555de": {
+      "value": "{\"text\": \"Пожилой шимпанзе из Флориды стал первой в мире особью своего вида, которой успешно установили кардиостимулятор.\\n\\nОперацию провели ветеринары совместно с кардиологами, спасши животное от тяжелой сердечной аритмии. Сейчас пациент полностью восстановился и вернулся в привычную среду.\\n\\nУстройство продлит ему жизнь еще на несколько лет.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T12:01:27+00:00"
+    },
+    "765b8d5af888899147193dc7e11f7fe2": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Наука\",\n  \"corrected_text\": \"Пожилой шимпанзе из Флориды стал первым представителем своего вида, которому успешно установили кардиостимулятор. Операцию провели ветеринары совместно с кардиологами для коррекции сердечной аритмии.\\n\\nЖивотное прошло период реабилитации и вернулось в привычную среду обитания. Устройство обеспечивает поддержку сердечного ритма.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:01:41+00:00"
+    },
+    "3da156450512c5b073e9ff0856750c98": {
+      "value": "{\n  \"text\": \"Биологи впервые нашли доказательство того, что наутилусы способны создавать жемчуг. Раньше считалось, что эта способность есть только у двустворчатых моллюсков, вроде устриц.\\n\\nИсследователи проанализировали ДНК редкой жемчужины, найденной внутри Nautilus pompilius. Это подтвердило, что моллюск вырастил её самостоятельно. Пока это единичный лабораторно подтвержденный случай в природе.\",\n  \"format\": \"problem_solution\",\n  \"scores\": {\n    \"relevance\": 8,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 7,\n    \"naturalness\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:01:54+00:00"
+    },
+    "95297259649aa4090d62892f01390aa1": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Наука\",\n  \"corrected_text\": \"Биологи впервые подтвердили, что наутилусы способны создавать жемчуг. Ранее считалось, что эта функция доступна только двустворчатым моллюскам, например устрицам. Исследователи проанализировали ДНК редкой жемчужины из Nautilus pompilius и доказали, что она сформировалась естественным путем. На данный момент это единственный задокументированный случай в природе.\",\n  \"scores\": {\n    \"relevance\": 10,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 10,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:02:08+00:00"
+    },
+    "c40732693a8dbb6461da0f6206b02c44": {
+      "value": "{\n  \"text\": \"Биологи спасли редкую популяцию бычков-гоби после лесных пожаров в Калифорнии. Когда огонь уничтожил растительность вокруг лагуны Топанга, над рыбами нависла угроза гибели из-за селей и мусора, которые могли принести зимние штормы.\\n\\nКоманда ученых временно переселила рыб в безопасные условия, пока берега лагуны не укрепились. Сейчас популяция в безопасности и возвращается в привычную среду обитания.\",\n  \"format\": \"fact_story\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 10,\n    \"interest\": 8,\n    \"usefulness\": 7,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:02:23+00:00"
+    },
+    "04e210d6231e38e5a89f02d3ab56e6ff": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"Биологи спасли редкую популяцию бычков-гоби после лесных пожаров в Калифорнии. Когда огонь уничтожил растительность вокруг лагуны Топанга, над рыбами нависла угроза гибели из-за селей, которые могли принести зимние штормы. Команда ученых временно переселила рыб в безопасные условия, пока берега лагуны не укрепились. Сейчас популяция возвращается в привычную среду обитания.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:02:35+00:00"
+    },
+    "848877e0e27c259448df84426ed79172": {
+      "value": "{\n  \"title\": \"Сертификация жемчуга редких видов\",\n  \"text\": \"Наука подтвердила: наутилусы способны создавать жемчуг. Ранее считалось, что этим занимаются только двустворчатые моллюски. Это открывает новый сегмент для геммологического рынка.\\n\\nЗапустите сервис независимой экспертизы и сертификации жемчуга для частных коллекционеров и аукционных домов. Доход — фиксированная плата за проверку подлинности и происхождения редких образцов.\\n\\nПроверьте спрос, предложив услугу лабораториям.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 8,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:03:21+00:00"
+    },
+    "c6168c46de4696e5a483f6e00cc184b7": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Малый бизнес\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 8,\n    \"interest\": 7,\n    \"usefulness\": 4,\n    \"naturalness\": 7,\n    \"grammar\": 9\n  },\n  \"reject_reason\": \"Идея не является жизнеспособной бизнес-моделью. Научное открытие единичного случая формирования жемчуга у наутилуса не создает рынка или спроса на сертификацию, так как наутилусы не являются объектом промышленного жемчужного промысла.\"\n}",
+      "cached_at": "2026-12-23T12:03:33+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 180,
-      "estimated_minutes": 180
+      "runs": 181,
+      "estimated_minutes": 181
     }
   }
 }
