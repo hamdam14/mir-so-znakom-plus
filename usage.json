@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50
     },
     "2026-12-23": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 63448,
       "quota_pauses": 38,
-      "llm_requests": 47,
-      "threads_read_calls": 32,
-      "llm_output_tokens": 12594,
-      "threads_publish_calls": 0
+      "llm_input_tokens": 72041,
+      "llm_output_tokens": 15382,
+      "threads_read_calls": 33,
+      "llm_requests": 53,
+      "threads_publish_calls": 0,
+      "llm_cache_hits": 0
     },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -1144,12 +1144,36 @@
     "1d1f1548e9e7bf88e7baeb238bb90f75": {
       "value": "{\"text\": \"Ученые из Университета Сассекса создали математическую модель, объясняющую механику кошачьего мурчания.\\n\\nИсследователи объединили нейронные и физические данные о том, как животные издают этот звук. Расчеты показали, почему кошки продолжают мурчать даже после того, как их перестают гладить.\\n\\nНовая модель описывает цикл обратной связи в мозге кошки, который поддерживает вибрацию до десяти минут.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-23T06:16:35+00:00"
+    },
+    "01ff9bb6194e9280bea182ca1980f427": {
+      "value": "[\n  {\n    \"id\": \"e90c49a11354623e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3cba4bb52e54210c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Раннее открытие в области физики экзотических состояний материи.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6d88b315a6071563\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Пустой текст новости, отсутствие содержательного описания.\"\n  },\n  {\n    \"id\": \"f8b1b508ae20f3d6\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d38abf8a692411e3\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие советы для лидеров и продуктивности, слабая новостная составляющая.\"\n  },\n  {\n    \"id\": \"210c03c6efaec3b1\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 91,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a519228afca95135\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Научно-популярное размышление/колонка, не новость.\"\n  },\n  {\n    \"id\": \"8c43032d72be58ed\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативный контекст (стресс, инфляция, массовые увольнения).\"\n  },\n  {\n    \"id\": \"f02431aa3a724a22\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Финансовая тревожная новость о дефиците пенсионного фонда, противоречит формату позитивного медиа.\"\n  }\n]",
+      "cached_at": "2026-12-23T06:31:08+00:00"
+    },
+    "7feefb24bd01fad953f424ee8aa2c702": {
+      "value": "{\"text\": \"Экосистема вокруг ИИ-агентов смещает фокус с написания кода на надежность инфраструктуры. Число запросов и строк кода растет в десятки раз, однако базовые инженерные требования — от транзакций БД до прав операционных систем — остаются критическими.\\n\\nДля безопасного запуска агентов в production требуется полноценный обвязочный контур. Опыт HighLoad++ 2026 показывает, что ценность глубокого понимания бизнес-логики и мониторинга нагрузочных метрик выросла на фоне дешевеющего кода.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Статья носит обзорный характер по итогам конференции, без релиза конкретного инструмента или модели\"}",
+      "cached_at": "2026-12-23T06:31:09+00:00"
+    },
+    "95b9b249c87611194f79dbc8a4ebcb5d": {
+      "value": "{\"text\": \"Инженеры SpaceX впервые поймали оба возвращенных с орбиты элемента системы Starship на стартовой площадке с помощью механических «рук». Подобная схема многоразовости позволяет вернуть ускоритель и корабль без сброса в океан сразу послеполетного цикла.\\n\\nПолный цикл обслуживания и подготовки к повторному пуску теперь занимает менее месяца.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T06:31:11+00:00"
+    },
+    "a27868d352b2f9489d93c5b602a37fc5": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 9, \"credibility\": 7, \"interest\": 9, \"usefulness\": 7, \"naturalness\": 8, \"grammar\": 9}, \"reject_reason\": \"\\u0412 \\u0438\\u0441\\u0442\\u043e\\u0447\\u043d\\u0438\\u043a\\u0435 \\u043d\\u0435\\u0442 \\u0434\\u0430\\u043d\\u043d\\u044b\\u0445 \\u043e \\u0442\\u043e\\u043c, \\u0447\\u0442\\u043e \\u00ab\\u043f\\u043e\\u043b\\u043d\\u044b\\u0439 \\u0446\\u0438\\u043a\\u043b \\u043e\\u0431\\u0441\\u043b\\u0443\\u0436\\u0438\\u0432\\u0430\\u043d\\u0438\\u044f \\u0438 \\u043f\\u043e\\u0434\\u0433\\u043e\\u0442\\u043e\\u0432\\u043a\\u0438 \\u043a \\u043f\\u043e\\u0432\\u0442\\u043e\\u0440\\u043d\\u043e\\u043c\\u0443 \\u043f\\u0443\\u0441\\u043a\\u0443 \\u0442\\u0435\\u043f\\u0435\\u0440\\u044c \\u0437\\u0430\\u043d\\u0438\\u043c\\u0430\\u0435\\u0442 \\u043c\\u0435\\u043d\\u0435\\u0435 \\u043c\\u0435\\u0441\\u044f\\u0446\\u0430\\u00bb. \\u042d\\u0442\\u043e \\u043d\\u0430\\u0441\\u0443\\u043b\\u0438\\u0432\\u0430\\u0435\\u0442 \\u043d\\u0430\\u0440\\u0443\\u0448\\u0435\\u043d\\u0438\\u0435 \\u043f\\u0440\\u0430\\u0432\\u0438\\u043b \\u0434\\u043e\\u0441\\u0442\\u043e\\u0432\\u0435\\u0440\\u043d\\u043e\\u0441\\u0442\\u0438 (\\u0432\\u044b\\u0434\\u0443\\u043c\\u0430\\u043d\\u043d\\u044b\\u0435 \\u0446\\u0438\\u0444\\u0440\\u044b/\\u0444\\u0430\\u043a\\u0442\\u044b).\"}",
+      "cached_at": "2026-12-23T06:31:15+00:00"
+    },
+    "17f5c5aa3a93491ee6b2c458859465b9": {
+      "value": "{\"text\": \"SpaceX впервые поймала оба компонента многоразовой системы Starship на стартовую башню Mechazilla в рамках суточных испытаний.\\n\\nИнженеры смогли вернуть на землю и ускоритель, и сам корабль с помощью механических «рук» манипулятора. Технология переходит от единичных экспериментов к отработке регулярных суточных циклов запуска.\\n\\nИнтервал между тестами составил менее 24 часов.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T06:31:21+00:00"
+    },
+    "172caa3a433d38a475f3f91290067b4c": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"SpaceX впервые поймала оба компонента многоразовой системы Starship на стартовую башню Mechazilla в рамках суточных испытаний. Инженеры смогли вернуть на землю и ускоритель, и сам корабль с помощью механических «рук» манипулятора.\\n\\nТехнология переходит к отработке регулярных циклов запуска с интервалом между тестами менее 24 часов.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T06:31:24+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 157,
-      "estimated_minutes": 157
+      "runs": 158,
+      "estimated_minutes": 158
     }
   }
 }
