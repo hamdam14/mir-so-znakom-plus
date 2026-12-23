@@ -648,6 +648,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "346bab7133a4caaa",
+      "idempotency_key": "81ccae31ea97f8c6149ae9a0",
+      "media_id": "17997988463851305",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhTMk7_m8wm",
+      "rubric": "innovations",
+      "title": "В 300-тысячелетних костях из Шёнингена сохранилась ДНК",
+      "text": "🚀 Инновации\n\nНемецкие палеогенетики выделили митохондриальную ДНК четырех видов млекопитающих возрастом около 300 тысяч лет. Останки слона, тура, оленя и косули нашли в Шёнингене.\n\nУченые успешно секвенировали ДНК из костей эпохи среднего плейстоцена. Это доказало, что органические молекулы могут сохраняться в археологических находках намного дольше.\n\nИсточник: https://nplus1.ru/news/2026/12/22/middle-pleistocene-mammalian-dna",
+      "source_url": "https://nplus1.ru/news/2026/12/22/middle-pleistocene-mammalian-dna",
+      "source_name": "N+1 (Наука и технологии)",
+      "published_at": "2026-12-23T17:46:20+00:00",
+      "published_local_hour": 20,
+      "format_name": "future_shift",
+      "content_hash": "e88e002bdf84c1a264424682dfc9ee0e",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -829,6 +849,12 @@
       "media_id": "18380593444215774",
       "published_at": "2026-12-23T17:01:27+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "81ccae31ea97f8c6149ae9a0": {
+      "media_id": "17997988463851305",
+      "published_at": "2026-12-23T17:46:20+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
