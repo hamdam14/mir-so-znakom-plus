@@ -1,31 +1,31 @@
 {
   "daily": {
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
       "threads_read_calls": 38,
-      "llm_requests": 151
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_requests": 81
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50
     },
     "2026-12-23": {
-      "threads_publish_calls": 4,
+      "threads_read_calls": 56,
+      "llm_requests": 143,
+      "llm_output_tokens": 44178,
+      "llm_input_tokens": 204238,
       "quota_pauses": 41,
-      "llm_output_tokens": 43484,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 200787,
-      "threads_read_calls": 54,
-      "llm_requests": 140
+      "threads_publish_calls": 4,
+      "llm_cache_hits": 0
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -1516,12 +1516,24 @@
     "331e49593cfa3f98db17d33047653fe6": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"В засушливом Мали пастухи спасают стада с помощью местного растения бургу. Эта трава активно растет вдоль Нигера и дает питательный корм в сезон засухи. Общины уже восстановили заросли на сотнях гектаров, что позволяет сохранять поголовье скота без закупки дорогих завозных кормов.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-23T11:01:28+00:00"
+    },
+    "de8aa8a82f73152b9a37e1ffd9a554dd": {
+      "value": "[\n  {\n    \"id\": \"5a673496373dbe90\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"20c813c81194835f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка ссылок и инструментов (список), не является значимым событием в индустрии.\"\n  },\n  {\n    \"id\": \"915eb3edcd3957ae\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T11:16:21+00:00"
+    },
+    "cc66f3d46f401211cf7bf52483ba17af": {
+      "value": "{\n  \"text\": \"Ученые зафиксировали 100 новых гравитационных волн, дошедших из глубин космоса. Эти колебания пространства-времени возникают при столкновении черных дыр и несут данные об их массе.\\n\\nИсследователи использовали сеть наземных детекторов для фиксации сигналов. Сейчас это этап анализа накопленных астрофизических данных для уточнения моделей формирования объектов. Расстояние до источников составляет миллионы световых лет.\",\n  \"format\": \"problem_solution\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T11:16:33+00:00"
+    },
+    "ca14cdf0b76090bf08bfd04bb5cf61ca": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Наука\",\n  \"corrected_text\": \"Ученые зафиксировали 100 новых гравитационных волн, возникших при столкновении черных дыр в миллионах световых лет от Земли. Сигналы поймали с помощью сети наземных детекторов. Сейчас астрофизики анализируют данные для уточнения моделей формирования космических объектов.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T11:16:46+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 177,
-      "estimated_minutes": 177
+      "runs": 178,
+      "estimated_minutes": 178
     }
   }
 }

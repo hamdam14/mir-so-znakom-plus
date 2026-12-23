@@ -1455,6 +1455,20 @@
       "severity": "error",
       "message": "Ошибка публикации 87bdb350fe7c0b16: Threads API HTTP 400 (code=-1): Fatal",
       "details": {}
+    },
+    {
+      "timestamp": "2026-12-23T11:16:08+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 155 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-23T11:16:47+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации 87bdb350fe7c0b16: Контейнер 18102881132139099 завершился со статусом ERROR: ERROR",
+      "details": {}
     }
   ]
 }
