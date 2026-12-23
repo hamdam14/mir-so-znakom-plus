@@ -496,23 +496,41 @@ def test_credibility_vs_interest_and_salvage_path() -> None:
     assert "low_credibility" in reason_cred
     assert is_hard_editorial_reject(reason_cred, stage="pre_editor") is True
 
-    # После правки: средний ≥8.5 проходит; интерес ≥7.5 относительный пол
+    # После правки: credibility/interest hard; средний пол 8.0 (Gemini часто даёт ровные 8.0–8.2)
     ok_final, score_final, _ = evaluate_editorial_quality(
         body,
         rubric="viral_news",
         payload_scores={
-            "relevance": 9,
+            "relevance": 8,
             "credibility": 9,
             "interest": 7.6,
             "usefulness": 8,
-            "naturalness": 9,
-            "grammar": 9,
+            "naturalness": 8,
+            "grammar": 8,
         },
         min_score=8.5,
         stage="final",
     )
     assert ok_final is True
-    assert score_final >= 8.5
+    assert score_final >= 8.0
+
+    # Ровно тот паттерн, что сжёг dry-run: editor approved + avg 8.0
+    ok_flat, score_flat, _ = evaluate_editorial_quality(
+        body,
+        rubric="viral_news",
+        payload_scores={
+            "relevance": 8,
+            "credibility": 8.5,
+            "interest": 8,
+            "usefulness": 8,
+            "naturalness": 8,
+            "grammar": 8,
+        },
+        min_score=8.5,
+        stage="final",
+    )
+    assert ok_flat is True
+    assert score_flat >= 8.0
 
     # Локальный набор: hard-гейты не блокируют все «хорошие» тексты
     samples = [

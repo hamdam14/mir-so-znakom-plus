@@ -116,7 +116,13 @@ def _biz_pool(buckets: dict) -> list:
             continue
         # Skip capital-heavy trend seeds for small-biz ideas
         blob = f"{pair[0].title} {pair[0].summary[:200]}".lower()
-        if any(k in blob for k in ("satellite", "orbit", "starship", "bacteria-powered", "fusion reactor")):
+        if any(
+            k in blob
+            for k in (
+                "satellite", "orbit", "starship", "bacteria-powered", "fusion reactor",
+                "artemis", "nasa", "esa ", "spacex", "астероид", "ракет",
+            )
+        ):
             continue
         seen.add(key)
         out.append(pair)

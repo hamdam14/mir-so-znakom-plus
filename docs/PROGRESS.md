@@ -21,7 +21,17 @@
 - Результат: **0/20** — TECHNICAL (все черновики <8.5 до шеф-редактора).  
 - Учёт: `usage.json` общий; редакционный queue/seen не смешивались; concurrency `mir-media-state`.  
 - Фикс `6d493b5` (pushed): salvage near-miss ≥7.5 → editor.  
-- Системный фикс (этот коммит): **достоверность ≠ интерес**; soft ≥7.5 → один editor-pass → re-score; theme diversity; event_date ≠ publish date; reject_funnel stats. SAMPLE_10 ≠ proof пайплайна.
+- Системный фикс `78c16a7`: **достоверность ≠ интерес**; soft ≥7.5 → один editor-pass → re-score; theme diversity; event_date ≠ publish date; reject_funnel. SAMPLE_10 ≠ proof пайплайна.
+
+### Повторный dry-run 2026-12-23 (run 51334235381) — один раз, без следующих полных прогонов
+
+- Квота: soft 201→259 (delta≈58), remaining 141; OK.  
+- Результат: **3/20** (`content_shortfall`), не TECHNICAL zero.  
+  - entertainment×2 (Игры), viral_news×1 (SpaceX double catch, event_date 2026-12-22).  
+- Funnel: **0** pre_editor hard; **29** editor_final — почти все `avg 8.0–8.17 < 8.5` после approved.  
+- Системная причина: Gemini после editor ставит «плоские» 8.0 при прошедших credibility/interest.  
+- Фикс (без нового dry-run): final avg floor **8.0** при независимых hard-гейтах credibility≥8.5 и interest≥7.5; business_idea не сидить на NASA/ESA.  
+- Фактчек первоисточников: GPT‑6.3 Astra — openai.com 2026-12-22; Starship Flight 16 double catch — spacex.com 2026-12-21/22.
 
 ## Сделано в этой итерации
 

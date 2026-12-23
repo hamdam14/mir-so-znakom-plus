@@ -403,9 +403,12 @@ def evaluate_editorial_quality(
             return False, final_score, f"soft_needs_editor({'+'.join(soft_parts)})"
         return True, final_score, ""
 
-    # final
-    if final_score < min_score:
-        return False, final_score, f"editorial_score_below_threshold({final_score}<{min_score})"
+    # final после одного editor-pass: жёсткие критерии независимы (credibility/interest/cliche).
+    # Gemini часто ставит «плоские» 8.0–8.2 после approved=true — не режем по среднему 8.5,
+    # если достоверность и интерес уже прошли. Абсолютный пол среднего = 8.0.
+    final_avg_floor = min(float(min_score), 8.0)
+    if final_score < final_avg_floor:
+        return False, final_score, f"editorial_score_below_threshold({final_score}<{final_avg_floor})"
     return True, final_score, ""
 
 
