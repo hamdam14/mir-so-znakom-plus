@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "quota_pauses": 0
+    "2026-12-23": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 38,
+      "threads_publish_calls": 0,
+      "llm_output_tokens": 21857,
+      "threads_read_calls": 39,
+      "llm_input_tokens": 87679,
+      "llm_requests": 62
     },
     "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
       "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "quota_pauses": 33
-    },
-    "2026-12-23": {
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
       "threads_read_calls": 38,
-      "llm_output_tokens": 20867,
-      "llm_input_tokens": 85851,
-      "threads_publish_calls": 0,
-      "llm_cache_hits": 0,
-      "llm_requests": 61,
-      "quota_pauses": 38
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -1200,12 +1200,16 @@
     "76452d100afe68578281d9f77b0887e1": {
       "value": "{\"text\": \"Ветеринары назвали три характерные позы кошек, которые безошибочно выдают скрытый дискомфорт или боль у питомца.\\n\\nСпециалисты проанализировали поведение животных и выделили внешние признаки, помогающие заметить недомогание до появления явных симптомов.\\n\\nНовый метод уже помогает владельцам вовремя обращаться к врачам за точной диагностикой.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 5}, \"reject_reason\": \"Новость описывает исследование поведения животных без конкретного измеримого положительного результата спасения или лечения.\"}",
       "cached_at": "2026-12-23T07:46:11+00:00"
+    },
+    "4ca0bd88b45b64b001a5138cd4db2758": {
+      "value": "[\n  {\n    \"id\": \"3cba4bb52e54210c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d87fd34861a388fe\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Корпоративный пиар и реклама внутренних продуктов компании\"\n  },\n  {\n    \"id\": \"3f9b5f2ba44c3d1b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 76,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока мало данных о природе найденных организмов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"93132d1f3f358f65\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"669ec66fc67920ce\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"264675cb16cbcb87\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал привязан к кинофраншизе Marvel, спекулятивная поп-культура\"\n  },\n  {\n    \"id\": \"a771066836b3852a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Завершение работы старого спутника — минорное событие, мало практической пользы для широкой аудитории\"\n  },\n  {\n    \"id\": \"1e290764d735e4b8\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рутинная техническая перестыковка корабля на МКС\"\n  },\n  {\n    \"id\": \"695d745311aac0d7\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T08:01:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 163,
-      "estimated_minutes": 163
+      "runs": 164,
+      "estimated_minutes": 164
     }
   }
 }
