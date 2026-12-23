@@ -528,6 +528,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "8ef35091dc281d55",
+      "idempotency_key": "3a91b7d909303c05fb683913",
+      "media_id": "18662757340060878",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhStriUlU6D",
+      "rubric": "good_news",
+      "title": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker",
+      "text": "🌍 Хорошие новости\n\nПожилой шимпанзе из Флориды стал первым представителем своего вида, которому успешно установили кардиостимулятор. Операцию провели ветеринары совместно с кардиологами для коррекции сердечной аритмии.\n\nЖивотное прошло период реабилитации и вернулось в привычную среду обитания. Устройство обеспечивает поддержку сердечного ритма.\n\nИсточник: https://medicalxpress.com/news/2026-12-florida-chimpanzee-lifesaving-pacemaker.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-florida-chimpanzee-lifesaving-pacemaker.html",
+      "source_name": "Medical Xpress",
+      "published_at": "2026-12-23T13:16:19+00:00",
+      "published_local_hour": 16,
+      "format_name": "fact_story",
+      "content_hash": "8b30946a257536ac8138b87da5e64696",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -673,6 +693,12 @@
       "media_id": "18129303469935558",
       "published_at": "2026-12-23T12:31:24+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "3a91b7d909303c05fb683913": {
+      "media_id": "18662757340060878",
+      "published_at": "2026-12-23T13:16:19+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
