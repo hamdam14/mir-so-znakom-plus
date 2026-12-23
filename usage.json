@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-23": {
-      "quota_pauses": 41,
-      "llm_output_tokens": 49629,
-      "threads_read_calls": 62,
-      "llm_input_tokens": 231635,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 6,
-      "llm_requests": 163
-    },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "llm_requests": 151
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 1,
+      "llm_requests": 201,
+      "llm_input_tokens": 256125,
+      "threads_publish_calls": 6,
+      "threads_read_calls": 62,
+      "llm_output_tokens": 62633,
+      "quota_pauses": 41
     },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
       "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "llm_requests": 81
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -1608,6 +1608,46 @@
     "fc383e409813c3bd314e2c5334f06b29": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Исследователи из Гонконгского политехнического университета представили концепцию Sovereign Interaction Design. Она определяет правила взаимодействия человека и ИИ-агентов, управляющих рабочими процессами.\\n\\nСистема закрепляет за сотрудником право понимать логику задач, видеть реальное окружение и отклонять команды алгоритмов. Методика находится на стадии теоретической разработки.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-23T12:17:15+00:00"
+    },
+    "cf3be3668f31bdf85e886cf8858e5ffb": {
+      "value": "{\"title\": \"Ателье по кастомизации игрового мерча\", \"text\": \"Экранизации культовых франшиз вроде The Legend of Zelda провоцируют всплеск спроса на качественные тематические вещи, которые не выглядят как дешевый пластик из масс-маркета. Идея в создании лимитированных аксессуаров ручной работы — например, кожаных кошельков с тиснением, стилизованных под инвентарь из игр, или декоративных элементов для дома, которые вписываются в интерьер, а не выглядят как детская атрибутика.\\n\\nКлиенты — фанаты 25-40 лет с доходом выше среднего, которые хотят подчеркнуть причастность к сообществу, но ценят эстетику. Монетизация через Etsy, локальные маркетплейсы или соцсети. Проверить спрос можно через запуск таргетированной рекламы на 3–5 прототипов изделий: если люди оставляют предзаказы или активно спрашивают цену, значит, ниша готова к покупке.\", \"format\": \"structured_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 8.5, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T12:27:23+00:00"
+    },
+    "d40ec1c58a46703c5283ccd1f25e3439": {
+      "value": "{\n  \"text\": \"Nintendo наконец-то сбросила маски и показала первый трейлер экранизации The Legend of Zelda, заставив фанатов гадать, станет ли фильм новым Властелином колец. Ролик моментально вызвал волну обсуждений: аудитория разделилась между восхищением визуальным стилем и ироничными шутками про Линка.\\n\\nПервые кадры задают эпичный тон, напоминающий классическое фэнтези, что подогревает интерес к проекту даже у тех, кто скептически относился к идее переноса игры на большой экран. Сейчас соцсети переполнены теориями о сюжете и сравнениями с первоисточником, подтверждая статус одной из самых ожидаемых премьер ближайшего времени.\",\n  \"format\": \"trailer_drop\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 7,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:22:30+00:00"
+    },
+    "dbd91c59afd19c39bfccce9633e01920": {
+      "value": "{\"text\": \"Франшиза Halo официально переходит в руки Methodical Games, и студия уже начала активный поиск талантов. Команда открыла вакансию арт-директора, которому предстоит заняться ранней визуальной концепцией новой части серии.\\n\\nЭто подтверждает, что разработка следующей главы легендарного шутера находится на этапе формирования фундамента. Фанаты с интересом наблюдают за сменой курса, ожидая, какой именно облик примет Halo под руководством новой студии.\", \"format\": \"trailer_drop\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T12:23:49+00:00"
+    },
+    "dce2857964a9141525887ad053559db3": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"GTA 6\",\n  \"corrected_text\": \"Фанатский порт GTA 6 под названием Vodka получил обновление 0.9.1, несмотря на удаление проекта с GitHub по требованию юристов Take-Two. Авторы продолжают развивать версию игры вопреки жестким претензиям издателя, превращая разработку в открытое противостояние.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\",\n  \"why_interesting\": \"Конфликт фанатов с крупным издателем всегда привлекает внимание аудитории, особенно когда речь идет о самой ожидаемой игре десятилетия.\"\n}",
+      "cached_at": "2026-12-23T12:23:37+00:00"
+    },
+    "e0919c0fa7a4d5900d7dd7783c7f5cb5": {
+      "value": "{\n  \"text\": \"Шестилетний мальчик провел ночь в одиночестве в горах Аризоны и был найден спасателями живым. Ребенок отстал от семьи во время прогулки в окрестностях Тусона и оставался в горной местности при низких температурах в легкой одежде.\\n\\nПоисковая операция объединила более 50 человек, которые прочесывали скалистую территорию. Мальчика обнаружили благодаря слабому крику, после чего его доставили к родителям в удовлетворительном состоянии.\",\n  \"format\": \"fact_story\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:22:06+00:00"
+    },
+    "e6fc9efd119b51b85017014d035f313b": {
+      "value": "{\n  \"title\": \"Сервис по созданию кастомных игровых гайдов и чек-листов\",\n  \"text\": \"Игровое сообщество растет вокруг сложных механик, где новички часто теряются в обилии контента. С выходом крупных дополнений вроде Steelslayer в Silksong спрос на структурированную информацию превышает возможности обычных Wiki-страниц. Идея заключается в создании платных, эстетично оформленных интерактивных гайдов (PDF или Notion-базы) для прохождения конкретных боссов или сбора редких предметов.\\n\\nКлиенты — хардкорные геймеры, которые ценят свое время и хотят получить «чистый» опыт без многочасового просмотра видео на YouTube. Монетизация строится на продаже доступа к структурированной базе знаний за символическую плату (200–400 рублей).\\n\\nПроверить спрос просто: создайте бесплатный гайд по одной сложной механике игры, выложите его в тематический Discord или Reddit-ветку. Если пользователи начнут просить расширенную версию со всеми боссами или секретами — пора упаковывать полноценный продукт.\",\n  \"format\": \"structured_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 8.5,\n    \"interest\": 9,\n    \"usefulness\": 9,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:27:38+00:00"
+    },
+    "e7731cb0775ad897791406ee42f60b45": {
+      "value": "{\n  \"text\": \"Capcom выкатила детали дополнения Echoes of Spencer для Resident Evil Requiem, превращая хоррор в настоящий парад фан-сервиса. Разработчики официально подтвердили коллаборацию с группой BABYMETAL и добавили культовые наряды из Devil May Cry.\\n\\nВ игру добавят уникальные костюмы для Грейс и Леона, которые уже доступны для предзаказа вместе с юбилейным изданием. Это обновление явно нацелено на фанатов, желающих сменить мрачный тон игры на стильный экшен в духе Данте и эстетику японского метала.\",\n  \"format\": \"trailer_drop\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 7,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:22:56+00:00"
+    },
+    "eda4863c100a8be85b437b7ed76a42e5": {
+      "value": "[\n  {\n    \"id\": \"4dbb536698e9fc14\",\n    \"accept\": true,\n    \"rubric\": \"viral_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ab29ee90efda67ad\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Content appears to be hallucinated or refers to unreleased/fictional tech (GPT-6.3)\"\n  },\n  {\n    \"id\": \"2a888c4b8849e6b0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Too corporate and dry for a pop-media audience\"\n  },\n  {\n    \"id\": \"249851adaa41e1e1\",\n    \"accept\": false,\n    \"rubric\": \"business_news\",\n    \"significance\": 0,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Minor corporate news, lacks broad appeal\"\n  },\n  {\n    \"id\": \"00044eaee0cab633\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Vague corporate announcement without clear user-facing utility\"\n  },\n  {\n    \"id\": \"4c500e94da8eb4cf\",\n    \"accept\": true,\n    \"rubric\": \"viral_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f92f20cda79a17a6\",\n    \"accept\": true,\n    \"rubric\": \"entertainment\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"66f346427e0c4ba2\",\n    \"accept\": true,\n    \"rubric\": \"viral_news\",\n    \"significance\": 50,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"52d578d742418c5d\",\n    \"accept\": true,\n    \"rubric\": \"entertainment\",\n    \"significance\": 40,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"88775a93e8cf3440\",\n    \"accept\": true,\n    \"rubric\": \"entertainment\",\n    \"significance\": 50,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T12:20:14+00:00"
+    },
+    "f65da021e7935ee03e1605548aa114a4": {
+      "value": "[\n  {\n    \"id\": \"de490e2b3c4857a0\",\n    \"accept\": true,\n    \"rubric\": \"entertainment\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f43c3b7fd05cbf8d\",\n    \"accept\": true,\n    \"rubric\": \"entertainment\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"eff0837845841568\",\n    \"accept\": false,\n    \"rubric\": \"entertainment\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Too minor; standard industry hiring news.\"\n  },\n  {\n    \"id\": \"75fef5c0cff24b6c\",\n    \"accept\": true,\n    \"rubric\": \"viral_news\",\n    \"significance\": 40,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ae3eb8f8e98d5405\",\n    \"accept\": true,\n    \"rubric\": \"viral_news\",\n    \"significance\": 50,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"83abf478b76707e0\",\n    \"accept\": true,\n    \"rubric\": \"viral_news\",\n    \"significance\": 60,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"df00b86fee4c9c23\",\n    \"accept\": false,\n    \"rubric\": \"business_news\",\n    \"significance\": 30,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Speculative and lacks concrete conclusion regarding AI involvement.\"\n  },\n  {\n    \"id\": \"7de90277bfff35c3\",\n    \"accept\": true,\n    \"rubric\": \"entertainment\",\n    \"significance\": 70,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"13e2d0827ab84f90\",\n    \"accept\": false,\n    \"rubric\": \"viral_news\",\n    \"significance\": 30,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Too technical and routine for a general pop-media audience.\"\n  },\n  {\n    \"id\": \"d244b61974c23865\",\n    \"accept\": true,\n    \"rubric\": \"viral_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T12:20:26+00:00"
+    },
+    "fd09e6ef8d0260310b8e8bdd14fb98e2": {
+      "value": "{\n  \"title\": \"Сервис аренды трекинговых GPS-маяков с тревожной кнопкой\",\n  \"text\": \"Популярность пеших походов растет, но даже на популярных маршрутах туристы периодически теряются из-за плохой связи или невнимательности. Профессиональные спутниковые трекеры стоят дорого и требуют подписки, поэтому большинство любителей идут в горы без средств связи, полагаясь только на смартфон, который быстро разряжается на холоде.\\n\\nИдея: создать локальный сервис аренды компактных GPS-трекеров с кнопкой SOS и функцией отправки координат через спутник. Вы закупаете партию устройств, настраиваете их и сдаете в аренду посуточно туристам в популярных туристических хабах или через пункты проката снаряжения. Клиенты — семьи с детьми и соло-хайкеры, которые ценят безопасность, но не готовы покупать дорогое оборудование для пары походов в год.\\n\\nПроверить спрос можно через создание лендинга с предложением аренды трекера на конкретный праздничный уикенд и запуск таргетированной рекламы на аудиторию активного отдыха в вашем регионе. Если наберется 10+ предзаказов на выходные — бизнес жизнеспособен, можно закупать первые 5–10 устройств.\",\n  \"format\": \"structured_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 8.5,\n    \"interest\": 9,\n    \"usefulness\": 9,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:29:07+00:00"
     }
   },
   "gh_runs": {

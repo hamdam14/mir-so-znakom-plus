@@ -1,0 +1,62 @@
+{
+  "status": "content_shortfall",
+  "posts_ready": 0,
+  "posts_target": 20,
+  "by_rubric": {
+    "viral_news": 0,
+    "ai_news": 0,
+    "business_news": 0,
+    "ai_tools": 0,
+    "entertainment": 0,
+    "good_news": 0,
+    "business_idea": 0
+  },
+  "targets": {
+    "viral_news": 6,
+    "ai_news": 4,
+    "business_news": 3,
+    "ai_tools": 2,
+    "entertainment": 2,
+    "good_news": 2,
+    "business_idea": 1
+  },
+  "missing_rubrics": [
+    "viral_news",
+    "ai_news",
+    "business_news",
+    "ai_tools",
+    "entertainment",
+    "good_news",
+    "business_idea"
+  ],
+  "shortfall": {
+    "viral_news": 6,
+    "ai_news": 4,
+    "business_news": 3,
+    "ai_tools": 2,
+    "entertainment": 2,
+    "good_news": 2,
+    "business_idea": 1
+  },
+  "with_licensed_media": 0,
+  "llm_requests": 201,
+  "collect": {
+    "items": 463,
+    "accepted": 18,
+    "rejected": 445,
+    "ok_sources": 65,
+    "total_sources": 79
+  },
+  "bucket_sizes": {
+    "viral_news": 3,
+    "ai_news": 3,
+    "business_news": 1,
+    "ai_tools": 0,
+    "entertainment": 9,
+    "good_news": 2,
+    "business_idea": 0
+  },
+  "sources_active": 79,
+  "sources_unavailable": 27,
+  "note": "Нехватка качественных новостей по рубрикам — редакционный результат, не технический сбой. Достоверность не ослаблялась."
+}
