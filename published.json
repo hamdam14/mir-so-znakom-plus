@@ -568,6 +568,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "0400876fce17f55b",
+      "idempotency_key": "094ebeb3b9c62bb770ccdc67",
+      "media_id": "18224572237351430",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhS3-2dER9d",
+      "rubric": "innovations",
+      "title": "В исландском манускрипте XIV века выявили краску из Индии",
+      "text": "🚀 Инновации\n\nВ исландском манускрипте XIV века обнаружили краситель из Южной Азии. Исследователи проанализировали состав пигментов и выявили шеллак — продукт жизнедеятельности лаковых червецов, обитающих в Индии. \n\nНаходка подтверждает, что сырье преодолевало тысячи километров до северных островов, что существенно дополняет представления о торговых путях Средневековья.\n\nИсточник: https://nplus1.ru/news/2026/12/23/lac-dye-in-icelandic-manuscript",
+      "source_url": "https://nplus1.ru/news/2026/12/23/lac-dye-in-icelandic-manuscript",
+      "source_name": "N+1 (Наука и технологии)",
+      "published_at": "2026-12-23T14:46:21+00:00",
+      "published_local_hour": 17,
+      "format_name": "future_shift",
+      "content_hash": "61bf22dd3f69d85e86620d56acac0fae",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -725,6 +745,12 @@
       "media_id": "18123798434319310",
       "published_at": "2026-12-23T14:01:19+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "094ebeb3b9c62bb770ccdc67": {
+      "media_id": "18224572237351430",
+      "published_at": "2026-12-23T14:46:21+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
