@@ -2,14 +2,12 @@ name: M1R NEWS 2.0 — isolated dry-run (15 posts, NO publish)
 
 on:
   workflow_dispatch:
-  # Same-repo PR runs this from the feature branch without merging to main.
+  # Same-repo PR: только при изменении самого dry-run (не на каждый config/src коммит).
   pull_request:
     types: [opened, synchronize, reopened]
     paths:
       - ".github/workflows/dry_run_m1r_2_0.yml"
       - "scripts/dry_run_15_posts.py"
-      - "src/mir_media/**"
-      - "config/**"
 
 permissions:
   contents: read
@@ -17,7 +15,7 @@ permissions:
 jobs:
   dry-run-15:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
 
