@@ -69,8 +69,8 @@ sources:
     language: en
     priority: 8
     is_primary_source: false
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: our_world_in_data
     name: "Our World in Data"
     type: rss
@@ -89,8 +89,8 @@ sources:
     language: en
     priority: 9
     is_primary_source: true
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: mongabay
     name: "Mongabay Conservation News"
     type: rss
@@ -144,7 +144,7 @@ sources:
   - id: nature_news
     name: "Nature Journal"
     type: rss
-    url: "https://www.nature.com/nature.rss"
+    url: "https://www.nature.com/latest-news.rss"
     rubric_hint: good_news
     language: en
     priority: 9
@@ -165,6 +165,7 @@ sources:
   # --------------------------------------------------------------------------
   # РУБРИКА: ИННОВАЦИИ (innovations) — 16 активных проверенных источников
   # --------------------------------------------------------------------------
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: nasa_news
     name: "NASA News Releases"
     type: rss
@@ -223,8 +224,8 @@ sources:
     language: en
     priority: 9
     is_primary_source: true
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: phys_space
     name: "Phys.org — Space"
     type: rss
@@ -294,7 +295,7 @@ sources:
     priority: 7
     is_primary_source: false
     enabled: false
-
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: interesting_eng
     name: "Interesting Engineering"
     type: rss
@@ -313,8 +314,8 @@ sources:
     language: en
     priority: 7
     is_primary_source: false
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: ars_science
     name: "Ars Technica — Science"
     type: rss
@@ -436,8 +437,8 @@ sources:
     language: en
     priority: 8
     is_primary_source: true
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: meta_engineering
     name: "Meta Engineering"
     type: rss
@@ -506,11 +507,11 @@ sources:
     language: en
     priority: 7
     is_primary_source: false
-    enabled: true
-
+    enabled: false
   # --------------------------------------------------------------------------
   # РУБРИКА: ПОЛЕЗНЫЕ ИИ-ИНСТРУМЕНТЫ (ai_tools)
   # --------------------------------------------------------------------------
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: theresanaiforthat
     name: "There's An AI For That"
     type: rss
@@ -519,8 +520,8 @@ sources:
     language: en
     priority: 7
     is_primary_source: false
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: futurepedia
     name: "Futurepedia"
     type: rss
@@ -529,8 +530,8 @@ sources:
     language: en
     priority: 6
     is_primary_source: false
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: toolify_ai
     name: "Toolify.ai"
     type: rss
@@ -539,8 +540,8 @@ sources:
     language: en
     priority: 5
     is_primary_source: false
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: habr_ai
     name: "Хабр — Искусственный интеллект"
     type: rss
@@ -601,8 +602,8 @@ sources:
     language: en
     priority: 9
     is_primary_source: true
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: electrek_ev
     name: "Electrek (EV & Clean Energy)"
     type: rss
@@ -621,8 +622,8 @@ sources:
     language: en
     priority: 9
     is_primary_source: false
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: naked_science
     name: "Naked Science"
     type: rss
@@ -675,8 +676,8 @@ sources:
     language: en
     priority: 9
     is_primary_source: false
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: fast_company
     name: "Fast Company"
     type: rss
@@ -685,8 +686,8 @@ sources:
     language: en
     priority: 8
     is_primary_source: false
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: entrepreneur
     name: "Entrepreneur"
     type: rss
@@ -695,8 +696,8 @@ sources:
     language: en
     priority: 8
     is_primary_source: false
-    enabled: true
-
+    enabled: false
+    # editorial_audit_2026-12-23: disabled (dead/low-interest)
   - id: yc_blog
     name: "Y Combinator Blog"
     type: rss
@@ -723,6 +724,209 @@ sources:
     url: "https://habr.com/ru/rss/hubs/pm/articles/all/"
     rubric_hint: business_idea
     language: ru
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  # --------------------------------------------------------------------------
+  # ДОБАВЛЕНО 2026-12-23 — редакционный аудит (официальные/качественные ленты)
+  # --------------------------------------------------------------------------
+  - id: apple_ml
+    name: "Apple Machine Learning Research"
+    type: rss
+    url: "https://machinelearning.apple.com/rss.xml"
+    rubric_hint: ai_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: google_research_blog
+    name: "Google Research Blog"
+    type: rss
+    url: "https://research.google/blog/rss/"
+    rubric_hint: ai_news
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: wired_ai
+    name: "Wired — AI"
+    type: rss
+    url: "https://www.wired.com/feed/tag/ai/latest/rss"
+    rubric_hint: ai_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: the_decoder
+    name: "The Decoder"
+    type: rss
+    url: "https://the-decoder.com/feed/"
+    rubric_hint: ai_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: ieee_spectrum_ai
+    name: "IEEE Spectrum — AI"
+    type: rss
+    url: "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+    rubric_hint: ai_news
+    language: en
+    priority: 8
+    is_primary_source: true
+    enabled: true
+
+  - id: ieee_spectrum_robotics
+    name: "IEEE Spectrum — Robotics"
+    type: rss
+    url: "https://spectrum.ieee.org/feeds/topic/robotics.rss"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: sciencedaily_ai
+    name: "ScienceDaily — Artificial Intelligence"
+    type: rss
+    url: "https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml"
+    rubric_hint: ai_news
+    language: en
+    priority: 8
+    is_primary_source: true
+    enabled: true
+
+  - id: nature_latest_news
+    name: "Nature — Latest News"
+    type: rss
+    url: "https://www.nature.com/latest-news.rss"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: science_aaas_news
+    name: "Science — News"
+    type: rss
+    url: "https://www.science.org/rss/news_current.xml"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: true
+    enabled: true
+
+  - id: quanta_magazine
+    name: "Quanta Magazine"
+    type: rss
+    url: "https://www.quantamagazine.org/feed/"
+    rubric_hint: innovations
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: bbc_future
+    name: "BBC Future"
+    type: rss
+    url: "https://www.bbc.com/future/feed.rss"
+    rubric_hint: good_news
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: smithsonian_science
+    name: "Smithsonian Magazine — Science & Nature"
+    type: rss
+    url: "https://www.smithsonianmag.com/rss/science-nature/"
+    rubric_hint: good_news
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: theverge_science
+    name: "The Verge — Science"
+    type: rss
+    url: "https://www.theverge.com/rss/science/index.xml"
+    rubric_hint: innovations
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: universe_today
+    name: "Universe Today"
+    type: rss
+    url: "https://www.universetoday.com/rss.xml"
+    rubric_hint: innovations
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: spaceflight_now
+    name: "Spaceflight Now"
+    type: rss
+    url: "https://spaceflightnow.com/feed/"
+    rubric_hint: innovations
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: canary_media
+    name: "Canary Media"
+    type: rss
+    url: "https://www.canarymedia.com/rss"
+    rubric_hint: innovations
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: fix_the_news
+    name: "Fix The News"
+    type: rss
+    url: "https://substack.fixthenews.com/feed"
+    rubric_hint: good_news
+    language: en
+    priority: 9
+    is_primary_source: false
+    enabled: true
+
+  - id: engadget
+    name: "Engadget"
+    type: rss
+    url: "https://www.engadget.com/rss.xml"
+    rubric_hint: innovations
+    language: en
+    priority: 7
+    is_primary_source: false
+    enabled: true
+
+  - id: scientific_american
+    name: "Scientific American"
+    type: rss
+    url: "https://www.scientificamerican.com/platform/syndication/rss/"
+    rubric_hint: innovations
+    language: en
+    priority: 8
+    is_primary_source: false
+    enabled: true
+
+  - id: new_scientist
+    name: "New Scientist"
+    type: rss
+    url: "https://www.newscientist.com/feed/"
+    rubric_hint: innovations
+    language: en
     priority: 8
     is_primary_source: false
     enabled: true

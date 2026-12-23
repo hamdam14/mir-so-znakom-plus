@@ -433,7 +433,7 @@ class PostGenerator:
         if parsed_event_date and rubric != "business_idea":
             try:
                 ev_dt = datetime.strptime(parsed_event_date, "%Y-%m-%d").date()
-                if (datetime.now().date() - ev_dt).days > 14:
+                if (datetime.now().date() - ev_dt).days > 3:
                     return False, draft_text, 0.0, None, parsed_event_date, f"stale_event_date({parsed_event_date})"
             except ValueError:
                 pass
@@ -455,7 +455,8 @@ class PostGenerator:
             return False, final_text, ed_score, None, parsed_event_date, ed_err
 
         topic_tag = str(review.get("topic_tag") or "").strip()[:50] or None
-        return True, final_text, ed_score, topic_tag, parsed_event_date, ""
+        why_interesting = str(review.get("why_interesting") or "").strip()[:280]
+        return True, final_text, ed_score, topic_tag, parsed_event_date, why_interesting
 
     def generate_news_post(
         self,
@@ -484,6 +485,7 @@ class PostGenerator:
         generated_text = ""
         ed_score = 8.5
         topic_tag: Optional[str] = None
+        editorial_notes = ""
         # Не подставляем сегодняшнюю дату — берём только фактическую дату из источника/редактора
         event_date: Optional[str] = normalize_event_date(item.published_at)
 
@@ -556,6 +558,7 @@ class PostGenerator:
                 generated_text = rev_text
                 ed_score = rev_score
                 topic_tag = rev_tag
+                editorial_notes = rev_err  # при approved здесь why_interesting
                 # Если редактор указал неизвестную дату (None), не подставляем текущую дату
                 event_date = rev_date
             else:
@@ -612,6 +615,7 @@ class PostGenerator:
             topic_tag=topic_tag,
             event_date=event_date,
             editorial_score=ed_score,
+            editorial_notes=editorial_notes,
             has_discussion_question=has_q,
             has_subscribe_cta=has_cta,
         )
@@ -630,6 +634,7 @@ class PostGenerator:
         tz = ZoneInfo(self.config.timezone_name)
         date_str = local_date_str or datetime.now(tz).strftime("%Y-%m-%d")
         idem_key = hashlib.sha256(f"business_idea:{date_str}".encode("utf-8")).hexdigest()[:24]
+        biz_notes = ""
 
         if self.store.is_idempotency_key_published(idem_key, dry_run=self.config.dry_run):
             return None
@@ -735,6 +740,7 @@ class PostGenerator:
             ed_score = rev_score
             topic_tag = rev_tag
             event_date = rev_date
+            biz_notes = rev_err
         else:
             if not self.config.dry_run:
                 logger.error("Невозможно сгенерировать бизнес-идею в production без GEMINI_API_KEY")
@@ -745,6 +751,7 @@ class PostGenerator:
             text = clean_post_text(idea["text"], self.config)
             topic_tag = "Бизнес-идея"
             event_date = None
+            biz_notes = ""
 
         # Семантическая дедупликация готового текста бизнес-идеи за последние 30 дней
         cand_tokens = extract_semantic_tokens(title, text)
@@ -792,5 +799,6 @@ class PostGenerator:
             topic_tag=topic_tag,
             event_date=event_date,
             editorial_score=ed_score,
+            editorial_notes=biz_notes,
         )
         return self.media.attach_media(post, trend_item)

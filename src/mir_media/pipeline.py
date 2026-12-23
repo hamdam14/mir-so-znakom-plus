@@ -99,8 +99,8 @@ class MediaPipeline:
 
         quotas = self.scheduler.get_effective_quotas()
         rubrics_needing_news = {
-            r for r in ("good_news", "innovations", "ai_news")
-            if quotas.get(r, 0) > 0 and queued_by_rubric.get(r, 0) < quotas.get(r, 0) + 2
+            r for r in ("good_news", "innovations", "ai_news", "ai_tools")
+            if quotas.get(r, 0) > 0 and queued_by_rubric.get(r, 0) < quotas.get(r, 0) + 1
         }
         skip_llm_scoring = len(rubrics_needing_news) == 0
 
@@ -320,13 +320,24 @@ class MediaPipeline:
         except ThreadsAuthError as exc:
             post.last_error = str(exc)
             self.store.update_queued_post(post)
+            expired_auth = self.scheduler.expire_auth_blocked_queue_items()
             self.store.record_error("threads_api", str(exc), severity="critical")
             self.notifier.send_critical(
                 alert_key="threads_auth_error",
                 title=f"[{self.config.project_name}] Ошибка авторизации Threads API",
-                body=f"Публикация остановлена из-за ошибки токена/разрешений:\n{exc}",
+                body=(
+                    f"Публикация остановлена: API access blocked / токен / разрешения.\n{exc}\n"
+                    f"Снято из очереди просроченных после блокировки: {expired_auth}.\n"
+                    "Нужна повторная авторизация приложения Threads в Meta Developer Console "
+                    "и обновление секрета THREADS_ACCESS_TOKEN (workflow Refresh Threads Long-Lived Token)."
+                ),
             )
-            return {"published": False, "reason": "threads_auth_error", "error": str(exc)}
+            return {
+                "published": False,
+                "reason": "threads_auth_error",
+                "error": str(exc),
+                "expired_auth_blocked": expired_auth,
+            }
         except ThreadsRateLimitError as exc:
             post.last_error = str(exc)
             self.store.update_queued_post(post)
@@ -355,7 +366,11 @@ class MediaPipeline:
                 ),
             )
 
+        # Если Threads API заблокирован, сначала освобождаем зависшую очередь — иначе генерация вечно skip_llm
+        expired_auth = self.scheduler.expire_auth_blocked_queue_items(now_utc=ref_utc)
         collect_res = self.collect_and_enqueue()
+        if expired_auth:
+            collect_res = {**collect_res, "expired_auth_blocked_queue": expired_auth}
         publish_res = self.publish_due(now_utc=ref_utc)
 
         # Раз в сутки создаём бэкап и чистим устаревшие записи

@@ -248,14 +248,21 @@ def score_item_heuristic(item: NewsItem) -> FilterAssessment:
     if item.source_id == "github_trending_ai":
         significance -= 6.0
 
-    # Оценка интереса аудитории
+    # Оценка интереса аудитории (строже к скучному, выше бонус первичным релизам)
     interest = 48.0 + min(10, max(1, item.source_priority)) * 2.2
+    if item.is_primary_source:
+        interest += 6.0
     if len(item.summary) >= 120:
         interest += 7.0
     if re.search(r"\b\d+(?:[.,]\d+)?\s*(%|million|billion|млн|млрд|km|mw|gw|years|лет)\b", text_lower):
         interest += 6.0
     if signal_hits > 0:
         interest += min(12.0, signal_hits * 3.5)
+    # Штраф за узкие/скучные маркеры
+    boring = ("cfo", "appoints", "hires", "layoff", "patch notes", "changelog", "weekly roundup", "qa with")
+    if any(b in text_lower for b in boring):
+        interest -= 14.0
+        significance -= 10.0
 
     # Для good_news требуем явный позитивный или созидательный контекст, если источник общий
     if rubric == "good_news" and item.source_id in ("nature_news", "medicalxpress", "phys_biology"):
