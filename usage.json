@@ -1,31 +1,31 @@
 {
   "daily": {
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85
+    },
     "2026-12-23": {
       "llm_cache_hits": 0,
-      "quota_pauses": 38,
+      "llm_requests": 73,
+      "llm_input_tokens": 104048,
       "threads_publish_calls": 0,
-      "llm_output_tokens": 21857,
-      "threads_read_calls": 39,
-      "llm_input_tokens": 87679,
-      "llm_requests": 62
+      "quota_pauses": 38,
+      "llm_output_tokens": 24517,
+      "threads_read_calls": 40
     },
     "2026-12-21": {
       "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
+      "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "llm_requests": 151
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38
     }
   },
   "llm_cache": {
@@ -1204,12 +1204,56 @@
     "4ca0bd88b45b64b001a5138cd4db2758": {
       "value": "[\n  {\n    \"id\": \"3cba4bb52e54210c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d87fd34861a388fe\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Корпоративный пиар и реклама внутренних продуктов компании\"\n  },\n  {\n    \"id\": \"3f9b5f2ba44c3d1b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 76,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока мало данных о природе найденных организмов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"93132d1f3f358f65\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"669ec66fc67920ce\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"264675cb16cbcb87\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал привязан к кинофраншизе Marvel, спекулятивная поп-культура\"\n  },\n  {\n    \"id\": \"a771066836b3852a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Завершение работы старого спутника — минорное событие, мало практической пользы для широкой аудитории\"\n  },\n  {\n    \"id\": \"1e290764d735e4b8\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рутинная техническая перестыковка корабля на МКС\"\n  },\n  {\n    \"id\": \"695d745311aac0d7\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-23T08:01:14+00:00"
+    },
+    "db8bbd3b7aa1a6cf22d6ed095720abf1": {
+      "value": "[\n  {\n    \"id\": \"1ef9f3f3ab9e9471\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная медицинская новость о побочных эффектах лекарств.\"\n  },\n  {\n    \"id\": \"49be9c13ce1d7d40\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 35,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная тема о последствиях стихийных бедствий и стрессе у детей.\"\n  },\n  {\n    \"id\": \"4644d2e76add5b81\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 5,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это фандрайзинг / призыв к пожертвованиям (промо-акция издания).\"\n  },\n  {\n    \"id\": \"56f7ca14c0827ea3\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"47f3923cac3d270e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"86a2fb8bf2eb8f5d\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3cba4bb52e54210c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 82,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока лабораторный эксперимент с экзотическим состоянием материи\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"df050ff32f305afc\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкое научное исследование без яркого практического позитивного инфоповода.\"\n  },\n  {\n    \"id\": \"4c5deae65412f388\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 35,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Дублирует тему влияния стихийных бедствий при беременности на стресс.\"\n  }\n]",
+      "cached_at": "2026-12-23T08:16:14+00:00"
+    },
+    "5def6efe79c0efb6a60a1621ad5a418b": {
+      "value": "{\"text\": \"Киберполиция опубликовала признаки дипфейков в видеозвонках: мошенники подменяют лица на ходу, но выдают себя артефактами. Разработчики подобных утилит для стримов отмечают, что алгоритмы пока ошибаются в деталях мимики и геометрии ушей.\\n\\nПроверить видеопоток можно по резким сдвигам текстуры и неестественным теням при резких поворотах головы.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T08:16:20+00:00"
+    },
+    "33fec3f5c50af0df0712b1b3e1f93d77": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Киберполиция опубликовала признаки дипфейков в видеозвонках: мошенники подменяют лица на ходу, но выдают себя артефактами. Разработчики подобных утилит для стримов отмечают, что алгоритмы пока ошибаются в деталях мимики и геометрии ушей.\\n\\nПроверить видеопоток можно по резким сдвигам текстуры и неестественным теням при поворотах головы.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T08:16:30+00:00"
+    },
+    "49763994c865daeeaecfe07b25f046bd": {
+      "value": "{\"text\": \"В Нью-Йорке официально запретили индивидуальное ценообразование на основе цифровой истории покупателей.\\n\\nТеперь интернет-магазинам и торговым точкам нельзя завышать стоимость товаров для конкретных пользователей, изучая их цифровой след и личные данные.\\n\\nЗакон защитит кошельки жителей от скрытых алгоритмов наценки.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T08:16:34+00:00"
+    },
+    "3c83006f184a8bdaeb2f74ed6fcf9d87": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"В Нью-Йорке официально запретили индивидуальное ценообразование на основе цифровой истории покупателей. Теперь интернет-магазинам и торговым точкам нельзя завышать стоимость товаров для конкретных пользователей, изучая их личные данные.\\n\\nЗакон оградит потребителей от скрытых алгоритмов наценки.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T08:16:41+00:00"
+    },
+    "4b1730eda7b4adec679761c3444603d5": {
+      "value": "{\"text\": \"Ассистент GigaCode помог автоматизировать поиск повторов в заказах внутри 1С через простую доработку. Эксперимент показал, на каких этапах код ИИ требует ручной правки разработчика.\\n\\nИнструмент справился с задачей за 14 итераций загрузки в тонкий клиент.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T08:17:00+00:00"
+    },
+    "88bb8ec174892640c318123f7d9f615b": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 4, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Материал является авторским опытом/туториалом (личная колонка/разбор задачи), а не крупным свежим новостным событием или релизом, что не подходит под формат строгих новостных карточек.\"}",
+      "cached_at": "2026-12-23T08:17:04+00:00"
+    },
+    "dd0c648a7083b99ee3f35cf9a166f47b": {
+      "value": "{\n  \"text\": \"Древние леса у побережья Мозамбика, ушедшие под воду тысячи лет назад, превратились в уникальные торфяные рифы. Сейчас они стали домом для множества морских обитателей.\\n\\nЭти подводные структуры по уровню биоразнообразия не уступают коралловым рифам. Исследователи обнаружили, что затопленные экосистемы активно поддерживают жизнь океана.\",\n  \"format\": \"fact_story\",\n  \"scores\": {\n    \"relevance\": 7,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 7,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T08:17:15+00:00"
+    },
+    "4dc2817f8a42b0565c26f24bc8867ef6": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Древние леса у побережья Мозамбика, ушедшие под воду тысячи лет назад, превратились в уникальные торфяные рифы. Сейчас они стали домом для множества морских обитателей.\\n\\nЭти подводные структуры по уровню биоразнообразия не уступают коралловым рифам, активно поддерживая экосистему океана.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T08:17:21+00:00"
+    },
+    "368feef2f4ceaeea4444ee9320057778": {
+      "value": "{\"text\": \"Анонимный благотворитель опустил в благотворительный котелок в Пенсильвании редкую золотую монету Свободы стоимостью около двух тысяч долларов.\\n\\nТакие тайные пожертвования золота стали традицией праздничного сезона, помогая фонду собирать средства на покупку еды и подарков для нуждающихся семей.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T08:17:26+00:00"
+    },
+    "54db5c908bf74be2ad50c212691a826f": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Благотворительность\", \"corrected_text\": \"В Пенсильвании анонимный благотворитель опустил в рождественский котелок Армии Спасения редкую золотую монету Свободы стоимостью около двух тысяч долларов.\\n\\nТакие тайные пожертвования золота во время праздников стали ежегодной традицией поддержки нуждающихся.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T08:17:32+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 164,
-      "estimated_minutes": 164
+      "runs": 165,
+      "estimated_minutes": 165
     }
   }
 }
