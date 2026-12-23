@@ -6,7 +6,16 @@ from dataclasses import asdict, dataclass, field
 from typing import Any, Dict, List, Optional
 
 
-VALID_RUBRICS = ("good_news", "innovations", "ai_news", "ai_tools", "business_idea")
+# M1R NEWS 2.0 — docs/M1R_NEWS_2_0_SPEC.md §2
+VALID_RUBRICS = (
+    "viral_news",
+    "ai_news",
+    "business_news",
+    "ai_tools",
+    "entertainment",
+    "good_news",
+    "business_idea",
+)
 VALID_MEDIA_KINDS = ("text", "image", "video", "carousel")
 
 
@@ -40,7 +49,7 @@ class MediaAsset:
 class SourceConfig:
     id: str
     name: str
-    type: str  # "rss" | "hn_api" | "github_api"
+    type: str  # "rss" | "hn_api" | "github_api" | "telegram_candidate"
     url: str
     rubric_hint: str
     language: str = "en"
@@ -48,6 +57,12 @@ class SourceConfig:
     is_primary_source: bool = False
     enabled: bool = True
     params: Dict[str, Any] = field(default_factory=dict)
+    # M1R NEWS 2.0 §9 — каталог источника
+    topics: List[str] = field(default_factory=list)
+    fetch_method: str = "rss"
+    availability: str = "active"  # active | unavailable | disabled
+    terms_notes: str = ""
+    reliability: float = 0.7
 
 
 @dataclass

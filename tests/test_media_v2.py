@@ -122,7 +122,7 @@ def test_rubric_cards_render_cyrillic_png(tmp_path):
         "Аппарат уже выведен на орбиту и прислал первые кадры.\n\n"
         "Данные открыты для исследователей климата и обновляются автоматически."
     )
-    for rubric in ("good_news", "innovations", "ai_news"):
+    for rubric in ("good_news", "viral_news", "ai_news"):
         path = gen.render_rubric_card(
             rubric=rubric,
             post_text=text,

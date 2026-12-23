@@ -26,7 +26,7 @@ def test_full_pipeline_cycle_dry_run_no_double_publish_on_restart(app_config, st
                 canonical_url="",
                 published_at=published_at,
                 fetched_at=fetched_at,
-                rubric_hint="innovations",
+                rubric_hint="viral_news",
                 source_priority=10,
                 is_primary_source=True,
             )

@@ -40,23 +40,41 @@ RUBRIC_STYLE: Dict[str, Dict[str, object]] = {
         "glow_color": (16, 42, 66),
         "footer_tag": "Мир со знаком плюс",
     },
-    "innovations": {
-        "label": "ИННОВАЦИИ",
-        "dot_color": (96, 165, 250),   # #60A5FA
-        "glow_color": (18, 40, 78),
-        "footer_tag": "Технологии будущего",
+    "viral_news": {
+        "label": "ВИРУСНОЕ",
+        "dot_color": (251, 113, 133),
+        "glow_color": (48, 20, 36),
+        "footer_tag": "Мир интереснее, чем кажется",
     },
     "ai_news": {
-        "label": "НОВОСТИ ИИ",
-        "dot_color": (129, 140, 248),  # индиго-голубой
+        "label": "ИИ И ТЕХНОЛОГИИ",
+        "dot_color": (129, 140, 248),
         "glow_color": (22, 34, 74),
         "footer_tag": "Искусственный интеллект",
     },
+    "business_news": {
+        "label": "БИЗНЕС И БРЕНДЫ",
+        "dot_color": (52, 211, 153),
+        "glow_color": (16, 42, 40),
+        "footer_tag": "Деньги и маркетинг",
+    },
+    "ai_tools": {
+        "label": "ПОЛЕЗНЫЙ СЕРВИС",
+        "dot_color": (125, 211, 252),
+        "glow_color": (16, 36, 52),
+        "footer_tag": "Инструменты",
+    },
+    "entertainment": {
+        "label": "КИНО И ИГРЫ",
+        "dot_color": (192, 132, 252),
+        "glow_color": (36, 20, 56),
+        "footer_tag": "Интернет-культура",
+    },
     "business_idea": {
-        "label": "БИЗНЕС-ИДЕЯ ДНЯ",
-        "dot_color": (251, 191, 36),   # тёплый янтарь
+        "label": "БИЗНЕС-ИДЕЯ",
+        "dot_color": (251, 191, 36),
         "glow_color": (22, 38, 68),
-        "footer_tag": "Рыночная гипотеза",
+        "footer_tag": "Для малого бизнеса",
     },
 }
 
@@ -366,7 +384,7 @@ class BrandCardGenerator:
     ) -> Path:
         """Создаёт фирменную карточку для одной из 4 рубрик (PNG, 1080x1350 или 1080x1080)."""
         width, height = CARD_FORMATS.get(card_format, (1080, 1350))
-        style = RUBRIC_STYLE.get(rubric, RUBRIC_STYLE["innovations"])
+        style = RUBRIC_STYLE.get(rubric, RUBRIC_STYLE["viral_news"])
         img = _create_base_canvas(width, height, style["glow_color"])  # type: ignore[arg-type]
         draw = ImageDraw.Draw(img)
 

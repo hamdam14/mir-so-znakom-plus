@@ -122,26 +122,36 @@ def apply_corroboration_gate(
 
 
 RUBRIC_KEYWORDS: Dict[str, List[str]] = {
+    "viral_news": [
+        "viral", "meme", "goes viral", "internet reacts", "odd", "weird", "bizarre", "guinness",
+        "world record", "absurd", "funny", "unexpected", "strange", "caught on camera",
+        "вирусн", "мем", "абсурд", "необычн", "странн", "рекорд", "угарал", "тренды",
+        "robot", "drone", "gadget", "invention", "design",
+    ],
     "ai_news": [
         "llm", "gpt", "claude", "gemini", "openai", "anthropic", "deepmind", "hugging face",
         "huggingface", "ai agent", "agents", "open-source model", "open weights", "neural",
         "machine learning", "transformer", "diffusion", "vibe coding", "copilot", "cursor",
         "ollama", "pytorch", "inference", "benchmark", "multimodal", "нейросет", "искусственн",
-        "ии-агент", "вайбкодинг", "языков", "модел", "bedrock", "nemotron", "mistral", "llama",
+        "ии-агент", "вайбкодинг", "модел", "mistral", "llama", "nvidia", "chip", "semiconductor",
+    ],
+    "business_news": [
+        "brand", "marketing", "ipo", "funding", "raises", "acquisition", "billion", "million",
+        "revenue", "valuation", "startup", "campaign", "collab", "adidas", "nike", "mcdonald",
+        "бренд", "маркетинг", "сделк", "инвестиц", "выручк", "реклам", "коллаб", "деньг",
+        "forbes", "unicorn", "series a", "series b",
     ],
     "ai_tools": [
         "free tool", "free alternative", "open source tool", "open-source tool", "self-host",
         "how to use", "tutorial", "workflow", "automate", "automation", "no-code", "low-code",
         "prompt library", "image generator", "video generator", "text-to-speech", "tts",
         "transcription", "note-taking", "productivity", "бесплатн", "альтернатив", "инструмент",
-        "автоматиз", "open source", "open-source", "self hosted", "no code",
+        "автоматиз", "open source", "open-source", "self hosted", "no code", "app store",
     ],
-    "innovations": [
-        "robot", "robotic", "humanoid", "nasa", "esa", "space", "rocket", "satellite", "orbit",
-        "mars", "moon", "telescope", "fusion", "battery", "solid-state", "solar", "wind power",
-        "clean energy", "electric vehicle", "ev ", "quantum", "chip", "semiconductor", "drone",
-        "hyperloop", "autonomous", "startup", "invention", "engineering", "material", "ammonia",
-        "робот", "космос", "ракет", "энергетик", "аккумулятор", "квантов", "изобрет", "транспорт",
+    "entertainment": [
+        "movie", "film", "trailer", "netflix", "disney", "game", "gaming", "steam", "playstation",
+        "xbox", "nintendo", "esports", "anime", "series", "box office", "кино", "игр", "трейлер",
+        "сериал", "мем", "стример", "tiktok trend", "youtube",
     ],
     "good_news": [
         "breakthrough", "cure", "vaccine", "therapy", "patients", "medical", "health", "hospital",
@@ -163,18 +173,26 @@ def classify_rubric_heuristic(item: NewsItem) -> str:
     """Определяет наиболее подходящую рубрику по ключевым словам и подсказке источника."""
     if item.rubric_hint == "business_idea":
         return "business_idea"
-    # GitHub-репозитории (по домену ИЛИ содержанию) не должны попадать в рубрику «Инновации»
     if is_github_content(f"{item.title} {item.summary[:400]}", item.canonical_url or item.url or "", item.source_id):
-        # Репозиторий-инструмент → ai_tools; новость о модели/релизе остаётся в ai_news
         blob = f"{item.title} {item.summary[:400]}".lower()
         if any(k in blob for k in ("tool", "cli", "library", "plugin", "extension", "app", "framework", "sdk")):
             return "ai_tools"
         return "ai_news"
     text = f"{item.title} {item.summary[:400]}".lower()
-    scores = {"good_news": 0.0, "innovations": 0.0, "ai_news": 0.0, "ai_tools": 0.0}
+    scores = {
+        "viral_news": 0.0,
+        "ai_news": 0.0,
+        "business_news": 0.0,
+        "ai_tools": 0.0,
+        "entertainment": 0.0,
+        "good_news": 0.0,
+    }
 
     if item.rubric_hint in scores:
         scores[item.rubric_hint] += 2.2
+    # Legacy hint from older sources.yaml
+    if item.rubric_hint == "innovations":
+        scores["viral_news"] += 1.8
 
     for rubric, keywords in RUBRIC_KEYWORDS.items():
         for kw in keywords:
@@ -348,7 +366,14 @@ def refine_batch_with_llm(
             base = updated[item_id]
             accept = bool(entry.get("accept", base.accepted))
             rubric = str(entry.get("rubric") or base.rubric)
-            if rubric not in ("good_news", "innovations", "ai_news", "ai_tools"):
+            if rubric not in (
+                "viral_news",
+                "ai_news",
+                "business_news",
+                "ai_tools",
+                "entertainment",
+                "good_news",
+            ):
                 rubric = base.rubric
             sig = float(entry.get("significance", base.significance_score))
             intr = float(entry.get("interest", base.interest_score))

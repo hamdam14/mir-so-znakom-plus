@@ -43,7 +43,11 @@ OPEN_PRESS_DOMAINS: Dict[str, Tuple[str, str]] = {
     "eso.org": ("CC BY 4.0 (ESO)", "https://www.eso.org/public/outreach/copyright/"),
     "cern.ch": ("CC BY 4.0 (CERN)", "https://copyright.web.cern.ch/"),
     "plos.org": ("CC BY 4.0 (PLOS)", "https://journals.plos.org/plosone/s/licenses-and-copyright"),
+    # European Southern / space imagery already above; JAXA often requires case-by-case — not auto-allowed.
 }
+
+# Дополнительно: Wikimedia Commons API остаётся основным источником лицензированных фото/видео.
+# OG/RSS image никогда не считается разрешением (см. проверку ниже).
 
 # Запрещённые стоки, фотоагентства, водяные знаки и декоративный мусор
 BLOCKED_MEDIA_PATTERNS = re.compile(

@@ -115,7 +115,11 @@ class AppConfig:
         return full_path.read_text(encoding="utf-8")
 
     def enabled_sources(self) -> List[SourceConfig]:
-        return [s for s in self.sources if s.enabled]
+        return [
+            s
+            for s in self.sources
+            if s.enabled and s.availability in ("active", "degraded", "")
+        ]
 
 
 def load_dotenv_file(dotenv_path: Path) -> None:
@@ -171,9 +175,10 @@ def validate_config(raw: Dict[str, Any], sources: List[SourceConfig]) -> List[st
         if src.id in seen_ids:
             errors.append(f"Дублирующийся id источника: {src.id}")
         seen_ids.add(src.id)
-        if src.type not in ("rss", "hn_api", "github_api"):
+        if src.type not in ("rss", "hn_api", "github_api", "telegram_candidate"):
             errors.append(f"Неизвестный тип источника {src.id}: {src.type}")
-        if not is_safe_http_url(src.url):
+        # Каталожные unavailable-кандидаты могут иметь placeholder URL
+        if src.availability != "unavailable" and not is_safe_http_url(src.url):
             errors.append(f"Некорректный или небезопасный URL источника {src.id}: {src.url}")
         if src.rubric_hint not in VALID_RUBRICS:
             errors.append(f"Неизвестная рубрика {src.rubric_hint} у источника {src.id}")
@@ -205,12 +210,17 @@ def load_config(config_path: Optional[Path] = None, root_dir: Optional[Path] = N
                     name=str(item["name"]),
                     type=str(item.get("type", "rss")),
                     url=str(item["url"]),
-                    rubric_hint=str(item.get("rubric_hint", "good_news")),
+                    rubric_hint=str(item.get("rubric_hint", "viral_news")),
                     language=str(item.get("language", "en")),
                     priority=int(item.get("priority", 5)),
                     is_primary_source=bool(item.get("is_primary_source", False)),
                     enabled=bool(item.get("enabled", True)),
                     params=dict(item.get("params", {}) or {}),
+                    topics=list(item.get("topics", []) or []),
+                    fetch_method=str(item.get("fetch_method") or item.get("type") or "rss"),
+                    availability=str(item.get("availability") or ("active" if item.get("enabled", True) else "disabled")),
+                    terms_notes=str(item.get("terms_notes") or ""),
+                    reliability=float(item.get("reliability", 0.7)),
                 )
             )
 

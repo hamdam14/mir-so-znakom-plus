@@ -82,12 +82,20 @@ class MediaPipeline:
             by_hint.setdefault(it.rubric_hint, []).append(it)
         balanced_items = []
         while len(balanced_items) < max_candidates and any(by_hint.values()):
-            for hint in ("good_news", "innovations", "ai_news"):
+            news_hints = (
+                "viral_news",
+                "ai_news",
+                "business_news",
+                "entertainment",
+                "good_news",
+                "ai_tools",
+            )
+            for hint in news_hints:
                 bucket = by_hint.get(hint)
                 if bucket and len(balanced_items) < max_candidates:
                     balanced_items.append(bucket.pop(0))
             for hint, bucket in list(by_hint.items()):
-                if hint not in ("good_news", "innovations", "ai_news") and bucket and len(balanced_items) < max_candidates:
+                if hint not in news_hints and bucket and len(balanced_items) < max_candidates:
                     balanced_items.append(bucket.pop(0))
         unique_items = balanced_items
 
@@ -99,7 +107,14 @@ class MediaPipeline:
 
         quotas = self.scheduler.get_effective_quotas()
         rubrics_needing_news = {
-            r for r in ("good_news", "innovations", "ai_news", "ai_tools")
+            r for r in (
+                "viral_news",
+                "ai_news",
+                "business_news",
+                "ai_tools",
+                "entertainment",
+                "good_news",
+            )
             if quotas.get(r, 0) > 0 and queued_by_rubric.get(r, 0) < quotas.get(r, 0) + 1
         }
         skip_llm_scoring = len(rubrics_needing_news) == 0
@@ -187,7 +202,7 @@ class MediaPipeline:
                     continue
 
                 is_gh = is_github_content(f"{item.title} {item.summary[:400]}", canon_key, item.source_id)
-                if rubric == "innovations" and is_gh:
+                if rubric == "viral_news" and is_gh:
                     continue
                 if rubric == "ai_news" and is_gh and gh_in_ai_queue >= max_gh_posts:
                     continue
@@ -216,8 +231,8 @@ class MediaPipeline:
                 if post is not None:
                     # Повторная проверка GitHub по готовому тексту публикации
                     post_is_gh = is_gh or is_github_content(post.text, post.source_url or "", item.source_id)
-                    if rubric == "innovations" and post_is_gh:
-                        self.store.save_seen_items([item], statuses={item.id: "rejected_github_in_innovations"})
+                    if rubric == "viral_news" and post_is_gh:
+                        self.store.save_seen_items([item], statuses={item.id: "rejected_github_in_viral_news"})
                         continue
                     if rubric == "ai_news" and post_is_gh and gh_in_ai_queue >= max_gh_posts:
                         self.store.save_seen_items([item], statuses={item.id: "rejected_github_quota_exceeded"})
@@ -245,7 +260,7 @@ class MediaPipeline:
         biz_generated = False
         if not quota_paused and self.scheduler.needs_business_idea_today():
             biz_pool = [it for it, _ in business_trend_candidates] + [
-                it for it, fa in accepted if fa.rubric in ("innovations", "good_news", "ai_news")
+                it for it, fa in accepted if fa.rubric in ("viral_news", "business_news", "good_news", "ai_news")
             ]
             biz_attempts = 0
             for cand_item in biz_pool:

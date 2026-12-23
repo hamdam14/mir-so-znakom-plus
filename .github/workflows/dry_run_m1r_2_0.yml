@@ -1,21 +1,25 @@
-name: M1R NEWS 2.0 — isolated dry-run (15 posts, NO publish)
+name: M1R NEWS 2.0 — isolated dry-run (20 posts, NO publish)
 
 on:
   workflow_dispatch:
-  # Same-repo PR: только при изменении самого dry-run (не на каждый config/src коммит).
   pull_request:
     types: [opened, synchronize, reopened]
     paths:
       - ".github/workflows/dry_run_m1r_2_0.yml"
+      - "scripts/dry_run_20_posts.py"
       - "scripts/dry_run_15_posts.py"
+      - "docs/M1R_NEWS_2_0_SPEC.md"
+      - "config/prompts/**"
+      - "config/sources.yaml"
+      - "config/config.yaml"
 
 permissions:
   contents: read
 
 jobs:
-  dry-run-15:
+  dry-run-20:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -30,17 +34,17 @@ jobs:
           pip install -r requirements.txt
           pip install --no-deps -e .
 
-      - name: Generate 15 posts via Gemini (DRY_RUN, no Threads)
+      - name: Generate 20 posts via Gemini (DRY_RUN, no Threads)
         env:
           DRY_RUN: "true"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          python3 scripts/dry_run_15_posts.py
+          python3 scripts/dry_run_20_posts.py
 
       - name: Upload preview artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: m1r-news-2-0-dry-run-15
+          name: m1r-news-2-0-dry-run-20
           path: state/media_preview/
           if-no-files-found: warn

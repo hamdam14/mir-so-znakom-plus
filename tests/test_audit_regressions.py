@@ -70,13 +70,15 @@ def test_24h_15min_cron_simulation_reaches_20_posts_with_strict_40min_spacing(ap
     app_config.raw["project"]["dry_run"] = False
     day_start_utc = datetime(2026, 12, 21, 4, 0, tzinfo=timezone.utc)  # 07:00 MSK
 
-    # Заполняем очередь с запасом по квотам эксперимента (3+2+2+2+1 = 10)
+    # Заполняем очередь по квотам M1R NEWS 2.0 (6+4+3+2+2+2+1 = 20)
     queued = []
     idx = 0
     for rubric, cnt in [
-        ("ai_news", 4),
+        ("viral_news", 7),
+        ("ai_news", 5),
+        ("business_news", 4),
         ("ai_tools", 3),
-        ("innovations", 3),
+        ("entertainment", 3),
         ("good_news", 3),
         ("business_idea", 1),
     ]:
@@ -135,12 +137,14 @@ def test_24h_15min_cron_simulation_reaches_20_posts_with_strict_40min_spacing(ap
             published_times.append(now_utc)
             rubric_counts[post.rubric] = rubric_counts.get(post.rubric, 0) + 1
 
-    assert len(published_times) == 10
+    assert len(published_times) == 20
     assert rubric_counts["business_idea"] == 1
     assert rubric_counts.get("good_news", 0) <= 2
-    assert rubric_counts.get("innovations", 0) <= 2
-    assert rubric_counts.get("ai_news", 0) <= 3
+    assert rubric_counts.get("viral_news", 0) <= 6
+    assert rubric_counts.get("ai_news", 0) <= 4
+    assert rubric_counts.get("business_news", 0) <= 3
     assert rubric_counts.get("ai_tools", 0) <= 2
+    assert rubric_counts.get("entertainment", 0) <= 2
 
     # Строгая проверка: все посты в окне 07:00-23:00 МСК и все интервалы >= 40 минут
     for t in published_times:
@@ -254,7 +258,7 @@ def test_classifier_skips_llm_when_queues_already_stocked(app_config, store) -> 
             canonical_url="https://nasa.gov/climate-sat",
             published_at=datetime.now(timezone.utc).isoformat(),
             fetched_at=datetime.now(timezone.utc).isoformat(),
-            rubric_hint="innovations",
+            rubric_hint="viral_news",
             source_priority=9,
             is_primary_source=True,
         )
@@ -385,14 +389,14 @@ def test_news_post_always_includes_canonical_source_link_within_500_chars(app_co
         canonical_url=long_url,
         published_at=datetime.now(timezone.utc).isoformat(),
         fetched_at=datetime.now(timezone.utc).isoformat(),
-        rubric_hint="innovations",
+        rubric_hint="viral_news",
         source_priority=9,
         is_primary_source=True,
     )
     assessment = FilterAssessment(
         item_id=item.id,
         accepted=True,
-        rubric="innovations",
+        rubric="viral_news",
         significance_score=85.0,
         interest_score=85.0,
         quality_score=85.0,
@@ -429,7 +433,7 @@ def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> N
         "В Испании запустили плавучую солнечную электростанцию на водохранилище.\n\n"
         "Панели охлаждаются водой и одновременно уменьшают испарение в засушливый сезон.\n\n"
         "Станция уже подключена к локальной сети.",
-        rubric="innovations",
+        rubric="viral_news",
         payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 8, "naturalness": 9, "grammar": 10},
     )
     assert ok_good is True
@@ -458,10 +462,12 @@ def test_rubric_headers_event_date_and_500_char_limit(app_config) -> None:
     from mir_media.security import threads_char_count
 
     assert get_rubric_header(app_config, "good_news") == "🌍 Хорошие новости"
-    assert get_rubric_header(app_config, "ai_tools") == "🛠 Полезные ИИ-инструменты"
-    assert get_rubric_header(app_config, "innovations") == "🚀 Инновации"
-    assert get_rubric_header(app_config, "ai_news") == "🤖 Новости ИИ"
-    assert get_rubric_header(app_config, "business_idea") == "💡 Бизнес-идея дня"
+    assert get_rubric_header(app_config, "ai_tools") == "🛠 Полезный сервис"
+    assert get_rubric_header(app_config, "viral_news") == "🔥 Вирусное"
+    assert get_rubric_header(app_config, "ai_news") == "🤖 ИИ и технологии"
+    assert get_rubric_header(app_config, "business_news") == "💼 Бизнес и бренды"
+    assert get_rubric_header(app_config, "entertainment") == "🎮 Кино и игры"
+    assert get_rubric_header(app_config, "business_idea") == "💡 Бизнес-идея"
 
     assert normalize_event_date("unknown") is None
     assert normalize_event_date("") is None
@@ -469,12 +475,12 @@ def test_rubric_headers_event_date_and_500_char_limit(app_config) -> None:
 
     long_body = ("Первый абзац с важными фактами о новом открытии. " * 6) + "\n\n" + ("Второй абзац с деталями. " * 6)
     assembled = assemble_post_text(
-        "🚀 Инновации",
+        "🔥 Вирусное",
         long_body,
         "\n\nИсточник: https://example.com/very-long-article-slug-2026",
         max_total=498,
     )
-    assert assembled.startswith("🚀 Инновации\n\n")
+    assert assembled.startswith("🔥 Вирусное\n\n")
     assert "Источник: https://example.com/very-long-article-slug-2026" in assembled
     assert threads_char_count(assembled) <= 500
 
@@ -659,7 +665,7 @@ def test_pipeline_does_not_burn_deferred_accepted_items_in_seen_store(app_config
             id=f"it{i}",
             source_id="mit_news",
             source_name="MIT News",
-            rubric_hint="innovations",
+            rubric_hint="viral_news",
             title=f"MIT engineers unveil battery breakthrough prototype number {i} with 300% longer cycle life",
             url=f"https://news.mit.edu/2026/battery-breakthrough-{i}",
             canonical_url=f"https://news.mit.edu/2026/battery-breakthrough-{i}",
