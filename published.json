@@ -588,6 +588,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "a6eee1df4641c66c",
+      "idempotency_key": "d1a034b767f64a56c8273f1d",
+      "media_id": "17993773908065970",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhS9J9am0L3",
+      "rubric": "ai_news",
+      "title": "New framework proposes measuring worker autonomy alongside efficiency in AI-directed workplaces",
+      "text": "🤖 Новости ИИ\n\nИсследователи из Гонконгского политехнического университета представили концепцию Sovereign Interaction Design. Она определяет правила взаимодействия человека и ИИ-агентов, управляющих рабочими процессами.\n\nСистема закрепляет за сотрудником право понимать логику задач, видеть реальное окружение и отклонять команды алгоритмов. Методика находится на стадии теоретической разработки.\n\nИсточник: https://techxplore.com/news/2026-12-framework-worker-autonomy-efficiency-ai.html",
+      "source_url": "https://techxplore.com/news/2026-12-framework-worker-autonomy-efficiency-ai.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-23T15:31:36+00:00",
+      "published_local_hour": 18,
+      "format_name": "workflow_change",
+      "content_hash": "0092be1189813bf8afaf6d1a1f11d186",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -751,6 +771,12 @@
       "media_id": "18224572237351430",
       "published_at": "2026-12-23T14:46:21+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "d1a034b767f64a56c8273f1d": {
+      "media_id": "17993773908065970",
+      "published_at": "2026-12-23T15:31:36+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
