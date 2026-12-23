@@ -1,31 +1,31 @@
 {
   "daily": {
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28
+    },
     "2026-12-23": {
-      "threads_publish_calls": 0,
-      "llm_input_tokens": 55922,
       "llm_cache_hits": 0,
+      "llm_input_tokens": 63448,
       "quota_pauses": 38,
-      "llm_output_tokens": 10868,
-      "llm_requests": 41,
-      "threads_read_calls": 31
+      "llm_requests": 47,
+      "threads_read_calls": 32,
+      "llm_output_tokens": 12594,
+      "threads_publish_calls": 0
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
       "quota_pauses": 33,
-      "llm_output_tokens": 38160,
       "llm_requests": 151,
-      "threads_read_calls": 38
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "threads_read_calls": 85
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14
     }
   },
   "llm_cache": {
@@ -1120,12 +1120,36 @@
     "8cb2e57f87294b230370bdcf2cc66406": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Туризм\", \"corrected_text\": \"Компактный прицеп Altair от Cedar Ridge вмещает двуспальную кровать, полноценную ванную и кухню без использования поднимающейся крыши.\\n\\nКонструкция объединяет внутренние и внешние зоны, позволяя разместить полноценный дом на колесах в обычном гараже.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-23T06:01:20+00:00"
+    },
+    "e6115deb29c0bdb6e793a577c4086164": {
+      "value": "[\n  {\n    \"id\": \"97bd070b62e1fab0\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"21764e0c24059eb4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8dbdf5e8bd8114f3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"aa0d1d25de83bc75\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 79,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8c6f88220021f5f5\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"техническая рутинная операция (ремонт систем МКС)\"\n  },\n  {\n    \"id\": \"e90c49a11354623e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 90,\n    \"interest\": 95,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5eee5b646eb71d94\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока на стадии лабораторного исследования на животных\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"90a64dda05bfed70\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 78,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"676ae672a75d596c\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5915adcf640ae6ad\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 55,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"автомобильная новинка, больше похожа на рекламный обзор\"\n  }\n]",
+      "cached_at": "2026-12-23T06:16:10+00:00"
+    },
+    "1010364966a5e53907fe463b5dbc4d7c": {
+      "value": "{\"text\": \"Появился новый неофициальный способ обхода региональных блокировок Claude для пользователей из России. Метод требует сложной настройки зарубежных карт и виртуальных серверов, но позволяет сохранить доступ к аккаунту Anthropic.\\n\\nИнструкция подходит только для опытных пользователей, готовых самостоятельно решать проблемы с платежами и стабильностью соединения.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 4, \"credibility\": 5, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 8}, \"reject_reason\": \"Инструкция по обходу блокировок не является релизом ИИ-модели или полезным инструментом, а качество новости ниже порога отбора.\"}",
+      "cached_at": "2026-12-23T06:16:13+00:00"
+    },
+    "4c6f73739887130ac76cdfacfeeab3a4": {
+      "value": "{\"text\": \"Ученые из Испании и Швеции впервые смогли детально отследить, какие именно вирусы атакуют бактерии в пресных водоемах.\\n\\nИсследователям удалось связать более 100 вирусов с их бактериальными хозяевами в реальном озере.\\n\\nМетод помогает управлять качеством воды.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нет конкретного масштабного положительного результата для человека или природы, чисто научное исследование микробиомов.\"}",
+      "cached_at": "2026-12-23T06:16:30+00:00"
+    },
+    "051bcbdf3cf2ec162b8bab2118c892c2": {
+      "value": "{\"text\": \"Европейская омела официально поставила мировой рекорд по размеру генома среди всех организмов, ДНК которых удалось полностью расшифровать.\\n\\nУченые собрали самую длинную генетическую цепочку в истории науки — в ней оказалось в четыре раза больше информации, чем в человеческой.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Нейтральный научный факт без конкретного измеримого положительного результата для людей или природы, низкая практическая ценность.\"}",
+      "cached_at": "2026-12-23T06:16:31+00:00"
+    },
+    "5df1e71f21fde24ee3426fc793e94f0e": {
+      "value": "{\"text\": \"Мозг умеет сжимать информацию до кратких сводок, выяснили ученые из Института Пикауэра.\\n\\nВ ходе экспериментов выяснилось, что при решении задач на память центр контроля в мозге кодирует объекты в сильно сжатом виде, отбрасывая лишние детали ради скорости.\\n\\nЭто помогает быстрее обрабатывать данные.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 7}, \"reject_reason\": \"Нейтральное фундаментальное исследование работы мозга без конкретного позитивного результата или пользы для человека. Не подходит под рубрику хороших новостей.\"}",
+      "cached_at": "2026-12-23T06:16:34+00:00"
+    },
+    "1d1f1548e9e7bf88e7baeb238bb90f75": {
+      "value": "{\"text\": \"Ученые из Университета Сассекса создали математическую модель, объясняющую механику кошачьего мурчания.\\n\\nИсследователи объединили нейронные и физические данные о том, как животные издают этот звук. Расчеты показали, почему кошки продолжают мурчать даже после того, как их перестают гладить.\\n\\nНовая модель описывает цикл обратной связи в мозге кошки, который поддерживает вибрацию до десяти минут.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T06:16:35+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 156,
-      "estimated_minutes": 156
+      "runs": 157,
+      "estimated_minutes": 157
     }
   }
 }
