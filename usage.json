@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0
-    },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
       "threads_publish_calls": 14,
-      "quota_pauses": 33
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275
     },
     "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
       "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "threads_read_calls": 81,
       "threads_publish_calls": 16,
-      "quota_pauses": 198
+      "quota_pauses": 208,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 81,
+      "llm_input_tokens": 305685
     }
   },
   "llm_cache": {
@@ -1708,8 +1708,8 @@
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 195,
-      "estimated_minutes": 195
+      "runs": 196,
+      "estimated_minutes": 196
     }
   }
 }
