@@ -13,8 +13,14 @@
 
 - `Editorial quality dry-run (15 posts)` на PR сжёг Gemini и упал за 2м39с (`posts=0`, старые рубрики + порог 8.5).  
 - Причина автозапуска: `pull_request` + path filter по **всему** diff PR с `main`.  
-- Исправлено: workflow удалён; `dry_run_m1r_2_0.yml` — **только** `workflow_dispatch`; legacy-скрипты `SystemExit`.  
-- Полный dry-run-20 **не** перезапускать, пока владелец не подтвердит после аудита workflows.
+- Исправлено: workflow удалён; `dry_run_m1r_2_0.yml` — **только** `workflow_dispatch`; legacy отключены в GitHub UI.  
+
+### Финальный dry-run 2026-12-23 (run 51330573970)
+
+- Квота: soft shared used **201**/400 после прогона (delta ≈38); Google free ≈500; billing off.  
+- Результат: **0/20** — TECHNICAL (все черновики <8.5 до шеф-редактора).  
+- Учёт: `usage.json` общий; редакционный queue/seen не смешивались; concurrency `mir-media-state`.  
+- Фикс (локальный коммит `6d493b5`, **не** перезапускать без «ок»): salvage near-miss ≥7.5 → editor, финальный порог 8.5 сохранён.
 
 ## Сделано в этой итерации
 
