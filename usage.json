@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275
-    },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
       "threads_publish_calls": 14,
-      "llm_input_tokens": 201798
+      "llm_requests": 151
     },
     "2026-12-23": {
-      "quota_pauses": 41,
+      "llm_input_tokens": 168152,
+      "llm_output_tokens": 37585,
       "llm_cache_hits": 0,
-      "llm_requests": 110,
+      "quota_pauses": 41,
       "threads_read_calls": 51,
-      "llm_output_tokens": 35509,
       "threads_publish_calls": 2,
-      "llm_input_tokens": 156605
+      "llm_requests": 118
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -1396,12 +1396,44 @@
     "1f9f40e4393f81b1fdc22566f75c2f64": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Наука\",\n  \"corrected_text\": \"В исландском манускрипте XIV века обнаружили краситель из Южной Азии. Исследователи проанализировали состав пигментов и выявили шеллак — продукт жизнедеятельности лаковых червецов, обитающих в Индии. \\n\\nНаходка подтверждает, что сырье преодолевало тысячи километров до северных островов, что существенно дополняет представления о торговых путях Средневековья.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-23T10:17:45+00:00"
+    },
+    "33d6de88c843155614a95221969bcc6d": {
+      "value": "[\n  {\n    \"id\": \"df00b86fee4c9c23\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость связана с хакерской атакой и утечкой данных, что нарушает правила позитивного медиа.\"\n  },\n  {\n    \"id\": \"e2af879361d4f946\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал представляет собой обзор персон и стилей, нет конкретного практического или технологического прорыва.\"\n  },\n  {\n    \"id\": \"11f62f32653578f4\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5b29646eea439096\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективная личная статья-опыт на Хабре, а не подтвержденное технологическое событие или релиз.\"\n  },\n  {\n    \"id\": \"79fc6dbe1838cbd8\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Философские рассуждения и размышления об агентах без конкретных новостей и фактов.\"\n  },\n  {\n    \"id\": \"4096dd2dc139d678\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Маркетингово-менеджерская колонка о возвращении в офис, не подходит по тематике практических инноваций.\"\n  },\n  {\n    \"id\": \"669ec66fc67920ce\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 90,\n    \"interest\": 95,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"695d745311aac0d7\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T10:18:26+00:00"
+    },
+    "8e39636536f8172b0adca3833548788e": {
+      "value": "{\"text\": \"Сеть Barnes & Noble открывает 60 новых магазинов за год, завершая третий подряд период активного роста.\\n\\nКомпания постепенно возвращает популярность бумажных книг: за последние годы число точек только увеличивается, несмотря на прошлые закрытия.\\n\\nК концу года сеть насчитывает уже десятки новых филиалов по всей стране.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T10:18:37+00:00"
+    },
+    "e928f2f05aa1d17f5b33c60d08d6826d": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Бизнес\", \"corrected_text\": \"Сеть Barnes & Noble открывает 60 новых магазинов за год, завершая третий подряд период активного роста.\\n\\nКомпания подтверждает возрождение интереса к бумажным книгам: после многолетнего сокращения точек ритейлер третий год подряд наращивает число филиалов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T10:18:42+00:00"
+    },
+    "7a4da2cad6aa2dd22890a7047b714f58": {
+      "value": "{\"text\": \"SpaceX впервые вернула обе ступени сверхтяжелой ракеты Starship прямо на стартовую площадку без посадки в воду.\\n\\nИнженеры смогли поймать оба элемента системы механическими рычагами башни обслуживания на землю. Сейчас технология работает в тестовом режиме на полигоне в Техасе.\\n\\nРасстояние между точками старта и приземления обеих ступеней составило ноль километров.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T10:18:44+00:00"
+    },
+    "45b6c21e93eab4cbafdaa10c9b8fadf5": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-22\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Космос\",\n  \"corrected_text\": \"SpaceX впервые успешно вернула обе ступени сверхтяжелой ракеты Starship на стартовую площадку. Инженеры поймали оба элемента системы механическими рычагами башни обслуживания, исключив посадку в воду. Технология проходит испытания на полигоне в Техасе, где расстояние между точками старта и приземления ступеней составило ноль километров.\",\n  \"scores\": {\n    \"relevance\": 10,\n    \"credibility\": 10,\n    \"interest\": 10,\n    \"usefulness\": 9,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:18:57+00:00"
+    },
+    "03794107bbbe23758b0d5031945c3ce6": {
+      "value": "{\"text\": \"Астрономы обнаружили редкую древнюю звезду, чей состав поможет понять происхождение самых первых светил во Вселенной.\\n\\nУченые исследуют спектр излучения объекта, чтобы выяснить соотношение тяжелых элементов и водорода. Это поможет уточнить сценарии формирования галактик после Большого взрыва.\\n\\nСейчас данные проходят первичную сверку с теоретическими моделями.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Слишком академическая тема, слабая прикладная польза для рубрики инноваций.\"}",
+      "cached_at": "2026-12-23T10:18:59+00:00"
+    },
+    "f0394ea3ba4ab88c8f6a9c62a1fe0763": {
+      "value": "{\n  \"title\": \"Космический научно-популярный мерч\",\n  \"text\": \"Астрономы открыли древнюю звезду, помогающую понять эволюцию ранней Вселенной. Это отличный повод запустить нишевый бренд одежды и сувениров с реальными спектральными картами и астрономическими данными для любителей науки.\\n\\nЦелевая аудитория — астроэнтузиасты и студенты. Доход формируется за счет прямой продажи коллекций через маркетплейсы.\\n\\nГлавный риск — высокая стоимость качественной печати на ткани. Стоит протестировать спрос по предзаказу.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 8,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:19:04+00:00"
+    },
+    "3ff322209e1af7d86290f49983d5538f": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 4, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 5, \"grammar\": 8}, \"reject_reason\": \"Надуманная бизнес-идея: продажа одежды со спектральными картами никак не связана с конкретным открытием древней звезды и выглядит как искусственная привязка.\", \"source_date\": \"2026-12-22\"}",
+      "cached_at": "2026-12-23T10:19:08+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 173,
-      "estimated_minutes": 173
+      "runs": 174,
+      "estimated_minutes": 174
     }
   }
 }
