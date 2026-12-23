@@ -33212,6 +33212,47 @@
       "published_at": "2026-12-23T14:00:19+00:00",
       "fetched_at": "2026-12-23T18:01:06+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "41e269d11fe0f2cf": {
+      "id": "41e269d11fe0f2cf",
+      "source_id": "fast_company",
+      "title": "Gen Z’s hate for AI grows: 53% reject AI content, says report",
+      "canonical_url": "https://fastcompany.com/91663008/gen-zs-hate-for-ai-grows-53-reject-ai-content-says-report",
+      "content_hash": "a916017b93440cc2b3ba06d48d349259",
+      "simhash": 5691407401317074932,
+      "tokens": [
+        "gen",
+        "hate",
+        "grows",
+        "reject",
+        "content",
+        "busines",
+        "leaders",
+        "betting",
+        "younger",
+        "consume",
+        "embrace",
+        "powered",
+        "product",
+        "service",
+        "there",
+        "growing",
+        "body",
+        "evidenc",
+        "misread",
+        "target",
+        "audienc",
+        "accordi",
+        "managem",
+        "consult",
+        "firm",
+        "bain",
+        "company"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-23T18:00:00+00:00",
+      "fetched_at": "2026-12-23T18:16:07+00:00",
+      "status": "rejected:spam_or_promo"
     }
   },
   "url_index": {
@@ -34190,7 +34231,8 @@
     "https://medicalxpress.com/news/2026-12-fluorescent-marker-reveals-early-inflammation.html": "a5a107aaae93eeda",
     "https://newatlas.com/marine/vessev-vs12-hydrofoiling-electric-42-passenger-ferry": "94576fb4440eab92",
     "https://phys.org/news/2026-12-uncovering-routine-sonication-preferentially-fragments.html": "6565bea89fd6ca0d",
-    "https://yle.fi/a/74-20263893": "1e4e1b05031a45ce"
+    "https://yle.fi/a/74-20263893": "1e4e1b05031a45ce",
+    "https://fastcompany.com/91663008/gen-zs-hate-for-ai-grows-53-reject-ai-content-says-report": "41e269d11fe0f2cf"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -35168,6 +35210,7 @@
     "4b9f48b6ad044814b0168808485602fc": "a5a107aaae93eeda",
     "824118dd508660fb44c9cba22901f769": "94576fb4440eab92",
     "8631bf2b54230e8e941afb31afca237e": "6565bea89fd6ca0d",
-    "1ca286ecbf01b8cfa65ea4639f63d6a8": "1e4e1b05031a45ce"
+    "1ca286ecbf01b8cfa65ea4639f63d6a8": "1e4e1b05031a45ce",
+    "a916017b93440cc2b3ba06d48d349259": "41e269d11fe0f2cf"
   }
 }
