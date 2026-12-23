@@ -548,6 +548,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "72cd54e3ae0d504f",
+      "idempotency_key": "bd48c27126b04bca14d869ca",
+      "media_id": "18123798434319310",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhSy1S4oH3c",
+      "rubric": "ai_news",
+      "title": "Quoting Artificial Analysis",
+      "text": "🤖 Новости ИИ\n\nAnthropic представила модели Claude Opus 5.6 и Sonnet 5.6. Версия Opus 5.6 возглавила рейтинг Artificial Analysis с результатом 65 баллов, обойдя предыдущего лидера Fable 5.2. \n\nНовинка демонстрирует повышенную производительность при сниженной стоимости задач. Даже в режиме низких вычислительных затрат Opus 5.6 превосходит показатели Opus 5.5 в максимальной конфигурации.\n\nИсточник: https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "source_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source_name": "Simon Willison's Weblog",
+      "published_at": "2026-12-23T14:01:19+00:00",
+      "published_local_hour": 17,
+      "format_name": "practical_takeaway",
+      "content_hash": "f715d7965f55919085cf105636aefbd1",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -699,6 +719,12 @@
       "media_id": "18662757340060878",
       "published_at": "2026-12-23T13:16:19+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "bd48c27126b04bca14d869ca": {
+      "media_id": "18123798434319310",
+      "published_at": "2026-12-23T14:01:19+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
