@@ -525,13 +525,21 @@ class PostGenerator:
                 if not valid:
                     logger.warning("Сгенерированный пост по %s отклонён валидатором (%s)", item.id, v_err)
                     return None
+                min_ed = float(self.config.style.get("min_editorial_score", 8.0))
                 ed_ok, ed_score, ed_err = evaluate_editorial_quality(
                     generated_text,
                     rubric=rubric,
                     payload_scores=payload.get("scores"),
-                    min_score=float(self.config.style.get("min_editorial_score", 8.0)),
+                    min_score=min_ed,
                 )
-                if not ed_ok:
+                # Near-miss по средней оценке: не режем до шеф-редактора —
+                # итоговый порог 8.5 остаётся у слоя 2 после правки текста.
+                salvageable_near_miss = (
+                    (not ed_ok)
+                    and ed_err.startswith("editorial_score_below_threshold")
+                    and ed_score >= 8.0
+                )
+                if not ed_ok and not salvageable_near_miss:
                     logger.warning(
                         "Пост по %s отклонён редакционным контролем (оценка %.2f/10: %s)",
                         item.id,
@@ -539,6 +547,12 @@ class PostGenerator:
                         ed_err,
                     )
                     return None
+                if salvageable_near_miss:
+                    logger.info(
+                        "Пост по %s near-miss %.2f/10 → передаём шеф-редактору на правку",
+                        item.id,
+                        ed_score,
+                    )
                 # Слой 2: независимый аудит шеф-редактором (орфография, дата события, анти-штамп, topic_tag)
                 rev_ok, rev_text, rev_score, rev_tag, rev_date, rev_err = self._run_independent_editor_review(
                     draft_text=generated_text,

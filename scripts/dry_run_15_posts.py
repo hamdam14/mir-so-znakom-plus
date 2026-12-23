@@ -89,12 +89,15 @@ def main() -> None:
     cfg = load_config(root_dir=ROOT)
     cfg.raw["project"]["dry_run"] = True
     # Free-tier Gemini: больше попыток на строгий отбор, без платных моделей
-    cfg.raw["llm"]["free_tier_guards"]["max_requests_per_run"] = 180
+    cfg.raw["llm"]["free_tier_guards"]["max_requests_per_run"] = 200
     cfg.raw["llm"]["free_tier_guards"]["max_requests_per_day"] = 250
     cfg.raw["llm"]["min_seconds_between_calls"] = 1.2
+    # Больше LLM-скоринга кандидатов в изолированном прогоне (не трогает production config)
+    cfg.raw["filtering"]["max_llm_scoring_batches_per_run"] = 4
+    cfg.raw["collection"]["max_candidates_per_run"] = 120
     # Для dry-run приёмки чуть шире окно свежести кандидатов (редактор всё равно режет stale)
     cfg.raw["collection"]["max_article_age_hours"] = max(
-        36, int(cfg.raw.get("collection", {}).get("max_article_age_hours", 36))
+        48, int(cfg.raw.get("collection", {}).get("max_article_age_hours", 36))
     )
 
     with tempfile.TemporaryDirectory() as td:
