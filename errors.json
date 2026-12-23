@@ -930,6 +930,20 @@
       "severity": "warning",
       "message": "Источник robot_report (The Robot Report) недоступен 110 раз(а) подряд: HTTP 403",
       "details": {}
+    },
+    {
+      "timestamp": "2026-12-23T00:31:09+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 111 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-23T00:31:12+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник who_news (World Health Organization (WHO)) недоступен 3 раз(а) подряд: HTTP 500",
+      "details": {}
     }
   ]
 }
