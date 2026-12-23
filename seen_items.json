@@ -31918,6 +31918,39 @@
       "published_at": "2026-12-23T17:00:04+00:00",
       "fetched_at": "2026-12-23T17:01:02+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "5805e81a2358b0f8": {
+      "id": "5805e81a2358b0f8",
+      "source_id": "retail_dive",
+      "title": "J.C. Penney falls further behind as Q3 sales plummet",
+      "canonical_url": "https://retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692",
+      "content_hash": "f7226ee408bee401ca1ed5e90395f3a9",
+      "simhash": 11527972952990530546,
+      "tokens": [
+        "penney",
+        "falls",
+        "further",
+        "behind",
+        "sales",
+        "plummet",
+        "departm",
+        "store",
+        "holiday",
+        "season",
+        "started",
+        "strong",
+        "though",
+        "higher",
+        "black",
+        "friday",
+        "compare",
+        "last",
+        "year"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-23T17:02:00+00:00",
+      "fetched_at": "2026-12-23T17:04:24+00:00",
+      "status": "rejected:clickbait_or_offtopic"
     }
   },
   "url_index": {
@@ -32863,7 +32896,8 @@
     "https://github.com/apoorvdarshan/fud-ai": "9e1f7003a1df4cec",
     "https://medicalxpress.com/news/2026-12-skin-mites-awaken-immune-cells.html": "f6b195ea3b33ea50",
     "https://medicalxpress.com/news/2026-12-secreted-protein-biomarkers-enable-early.html": "38aaea80ae153f93",
-    "https://phys.org/news/2026-12-ai-lymphoma-dogs.html": "0d334e29fdfdee39"
+    "https://phys.org/news/2026-12-ai-lymphoma-dogs.html": "0d334e29fdfdee39",
+    "https://retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692": "5805e81a2358b0f8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -33808,6 +33842,7 @@
     "5f4003861ee2a3ca824a3946d4abf812": "9e1f7003a1df4cec",
     "76fb6347210d1325605367efc20df598": "f6b195ea3b33ea50",
     "101453b9a2d6d973b136ba4bfb9aa815": "38aaea80ae153f93",
-    "585f635b31901b5173a03373cc89193c": "0d334e29fdfdee39"
+    "585f635b31901b5173a03373cc89193c": "0d334e29fdfdee39",
+    "f7226ee408bee401ca1ed5e90395f3a9": "5805e81a2358b0f8"
   }
 }
