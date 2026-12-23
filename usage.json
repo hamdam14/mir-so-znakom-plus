@@ -1,31 +1,31 @@
 {
   "daily": {
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_read_calls": 85
+    },
     "2026-12-21": {
-      "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
       "threads_publish_calls": 14,
-      "quota_pauses": 33,
+      "llm_requests": 151,
       "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
       "threads_read_calls": 38
     },
     "2026-12-23": {
-      "llm_requests": 0,
-      "llm_input_tokens": 0,
-      "llm_cache_hits": 0,
+      "llm_input_tokens": 6882,
       "threads_publish_calls": 0,
+      "llm_requests": 5,
+      "llm_output_tokens": 1699,
+      "llm_cache_hits": 0,
       "quota_pauses": 0,
-      "llm_output_tokens": 0,
-      "threads_read_calls": 23
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85
+      "threads_read_calls": 24
     }
   },
   "llm_cache": {
@@ -956,12 +956,32 @@
     "3c25e1bd1472b615205de6dabaaebd3f": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-22\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Запуск каталога Open UI с образцами интерфейсов под задачи разработчиков и ИИ-агентов выявил спрос на стандартизированные компоненты для нейросетевых интерфейсов.\\n\\nПерспективная ниша — создание платных библиотек готовых UI-паттернов для локальных генеративных приложений. Монетизация строится на разовой покупке наборов или подписке для разработчиков софта.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 9,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-22T21:01:27+00:00"
+    },
+    "c4c829fc18966574f55e10f5d2e15bc7": {
+      "value": "[\n  {\n    \"id\": \"77a2e41b5ac149e9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока тестируется в рамках разработки медицинских инструментов.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5857b25dd3d51f4f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ab29ee90efda67ad\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал содержит вымышленные или неактуальные данные о несуществующих версиях (GPT-6.3), признак спама/промо.\"\n  },\n  {\n    \"id\": \"d6f0ee9cb5ee1128\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2a888c4b8849e6b0\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"249851adaa41e1e1\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость носит чисто корпоративный/офисный характер открытия филиала, малоинтересна широкой аудитории.\"\n  },\n  {\n    \"id\": \"ecfbe606773b2a5c\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5d972f92fcbd5bee\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тяжелая гуманитарная ситуация и нехватка средств, не подходит под критерий позитивных новостей.\"\n  },\n  {\n    \"id\": \"9dabc211f8867c7a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"fe6a96df9e60e7f2\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Развенчание трендов из соцсетей, скорее критический разбор, а не позитивная научная новость.\"\n  }\n]",
+      "cached_at": "2026-12-23T04:16:14+00:00"
+    },
+    "12d54de4a9f0e001d039b4cb3995a047": {
+      "value": "{\"text\": \"Исследователи разработали ИИ-инструмент, который подбирает тактику лечения по анамнезу похожих пациентов. Врач вводит показатели человека с высоким риском инсульта, а система ищет в базе истории с более благополучным исходом и успешные схемы терапии.\\n\\nТехнология пока тестируется в рамках медицинских разработок.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T04:16:15+00:00"
+    },
+    "e0aedb3f8b737da047e61f174e304574": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Исследователи создали ИИ-инструмент для персонализации планов лечения сердечно-сосудистых заболеваний. Врач вводит показатели пациента с высоким риском, а система анализирует тысячи историй болезней с похожим анамнезом.\\n\\nАлгоритм находит случаи с более низким прогнозом риска и помогает подобрать реалистичные цели терапии и эффективные препараты. Технология проходит этап тестирования.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T04:16:17+00:00"
+    },
+    "3f9a22fd675008aa954e5884b1452218": {
+      "value": "{\"text\": \"Инженеры SpaceX впервые поймали огромный ускоритель Super Heavy с помощью механических «рук» стартовой башни прямо в воздухе. Эта технология позволяет отказаться от посадочных опор на самой ракете и сэкономить тонны полезного веса.\\n\\nПока система отработана только для первой ступени, но в планах компании распространить такой подход и на верхний корабль Starship, сократив время между пусками до одного часа.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T04:16:20+00:00"
+    },
+    "6f8afdc585e5f449acb4959496a25e3e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"SpaceX впервые поймала ускоритель Super Heavy с помощью механических «рук» стартовой башни. Такой метод позволяет отказаться от посадочных опор на ступени и сэкономить массу полезного веса.\\n\\nВ дальнейшем компания планирует применить аналогичный подход и для верхнего корабля Starship, чтобы существенно сократить время подготовки ракет к новым пускам.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T04:16:24+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 148,
-      "estimated_minutes": 148
+      "runs": 149,
+      "estimated_minutes": 149
     }
   }
 }
