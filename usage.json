@@ -2,30 +2,30 @@
   "daily": {
     "2026-12-21": {
       "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
       "threads_read_calls": 38,
-      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
       "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33
+      "llm_requests": 151,
+      "llm_cache_hits": 50
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 19697,
+      "threads_read_calls": 37,
+      "threads_publish_calls": 0,
+      "quota_pauses": 38,
+      "llm_input_tokens": 82806,
+      "llm_requests": 59,
+      "llm_cache_hits": 0
     },
     "2026-12-22": {
       "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
       "threads_read_calls": 85,
-      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
       "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 18747,
-      "threads_publish_calls": 0,
-      "threads_read_calls": 36,
-      "llm_requests": 58,
-      "llm_input_tokens": 81109,
-      "llm_cache_hits": 0,
-      "quota_pauses": 38
+      "llm_requests": 81,
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -1188,12 +1188,16 @@
     "02098445cbe3b9a1f1ea0dded4482fc4": {
       "value": "[\n  {\n    \"id\": \"3cba4bb52e54210c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока лабораторное исследование фундаментальной физики\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9ba98ec32e4ebed0\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Коммерческий запуск планируется в ближайшее время\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6da3e6ca87e57fcc\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Эксперимент проведен на мышах\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"45e97f09b709525c\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рецензия на книгу, а не новость о прорыве или практическом применении\"\n  },\n  {\n    \"id\": \"94a97a54b49982ab\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мнение/совет психолога, не новость науки или позитивных изменений\"\n  },\n  {\n    \"id\": \"3f9b5f2ba44c3d1b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"573481f45c6a04f9\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8c76ee37e7162686\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Социальное исследование с уклоном в негатив/проблемы на рабочем месте\"\n  },\n  {\n    \"id\": \"93132d1f3f358f65\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-23T07:16:15+00:00"
+    },
+    "8c303b2dde99c88a431657b6b774ae53": {
+      "value": "[\n  {\n    \"id\": \"3cba4bb52e54210c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока лабораторное открытие физического эффекта\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6f1f342f23885ed3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3f9b5f2ba44c3d1b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"573481f45c6a04f9\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"93132d1f3f358f65\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"669ec66fc67920ce\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ff3733046eded81b\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика здоровья детей и нарушений не подходит под формат позитивного медиа\"\n  },\n  {\n    \"id\": \"7b6d628811ed7be0\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная новость о рисках смертельных заболеваний\"\n  },\n  {\n    \"id\": \"5eb27aafc454c613\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 55,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Медицинский негатив, боли и опиоиды\"\n  }\n]",
+      "cached_at": "2026-12-23T07:31:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 161,
-      "estimated_minutes": 161
+      "runs": 162,
+      "estimated_minutes": 162
     }
   }
 }
