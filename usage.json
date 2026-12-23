@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 39731,
-      "quota_pauses": 41,
-      "threads_read_calls": 51,
-      "llm_requests": 127,
-      "threads_publish_calls": 2,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 181929
-    },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
+      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
       "llm_cache_hits": 50,
-      "llm_input_tokens": 201798
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 196407,
+      "threads_publish_calls": 2,
+      "llm_cache_hits": 0,
+      "quota_pauses": 41,
+      "llm_requests": 137,
+      "llm_output_tokens": 42515,
+      "threads_read_calls": 51
     }
   },
   "llm_cache": {
@@ -1464,12 +1464,52 @@
     "064f3e06056023b5380d996b52cc163e": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Малый бизнес\",\n  \"corrected_text\": \"Корпоративные ИИ-агенты часто ошибаются при работе с большими базами данных, а неточный поиск приводит к перерасходу токенов. Решением для B2B станет услуга по профессиональной индексации и оптимизации закрытых баз знаний для локальных моделей.\\n\\nМонетизация строится на разовом аудите архитектуры данных и настройке алгоритмов поиска. Это позволяет компаниям снизить затраты на вычислительные мощности и повысить точность ответов.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 9,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-23T10:32:21+00:00"
+    },
+    "b0feab37b3da15d4dfc29966f8984da4": {
+      "value": "[\n  {\n    \"id\": \"88909e9b17ffe3fc\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5d95873da70337bd\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"76aaa7649f0ffb39\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная техническая заметка для широкой аудитории.\"\n  },\n  {\n    \"id\": \"b6be9fa0e3793d11\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"cbde9981486ca4e0\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"547cf0394f8acb68\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Малозначительный апдейт технического плагина.\"\n  },\n  {\n    \"id\": \"5c70875fa2a2898d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 5,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Технический лог обновления библиотеки, не представляет интереса для широкой аудитории.\"\n  },\n  {\n    \"id\": \"0768da8318ad46fe\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9c33ff652f5c069b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал сфокусирован на экологической проблеме и негативе, а не на позитивных изменениях.\"\n  },\n  {\n    \"id\": \"48e9fbed68447607\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о нарушении экологических норм и скандале, не соответствует формату позитивного медиа.\"\n  }\n]",
+      "cached_at": "2026-12-23T10:46:17+00:00"
+    },
+    "b736c69451a6b0a8cd92a42f59caa995": {
+      "value": "{\"text\": \"В Перу сошел мощный оползень, засыпавший автомобили и автобусы на горной трассе. Погибли не менее 23 человек, включая пятерых детей, сообщили спасательные службы.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 2, \"credibility\": 2, \"interest\": 1, \"usefulness\": 1, \"naturalness\": 5}, \"reject_reason\": \"Это трагическая новость о гибели людей в результате оползня в Перу. Событие полностью противоречит критериям рубрики 'Хорошие новости', так как не содержит позитивного результата или спасения.\"}",
+      "cached_at": "2026-12-23T10:46:22+00:00"
+    },
+    "94889c0ca2f8c74f9df5bb3f346808e6": {
+      "value": "{\"text\": \"Инженеры Anthropic полностью отказались от ручного написания кода. По словам Бориса Черни, за пятнадцать месяцев доля кода, создаваемого ИИ для внутренних проектов компании, выросла с нескольких процентов до почти ста.\\n\\nНа фоне автоматизации процесса команда перестала составлять долгосрочные дорожные карты. Вместо полугодовых планов разработка перешла на непрерывную итерацию продуктов.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T10:46:34+00:00"
+    },
+    "d42a247b9608043f28d36e12158b7fa4": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Инженеры Anthropic практически полностью перешли на написание кода с помощью ИИ. По словам Бориса Черни, за 15 месяцев доля кода, создаваемого Claude для внутренних проектов, выросла с нескольких процентов до почти 100%. \\n\\nИз-за высокой скорости автоматизации команда отказалась от долгосрочных дорожных карт. Теперь разработка сфокусирована на непрерывной итерации и быстрой проверке новых идей.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:46:47+00:00"
+    },
+    "ee5c337eb71b2ab9babcbaa1726098a4": {
+      "value": "{\n  \"text\": \"Смартфон Violet Phone за 99 долларов позволяет менять работу интерфейса с помощью текстовых запросов к ИИ. Вместо классических настроек пользователь описывает желаемую функцию, а система самостоятельно переписывает код нужного приложения.\\n\\nЭто не привычная ОС, а проект на стадии раннего доступа, где софт собирается на лету. Устройство работает на базе открытой VioletOS, позволяя модифицировать почти все системные элементы через простую команду.\",\n  \"format\": \"problem_solution\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:47:00+00:00"
+    },
+    "047c76875526d867aea3ccb8a07ab222": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Смартфон Violet Phone за 99 долларов позволяет менять интерфейс через текстовые запросы к ИИ. Вместо стандартных настроек пользователь описывает желаемую функцию, а система переписывает код приложения. Проект на базе открытой VioletOS находится в стадии раннего доступа и дает возможность модифицировать системные элементы с помощью простых команд.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:47:13+00:00"
+    },
+    "cae615ed6d003e1335dba436956aec13": {
+      "value": "{\n  \"text\": \"Более 140 молодых воинов масаи отказались от охоты на львов ради участия в седьмых Олимпийских играх масаи. Вместо традиционного испытания силы на хищниках теперь они соревнуются в беге, прыжках и метании копья на точность.\\n\\nЭтот турнир помогает сохранять популяцию львов в экосистеме Амбосели. Спорт стал способом доказать свою доблесть, не причиняя вреда редким животным.\",\n  \"format\": \"fact_story\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:47:26+00:00"
+    },
+    "d69178a017c9b1da3eec992ae2270b81": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-22\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"Более 140 молодых воинов масаи приняли участие в седьмых Олимпийских играх в экосистеме Амбосели. Вместо традиционной охоты на львов участники соревнуются в беге, прыжках и метании копья. Турнир стал способом доказать свою доблесть, не причиняя вреда редким хищникам.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:47:40+00:00"
+    },
+    "cc77b4dbce9d9acbcd434ddde9e578de": {
+      "value": "{\"text\": \"Anthropic выпустила обновленные модели Claude Opus 5.6 и Sonnet 5.6. Версия Opus 5.6 заняла первую строчку в рейтинге Artificial Analysis, набрав 65 баллов по шкале интеллекта.\\n\\nНовинка показывает более высокую производительность при меньшей стоимости выполнения задач в сравнении с предыдущим лидером Fable 5.2. Даже на низком уровне усилий Opus 5.6 превосходит показатели прошлой версии Opus 5.5 в максимальной конфигурации.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T10:47:53+00:00"
+    },
+    "c144b4de8d9165aa2333dcdd4a87f12f": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-21\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Anthropic представила модели Claude Opus 5.6 и Sonnet 5.6. Версия Opus 5.6 возглавила рейтинг Artificial Analysis с результатом 65 баллов, обойдя предыдущего лидера Fable 5.2. \\n\\nНовинка демонстрирует повышенную производительность при сниженной стоимости задач. Даже в режиме низких вычислительных затрат Opus 5.6 превосходит показатели Opus 5.5 в максимальной конфигурации.\",\n  \"scores\": {\n    \"relevance\": 10,\n    \"credibility\": 10,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:48:06+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 175,
-      "estimated_minutes": 175
+      "runs": 176,
+      "estimated_minutes": 176
     }
   }
 }
