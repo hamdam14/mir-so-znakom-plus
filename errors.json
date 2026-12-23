@@ -1644,6 +1644,13 @@
       "severity": "warning",
       "message": "Источник robot_report (The Robot Report) недоступен 179 раз(а) подряд: HTTP 403",
       "details": {}
+    },
+    {
+      "timestamp": "2026-12-23T17:16:23+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 180 раз(а) подряд: HTTP 403",
+      "details": {}
     }
   ]
 }
