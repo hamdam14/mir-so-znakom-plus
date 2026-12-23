@@ -1,695 +1,1794 @@
-# ==============================================================================
-# Конфигурация источников новостей для проекта «Мир со знаком плюс»
-# Все включённые (enabled: true) источники проверены на фактическую доступность
-# (HTTP 200 и валидные свежие записи) 21.12.2026.
-#
-# Чтобы добавить, отключить или изменить приоритет источника — отредактируйте
-# этот файл. Изменения в коде не требуются.
-# ==============================================================================
-
+# M1R NEWS 2.0 sources — auto-managed catalog
+version: 3
+spec: docs/M1R_NEWS_2_0_SPEC.md
+notes: Telegram-каналы из §3 — кандидаты. Контент из Telegram не собираем без лицензии. Медиа всегда проходит license gate
+  отдельно от RSS/OG.
 sources:
-  # --------------------------------------------------------------------------
-  # РУБРИКА: ХОРОШИЕ НОВОСТИ МИРА (good_news) — 13 активных проверенных источников
-  # --------------------------------------------------------------------------
-  - id: goodnewsnetwork
-    name: "Good News Network"
-    type: rss
-    url: "https://www.goodnewsnetwork.org/feed/"
-    rubric_hint: good_news
-    language: en
-    priority: 10
-    is_primary_source: false
-    enabled: true
-
-  - id: reasons_to_be_cheerful
-    name: "Reasons to be Cheerful"
-    type: rss
-    url: "https://reasonstobecheerful.world/feed/"
-    rubric_hint: good_news
-    language: en
-    priority: 10
-    is_primary_source: false
-    enabled: true
-
-  - id: goodgoodgood
-    name: "Good Good Good"
-    type: rss
-    url: "https://www.goodgoodgood.co/articles/rss.xml"
-    rubric_hint: good_news
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  - id: happy_eco_news
-    name: "Happy Eco News"
-    type: rss
-    url: "https://happyeconews.com/feed/"
-    rubric_hint: good_news
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: optimist_daily
-    name: "The Optimist Daily"
-    type: rss
-    url: "https://www.optimistdaily.com/feed/"
-    rubric_hint: good_news
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: guardian_upside
-    name: "The Guardian — The Upside"
-    type: rss
-    url: "https://www.theguardian.com/world/series/the-upside/rss"
-    rubric_hint: good_news
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: our_world_in_data
-    name: "Our World in Data"
-    type: rss
-    url: "https://ourworldindata.org/atom.xml"
-    rubric_hint: good_news
-    language: en
-    priority: 10
-    is_primary_source: true
-    enabled: true
-
-  - id: who_news
-    name: "World Health Organization (WHO)"
-    type: rss
-    url: "https://www.who.int/rss-feeds/news-english.xml"
-    rubric_hint: good_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: mongabay
-    name: "Mongabay Conservation News"
-    type: rss
-    url: "https://news.mongabay.com/feed/"
-    rubric_hint: good_news
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: sciencedaily_health
-    name: "ScienceDaily — Health & Medicine"
-    type: rss
-    url: "https://www.sciencedaily.com/rss/health_medicine.xml"
-    rubric_hint: good_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: sciencedaily_env
-    name: "ScienceDaily — Earth & Climate"
-    type: rss
-    url: "https://www.sciencedaily.com/rss/earth_climate.xml"
-    rubric_hint: good_news
-    language: en
-    priority: 8
-    is_primary_source: true
-    enabled: true
-
-  - id: phys_biology
-    name: "Phys.org — Biology & Nature"
-    type: rss
-    url: "https://phys.org/rss-feed/biology-news/"
-    rubric_hint: good_news
-    language: en
-    priority: 8
-    is_primary_source: true
-    enabled: true
-
-  - id: medicalxpress
-    name: "Medical Xpress"
-    type: rss
-    url: "https://medicalxpress.com/rss-feed/"
-    rubric_hint: good_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: nature_news
-    name: "Nature Journal"
-    type: rss
-    url: "https://www.nature.com/nature.rss"
-    rubric_hint: good_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  # Отключённый источник: при проверке 21.12.2026 сервер возвращает HTTP 403 (защита Cloudflare)
-  - id: positive_news
-    name: "Positive News (временно недоступен: HTTP 403)"
-    type: rss
-    url: "https://www.positive.news/feed/"
-    rubric_hint: good_news
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: false
-
-  # --------------------------------------------------------------------------
-  # РУБРИКА: ИННОВАЦИИ (innovations) — 16 активных проверенных источников
-  # --------------------------------------------------------------------------
-  - id: nasa_news
-    name: "NASA News Releases"
-    type: rss
-    url: "https://www.nasa.gov/news-release/feed/"
-    rubric_hint: innovations
-    language: en
-    priority: 10
-    is_primary_source: true
-    enabled: true
-
-  - id: nasa_tech
-    name: "NASA Technology"
-    type: rss
-    url: "https://www.nasa.gov/technology/feed/"
-    rubric_hint: innovations
-    language: en
-    priority: 10
-    is_primary_source: true
-    enabled: true
-
-  - id: esa_top
-    name: "European Space Agency (ESA)"
-    type: rss
-    url: "https://www.esa.int/rssfeed/TopNews"
-    rubric_hint: innovations
-    language: en
-    priority: 10
-    is_primary_source: true
-    enabled: true
-
-  - id: mit_news
-    name: "MIT News"
-    type: rss
-    url: "https://news.mit.edu/rss/feed"
-    rubric_hint: innovations
-    language: en
-    priority: 10
-    is_primary_source: true
-    enabled: true
-
-  - id: mit_tech_review
-    name: "MIT Technology Review"
-    type: rss
-    url: "https://www.technologyreview.com/feed/"
-    rubric_hint: innovations
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  - id: phys_tech
-    name: "Phys.org — Technology"
-    type: rss
-    url: "https://phys.org/rss-feed/technology-news/"
-    rubric_hint: innovations
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: phys_space
-    name: "Phys.org — Space"
-    type: rss
-    url: "https://phys.org/rss-feed/space-news/"
-    rubric_hint: innovations
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: techxplore
-    name: "Tech Xplore"
-    type: rss
-    url: "https://techxplore.com/rss-feed/"
-    rubric_hint: innovations
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: new_atlas
-    name: "New Atlas"
-    type: rss
-    url: "https://newatlas.com/index.rss"
-    rubric_hint: innovations
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  - id: ieee_spectrum
-    name: "IEEE Spectrum"
-    type: rss
-    url: "https://spectrum.ieee.org/feeds/feed.rss"
-    rubric_hint: innovations
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: sciencedaily_tech
-    name: "ScienceDaily — Matter & Energy"
-    type: rss
-    url: "https://www.sciencedaily.com/rss/matter_energy.xml"
-    rubric_hint: innovations
-    language: en
-    priority: 8
-    is_primary_source: true
-    enabled: true
-
-  - id: cleantechnica
-    name: "CleanTechnica"
-    type: rss
-    url: "https://cleantechnica.com/feed/"
-    rubric_hint: innovations
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: electrek
-    name: "Electrek"
-    type: rss
-    url: "https://electrek.co/feed/"
-    rubric_hint: innovations
-    language: en
-    priority: 7
-    is_primary_source: false
-    enabled: false
-
-  - id: interesting_eng
-    name: "Interesting Engineering"
-    type: rss
-    url: "https://interestingengineering.com/rss"
-    rubric_hint: innovations
-    language: en
-    priority: 7
-    is_primary_source: false
-    enabled: false
-
-  - id: space_com
-    name: "Space.com"
-    type: rss
-    url: "https://www.space.com/feeds/all"
-    rubric_hint: innovations
-    language: en
-    priority: 7
-    is_primary_source: false
-    enabled: true
-
-  - id: ars_science
-    name: "Ars Technica — Science"
-    type: rss
-    url: "https://feeds.arstechnica.com/arstechnica/science"
-    rubric_hint: innovations
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: nplus1
-    name: "N+1 (Наука и технологии)"
-    type: rss
-    url: "https://nplus1.ru/rss"
-    rubric_hint: innovations
-    language: ru
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  # --------------------------------------------------------------------------
-  # РУБРИКА: НОВОСТИ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА (ai_news) — 18 активных источников
-  # --------------------------------------------------------------------------
-  - id: openai_news
-    name: "OpenAI News"
-    type: rss
-    url: "https://openai.com/news/rss.xml"
-    rubric_hint: ai_news
-    language: en
-    priority: 10
-    is_primary_source: true
-    enabled: true
-
-  - id: anthropic_news_feed
-    name: "Anthropic News (RSS-зеркало официального сайта)"
-    type: rss
-    url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"
-    rubric_hint: ai_news
-    language: en
-    priority: 10
-    is_primary_source: true
-    enabled: true
-
-  - id: anthropic_research_feed
-    name: "Anthropic Research (RSS-зеркало)"
-    type: rss
-    url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml"
-    rubric_hint: ai_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: deepmind_blog
-    name: "Google DeepMind Blog"
-    type: rss
-    url: "https://deepmind.google/blog/rss.xml"
-    rubric_hint: ai_news
-    language: en
-    priority: 10
-    is_primary_source: true
-    enabled: true
-
-  - id: google_ai_blog
-    name: "Google AI Blog"
-    type: rss
-    url: "https://blog.google/technology/ai/rss/"
-    rubric_hint: ai_news
-    language: en
-    priority: 10
-    is_primary_source: true
-    enabled: true
-
-  - id: huggingface_blog
-    name: "Hugging Face Blog"
-    type: rss
-    url: "https://huggingface.co/blog/feed.xml"
-    rubric_hint: ai_news
-    language: en
-    priority: 10
-    is_primary_source: true
-    enabled: true
-
-  - id: ollama_blog
-    name: "Ollama Blog"
-    type: rss
-    url: "https://ollama.com/blog/rss.xml"
-    rubric_hint: ai_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: microsoft_research
-    name: "Microsoft Research Blog"
-    type: rss
-    url: "https://www.microsoft.com/en-us/research/feed/"
-    rubric_hint: ai_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: nvidia_ai
-    name: "NVIDIA Blog"
-    type: rss
-    url: "https://blogs.nvidia.com/feed/"
-    rubric_hint: ai_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: aws_ml
-    name: "AWS Machine Learning Blog"
-    type: rss
-    url: "https://aws.amazon.com/blogs/machine-learning/feed/"
-    rubric_hint: ai_news
-    language: en
-    priority: 8
-    is_primary_source: true
-    enabled: true
-
-  - id: meta_engineering
-    name: "Meta Engineering"
-    type: rss
-    url: "https://engineering.fb.com/feed/"
-    rubric_hint: ai_news
-    language: en
-    priority: 8
-    is_primary_source: true
-    enabled: true
-
-  - id: bair_blog
-    name: "Berkeley AI Research (BAIR)"
-    type: rss
-    url: "https://bair.berkeley.edu/blog/feed.xml"
-    rubric_hint: ai_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: github_blog_ai
-    name: "GitHub Blog — AI & ML"
-    type: rss
-    url: "https://github.blog/ai-and-ml/feed/"
-    rubric_hint: ai_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: simon_willison
-    name: "Simon Willison's Weblog"
-    type: rss
-    url: "https://simonwillison.net/atom/everything/"
-    rubric_hint: ai_news
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  - id: techcrunch_ai
-    name: "TechCrunch — AI"
-    type: rss
-    url: "https://techcrunch.com/category/artificial-intelligence/feed/"
-    rubric_hint: ai_news
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: theverge_ai
-    name: "The Verge — AI"
-    type: rss
-    url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-    rubric_hint: ai_news
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: product_hunt
-    name: "Product Hunt"
-    type: rss
-    url: "https://www.producthunt.com/feed"
-    rubric_hint: ai_news
-    language: en
-    priority: 7
-    is_primary_source: false
-    enabled: true
-
-  - id: habr_ai
-    name: "Хабр — Искусственный интеллект"
-    type: rss
-    url: "https://habr.com/ru/rss/hubs/artificial_intelligence/articles/all/"
-    rubric_hint: ai_news
-    language: ru
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: hacker_news_api
-    name: "Hacker News (Official Firebase API)"
-    type: hn_api
-    url: "https://hacker-news.firebaseio.com/v0/topstories.json"
-    rubric_hint: ai_news
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-    params:
-      min_score: 120
-      max_scan: 35
-
-  - id: github_trending_ai
-    name: "GitHub Open-Source AI (Official Search API)"
-    type: github_api
-    url: "https://api.github.com/search/repositories"
-    rubric_hint: ai_news
-    language: en
-    priority: 5
-    is_primary_source: false
-    enabled: true
-    params:
-      query: "topic:ai stars:>300"
-      lookback_days: 7
-      per_page: 4
-
-  # --------------------------------------------------------------------------
-  # РАСШИРЕНИЕ ИСТОЧНИКОВ: МЕЖДУНАРОДНЫЕ СМИ, НАУКА, ЭКОЛОГИЯ, РОБОТОТЕХНИКА,
-  # ЭНЕРГЕТИКА, БИЗНЕС, E-COMMERCE, СТАРТАПЫ И ПОТРЕБИТЕЛЬСКИЕ ТРЕНДЫ
-  # (все проверены HTTP 200 + валидный RSS 21.12.2026)
-  # --------------------------------------------------------------------------
-  - id: bbc_science_env
-    name: "BBC Science & Environment"
-    type: rss
-    url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
-    rubric_hint: good_news
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  - id: un_news
-    name: "UN News"
-    type: rss
-    url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
-    rubric_hint: good_news
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: electrek_ev
-    name: "Electrek (EV & Clean Energy)"
-    type: rss
-    url: "https://electrek.co/feed/"
-    rubric_hint: innovations
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  - id: robot_report
-    name: "The Robot Report"
-    type: rss
-    url: "https://www.therobotreport.com/feed/"
-    rubric_hint: innovations
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  - id: naked_science
-    name: "Naked Science"
-    type: rss
-    url: "https://naked-science.ru/feed"
-    rubric_hint: innovations
-    language: ru
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: ars_tech
-    name: "Ars Technica — Technology"
-    type: rss
-    url: "https://feeds.arstechnica.com/arstechnica/technology-lab"
-    rubric_hint: ai_news
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  # --------------------------------------------------------------------------
-  # РУБРИКА: БИЗНЕС-ИДЕИ И РЫНОЧНЫЕ ТРЕНДЫ (business_idea — не только ИИ!)
-  # Онлайн-бизнес, e-commerce, локальные услуги, микро-SaaS, потребительские ниши
-  # --------------------------------------------------------------------------
-  - id: tc_startups
-    name: "TechCrunch — Startups"
-    type: rss
-    url: "https://techcrunch.com/category/startups/feed/"
-    rubric_hint: business_idea
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  - id: tc_commerce
-    name: "TechCrunch — Commerce & E-commerce"
-    type: rss
-    url: "https://techcrunch.com/category/commerce/feed/"
-    rubric_hint: business_idea
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  - id: retail_dive
-    name: "Retail Dive"
-    type: rss
-    url: "https://www.retaildive.com/feeds/news/"
-    rubric_hint: business_idea
-    language: en
-    priority: 9
-    is_primary_source: false
-    enabled: true
-
-  - id: fast_company
-    name: "Fast Company"
-    type: rss
-    url: "https://www.fastcompany.com/latest/rss"
-    rubric_hint: business_idea
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: entrepreneur
-    name: "Entrepreneur"
-    type: rss
-    url: "https://www.entrepreneur.com/latest.rss"
-    rubric_hint: business_idea
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: yc_blog
-    name: "Y Combinator Blog"
-    type: rss
-    url: "https://www.ycombinator.com/blog/rss/"
-    rubric_hint: business_idea
-    language: en
-    priority: 9
-    is_primary_source: true
-    enabled: true
-
-  - id: sifted_eu
-    name: "Sifted — European Startups"
-    type: rss
-    url: "https://sifted.eu/feed"
-    rubric_hint: business_idea
-    language: en
-    priority: 8
-    is_primary_source: false
-    enabled: true
-
-  - id: habr_business
-    name: "Habr — Продукты и бизнес"
-    type: rss
-    url: "https://habr.com/ru/rss/hubs/pm/articles/all/"
-    rubric_hint: business_idea
-    language: ru
-    priority: 8
-    is_primary_source: false
-    enabled: true
+- type: rss
+  language: ru
+  priority: 8
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - business
+  - startups
+  params: {}
+  id: vc_ru
+  name: VC.ru
+  url: https://vc.ru/rss
+  rubric_hint: business_news
+- type: rss
+  language: ru
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - tech
+  - ai
+  params: {}
+  id: habr_all
+  name: Habr
+  url: https://habr.com/ru/rss/articles/?fl=ru
+  rubric_hint: ai_news
+- type: rss
+  language: ru
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - business
+  params: {}
+  id: habr_business
+  name: Habr — Бизнес
+  url: https://habr.com/ru/rss/hubs/business/?fl=ru
+  rubric_hint: business_news
+- type: rss
+  language: ru
+  priority: 8
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - games
+  - culture
+  params: {}
+  id: dtf_rss
+  name: DTF
+  url: https://dtf.ru/rss
+  rubric_hint: entertainment
+- type: rss
+  language: ru
+  priority: 7
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: rss
+  terms_notes: SSL certificate verify failed on journal.tinkoff.ru RSS in Actions runners.
+  reliability: 0.85
+  topics:
+  - money
+  - life
+  params: {}
+  id: tjournal
+  name: Т—Ж
+  url: https://journal.tinkoff.ru/rss/
+  rubric_hint: business_news
+- type: rss
+  language: ru
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - trends
+  - business
+  params: {}
+  id: rbc_trends
+  name: РБК Тренды
+  url: https://trends.rbc.ru/trends/rss
+  rubric_hint: business_news
+- type: rss
+  language: ru
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - tech
+  - telegram
+  params: {}
+  id: kod_durova_site
+  name: Код Дурова (сайт)
+  url: https://kod.ru/rss
+  rubric_hint: ai_news
+- type: rss
+  language: ru
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - gadgets
+  - apple
+  params: {}
+  id: iphones_ru
+  name: iPhones.ru
+  url: https://www.iphones.ru/feed
+  rubric_hint: ai_news
+- type: rss
+  language: ru
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - gadgets
+  params: {}
+  id: rozetked
+  name: Rozetked
+  url: https://rozetked.me/rss
+  rubric_hint: ai_news
+- type: rss
+  language: ru
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - howto
+  - tools
+  params: {}
+  id: lifehacker_ru
+  name: Лайфхакер
+  url: https://lifehacker.ru/feed/
+  rubric_hint: ai_tools
+- type: rss
+  language: ru
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - science
+  - wow
+  params: {}
+  id: nplus1
+  name: N+1
+  url: https://nplus1.ru/rss
+  rubric_hint: viral_news
+- type: rss
+  language: ru
+  priority: 8
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - games
+  params: {}
+  id: igromania
+  name: Игромания
+  url: https://www.igromania.ru/rss/news.xml
+  rubric_hint: entertainment
+- type: rss
+  language: ru
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - marketing
+  - brands
+  params: {}
+  id: sostav
+  name: Sostav
+  url: https://www.sostav.ru/rss/
+  rubric_hint: business_news
+- type: rss
+  language: ru
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - marketing
+  params: {}
+  id: adindex
+  name: AdIndex
+  url: https://adindex.ru/rss/
+  rubric_hint: business_news
+- type: rss
+  language: en
+  priority: 4
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: 'Public RSS; понижен приоритет — не доминировать в ленте. Медиа требует отдельной лицензии.'
+  reliability: 0.75
+  topics:
+  - tech
+  - culture
+  params: {}
+  id: the_verge
+  name: The Verge
+  url: https://www.theverge.com/rss/index.xml
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - tech
+  - culture
+  params: {}
+  id: wired
+  name: WIRED
+  url: https://www.wired.com/feed/rss
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - viral
+  - culture
+  params: {}
+  id: mashable
+  name: Mashable
+  url: https://mashable.com/feeds/rss/all
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - gadgets
+  - odd
+  params: {}
+  id: gizmodo
+  name: Gizmodo
+  url: https://gizmodo.com/rss
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - tech
+  - inventions
+  params: {}
+  id: new_atlas
+  name: New Atlas
+  url: https://newatlas.com/index.rss
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - engineering
+  - wow
+  params: {}
+  id: interesting_engineering
+  name: Interesting Engineering
+  url: https://interestingengineering.com/feed
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - design
+  params: {}
+  id: designboom
+  name: Designboom
+  url: https://www.designboom.com/feed/
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - design
+  - products
+  params: {}
+  id: yanko_design
+  name: Yanko Design
+  url: https://www.yankodesign.com/feed/
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - art
+  - wow
+  params: {}
+  id: colossal
+  name: Colossal
+  url: https://www.thisiscolossal.com/feed/
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 8
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - records
+  params: {}
+  id: guinness
+  name: Guinness World Records
+  url: https://www.guinnessworldrecords.com/feed
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - odd
+  params: {}
+  id: oddity_central
+  name: Oddity Central
+  url: https://www.odditycentral.com/feed
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 5
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.55
+  topics:
+  - viral
+  params: {}
+  id: bored_panda
+  name: Bored Panda
+  url: https://www.boredpanda.com/feed/
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - science
+  - culture
+  params: {}
+  id: smithsonian
+  name: Smithsonian Magazine
+  url: https://www.smithsonianmag.com/rss/
+  rubric_hint: good_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - nature
+  params: {}
+  id: national_geographic
+  name: National Geographic
+  url: https://www.nationalgeographic.com/rss.xml
+  rubric_hint: good_news
+- type: rss
+  language: en
+  priority: 4
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: 'Public RSS; понижен приоритет — не доминировать в ленте. Медиа требует отдельной лицензии.'
+  reliability: 0.75
+  topics:
+  - startups
+  - tech
+  params: {}
+  id: techcrunch
+  name: TechCrunch
+  url: https://techcrunch.com/feed/
+  rubric_hint: business_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - tech
+  params: {}
+  id: ars_technica
+  name: Ars Technica
+  url: https://feeds.arstechnica.com/arstechnica/index
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - gadgets
+  params: {}
+  id: engadget
+  name: Engadget
+  url: https://www.engadget.com/rss.xml
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 9
+  is_primary_source: true
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.95
+  topics:
+  - ai
+  params: {}
+  id: openai_news
+  name: OpenAI News
+  url: https://openai.com/news/rss.xml
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 8
+  is_primary_source: true
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - ai
+  params: {}
+  id: anthropic_news
+  name: Anthropic News
+  url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 8
+  is_primary_source: true
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - ai
+  params: {}
+  id: google_ai_blog
+  name: Google AI Blog
+  url: https://blog.google/technology/ai/rss/
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 8
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - ai
+  - tools
+  params: {}
+  id: huggingface_blog
+  name: Hugging Face Blog
+  url: https://huggingface.co/blog/feed.xml
+  rubric_hint: ai_tools
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - ai
+  - devtools
+  params: {}
+  id: github_blog_ai
+  name: GitHub Blog — AI & ML
+  url: https://github.blog/ai-and-ml/feed/
+  rubric_hint: ai_tools
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - business
+  - brands
+  params: {}
+  id: fast_company
+  name: Fast Company
+  url: https://www.fastcompany.com/latest/rss
+  rubric_hint: business_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - business
+  params: {}
+  id: entrepreneur
+  name: Entrepreneur
+  url: https://www.entrepreneur.com/latest.rss
+  rubric_hint: business_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - business
+  params: {}
+  id: forbes
+  name: Forbes
+  url: https://www.forbes.com/innovation/feed/
+  rubric_hint: business_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - business
+  - tech
+  params: {}
+  id: cnbc_tech
+  name: CNBC Tech
+  url: https://www.cnbc.com/id/19854910/device/rss/rss.html
+  rubric_hint: business_news
+- type: rss
+  language: en
+  priority: 5
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.6
+  topics:
+  - business
+  params: {}
+  id: business_insider
+  name: Business Insider
+  url: https://www.businessinsider.com/sai/rss
+  rubric_hint: business_news
+- type: rss
+  language: en
+  priority: 8
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - games
+  - movies
+  params: {}
+  id: ign
+  name: IGN
+  url: https://feeds.feedburner.com/ign/all
+  rubric_hint: entertainment
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - movies
+  - tv
+  params: {}
+  id: variety
+  name: Variety
+  url: https://variety.com/feed/
+  rubric_hint: entertainment
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - games
+  params: {}
+  id: kotaku
+  name: Kotaku
+  url: https://kotaku.com/rss
+  rubric_hint: entertainment
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - games
+  params: {}
+  id: eurogamer
+  name: Eurogamer
+  url: https://www.eurogamer.net/?format=rss
+  rubric_hint: entertainment
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - games
+  params: {}
+  id: pc_gamer
+  name: PC Gamer
+  url: https://www.pcgamer.com/rss/
+  rubric_hint: entertainment
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - games
+  params: {}
+  id: gamesradar
+  name: GamesRadar
+  url: https://www.gamesradar.com/rss/
+  rubric_hint: entertainment
+- type: rss
+  language: en
+  priority: 5
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.55
+  topics:
+  - gaming
+  - culture
+  params: {}
+  id: dexerto
+  name: Dexerto
+  url: https://www.dexerto.com/feed/
+  rubric_hint: entertainment
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: true
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - games
+  params: {}
+  id: steam_news
+  name: Steam News
+  url: https://store.steampowered.com/feeds/news.xml
+  rubric_hint: entertainment
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: BBC RSS for discovery; prefer linking to BBC page. Avoid politics/war.
+  reliability: 0.7
+  topics:
+  - world
+  params: {}
+  id: bbc_news
+  name: BBC News
+  url: https://feeds.bbci.co.uk/news/rss.xml
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - tech
+  params: {}
+  id: guardian_tech
+  name: The Guardian Technology
+  url: https://www.theguardian.com/technology/rss
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 5
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: rss
+  terms_notes: Reuters Agency feed often paywalled/unstable for free use; disabled.
+  reliability: 0.75
+  topics:
+  - business
+  params: {}
+  id: reuters_tech
+  name: Reuters Technology
+  url: https://www.reutersagency.com/feed/?taxonomy=best-topics&post_type=best
+  rubric_hint: business_news
+- type: hn_api
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: hn_api
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - tech
+  params: {}
+  id: hackernews
+  name: Hacker News
+  url: https://hacker-news.firebaseio.com/v0/topstories.json
+  rubric_hint: ai_news
+- type: github_api
+  language: en
+  priority: 4
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: github_api
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.5
+  topics:
+  - oss
+  params: {}
+  id: github_trending_ai
+  name: GitHub Trending AI
+  url: https://api.github.com/search/repositories?q=stars:%3E1+topic:artificial-intelligence&sort=stars&order=desc
+  rubric_hint: ai_tools
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - products
+  params: {}
+  id: product_hunt
+  name: Product Hunt
+  url: https://www.producthunt.com/feed
+  rubric_hint: ai_tools
+- type: rss
+  language: en
+  priority: 5
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Reddit public RSS; attribute authors; media rights separate.
+  reliability: 0.55
+  topics:
+  - tech
+  params: {}
+  id: reddit_technology
+  name: Reddit r/technology
+  url: https://www.reddit.com/r/technology/.rss
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - viral
+  - tools
+  params: {}
+  id: reddit_internetisbeautiful
+  name: Reddit r/InternetIsBeautiful
+  url: https://www.reddit.com/r/InternetIsBeautiful/.rss
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 5
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - games
+  params: {}
+  id: reddit_games
+  name: Reddit r/Games
+  url: https://www.reddit.com/r/Games/.rss
+  rubric_hint: entertainment
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: rss
+  terms_notes: No free official YouTube trending API without quota keys we refuse to pay for.
+  reliability: 0.75
+  topics:
+  - video
+  params: {}
+  id: youtube_trending_rss
+  name: YouTube trending (via Google news-like is unavailable)
+  url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLrAXtmRdnEQy6nuLMfO
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - positive
+  params: {}
+  id: goodnewsnetwork
+  name: Good News Network
+  url: https://www.goodnewsnetwork.org/feed/
+  rubric_hint: good_news
+- type: rss
+  language: en
+  priority: 5
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: rss
+  terms_notes: Previously Cloudflare-blocked.
+  reliability: 0.75
+  topics:
+  - positive
+  params: {}
+  id: positive_news
+  name: Positive News
+  url: https://www.positive.news/feed/
+  rubric_hint: good_news
+- type: rss
+  language: en
+  priority: 5
+  is_primary_source: false
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - health
+  params: {}
+  id: medicalxpress
+  name: Medical Xpress
+  url: https://medicalxpress.com/rss-feed/
+  rubric_hint: good_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: true
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: ESA press materials often CC BY-SA IGO — verify per asset.
+  reliability: 0.9
+  topics:
+  - space
+  params: {}
+  id: esa_top
+  name: ESA Top News
+  url: https://www.esa.int/rssfeed/TopNews
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: true
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: NASA media mostly public domain — verify per asset.
+  reliability: 0.95
+  topics:
+  - space
+  params: {}
+  id: nasa_breaking
+  name: NASA Breaking News
+  url: https://www.nasa.gov/rss/dyn/breaking_news.rss
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: true
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - tech
+  params: {}
+  id: microsoft_blog
+  name: Microsoft Blog
+  url: https://blogs.microsoft.com/feed/
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: true
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - ai
+  params: {}
+  id: meta_ai
+  name: Meta AI Blog
+  url: https://ai.meta.com/blog/rss/
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 7
+  is_primary_source: true
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - ai
+  - chips
+  params: {}
+  id: nvidia_blog
+  name: NVIDIA Blog
+  url: https://blogs.nvidia.com/feed/
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 8
+  is_primary_source: true
+  enabled: true
+  availability: active
+  fetch_method: rss
+  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
+    check.
+  reliability: 0.75
+  topics:
+  - apple
+  params: {}
+  id: apple_newsroom
+  name: Apple Newsroom
+  url: https://www.apple.com/newsroom/rss-feed.rss
+  rubric_hint: ai_news
+- type: rss
+  language: en
+  priority: 6
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: rss
+  terms_notes: No stable public RSS; use secondary reporting + NASA/ESA/Phys.org.
+  reliability: 0.75
+  topics:
+  - space
+  params: {}
+  id: spacex_updates
+  name: SpaceX Updates
+  url: https://www.spacex.com/updates/
+  rubric_hint: viral_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: 'Официальный канал подтверждён: t.me/mediacom | Telegram Bot API не даёт бесплатно читать чужие каналы без
+    админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.'
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_mediacom
+  name: Telegram — Медиаком
+  url: https://t.me/mediacom
+  rubric_hint: viral_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: 'Официальный канал подтверждён: t.me/mediyca | Telegram Bot API не даёт бесплатно читать чужие каналы без админ-прав;
+    перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.'
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_mediyca
+  name: Telegram — Медийка
+  url: https://t.me/mediyca
+  rubric_hint: entertainment
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: 'Официальный канал подтверждён: t.me/topor | Telegram Bot API не даёт бесплатно читать чужие каналы без админ-прав;
+    перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.'
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_topor
+  name: Telegram — Топор
+  url: https://t.me/topor
+  rubric_hint: viral_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: 'Официальный канал подтверждён: t.me/lobushkin | Telegram Bot API не даёт бесплатно читать чужие каналы без
+    админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.'
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_lobushkin
+  name: Telegram — Лобушкин
+  url: https://t.me/lobushkin
+  rubric_hint: business_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: 'Официальный канал подтверждён: t.me/d_code; сайт kod.ru как RSS fallback | Telegram Bot API не даёт бесплатно
+    читать чужие каналы без админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.'
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_d_code
+  name: Telegram — Код Дурова
+  url: https://t.me/d_code
+  rubric_hint: ai_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: 'Официальный: t.me/bs_business; сайт secrets.tbank.ru | Telegram Bot API не даёт бесплатно читать чужие каналы
+    без админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.'
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_bs_business
+  name: Telegram — Т-Бизнес секреты
+  url: https://t.me/bs_business
+  rubric_hint: business_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: 'Официальный: t.me/t_jrnl; RSS journal.tinkoff.ru | Telegram Bot API не даёт бесплатно читать чужие каналы
+    без админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.'
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_t_jrnl
+  name: Telegram — Т—Ж
+  url: https://t.me/t_jrnl
+  rubric_hint: business_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: Крупный канал Кинопоиска; контент — не лицензия на перепубликацию | Telegram Bot API не даёт бесплатно читать
+    чужие каналы без админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_kinopoisk
+  name: Telegram — Кинопоиск
+  url: https://t.me/kinopoisk
+  rubric_hint: entertainment
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: Канал Игромании; RSS сайта — fallback | Telegram Bot API не даёт бесплатно читать чужие каналы без админ-прав;
+    перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_igromania
+  name: Telegram — Игромания
+  url: https://t.me/igromania
+  rubric_hint: entertainment
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: Username уточнён по каталогам как связанный с 2ch; без лицензии на репост | Telegram Bot API не даёт бесплатно
+    читать чужие каналы без админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_dvach
+  name: Telegram — Двач
+  url: https://t.me/ru2ch
+  rubric_hint: viral_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: Кандидат по открытым каталогам; без лицензии | Telegram Bot API не даёт бесплатно читать чужие каналы без админ-прав;
+    перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_durov_pozvonit
+  name: Telegram — Дуров позвонит
+  url: https://t.me/durovtv
+  rubric_hint: ai_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: Известный IT-канал; без лицензии на репост | Telegram Bot API не даёт бесплатно читать чужие каналы без админ-прав;
+    перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_whackdoor
+  name: Telegram — Бэкдор
+  url: https://t.me/whackdoor
+  rubric_hint: ai_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: Username не верифицирован на 100%; помечен unavailable до подтверждения | Telegram Bot API не даёт бесплатно
+    читать чужие каналы без админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_ne_bug
+  name: Telegram — Не баг, а фича
+  url: https://t.me/ne_bug_a_feature
+  rubric_hint: ai_tools
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: Точный официальный username не подтверждён без выдумывания — unavailable | Telegram Bot API не даёт бесплатно
+    читать чужие каналы без админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_technolog
+  name: Telegram — ТехноЛог
+  url: https://t.me/
+  rubric_hint: ai_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: Точный официальный username не подтверждён — unavailable | Telegram Bot API не даёт бесплатно читать чужие
+    каналы без админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_rus_marketing
+  name: Telegram — Русский маркетинг
+  url: https://t.me/
+  rubric_hint: business_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: Точный официальный username не подтверждён — unavailable | Telegram Bot API не даёт бесплатно читать чужие
+    каналы без админ-прав; перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_technopotok
+  name: Telegram — Технопоток
+  url: https://t.me/
+  rubric_hint: ai_news
+- type: telegram_candidate
+  language: ru
+  priority: 1
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: telegram_unavailable
+  terms_notes: Предпочтительный fallback — dtf.ru/rss | Telegram Bot API не даёт бесплатно читать чужие каналы без админ-прав;
+    перепубликация чужого контента/медиа без лицензии запрещена. Используем сайт/RSS fallback.
+  reliability: 0.0
+  topics:
+  - telegram_candidate
+  params: {}
+  id: tg_dtf
+  name: Telegram — DTF
+  url: https://t.me/dtf
+  rubric_hint: entertainment
+- type: rss
+  language: en
+  priority: 0
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: none
+  terms_notes: Нет бесплатного публичного API для чтения трендов без платного доступа.
+  reliability: 0.0
+  topics: []
+  params: {}
+  id: x_twitter
+  name: X / Twitter
+  url: https://example.invalid
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 0
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: none
+  terms_notes: Нет бесплатного официального RSS трендов.
+  reliability: 0.0
+  topics: []
+  params: {}
+  id: tiktok
+  name: TikTok
+  url: https://example.invalid
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 0
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: none
+  terms_notes: Нет бесплатного официального RSS.
+  reliability: 0.0
+  topics: []
+  params: {}
+  id: instagram
+  name: Instagram
+  url: https://example.invalid
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 0
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: none
+  terms_notes: Нет публичного feed API для трендов чужих аккаунтов.
+  reliability: 0.0
+  topics: []
+  params: {}
+  id: threads_trends
+  name: Threads trends
+  url: https://example.invalid
+  rubric_hint: viral_news
+- type: rss
+  language: en
+  priority: 0
+  is_primary_source: false
+  enabled: false
+  availability: unavailable
+  fetch_method: none
+  terms_notes: Официальный API не входит в 0€ стек; используем только косвенные сигналы.
+  reliability: 0.0
+  topics: []
+  params: {}
+  id: google_trends_paid
+  name: Google Trends API
+  url: https://example.invalid
+  rubric_hint: viral_news
+- id: good_news_network_alt
+  name: Good News Network (alt)
+  type: rss
+  url: https://www.goodnewsnetwork.org/category/news/feed/
+  rubric_hint: good_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics:
+  - positive
+  reliability: 0.7
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS.
+- id: reasons_to_be_cheerful
+  name: Reasons to be Cheerful
+  type: rss
+  url: https://reasonstobecheerful.world/feed/
+  rubric_hint: good_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics:
+  - positive
+  reliability: 0.75
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS solutions journalism.
+- id: optimist_daily
+  name: The Optimist Daily
+  type: rss
+  url: https://www.optimistdaily.com/feed/
+  rubric_hint: good_news
+  language: en
+  priority: 6
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics:
+  - positive
+  reliability: 0.65
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS.
+- id: producthunt_topics_ai
+  name: Product Hunt — AI
+  type: rss
+  url: https://www.producthunt.com/topics/artificial-intelligence/feed
+  rubric_hint: ai_tools
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics:
+  - tools
+  - ai
+  reliability: 0.7
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS of launches.
+- id: hf_papers
+  name: Hugging Face Daily Papers
+  type: rss
+  url: https://huggingface.co/papers/rss
+  rubric_hint: ai_tools
+  language: en
+  priority: 5
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics:
+  - ai
+  reliability: 0.55
+  is_primary_source: false
+  params: {}
+  terms_notes: May be paper-heavy; filter by interest.
+
+# --- Альтернативы Telegram-кандидатам (бесплатный RSS/сайт, без парсинга чужих TG) ---
+- id: tg_alt_tinkoff_journal
+  name: Т—Ж (сайт, alt для t.me/t_jrnl)
+  type: rss
+  url: https://journal.tinkoff.ru/feed/
+  rubric_hint: business_news
+  language: ru
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [business, personal_finance]
+  reliability: 0.85
+  is_primary_source: true
+  params: {}
+  terms_notes: 'Официальный RSS журнала Т—Ж; альтернатива Telegram t.me/t_jrnl без Bot API.'
+- id: tg_alt_igromania
+  name: Игромания (RSS, alt для t.me/igromania)
+  type: rss
+  url: https://www.igromania.ru/rss/news.xml
+  rubric_hint: entertainment
+  language: ru
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [games]
+  reliability: 0.8
+  is_primary_source: true
+  params: {}
+  terms_notes: 'Официальный RSS Игромании; альтернатива Telegram-каналу.'
+- id: tg_alt_dtf
+  name: DTF
+  type: rss
+  url: https://dtf.ru/rss/all
+  rubric_hint: entertainment
+  language: ru
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [games, internet_culture]
+  reliability: 0.8
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS; интернет-культура и игры.
+- id: tg_alt_vc_marketing
+  name: VC.ru — маркетинг
+  type: rss
+  url: https://vc.ru/marketing/rss
+  rubric_hint: business_news
+  language: ru
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [marketing, brands]
+  reliability: 0.75
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS VC.ru marketing.
+- id: guinness_world_records
+  name: Guinness World Records
+  type: rss
+  url: https://www.guinnessworldrecords.com/feeds/news
+  rubric_hint: viral_news
+  language: en
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [records, viral]
+  reliability: 0.85
+  is_primary_source: true
+  params: {}
+  terms_notes: Public news feed; рекорды и необычные события.
+- id: smithsonian_magazine
+  name: Smithsonian Magazine
+  type: rss
+  url: https://www.smithsonianmag.com/rss/
+  rubric_hint: viral_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [culture, science, unusual]
+  reliability: 0.8
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS.
+- id: marketingdive
+  name: Marketing Dive
+  type: rss
+  url: https://www.marketingdive.com/feeds/news/
+  rubric_hint: business_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [marketing, brands]
+  reliability: 0.75
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS брендов и маркетинга.
+- id: figure_ai_news
+  name: Figure AI News
+  type: rss
+  url: https://www.figure.ai/news/rss.xml
+  rubric_hint: ai_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [robots, ai]
+  reliability: 0.9
+  is_primary_source: true
+  params: {}
+  terms_notes: 'Официальный блог Figure; если RSS 404 — collector отметит failure, не блокирует пайплайн.'
+- id: esa_multimedia
+  name: ESA Multimedia
+  type: rss
+  url: https://www.esa.int/rssfeed/Our_Activities/Space_Science
+  rubric_hint: viral_news
+  language: en
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [space]
+  reliability: 0.9
+  is_primary_source: true
+  params: {}
+  terms_notes: 'ESA RSS; медиа часто CC BY-SA — проверяется license gate.'
+- id: nasa_image_of_the_day
+  name: NASA Image of the Day
+  type: rss
+  url: https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss
+  rubric_hint: viral_news
+  language: en
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [space, visuals]
+  reliability: 0.95
+  is_primary_source: true
+  params: {}
+  terms_notes: 'NASA IOTD — сильный кандидат на PD-визуалы после asset-level check.'

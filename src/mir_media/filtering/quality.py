@@ -49,6 +49,21 @@ DOOM_PATTERNS = [
     re.compile(r"(?i)теракт|обстрел|погибли\s+люди|массовое\s+убийство"),
 ]
 
+# Малозначимые инфоповоды: обычные сбои сервисов, routine outage/restored
+TRIVIAL_NEWS_PATTERNS = [
+    re.compile(
+        r"(?i)\b(xbox\s*live|playstation\s*network|psn|steam|discord|instagram|facebook|"
+        r"whatsapp|icloud|aws|azure|gcp|google\s+cloud|cloudflare)\b.{0,80}\b"
+        r"(outage|down|restored|back\s+online|is\s+back|service\s+disruption|not\s+working)\b"
+    ),
+    re.compile(
+        r"(?i)\b(outage|downtime|service\s+disruption)\b.{0,60}\b"
+        r"(restored|resolved|back\s+online|fixed|mitigated)\b"
+    ),
+    re.compile(r"(?i)(сбой|недоступн\w*|упал[аи]?)\s+.{0,40}(восстановлен|снова\s+в\s+строю|заработал)"),
+    re.compile(r"(?i)(xbox\s*live|playstation|steam|discord).{0,60}(сбой|недоступ|восстанов)"),
+]
+
 EARLY_RESEARCH_PATTERNS = [
     re.compile(r"(?i)\bin\s+mice\b|\bin\s+rats\b|\banimal\s+(model|trial|study)\b"),
     re.compile(r"(?i)\bpreprint\b|\barxiv\b|\bbiorxiv\b|\bmedrxiv\b|\bnot\s+yet\s+peer[\s-]?reviewed\b"),
@@ -138,6 +153,10 @@ def check_content_safety_and_quality(item: NewsItem) -> Tuple[bool, str]:
     for pat in DOOM_PATTERNS:
         if pat.search(text):
             return False, "negative_or_tragedy"
+
+    for pat in TRIVIAL_NEWS_PATTERNS:
+        if pat.search(text):
+            return False, "trivial_service_outage_or_routine"
 
     return True, ""
 

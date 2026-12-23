@@ -23,7 +23,7 @@ def _make_item(**kwargs) -> NewsItem:
         canonical_url="",
         published_at=now_iso,
         fetched_at=now_iso,
-        rubric_hint="innovations",
+        rubric_hint="viral_news",
         source_priority=10,
         is_primary_source=True,
     )

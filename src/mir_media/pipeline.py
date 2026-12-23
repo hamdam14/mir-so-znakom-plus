@@ -15,7 +15,7 @@ from mir_media.filtering.classifier import filter_and_score_items, is_github_con
 from mir_media.filtering.dedup import DuplicateDetector
 from mir_media.filtering.quality import check_freshness, verify_source_url_live
 from mir_media.llm.gemini_client import GeminiClient
-from mir_media.llm.generator import PostGenerator
+from mir_media.llm.generator import PostGenerator, infer_theme_cluster
 from mir_media.models import QueuedPost
 from mir_media.notifications import AlertNotifier
 from mir_media.scheduler import PublicationScheduler
@@ -82,12 +82,20 @@ class MediaPipeline:
             by_hint.setdefault(it.rubric_hint, []).append(it)
         balanced_items = []
         while len(balanced_items) < max_candidates and any(by_hint.values()):
-            for hint in ("good_news", "innovations", "ai_news"):
+            news_hints = (
+                "viral_news",
+                "ai_news",
+                "business_news",
+                "entertainment",
+                "good_news",
+                "ai_tools",
+            )
+            for hint in news_hints:
                 bucket = by_hint.get(hint)
                 if bucket and len(balanced_items) < max_candidates:
                     balanced_items.append(bucket.pop(0))
             for hint, bucket in list(by_hint.items()):
-                if hint not in ("good_news", "innovations", "ai_news") and bucket and len(balanced_items) < max_candidates:
+                if hint not in news_hints and bucket and len(balanced_items) < max_candidates:
                     balanced_items.append(bucket.pop(0))
         unique_items = balanced_items
 
@@ -99,8 +107,15 @@ class MediaPipeline:
 
         quotas = self.scheduler.get_effective_quotas()
         rubrics_needing_news = {
-            r for r in ("good_news", "innovations", "ai_news")
-            if quotas.get(r, 0) > 0 and queued_by_rubric.get(r, 0) < quotas.get(r, 0) + 2
+            r for r in (
+                "viral_news",
+                "ai_news",
+                "business_news",
+                "ai_tools",
+                "entertainment",
+                "good_news",
+            )
+            if quotas.get(r, 0) > 0 and queued_by_rubric.get(r, 0) < quotas.get(r, 0) + 1
         }
         skip_llm_scoring = len(rubrics_needing_news) == 0
 
@@ -167,6 +182,18 @@ class MediaPipeline:
                 k = f"{p.rubric}:{p.topic_tag.lower()}"
                 topic_counts[k] = topic_counts.get(k, 0) + 1
 
+        # Разнообразие источников: не более N постов с одного источника (очередь + сегодняшние)
+        max_per_source = int(self.config.style.get("max_posts_per_source_per_day", 3))
+        source_counts: Dict[str, int] = {}
+        for p in existing_queue:
+            key = (p.source_name or "").lower().strip()
+            if key:
+                source_counts[key] = source_counts.get(key, 0) + 1
+        for p in self.store.load_published(dry_run=self.config.dry_run):
+            key = (p.source_name or "").lower().strip()
+            if key:
+                source_counts[key] = source_counts.get(key, 0) + 1
+
         new_posts: List[QueuedPost] = []
         generated_count = 0
         quota_paused = False
@@ -186,8 +213,12 @@ class MediaPipeline:
                 if canon_key and canon_key in used_canonical_urls:
                     continue
 
+                src_key = (item.source_name or item.source_id or "").lower().strip()
+                if src_key and source_counts.get(src_key, 0) >= max_per_source:
+                    continue
+
                 is_gh = is_github_content(f"{item.title} {item.summary[:400]}", canon_key, item.source_id)
-                if rubric == "innovations" and is_gh:
+                if rubric == "viral_news" and is_gh:
                     continue
                 if rubric == "ai_news" and is_gh and gh_in_ai_queue >= max_gh_posts:
                     continue
@@ -216,25 +247,37 @@ class MediaPipeline:
                 if post is not None:
                     # Повторная проверка GitHub по готовому тексту публикации
                     post_is_gh = is_gh or is_github_content(post.text, post.source_url or "", item.source_id)
-                    if rubric == "innovations" and post_is_gh:
-                        self.store.save_seen_items([item], statuses={item.id: "rejected_github_in_innovations"})
+                    if rubric == "viral_news" and post_is_gh:
+                        self.store.save_seen_items([item], statuses={item.id: "rejected_github_in_viral_news"})
                         continue
                     if rubric == "ai_news" and post_is_gh and gh_in_ai_queue >= max_gh_posts:
                         self.store.save_seen_items([item], statuses={item.id: "rejected_github_quota_exceeded"})
                         continue
-                    # Ограничение однообразных тем внутри рубрики (кроме общего тега «Искусственный интеллект» в ai_news)
+                    # Ограничение однообразных тем внутри рубрики (viral: max 2; иначе max 2)
                     if post.topic_tag and not (rubric == "ai_news" and post.topic_tag.lower() == "искусственный интеллект"):
                         tk = f"{rubric}:{post.topic_tag.lower()}"
-                        if topic_counts.get(tk, 0) >= 3:
+                        topic_cap = 2
+                        if topic_counts.get(tk, 0) >= topic_cap:
                             self.store.save_seen_items([item], statuses={item.id: "rejected_topic_saturation"})
                             continue
                         topic_counts[tk] = topic_counts.get(tk, 0) + 1
+                    # Тематические кластеры (космос/игры/…): не более 2 на viral_news за прогон
+                    theme = infer_theme_cluster(post.title or item.title, post.topic_tag or "", post.text or "")
+                    theme_key = f"{rubric}:theme:{theme}"
+                    theme_cap = 2 if rubric == "viral_news" else 3
+                    if theme != "other" and topic_counts.get(theme_key, 0) >= theme_cap:
+                        self.store.save_seen_items([item], statuses={item.id: "rejected_theme_diversity"})
+                        continue
+                    if theme != "other":
+                        topic_counts[theme_key] = topic_counts.get(theme_key, 0) + 1
 
                     new_posts.append(post)
                     queued_by_rubric[rubric] = queued_by_rubric.get(rubric, 0) + 1
                     generated_count += 1
                     if canon_key:
                         used_canonical_urls.add(canon_key)
+                    if src_key:
+                        source_counts[src_key] = source_counts.get(src_key, 0) + 1
                     if rubric == "ai_news" and post_is_gh:
                         gh_in_ai_queue += 1
                     self.store.save_seen_items([item], statuses={item.id: "queued"})
@@ -245,7 +288,7 @@ class MediaPipeline:
         biz_generated = False
         if not quota_paused and self.scheduler.needs_business_idea_today():
             biz_pool = [it for it, _ in business_trend_candidates] + [
-                it for it, fa in accepted if fa.rubric in ("innovations", "good_news", "ai_news")
+                it for it, fa in accepted if fa.rubric in ("viral_news", "business_news", "good_news", "ai_news")
             ]
             biz_attempts = 0
             for cand_item in biz_pool:
@@ -320,13 +363,24 @@ class MediaPipeline:
         except ThreadsAuthError as exc:
             post.last_error = str(exc)
             self.store.update_queued_post(post)
+            expired_auth = self.scheduler.expire_auth_blocked_queue_items()
             self.store.record_error("threads_api", str(exc), severity="critical")
             self.notifier.send_critical(
                 alert_key="threads_auth_error",
                 title=f"[{self.config.project_name}] Ошибка авторизации Threads API",
-                body=f"Публикация остановлена из-за ошибки токена/разрешений:\n{exc}",
+                body=(
+                    f"Публикация остановлена: API access blocked / токен / разрешения.\n{exc}\n"
+                    f"Снято из очереди просроченных после блокировки: {expired_auth}.\n"
+                    "Нужна повторная авторизация приложения Threads в Meta Developer Console "
+                    "и обновление секрета THREADS_ACCESS_TOKEN (workflow Refresh Threads Long-Lived Token)."
+                ),
             )
-            return {"published": False, "reason": "threads_auth_error", "error": str(exc)}
+            return {
+                "published": False,
+                "reason": "threads_auth_error",
+                "error": str(exc),
+                "expired_auth_blocked": expired_auth,
+            }
         except ThreadsRateLimitError as exc:
             post.last_error = str(exc)
             self.store.update_queued_post(post)
@@ -355,7 +409,11 @@ class MediaPipeline:
                 ),
             )
 
+        # Если Threads API заблокирован, сначала освобождаем зависшую очередь — иначе генерация вечно skip_llm
+        expired_auth = self.scheduler.expire_auth_blocked_queue_items(now_utc=ref_utc)
         collect_res = self.collect_and_enqueue()
+        if expired_auth:
+            collect_res = {**collect_res, "expired_auth_blocked_queue": expired_auth}
         publish_res = self.publish_due(now_utc=ref_utc)
 
         # Раз в сутки создаём бэкап и чистим устаревшие записи
