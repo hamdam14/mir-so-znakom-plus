@@ -14592,6 +14592,50 @@
       "published_at": "2026-12-22T19:00:00+00:00",
       "fetched_at": "2026-12-22T23:16:05+00:00",
       "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "8be3fb85a40cca54": {
+      "id": "8be3fb85a40cca54",
+      "source_id": "habr_ai",
+      "title": "Как упаковка подарка довела меня до рынка труда",
+      "canonical_url": "https://habr.com/ru/articles/1123894",
+      "content_hash": "fea2d01ea049968d85968ad25491bac5",
+      "simhash": 3331945808102471786,
+      "tokens": [
+        "упаковк",
+        "подарка",
+        "довела",
+        "меня",
+        "рынка",
+        "труда",
+        "ходил",
+        "тут",
+        "упаковы",
+        "подарок",
+        "невесте",
+        "день",
+        "рождени",
+        "пришёл",
+        "практич",
+        "закрыти",
+        "разгово",
+        "девушка",
+        "паковщи",
+        "выбирал",
+        "знанием",
+        "дела",
+        "собирал",
+        "мой",
+        "спрашив",
+        "айтишни",
+        "дизайне",
+        "програм",
+        "говорю",
+        "прогр"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T03:06:55+00:00",
+      "fetched_at": "2026-12-23T03:16:03+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -15099,7 +15143,8 @@
     "https://habr.com/ru/articles/1123858": "c29e42a6465306a3",
     "https://medicalxpress.com/news/2026-12-qa-adults-partner-gun-threats.html": "1b0957791976e68e",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson": "a036aeb7eaa72442",
-    "https://entrepreneur.com/building-a-business/consumer-brands-cant-price-their-way-to-growth-anymore-heres-where-it-has-to-come-from-instead": "7492d4ecc6258321"
+    "https://entrepreneur.com/building-a-business/consumer-brands-cant-price-their-way-to-growth-anymore-heres-where-it-has-to-come-from-instead": "7492d4ecc6258321",
+    "https://habr.com/ru/articles/1123894": "8be3fb85a40cca54"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -15606,6 +15651,7 @@
     "cf1193f1a1d237d179db6dd2c3f09810": "c29e42a6465306a3",
     "1044012fdd163565baf76defae14685b": "1b0957791976e68e",
     "52aa2a334ae2b1d79341291fd0496c8f": "a036aeb7eaa72442",
-    "527efbfc9b72ae795c8d6de575efb116": "7492d4ecc6258321"
+    "527efbfc9b72ae795c8d6de575efb116": "7492d4ecc6258321",
+    "fea2d01ea049968d85968ad25491bac5": "8be3fb85a40cca54"
   }
 }

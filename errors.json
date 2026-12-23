@@ -1042,6 +1042,13 @@
       "severity": "warning",
       "message": "Источник who_news (World Health Organization (WHO)) недоступен 4 раз(а) подряд: HTTP 500",
       "details": {}
+    },
+    {
+      "timestamp": "2026-12-23T03:16:03+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 122 раз(а) подряд: HTTP 403",
+      "details": {}
     }
   ]
 }
