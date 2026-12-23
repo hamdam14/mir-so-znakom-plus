@@ -508,6 +508,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "b6388c060983f69a",
+      "idempotency_key": "feec5f3253d1a6de53bc6c17",
+      "media_id": "18129303469935558",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhSoiRsHDfB",
+      "rubric": "innovations",
+      "title": "SpaceX впервые вернула обе ступени Starship на стартовую площадку",
+      "text": "🚀 Инновации\n\nSpaceX впервые успешно вернула обе ступени сверхтяжелой ракеты Starship на стартовую площадку. Инженеры поймали оба элемента системы механическими рычагами башни обслуживания, исключив посадку в воду. Технология проходит испытания на полигоне в Техасе, где расстояние между точками старта и приземления ступеней составило ноль километров.\n\nИсточник: https://nplus1.ru/news/2026/12/22/starship-flight-16-end",
+      "source_url": "https://nplus1.ru/news/2026/12/22/starship-flight-16-end",
+      "source_name": "N+1 (Наука и технологии)",
+      "published_at": "2026-12-23T12:31:24+00:00",
+      "published_local_hour": 15,
+      "format_name": "problem_solution",
+      "content_hash": "2d9617ab62a412e6cb4532e08e6ec8ff",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -647,6 +667,12 @@
       "media_id": "18082441145447908",
       "published_at": "2026-12-23T11:46:44+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "feec5f3253d1a6de53bc6c17": {
+      "media_id": "18129303469935558",
+      "published_at": "2026-12-23T12:31:24+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
