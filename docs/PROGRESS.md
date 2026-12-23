@@ -20,7 +20,8 @@
 - Квота: soft shared used **201**/400 после прогона (delta ≈38); Google free ≈500; billing off.  
 - Результат: **0/20** — TECHNICAL (все черновики <8.5 до шеф-редактора).  
 - Учёт: `usage.json` общий; редакционный queue/seen не смешивались; concurrency `mir-media-state`.  
-- Фикс (локальный коммит `6d493b5`, **не** перезапускать без «ок»): salvage near-miss ≥7.5 → editor, финальный порог 8.5 сохранён.
+- Фикс `6d493b5` (pushed): salvage near-miss ≥7.5 → editor.  
+- Системный фикс (этот коммит): **достоверность ≠ интерес**; soft ≥7.5 → один editor-pass → re-score; theme diversity; event_date ≠ publish date; reject_funnel stats. SAMPLE_10 ≠ proof пайплайна.
 
 ## Сделано в этой итерации
 

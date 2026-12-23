@@ -23,10 +23,11 @@ from mir_media.config import load_config  # noqa: E402
 from mir_media.filtering.classifier import filter_and_score_items  # noqa: E402
 from mir_media.filtering.dedup import enrich_dedup_fields  # noqa: E402
 from mir_media.llm.gemini_client import GeminiClient  # noqa: E402
-from mir_media.llm.generator import PostGenerator  # noqa: E402
+from mir_media.llm.generator import PostGenerator, infer_theme_cluster  # noqa: E402
 from mir_media.media.extractor import extract_and_verify_media_for_item  # noqa: E402
 from mir_media.security import threads_char_count  # noqa: E402
 from mir_media.storage import StateStore  # noqa: E402
+from collections import Counter  # noqa: E402
 
 # SPEC §2
 TARGETS = {
@@ -297,6 +298,10 @@ def main() -> None:
         report = []
         used_event_keys: set[str] = set()
         used_urls_global: set[str] = set()
+        theme_counts: Counter = Counter()
+        recent_themes: list[str] = []
+        reject_funnel: Counter = Counter()
+        attempts_by_rubric: Counter = Counter()
 
         # Сначала дефицитные рубрики — чтобы не съесть общие пулы viral/ai_news
         rubric_order = (
@@ -317,13 +322,16 @@ def main() -> None:
                 for idx, (item, _fa) in enumerate(_biz_pool(buckets)):
                     if made >= need:
                         break
+                    attempts_by_rubric[rubric] += 1
                     day = max(1, 20 - idx)
                     post = generator.generate_business_idea(
                         local_date_str=f"2026-12-{day:02d}",
                         trend_item=item,
                     )
                     if post is None:
-                        print(f"[reject] business_idea {item.title[:70]}")
+                        reason = generator.last_reject_reason or "business_idea_rejected"
+                        reject_funnel[f"business_idea:{reason}"] += 1
+                        print(f"[reject] business_idea ({reason}) {item.title[:70]}")
                         continue
                     report.append(_entry(post, item, cfg.media))
                     made += 1
@@ -335,24 +343,53 @@ def main() -> None:
                     break
                 canon = (item.canonical_url or item.url or "").split("?")[0].rstrip("/")
                 if canon in used_urls_global:
+                    reject_funnel["dedup_url"] += 1
                     continue
                 event_key = _event_fingerprint(item.title)
                 if event_key and event_key in used_event_keys:
+                    reject_funnel["dedup_event"] += 1
                     print(f"[dedup-event] {rubric} {item.title[:70]}")
                     continue
                 # Рубрику не подменяем ради квоты: только совпадение fa.rubric
                 if fa.rubric != rubric:
                     continue
+                # Тематическое разнообразие до генерации (экономия квоты Gemini)
+                pre_theme = infer_theme_cluster(item.title, "", item.summary or "")
+                theme_cap = 2 if rubric == "viral_news" else 3
+                if pre_theme != "other" and theme_counts[f"{rubric}:{pre_theme}"] >= theme_cap:
+                    reject_funnel[f"theme_cap:{pre_theme}"] += 1
+                    print(f"[theme-cap] {rubric}/{pre_theme} {item.title[:70]}")
+                    continue
+                # Не три одинаковых темы подряд в ленте отчёта
+                if (
+                    pre_theme != "other"
+                    and len(recent_themes) >= 2
+                    and recent_themes[-1] == pre_theme
+                    and recent_themes[-2] == pre_theme
+                ):
+                    reject_funnel[f"theme_streak:{pre_theme}"] += 1
+                    print(f"[theme-streak] {pre_theme} {item.title[:70]}")
+                    continue
+
+                attempts_by_rubric[rubric] += 1
                 post = generator.generate_news_post(item, fa)
                 if post is None:
-                    print(f"[reject] {rubric} {item.title[:70]}")
+                    reason = generator.last_reject_reason or "unknown"
+                    reject_funnel[f"{rubric}:{reason}"] += 1
+                    print(f"[reject] {rubric} ({reason}) {item.title[:70]}")
                     continue
+                post_theme = infer_theme_cluster(
+                    post.title or item.title, post.topic_tag or "", post.text or ""
+                )
                 report.append(_entry(post, item, cfg.media))
                 used_urls_global.add(canon)
                 if event_key:
                     used_event_keys.add(event_key)
+                if post_theme != "other":
+                    theme_counts[f"{rubric}:{post_theme}"] += 1
+                recent_themes.append(post_theme)
                 made += 1
-                print(f"{rubric} #{made}: {post.media_kind} | {post.title[:70]}")
+                print(f"{rubric} #{made}: {post.media_kind} | theme={post_theme} | {post.title[:70]}")
 
         out = preview / "dry_run_20.json"
         out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -390,11 +427,14 @@ def main() -> None:
                 "total_sources": stats.get("total_sources"),
             },
             "bucket_sizes": {k: len(v) for k, v in buckets.items()},
+            "attempts_by_rubric": dict(attempts_by_rubric),
+            "reject_funnel": dict(reject_funnel.most_common()),
+            "theme_counts": dict(theme_counts),
             "sources_active": len(sources_report["active"]),
             "sources_unavailable": len(sources_report["unavailable"]),
             "note": (
                 "Нехватка качественных новостей по рубрикам — редакционный результат, "
-                "не технический сбой. Достоверность не ослаблялась."
+                "не технический сбой. Достоверность не ослаблялась. SAMPLE_10 ≠ proof пайплайна."
                 if missing
                 else "Квоты 7 рубрик заполнены."
             ),
@@ -411,9 +451,13 @@ def main() -> None:
             f"sources_unavailable={len(sources_report['unavailable'])}"
         )
         print(f"acceptance_status={acceptance['status']} missing={missing}")
+        print(f"reject_funnel={dict(reject_funnel.most_common(25))}")
+        print(f"theme_counts={dict(theme_counts)}")
         # SPEC §24: меньше 20 качественных ≠ техническое падение системы
         if not report:
-            raise SystemExit("TECHNICAL: ни одного поста не принято — проверьте Gemini/фильтры")
+            raise SystemExit(
+                "TECHNICAL: ни одного поста не принято — см. reject_funnel в acceptance_report.json"
+            )
         if missing:
             print(
                 f"CONTENT_SHORTFALL: готово {len(report)}/20, не хватает {shortfall}. "

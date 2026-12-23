@@ -225,16 +225,92 @@ OFFLINE_BUSINESS_IDEAS: List[Dict[str, str]] = [
 ]
 
 
+# Минимальный балл черновика для одного прохода шеф-редактора (не финальный порог).
+SALVAGE_MIN_SCORE = 7.5
+# Итог после правки; интерес — относительный критерий с более мягким полом.
+FINAL_INTEREST_FLOOR = 7.5
+PRE_EDITOR_INTEREST_FLOOR = 6.0  # ниже — безнадёжно; 6.0–7.9 → salvage, не hard-reject
+
+# Тематические кластеры для разнообразия (не более N подряд / на рубрику).
+THEME_CLUSTER_PATTERNS: Dict[str, re.Pattern] = {
+    "space": re.compile(
+        r"(?i)(космос|starship|spacex|nasa|esa\b|астероид|ракет|orbit|lunar|artemis|"
+        r"марс\b|mars\b|спутник|satellite|blue\s*origin|roscosmos|гер[аa]\b|hera\b)"
+    ),
+    "gaming": re.compile(
+        r"(?i)(xbox|playstation|steam|nintendo|игр[аыуе]|gaming|киберспорт|esport)"
+    ),
+    "medicine": re.compile(
+        r"(?i)(медиц|clinic|терапи|vaccine|вакцин|пациент|больниц|cancer|онколог)"
+    ),
+    "ai_models": re.compile(
+        r"(?i)(openai|anthropic|gemini|gpt-?\d|llm|chatgpt|claude|deepseek|ии-модел)"
+    ),
+}
+
+
+def infer_theme_cluster(title: str, topic_tag: str = "", text: str = "") -> str:
+    """Грубая тематическая метка для контроля разнообразия (не рубрика)."""
+    blob = f"{title} {topic_tag} {text[:240]}"
+    for name, pat in THEME_CLUSTER_PATTERNS.items():
+        if pat.search(blob):
+            return name
+    return "other"
+
+
+def is_hard_editorial_reject(reason: str, *, stage: str = "final") -> bool:
+    """Жёсткие гейты (достоверность / безопасность / шаблоны) — без salvage.
+    Мягкие (интерес, средний балл ≥7.5, штампы/грамматика до правки) — идут к редактору один раз.
+    """
+    if not reason:
+        return False
+    r = reason.lower()
+    # Всегда hard
+    if r.startswith("low_credibility") or "fabricated_financial" in r:
+        return True
+    if r in (
+        "capital_heavy_not_small_business",
+        "banned_business_idea_template",
+        "unsafe_medical_promise_or_advice",
+    ):
+        return True
+    if r.startswith("editorial_score_too_low"):
+        return True
+    # Слишком низкий интерес до правки — безнадёжно, не тратим editor-pass
+    if r.startswith("soft_interest_hopeless"):
+        return True
+    # До редактора штампы/опечатки чинит слой 2 — не hard
+    if stage == "pre_editor":
+        if r.startswith("soft_") or r.startswith("low_interest") or r.startswith("low_grammar"):
+            return False
+        if r.startswith("banned_ai_cliche") or r == "russian_grammar_or_typo_detected":
+            return False
+        if r.startswith("editorial_score_below_threshold"):
+            return False
+        if r.startswith("low_") and "credibility" not in r:
+            return False
+        return False
+    # Финал: после одного прохода редактора — без повторного rewrite
+    if r.startswith("banned_ai_cliche") or r == "russian_grammar_or_typo_detected":
+        return True
+    if r.startswith("editorial_score_below_threshold") or r.startswith("low_interest"):
+        return True
+    return True
+
+
 def evaluate_editorial_quality(
     text: str,
     rubric: str,
     payload_scores: Optional[Dict[str, Any]] = None,
     min_score: float = 8.5,
+    *,
+    stage: str = "final",
 ) -> Tuple[bool, float, str]:
-    """Внутренняя редакционная оценка по 10-балльной шкале:
-    актуальность, достоверность, интерес, полезность, естественность языка.
+    """Два независимых слоя оценки.
 
-    Публикации с итоговой оценкой ниже min_score (по умолчанию 8.5/10) отклоняются.
+    stage=pre_editor — достоверность/безопасность hard; интерес и средний балл soft
+    (черновик ≥ SALVAGE_MIN_SCORE идёт к шеф-редактору один раз).
+    stage=final — после правки: credibility hard, итог ≥ min_score, интерес ≥ FINAL_INTEREST_FLOOR.
     """
     if rubric == "business_idea":
         if FAKE_FINANCE_RE.search(text):
@@ -247,14 +323,26 @@ def evaluate_editorial_quality(
     if MEDICAL_PROMISE_RE.search(text):
         return False, 3.0, "unsafe_medical_promise_or_advice"
 
-    if RUSSIAN_GRAMMAR_BUG_RE.search(text):
-        return False, 5.0, "russian_grammar_or_typo_detected"
-
+    grammar_bug = bool(RUSSIAN_GRAMMAR_BUG_RE.search(text))
     cliche_hits = [pat.pattern for pat in AI_CLICHE_PATTERNS if pat.search(text)]
-    if cliche_hits:
-        return False, 4.0, f"banned_ai_cliche({len(cliche_hits)})"
+    soft_rewrite_hint = ""
+
+    if stage == "final":
+        if grammar_bug:
+            return False, 5.0, "russian_grammar_or_typo_detected"
+        if cliche_hits:
+            return False, 4.0, f"banned_ai_cliche({len(cliche_hits)})"
+    else:
+        # pre_editor: не отбрасываем — шеф-редактор перепишет ровно один раз
+        soft_bits: List[str] = []
+        if grammar_bug:
+            soft_bits.append("grammar")
+        if cliche_hits:
+            soft_bits.append(f"cliche({len(cliche_hits)})")
+        soft_rewrite_hint = "+".join(soft_bits)
 
     criteria = ("relevance", "credibility", "interest", "usefulness", "naturalness")
+    interest_val: Optional[float] = None
     if isinstance(payload_scores, dict) and payload_scores:
         vals: Dict[str, float] = {}
         for k in ("relevance", "credibility", "interest", "usefulness", "naturalness", "grammar"):
@@ -266,15 +354,22 @@ def evaluate_editorial_quality(
             except (TypeError, ValueError):
                 continue
         if all(c in vals for c in criteria):
+            # Достоверность — независимый жёсткий критерий на любом этапе
             if vals["credibility"] < 8.5:
                 return False, round(sum(vals.values()) / len(vals), 2), f"low_credibility({vals['credibility']})"
-            if vals["interest"] < 8.0:
-                return False, round(sum(vals.values()) / len(vals), 2), f"low_interest({vals['interest']})"
-            if "grammar" in vals and vals["grammar"] < 8.0:
-                return False, round(sum(vals.values()) / len(vals), 2), f"low_grammar({vals['grammar']})"
-            lowest_k, lowest_v = min(vals.items(), key=lambda kv: kv[1])
-            if lowest_v < 7.0:
-                return False, round(sum(vals.values()) / len(vals), 2), f"low_{lowest_k}({lowest_v})"
+            interest_val = vals["interest"]
+            if stage == "final":
+                if interest_val < FINAL_INTEREST_FLOOR:
+                    return False, round(sum(vals.values()) / len(vals), 2), f"low_interest({interest_val})"
+                if "grammar" in vals and vals["grammar"] < 8.0:
+                    return False, round(sum(vals.values()) / len(vals), 2), f"low_grammar({vals['grammar']})"
+                lowest_k, lowest_v = min(vals.items(), key=lambda kv: kv[1])
+                if lowest_v < 7.0:
+                    return False, round(sum(vals.values()) / len(vals), 2), f"low_{lowest_k}({lowest_v})"
+            else:
+                # pre_editor: интерес не hard-reject; безнадёжно низкий — отдельно
+                if interest_val < PRE_EDITOR_INTEREST_FLOOR:
+                    return False, round(sum(vals.values()) / len(vals), 2), f"soft_interest_hopeless({interest_val})"
             base_score = sum(vals.values()) / len(vals)
         else:
             base_score = 8.5
@@ -293,6 +388,22 @@ def evaluate_editorial_quality(
         penalty += 0.3
 
     final_score = round(max(0.0, base_score - penalty), 2)
+
+    if stage == "pre_editor":
+        if final_score < SALVAGE_MIN_SCORE:
+            return False, final_score, f"editorial_score_too_low({final_score}<{SALVAGE_MIN_SCORE})"
+        soft_parts: List[str] = []
+        if soft_rewrite_hint:
+            soft_parts.append(soft_rewrite_hint)
+        if interest_val is not None and interest_val < 8.0:
+            soft_parts.append(f"interest({interest_val})")
+        if final_score < min_score:
+            soft_parts.append(f"avg({final_score}<{min_score})")
+        if soft_parts:
+            return False, final_score, f"soft_needs_editor({'+'.join(soft_parts)})"
+        return True, final_score, ""
+
+    # final
     if final_score < min_score:
         return False, final_score, f"editorial_score_below_threshold({final_score}<{min_score})"
     return True, final_score, ""
@@ -375,6 +486,8 @@ class PostGenerator:
         self.store = store
         self.gemini = gemini
         self.media = MediaComposer(config)
+        # Последняя причина отклонения (funnel dry-run); не влияет на production-логику
+        self.last_reject_reason: str = ""
 
     def _pick_format(self, rubric: str) -> Tuple[str, str]:
         rubric_cfg = self.config.rubrics.get(rubric, {})
@@ -507,12 +620,14 @@ class PostGenerator:
         if not valid:
             return False, final_text, 0.0, None, parsed_event_date, v_err
 
+        # Ровно один проход редактора: повторной генерации/переписывания нет.
         min_score = float(self.config.style.get("min_editorial_score", 8.5))
         ed_ok, ed_score, ed_err = evaluate_editorial_quality(
             final_text,
             rubric=rubric,
             payload_scores=review.get("scores"),
             min_score=min_score,
+            stage="final",
         )
         if not ed_ok:
             return False, final_text, ed_score, None, parsed_event_date, ed_err
@@ -527,9 +642,11 @@ class PostGenerator:
         assessment: FilterAssessment,
     ) -> Optional[QueuedPost]:
         """Генерирует готовый к очереди пост по отобранной новости."""
+        self.last_reject_reason = ""
         rubric = assessment.rubric
         rubric_cfg = self.config.rubrics.get(rubric)
         if not rubric_cfg or not rubric_cfg.get("enabled", True):
+            self.last_reject_reason = "rubric_disabled"
             return None
 
         format_name, format_hint = self._pick_format(rubric)
@@ -549,8 +666,8 @@ class PostGenerator:
         ed_score = 8.5
         topic_tag: Optional[str] = None
         editorial_notes = ""
-        # Не подставляем сегодняшнюю дату — берём только фактическую дату из источника/редактора
-        event_date: Optional[str] = normalize_event_date(item.published_at)
+        # Дата события ≠ дата публикации статьи; заполняет только шеф-редактор (или unknown→None)
+        event_date: Optional[str] = None
 
         if self.gemini is not None and self.gemini.is_configured:
             prompt_template = self.config.read_prompt(rubric_cfg["prompt_file"])
@@ -581,12 +698,14 @@ class PostGenerator:
                 )
             except Exception as exc:
                 logger.warning("Ошибка разбора JSON от Gemini для %s: %s", item.id, exc)
+                self.last_reject_reason = f"gemini_json_error:{exc}"
                 return None
             if isinstance(payload, dict) and payload.get("text"):
                 generated_text = clean_post_text(str(payload["text"]), self.config)
                 valid, v_err = validate_generated_post(generated_text, rubric=rubric, max_chars=500)
                 if not valid:
                     logger.warning("Сгенерированный пост по %s отклонён валидатором (%s)", item.id, v_err)
+                    self.last_reject_reason = f"validator:{v_err}"
                     return None
                 min_ed = float(self.config.style.get("min_editorial_score", 8.5))
                 ed_ok, ed_score, ed_err = evaluate_editorial_quality(
@@ -594,29 +713,31 @@ class PostGenerator:
                     rubric=rubric,
                     payload_scores=payload.get("scores"),
                     min_score=min_ed,
+                    stage="pre_editor",
                 )
-                # Near-miss: черновик с заниженными LLM-scores (часто 7.5–8.4) идёт к шеф-редактору;
-                # итоговый порог 8.5 остаётся у слоя 2 после правки. Штампы/credibility hard-reject не salvage.
-                salvageable_near_miss = (
+                # Достоверность/безопасность — hard. Интерес и средний балл ≥7.5 — soft → один editor-pass.
+                salvageable = (
                     (not ed_ok)
-                    and ed_err.startswith("editorial_score_below_threshold")
-                    and ed_score >= 7.5
+                    and ed_score >= SALVAGE_MIN_SCORE
+                    and not is_hard_editorial_reject(ed_err, stage="pre_editor")
                 )
-                if not ed_ok and not salvageable_near_miss:
+                if not ed_ok and not salvageable:
                     logger.warning(
-                        "Пост по %s отклонён редакционным контролем (оценка %.2f/10: %s)",
+                        "Пост по %s hard-reject pre_editor (%.2f/10: %s)",
                         item.id,
                         ed_score,
                         ed_err,
                     )
+                    self.last_reject_reason = f"pre_editor_hard:{ed_err}"
                     return None
-                if salvageable_near_miss:
+                if salvageable:
                     logger.info(
-                        "Пост по %s near-miss %.2f/10 → передаём шеф-редактору на правку",
+                        "Пост по %s soft-reject %.2f/10 (%s) → один проход шеф-редактора",
                         item.id,
                         ed_score,
+                        ed_err,
                     )
-                # Слой 2: независимый аудит шеф-редактором (орфография, дата события, анти-штамп, topic_tag)
+                # Слой 2: ровно один независимый аудит (без цикла rewrite→evaluate→rewrite)
                 rev_ok, rev_text, rev_score, rev_tag, rev_date, rev_err = self._run_independent_editor_review(
                     draft_text=generated_text,
                     raw_source=raw_source,
@@ -631,20 +752,23 @@ class PostGenerator:
                         rev_score,
                         rev_err,
                     )
+                    self.last_reject_reason = f"editor:{rev_err}"
                     return None
                 generated_text = rev_text
                 ed_score = rev_score
                 topic_tag = rev_tag
                 editorial_notes = rev_err  # при approved здесь why_interesting
-                # Если редактор указал неизвестную дату (None), не подставляем текущую дату
+                # Фактическая дата события от редактора; published_at — только fallback до review
                 event_date = rev_date
             else:
                 logger.warning("Некорректный JSON от Gemini при генерации поста %s", item.id)
+                self.last_reject_reason = "invalid_generation_json"
                 return None
         else:
             # В production (dry_run=False) без GEMINI_API_KEY НЕ публикуем сырые черновики!
             if not self.config.dry_run:
                 logger.error("Пропуск генерации %s: GEMINI_API_KEY не задан в рабочем режиме", item.id)
+                self.last_reject_reason = "missing_gemini_key"
                 return None
             generated_text = self._offline_preview_news_post(item, assessment, format_name)
 
@@ -658,6 +782,7 @@ class PostGenerator:
                 "aggregator_without_official_site",
             ):
                 logger.warning("ai_tools отклонён по тарифу (%s): %s", pricing.reason, item.url)
+                self.last_reject_reason = f"pricing:{pricing.reason}"
                 return None
             if pricing.free_claim == "trial_only" or (
                 "бесплат" in generated_text.lower() and pricing.free_claim not in ("free_tier",)
@@ -792,16 +917,27 @@ class PostGenerator:
             if not valid:
                 logger.warning("Бизнес-идея отклонена валидатором (%s)", v_err)
                 return None
+            self.last_reject_reason = ""
+            min_ed = float(self.config.style.get("min_editorial_score", 8.5))
             ed_ok, ed_score, ed_err = evaluate_editorial_quality(
                 text,
                 rubric="business_idea",
                 payload_scores=payload.get("scores"),
-                min_score=float(self.config.style.get("min_editorial_score", 8.5)),
+                min_score=min_ed,
+                stage="pre_editor",
             )
-            if not ed_ok:
-                logger.warning("Бизнес-идея отклонена редакционным контролем (%.2f/10: %s)", ed_score, ed_err)
+            salvageable = (
+                (not ed_ok)
+                and ed_score >= SALVAGE_MIN_SCORE
+                and not is_hard_editorial_reject(ed_err, stage="pre_editor")
+            )
+            if not ed_ok and not salvageable:
+                logger.warning("Бизнес-идея hard-reject pre_editor (%.2f/10: %s)", ed_score, ed_err)
+                self.last_reject_reason = f"pre_editor_hard:{ed_err}"
                 return None
-            # Слой 2: независимый аудит шеф-редактором
+            if salvageable:
+                logger.info("Бизнес-идея soft-reject %.2f/10 (%s) → один проход редактора", ed_score, ed_err)
+            # Слой 2: ровно один независимый аудит
             rev_ok, rev_text, rev_score, rev_tag, rev_date, rev_err = self._run_independent_editor_review(
                 draft_text=text,
                 raw_source=raw_trend if trend_item is not None else trend_block,
@@ -811,6 +947,7 @@ class PostGenerator:
             )
             if not rev_ok:
                 logger.warning("Бизнес-идея отклонена шеф-редактором (%.2f/10: %s)", rev_score, rev_err)
+                self.last_reject_reason = f"editor:{rev_err}"
                 return None
             text = rev_text
             ed_score = rev_score

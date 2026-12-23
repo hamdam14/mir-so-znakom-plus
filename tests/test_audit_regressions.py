@@ -451,9 +451,102 @@ def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> N
         "Искусственный научился оценивать риск смерти по фото.\n\nШстнадцать клиник уже тестируют систему.",
         rubric="good_news",
         payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 9, "naturalness": 9, "grammar": 9},
+        stage="final",
     )
     assert ok_typo is False
     assert reason_typo == "russian_grammar_or_typo_detected"
+
+
+def test_credibility_vs_interest_and_salvage_path() -> None:
+    """Достоверность — hard; интерес soft до редактора; ≥7.5 → salvage; фильтр не zero-out."""
+    from mir_media.llm.generator import (
+        SALVAGE_MIN_SCORE,
+        evaluate_editorial_quality,
+        infer_theme_cluster,
+        is_hard_editorial_reject,
+    )
+
+    body = (
+        "SpaceX впервые вернула на башню и ускоритель, и корабль после 16-го полёта Starship.\n\n"
+        "Обе ступени сели на одну площадку Starbase."
+    )
+    scores_near = {
+        "relevance": 8,
+        "credibility": 9,
+        "interest": 7.4,
+        "usefulness": 7.5,
+        "naturalness": 8,
+        "grammar": 8,
+    }
+    ok_pre, score_pre, reason_pre = evaluate_editorial_quality(
+        body, rubric="viral_news", payload_scores=scores_near, min_score=8.5, stage="pre_editor"
+    )
+    assert ok_pre is False
+    assert score_pre >= SALVAGE_MIN_SCORE
+    assert reason_pre.startswith("soft_needs_editor")
+    assert is_hard_editorial_reject(reason_pre, stage="pre_editor") is False
+
+    ok_cred, _, reason_cred = evaluate_editorial_quality(
+        body,
+        rubric="viral_news",
+        payload_scores={**scores_near, "credibility": 7.0, "interest": 9},
+        stage="pre_editor",
+    )
+    assert ok_cred is False
+    assert "low_credibility" in reason_cred
+    assert is_hard_editorial_reject(reason_cred, stage="pre_editor") is True
+
+    # После правки: средний ≥8.5 проходит; интерес ≥7.5 относительный пол
+    ok_final, score_final, _ = evaluate_editorial_quality(
+        body,
+        rubric="viral_news",
+        payload_scores={
+            "relevance": 9,
+            "credibility": 9,
+            "interest": 7.6,
+            "usefulness": 8,
+            "naturalness": 9,
+            "grammar": 9,
+        },
+        min_score=8.5,
+        stage="final",
+    )
+    assert ok_final is True
+    assert score_final >= 8.5
+
+    # Локальный набор: hard-гейты не блокируют все «хорошие» тексты
+    samples = [
+        (
+            "OpenAI обновила ChatGPT for Financial Services моделью GPT-6.3 Astra.\n\n"
+            "Компания добавила Company Screeners и поиск по финансовым документам.",
+            "ai_news",
+            {"relevance": 9, "credibility": 9, "interest": 8.5, "usefulness": 8, "naturalness": 9, "grammar": 9},
+        ),
+        (
+            "В Индонезии проект восстановления кораллов удвоил популяцию рыб на участке рифа.\n\n"
+            "Биологи сравнили данные до и после высадки кораллов за два сезона.",
+            "good_news",
+            {"relevance": 9, "credibility": 9, "interest": 8, "usefulness": 8, "naturalness": 9, "grammar": 9},
+        ),
+        (
+            "Netflix показал тизер нового сезона популярного сериала с датой релиза.\n\n"
+            "Студия подтвердила дату на официальной странице проекта.",
+            "entertainment",
+            {"relevance": 9, "credibility": 9, "interest": 8.5, "usefulness": 8, "naturalness": 9, "grammar": 9},
+        ),
+    ]
+    passed = 0
+    for text, rubric, scores in samples:
+        ok, sc, _ = evaluate_editorial_quality(
+            text, rubric=rubric, payload_scores=scores, min_score=8.5, stage="final"
+        )
+        if ok and sc >= 8.5:
+            passed += 1
+    assert passed == len(samples), "редакционный фильтр не должен zero-out сильные тексты"
+
+    assert infer_theme_cluster("SpaceX Starship Flight 16 double catch", "Космос") == "space"
+    assert infer_theme_cluster("Xbox Live outage restored", "Игры") == "gaming"
+    assert infer_theme_cluster("OpenAI GPT-6.3 Astra for finance", "ИИ") == "ai_models"
 
 
 def test_rubric_headers_event_date_and_500_char_limit(app_config) -> None:

@@ -15,7 +15,7 @@ from mir_media.filtering.classifier import filter_and_score_items, is_github_con
 from mir_media.filtering.dedup import DuplicateDetector
 from mir_media.filtering.quality import check_freshness, verify_source_url_live
 from mir_media.llm.gemini_client import GeminiClient
-from mir_media.llm.generator import PostGenerator
+from mir_media.llm.generator import PostGenerator, infer_theme_cluster
 from mir_media.models import QueuedPost
 from mir_media.notifications import AlertNotifier
 from mir_media.scheduler import PublicationScheduler
@@ -253,13 +253,23 @@ class MediaPipeline:
                     if rubric == "ai_news" and post_is_gh and gh_in_ai_queue >= max_gh_posts:
                         self.store.save_seen_items([item], statuses={item.id: "rejected_github_quota_exceeded"})
                         continue
-                    # Ограничение однообразных тем внутри рубрики (кроме общего тега «Искусственный интеллект» в ai_news)
+                    # Ограничение однообразных тем внутри рубрики (viral: max 2; иначе max 2)
                     if post.topic_tag and not (rubric == "ai_news" and post.topic_tag.lower() == "искусственный интеллект"):
                         tk = f"{rubric}:{post.topic_tag.lower()}"
-                        if topic_counts.get(tk, 0) >= 3:
+                        topic_cap = 2
+                        if topic_counts.get(tk, 0) >= topic_cap:
                             self.store.save_seen_items([item], statuses={item.id: "rejected_topic_saturation"})
                             continue
                         topic_counts[tk] = topic_counts.get(tk, 0) + 1
+                    # Тематические кластеры (космос/игры/…): не более 2 на viral_news за прогон
+                    theme = infer_theme_cluster(post.title or item.title, post.topic_tag or "", post.text or "")
+                    theme_key = f"{rubric}:theme:{theme}"
+                    theme_cap = 2 if rubric == "viral_news" else 3
+                    if theme != "other" and topic_counts.get(theme_key, 0) >= theme_cap:
+                        self.store.save_seen_items([item], statuses={item.id: "rejected_theme_diversity"})
+                        continue
+                    if theme != "other":
+                        topic_counts[theme_key] = topic_counts.get(theme_key, 0) + 1
 
                     new_posts.append(post)
                     queued_by_rubric[rubric] = queued_by_rubric.get(rubric, 0) + 1
