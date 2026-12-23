@@ -1,13 +1,13 @@
 {
   "status": "content_shortfall",
-  "posts_ready": 0,
+  "posts_ready": 3,
   "posts_target": 20,
   "by_rubric": {
-    "viral_news": 0,
+    "viral_news": 1,
     "ai_news": 0,
     "business_news": 0,
     "ai_tools": 0,
-    "entertainment": 0,
+    "entertainment": 2,
     "good_news": 0,
     "business_idea": 0
   },
@@ -25,38 +25,65 @@
     "ai_news",
     "business_news",
     "ai_tools",
-    "entertainment",
     "good_news",
     "business_idea"
   ],
   "shortfall": {
-    "viral_news": 6,
+    "viral_news": 5,
     "ai_news": 4,
     "business_news": 3,
     "ai_tools": 2,
-    "entertainment": 2,
     "good_news": 2,
     "business_idea": 1
   },
-  "with_licensed_media": 0,
-  "llm_requests": 201,
+  "with_licensed_media": 2,
+  "llm_requests": 259,
   "collect": {
-    "items": 463,
-    "accepted": 18,
-    "rejected": 445,
+    "items": 455,
+    "accepted": 21,
+    "rejected": 434,
     "ok_sources": 65,
     "total_sources": 79
   },
   "bucket_sizes": {
-    "viral_news": 3,
+    "viral_news": 4,
     "ai_news": 3,
-    "business_news": 1,
-    "ai_tools": 0,
-    "entertainment": 9,
+    "business_news": 0,
+    "ai_tools": 1,
+    "entertainment": 11,
     "good_news": 2,
     "business_idea": 0
   },
+  "attempts_by_rubric": {
+    "ai_tools": 1,
+    "good_news": 2,
+    "entertainment": 6,
+    "ai_news": 3,
+    "viral_news": 4,
+    "business_idea": 16
+  },
+  "reject_funnel": {
+    "business_idea:editor:editorial_score_below_threshold(8.0<8.5)": 11,
+    "good_news:editor:editorial_score_below_threshold(8.17<8.5)": 2,
+    "entertainment:editor:editorial_score_below_threshold(8.0<8.5)": 2,
+    "ai_news:editor:editorial_score_below_threshold(8.0<8.5)": 2,
+    "viral_news:editor:editorial_score_below_threshold(8.17<8.5)": 2,
+    "dedup_url": 2,
+    "business_idea:editor:editorial_score_below_threshold(7.83<8.5)": 2,
+    "ai_tools:editor:editorial_score_below_threshold(8.17<8.5)": 1,
+    "entertainment:editor:editorial_score_below_threshold(8.17<8.5)": 1,
+    "entertainment:editor:editorial_score_below_threshold(7.83<8.5)": 1,
+    "ai_news:editor:editorial_score_below_threshold(7.83<8.5)": 1,
+    "viral_news:editor:editorial_score_below_threshold(7.83<8.5)": 1,
+    "business_idea:editor:Черновик не соответствует источнику. Источник описывает миссию NASA Artemis II, а черновик предлагает идею микро-логистики, никак не связанную с новостью.": 1,
+    "business_idea:editor:Событие не является бизнес-идеей. Новость о спасении ребенка в Аризоне — это социальная хроника, а не повод для запуска стартапа. Черновик пытается притянуть трагический инцидент к продаже гаджетов, что выглядит неуместно.": 1,
+    "business_idea:editor:Черновик не соответствует рубрике business_idea (предложенная идея — стандартный сервис доставки, не связанный с трендами) и полностью игнорирует предоставленный источник данных о миссии ESA.": 1
+  },
+  "theme_counts": {
+    "entertainment:gaming": 2,
+    "viral_news:space": 1
+  },
   "sources_active": 79,
   "sources_unavailable": 27,
-  "note": "Нехватка качественных новостей по рубрикам — редакционный результат, не технический сбой. Достоверность не ослаблялась."
+  "note": "Нехватка качественных новостей по рубрикам — редакционный результат, не технический сбой. Достоверность не ослаблялась. SAMPLE_10 ≠ proof пайплайна."
 }

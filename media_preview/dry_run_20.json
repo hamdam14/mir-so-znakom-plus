@@ -1,1 +1,133 @@
-[]
+[
+  {
+    "id": "4647c839ca4a3836",
+    "rubric": "entertainment",
+    "media_kind": "text",
+    "format": "trailer_drop",
+    "title": "Hollow Knight: Silksong Announces Steelslayer, a New Free DLC Built Around Assassin Sharpe",
+    "event_date": "2026-12-23",
+    "chars": 375,
+    "text": "Hollow Knight: Silksong получит бесплатное дополнение Steelslayer в 2027 году. DLC сфокусировано на истории убийцы Шарпа: игрокам предстоит сразиться с трио опасных теней-ассасинов. Team Cherry обещают расширить геймплей новыми сложными испытаниями.\n\nВы уже видели это или только сейчас узнали?\n\nИсточник: https://ign.com/articles/hollow-knight-silksong-announces-steelslayer",
+    "source_url": "https://www.ign.com/articles/hollow-knight-silksong-announces-steelslayer",
+    "source_name": "IGN",
+    "topic_tag": "Игры",
+    "editorial_score": 8.5,
+    "why_interesting": "Hollow Knight: Silksong — одна из самых ожидаемых игр, и любые новости о контенте вызывают огромный ажиотаж в игровом сообществе.",
+    "interest_score": 84.8,
+    "significance_score": 69.0,
+    "fact_check_note": "Сгенерировано из первоисточника; факты не выдуманы генератором сверх текста источника.",
+    "has_discussion_question": true,
+    "has_subscribe_cta": false,
+    "media": [],
+    "media_audit_sample": [
+      {
+        "url": "https://assets-prd.ignimgs.com/2026/12/23/sharpe-silksong-1798019065313.png",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "unverified_copyright_license"
+      },
+      {
+        "url": "https://assets-prd.ignimgs.com/2026/12/23/sharpe-silksong-1798019065313.png?width=1280&amp;format=jpg&amp;auto=webp&amp;quality=80",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "unverified_copyright_license"
+      },
+      {
+        "status": "commons_search",
+        "query": "Hollow Knight Silksong Announces Steelslayer New",
+        "hits": "0"
+      }
+    ],
+    "media_rights_status": "text_only_no_verified_license"
+  },
+  {
+    "id": "24ba27b39099800f",
+    "rubric": "entertainment",
+    "media_kind": "carousel",
+    "format": "trailer_drop",
+    "title": "Новые персонажи, продолжение сюжета и награды — подробности патча 1.6 в NTE",
+    "event_date": "2026-12-23",
+    "chars": 337,
+    "text": "Neverness to Everness получила обновление 1.6: в игру добавили новых персонажей и продолжение сюжета. Контент рассчитан до 3 февраля. Патч уже доступен для всех игроков.\n\nВы уже видели это или только сейчас узнали?\n\nИсточник: https://igromania.ru/news/170913/novyie-personazhi-prodolzhenie-syuzheta-i-nagradyi-podrobnosti-patcha-16-v-nte",
+    "source_url": "https://www.igromania.ru/news/170913/novyie-personazhi-prodolzhenie-syuzheta-i-nagradyi-podrobnosti-patcha-16-v-nte/",
+    "source_name": "Игромания",
+    "topic_tag": "Игры",
+    "editorial_score": 9.0,
+    "why_interesting": "Игроки всегда ждут свежий контент и новых персонажей в популярных проектах, особенно перед праздниками.",
+    "interest_score": 72.6,
+    "significance_score": 58.8,
+    "fact_check_note": "Сгенерировано из первоисточника; факты не выдуманы генератором сверх текста источника.",
+    "has_discussion_question": true,
+    "has_subscribe_cta": false,
+    "media": [
+      {
+        "kind": "image",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons / SmackJam",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NTE_LST_42_WGI23_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "kind": "image",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons / SmackJam",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/NTE_Lambo_WGI23_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "kind": "image",
+        "license": "CC BY-SA 4.0",
+        "credit": "Wikimedia Commons / SmackJam",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/NTE_Lambo_WGI23_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "kind": "image",
+        "license": "Public domain",
+        "credit": "Wikimedia Commons / Deepakp7 at English Wikipedia",
+        "license_url": "https://commons.wikimedia.org/",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Nantes_atlantique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "kind": "image",
+        "license": "CC0",
+        "credit": "Wikimedia Commons / Samson Ssemakadde",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Nte_clan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      }
+    ],
+    "media_audit_sample": [],
+    "media_rights_status": "licensed"
+  },
+  {
+    "id": "be6e49b5b2b828cb",
+    "rubric": "viral_news",
+    "media_kind": "image",
+    "format": "wow_fact",
+    "title": "SpaceX nails historic double catch and first full orbital recovery",
+    "event_date": "2026-12-22",
+    "chars": 389,
+    "text": "SpaceX впервые в истории поймала обе ступени ракеты Starship с помощью стартовой башни. Инженеры перехватили конструкцию прямо в воздухе, отказавшись от традиционных посадочных опор. Теперь многотонная ракета становится полноценным многоразовым транспортом, готовым к быстрому повторному запуску.\n\nИсточник: https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery",
+    "source_url": "https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery/",
+    "source_name": "New Atlas",
+    "topic_tag": "Космос",
+    "editorial_score": 8.5,
+    "why_interesting": "Это визуально впечатляющее инженерное достижение, которое меняет представление о сложности космических полетов и выглядит как кадры из научной фантастики.",
+    "interest_score": 88.7,
+    "significance_score": 80.8,
+    "fact_check_note": "Сгенерировано из первоисточника; факты не выдуманы генератором сверх текста источника.",
+    "has_discussion_question": false,
+    "has_subscribe_cta": false,
+    "media": [
+      {
+        "kind": "image",
+        "license": "CC BY 2.0",
+        "credit": "Wikimedia Commons / Steve Jurvetson",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      }
+    ],
+    "media_audit_sample": [],
+    "media_rights_status": "licensed"
+  }
+]
