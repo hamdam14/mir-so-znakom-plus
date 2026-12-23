@@ -24542,6 +24542,68 @@
       "published_at": "2026-12-21T19:00:00+00:00",
       "fetched_at": "2026-12-23T11:31:03+00:00",
       "status": "queued"
+    },
+    "0d8e85e3d0866cd1": {
+      "id": "0d8e85e3d0866cd1",
+      "source_id": "nplus1",
+      "title": "Шимпанзе отреагировали на фотоловушки активнее горилл",
+      "canonical_url": "https://nplus1.ru/news/2026/12/23/primates-and-camera-traps",
+      "content_hash": "3af4a398aeda335992a7ad87588981df",
+      "simhash": 10023295002258080055,
+      "tokens": [
+        "шимпанз",
+        "отреаги",
+        "фотолов",
+        "активне",
+        "горилл"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-23T11:42:00+00:00",
+      "fetched_at": "2026-12-23T11:46:20+00:00",
+      "status": "rejected:событие слишком узкоспециализированное и не несет значимой практической пользы для широкой аудитории"
+    },
+    "15eda6c8ef277879": {
+      "id": "15eda6c8ef277879",
+      "source_id": "naked_science",
+      "title": "Макаки отсортировали предметы как нейросети, а не как люди",
+      "canonical_url": "https://naked-science.ru/article/biology/macaques-vision",
+      "content_hash": "492e63d428e175568ce537873aa30552",
+      "simhash": 45974423140449149,
+      "tokens": [
+        "макаки",
+        "отсорти",
+        "предмет",
+        "нейросе",
+        "люди",
+        "резусы",
+        "несколь",
+        "дней",
+        "научили",
+        "отличат",
+        "фотогра",
+        "природн",
+        "объекты",
+        "рукотво",
+        "гораздо",
+        "труднее",
+        "давалос",
+        "другое",
+        "задание",
+        "раздели",
+        "связанн",
+        "огнем",
+        "водой",
+        "похожие",
+        "затрудн",
+        "возникл",
+        "которые",
+        "учились",
+        "распо"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-23T11:39:20+00:00",
+      "fetched_at": "2026-12-23T11:46:21+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -25301,7 +25363,9 @@
     "https://fastcompany.com/91662168/housing-market-hit-key-buyer-friendly-metric-heading-into-2027": "9f14e582ee85436a",
     "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia": "bafc4f58b2443d8f",
     "https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": "ea0c814590e51f99",
-    "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": "b230253ad1082226"
+    "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": "b230253ad1082226",
+    "https://nplus1.ru/news/2026/12/23/primates-and-camera-traps": "0d8e85e3d0866cd1",
+    "https://naked-science.ru/article/biology/macaques-vision": "15eda6c8ef277879"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -26060,6 +26124,8 @@
     "7b872ebf73b26025cb3a761cbc36fa1a": "9f14e582ee85436a",
     "abd4ef44e97330e0458451ffed1a84b4": "bafc4f58b2443d8f",
     "bc7d7131370cc665c33d5603e14fa84c": "ea0c814590e51f99",
-    "8ae0a9ac881b51a624f58f4584a55e4d": "b230253ad1082226"
+    "8ae0a9ac881b51a624f58f4584a55e4d": "b230253ad1082226",
+    "3af4a398aeda335992a7ad87588981df": "0d8e85e3d0866cd1",
+    "492e63d428e175568ce537873aa30552": "15eda6c8ef277879"
   }
 }

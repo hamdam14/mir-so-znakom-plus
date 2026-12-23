@@ -1483,6 +1483,13 @@
       "severity": "error",
       "message": "Ошибка публикации 87bdb350fe7c0b16: Контейнер 18102881132139099 завершился со статусом ERROR: ERROR",
       "details": {}
+    },
+    {
+      "timestamp": "2026-12-23T11:46:21+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 157 раз(а) подряд: HTTP 403",
+      "details": {}
     }
   ]
 }

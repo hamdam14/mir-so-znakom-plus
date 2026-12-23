@@ -488,6 +488,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "41c70f6808399bb5",
+      "idempotency_key": "77007e6a35ccb2681a03dd2a",
+      "media_id": "18082441145447908",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhSjbJmoVv_",
+      "rubric": "ai_news",
+      "title": "Quoting Boris Cherny",
+      "text": "🤖 Новости ИИ\n\nИнженеры Anthropic практически полностью перешли на написание кода с помощью ИИ. По словам Бориса Черни, за 15 месяцев доля кода, создаваемого Claude для внутренних проектов, выросла с нескольких процентов до почти 100%. \n\nИз-за высокой скорости автоматизации команда отказалась от долгосрочных дорожных карт. Теперь разработка сфокусирована на непрерывной итерации и быстрой проверке новых идей.\n\nИсточник: https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "source_url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source_name": "Simon Willison's Weblog",
+      "published_at": "2026-12-23T11:46:44+00:00",
+      "published_local_hour": 14,
+      "format_name": "practical_takeaway",
+      "content_hash": "453c84b350290bd3de4da1fc390acab1",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -621,6 +641,12 @@
       "media_id": "18085157822568542",
       "published_at": "2026-12-23T10:17:56+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "77007e6a35ccb2681a03dd2a": {
+      "media_id": "18082441145447908",
+      "published_at": "2026-12-23T11:46:44+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

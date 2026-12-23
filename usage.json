@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_requests": 81
-    },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
       "llm_cache_hits": 50,
       "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
       "llm_requests": 151
     },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
+    },
     "2026-12-23": {
-      "quota_pauses": 41,
-      "llm_output_tokens": 45842,
-      "llm_input_tokens": 211308,
-      "threads_publish_calls": 4,
       "llm_cache_hits": 0,
-      "threads_read_calls": 58,
-      "llm_requests": 148
+      "threads_read_calls": 62,
+      "threads_publish_calls": 6,
+      "llm_output_tokens": 46068,
+      "quota_pauses": 41,
+      "llm_input_tokens": 212061,
+      "llm_requests": 149
     }
   },
   "llm_cache": {
@@ -1548,12 +1548,16 @@
     "187acd2405e32487a92ccb1a4c2950e5": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-21\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Anthropic представила модели Claude Opus 5.6 и Sonnet 5.6, ориентированные на программирование и профессиональные задачи. Разработчики заявляют о повышенной точности инструментов.\\n\\nОдновременно компания ввела ограничения: новые модели запрещено использовать для исследований в области разработки других систем ИИ. Доступ открыт через API и веб-интерфейс.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-23T11:32:18+00:00"
+    },
+    "c615da499372e1479872d478ab02ff09": {
+      "value": "[\n  {\n    \"id\": \"15eda6c8ef277879\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"исследование поведения приматов в сравнении с алгоритмами машинного обучения\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0d8e85e3d0866cd1\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"событие слишком узкоспециализированное и не несет значимой практической пользы для широкой аудитории\"\n  }\n]",
+      "cached_at": "2026-12-23T11:46:34+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 179,
-      "estimated_minutes": 179
+      "runs": 180,
+      "estimated_minutes": 180
     }
   }
 }
