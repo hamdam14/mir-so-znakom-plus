@@ -1,31 +1,31 @@
 {
   "daily": {
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "quota_pauses": 0
+    },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
       "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
       "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
       "llm_requests": 151,
-      "llm_cache_hits": 50
+      "quota_pauses": 33
     },
     "2026-12-23": {
-      "llm_output_tokens": 19697,
-      "threads_read_calls": 37,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 20867,
+      "llm_input_tokens": 85851,
       "threads_publish_calls": 0,
-      "quota_pauses": 38,
-      "llm_input_tokens": 82806,
-      "llm_requests": 59,
-      "llm_cache_hits": 0
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_cache_hits": 274
+      "llm_cache_hits": 0,
+      "llm_requests": 61,
+      "quota_pauses": 38
     }
   },
   "llm_cache": {
@@ -1192,12 +1192,20 @@
     "8c303b2dde99c88a431657b6b774ae53": {
       "value": "[\n  {\n    \"id\": \"3cba4bb52e54210c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока лабораторное открытие физического эффекта\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6f1f342f23885ed3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3f9b5f2ba44c3d1b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"573481f45c6a04f9\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"93132d1f3f358f65\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"669ec66fc67920ce\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ff3733046eded81b\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика здоровья детей и нарушений не подходит под формат позитивного медиа\"\n  },\n  {\n    \"id\": \"7b6d628811ed7be0\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная новость о рисках смертельных заболеваний\"\n  },\n  {\n    \"id\": \"5eb27aafc454c613\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 55,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Медицинский негатив, боли и опиоиды\"\n  }\n]",
       "cached_at": "2026-12-23T07:31:11+00:00"
+    },
+    "e6cd645ddd0b3598eb3266fca301c509": {
+      "value": "[\n  {\n    \"id\": \"3cba4bb52e54210c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока лабораторное исследование физиков.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 79,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6f1f342f23885ed3\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая техническая новость про обновление утилит виртуализации для разработчиков.\"\n  },\n  {\n    \"id\": \"f0aa182d6e33e2ef\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный лог-анализ конкретной версии инструмента для разработчиков.\"\n  },\n  {\n    \"id\": \"3f9b5f2ba44c3d1b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Палеонтологическая находка древних организмов.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"573481f45c6a04f9\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"93132d1f3f358f65\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"669ec66fc67920ce\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 90,\n    \"interest\": 92,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d211befb3c7c59be\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это скандал/новость шоу-бизнеса и спорта, не подходит по тематике.\"\n  },\n  {\n    \"id\": \"178ed6a289ed5a5a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Историческая справка (архивная дата), а не актуальное технологическое событие.\"\n  }\n]",
+      "cached_at": "2026-12-23T07:46:07+00:00"
+    },
+    "76452d100afe68578281d9f77b0887e1": {
+      "value": "{\"text\": \"Ветеринары назвали три характерные позы кошек, которые безошибочно выдают скрытый дискомфорт или боль у питомца.\\n\\nСпециалисты проанализировали поведение животных и выделили внешние признаки, помогающие заметить недомогание до появления явных симптомов.\\n\\nНовый метод уже помогает владельцам вовремя обращаться к врачам за точной диагностикой.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 5}, \"reject_reason\": \"Новость описывает исследование поведения животных без конкретного измеримого положительного результата спасения или лечения.\"}",
+      "cached_at": "2026-12-23T07:46:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 162,
-      "estimated_minutes": 162
+      "runs": 163,
+      "estimated_minutes": 163
     }
   }
 }
