@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_requests": 33,
-      "llm_input_tokens": 43404,
-      "llm_output_tokens": 7880,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 0,
-      "quota_pauses": 38,
-      "threads_read_calls": 29
-    },
     "2026-12-22": {
       "llm_requests": 81,
       "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
       "quota_pauses": 0,
-      "threads_read_calls": 85
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274
     },
     "2026-12-21": {
       "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
       "quota_pauses": 33,
-      "threads_read_calls": 38
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50
+    },
+    "2026-12-23": {
+      "llm_requests": 38,
+      "llm_input_tokens": 51119,
+      "quota_pauses": 38,
+      "threads_publish_calls": 0,
+      "threads_read_calls": 30,
+      "llm_output_tokens": 9596,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -1088,12 +1088,32 @@
     "2a71ca42d6fd5fcdd640d6f16e3de8f0": {
       "value": "{\"text\": \"SpaceX успешно поймала супертяжелую ступень ракеты Starship на механические рычаги стартовой башни во время десятого испытательного полета. Это ключевой шаг к полному повторному использованию системы.\\n\\nСистема сработала в штатном режиме.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 7, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Не связано с искусственным интеллектом\"}",
       "cached_at": "2026-12-23T05:31:40+00:00"
+    },
+    "b2bb293592c062121d7b1cd70103021b": {
+      "value": "[\n  {\n    \"id\": \"5eee5b646eb71d94\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока исследование проведено на животных\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"90a64dda05bfed70\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a812b6cdd8bb76da\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"новость о скандалах и правилах ИИ с оттенком кликбейта, не подходит под позитивный формат\"\n  },\n  {\n    \"id\": \"9d88af6d35649b2e\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"политические перестановки и реорганизация госаппарата не подходят для позитивного научно-технологического медиа\"\n  },\n  {\n    \"id\": \"d0352278a7b1417d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"35068e0a1fc7b910\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"дорогая кастомная машина (рекламный/люксовый контент), нет широкой практической пользы\"\n  },\n  {\n    \"id\": \"b4c91657d1f04233\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"лабораторная разработка, ждем масштабирования технологии\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5915adcf640ae6ad\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4bc5d1d826f3a0ed\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"пока создан и испытан только прототип\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T05:47:04+00:00"
+    },
+    "0649064dda66bfa3e920e123954c2177": {
+      "value": "{\"text\": \"Разработчик создал приложение DGD Connect для Windows, которое связывает ИИ-ассистентов с сервисами Яндекса. Инструмент позволяет управлять Диском, Почтой, Календарем и рекламными кабинетами через нейросеть.\\n\\nВ процессе создания стандартного OAuth-доступа оказалось недостаточно для безопасной работы агентов. Автор написал собственную систему разграничения прав для защиты данных при автоматизации рутины.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T05:47:06+00:00"
+    },
+    "b46049ff73216a8febd1ff195009d481": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является авторской статьей-опытом разработки (личная колонка/кейс на Хабре), а не новостью о глобальном релизе продукта для широкой аудитории. Не подходит под строгие критерии свежего новостного события.\"}",
+      "cached_at": "2026-12-23T05:47:07+00:00"
+    },
+    "18f3cd60ec2e80c68ba8a72ca30b770e": {
+      "value": "{\"text\": \"Цемент научились варить в микроволновке всего за 20 секунд вместо долгих часов обжига в печах на ископаемом топливе.\\n\\nИсследователи из Беркли и Стэнфорда разработали метод нагрева сырья с помощью микроволн. Пока это лабораторный эксперимент, но технология обещает снизить выбросы углекислого газа на 90% по сравнению с традиционным производством.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T05:47:09+00:00"
+    },
+    "f226f981f3ec2481ef87beddf9352744": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-22\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"Цемент научились нагревать в микроволновке всего за 20 секунд вместо долгих часов обжига в печах на ископаемом топливе. Метод разработали исследователи из Беркли и Стэнфорда.\\n\\nЛабораторные тесты показали, что новая технология позволяет сократить выбросы углекислого газа на 90% по сравнению с традиционным производством.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T05:47:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 154,
-      "estimated_minutes": 154
+      "runs": 155,
+      "estimated_minutes": 155
     }
   }
 }
