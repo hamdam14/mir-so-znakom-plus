@@ -1,31 +1,31 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
       "quota_pauses": 33,
-      "llm_requests": 151,
       "llm_output_tokens": 38160,
-      "threads_read_calls": 38
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_requests": 151
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
       "quota_pauses": 0,
-      "llm_requests": 81,
       "llm_output_tokens": 25930,
-      "threads_read_calls": 85
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_requests": 81
     },
     "2026-12-23": {
-      "llm_input_tokens": 196407,
-      "threads_publish_calls": 2,
-      "llm_cache_hits": 0,
+      "threads_publish_calls": 4,
       "quota_pauses": 41,
-      "llm_requests": 137,
-      "llm_output_tokens": 42515,
-      "threads_read_calls": 51
+      "llm_output_tokens": 43484,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 200787,
+      "threads_read_calls": 54,
+      "llm_requests": 140
     }
   },
   "llm_cache": {
@@ -1504,12 +1504,24 @@
     "c144b4de8d9165aa2333dcdd4a87f12f": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-21\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Anthropic представила модели Claude Opus 5.6 и Sonnet 5.6. Версия Opus 5.6 возглавила рейтинг Artificial Analysis с результатом 65 баллов, обойдя предыдущего лидера Fable 5.2. \\n\\nНовинка демонстрирует повышенную производительность при сниженной стоимости задач. Даже в режиме низких вычислительных затрат Opus 5.6 превосходит показатели Opus 5.5 в максимальной конфигурации.\",\n  \"scores\": {\n    \"relevance\": 10,\n    \"credibility\": 10,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-23T10:48:06+00:00"
+    },
+    "2e26a4ff107aa78fa59c8308fcb3e6fc": {
+      "value": "[\n  {\n    \"id\": \"163d9f1e4b7aae3c\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4fb58f7334434843\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Лёгкий курьез и непрофильный контент (астрология), не подходит по духу научно-технологическому медиа.\"\n  },\n  {\n    \"id\": \"239b05e4070519aa\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Неполный или обрывочный заголовок/описание, история носит развлекательный хакерский характер без глубокой практической ценности.\"\n  },\n  {\n    \"id\": \"40ebf8f124e9e75f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"SEO-подборка/обзор софта, рекламный характер материалов такого типа.\"\n  },\n  {\n    \"id\": \"25d0e2f7c92c5202\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Промо репозитория на GitHub, слишком узкоспециализированная новость для широкой аудитории Threads.\"\n  }\n]",
+      "cached_at": "2026-12-23T11:01:11+00:00"
+    },
+    "5ffd642afe2a11b19d195bf6270de63a": {
+      "value": "{\"text\": \"В засушливом Мали пастухи спасают стада с помощью древнего водно-болотного растения бургу. Эта местная трава активно растет вдоль Нигера и дает питательный корм животным в долгий сезон засухи, когда другая растительность гибнет.\\n\\nМестные общины уже восстановили заросли бургу на сотнях гектаров водно-болотных угодий. Это помогает сохранять поголовье скота и поддерживать продовольственную безопасность региона без закупки дорогих завозных кормов.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T11:01:15+00:00"
+    },
+    "331e49593cfa3f98db17d33047653fe6": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"В засушливом Мали пастухи спасают стада с помощью местного растения бургу. Эта трава активно растет вдоль Нигера и дает питательный корм в сезон засухи. Общины уже восстановили заросли на сотнях гектаров, что позволяет сохранять поголовье скота без закупки дорогих завозных кормов.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T11:01:28+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 176,
-      "estimated_minutes": 176
+      "runs": 177,
+      "estimated_minutes": 177
     }
   }
 }
