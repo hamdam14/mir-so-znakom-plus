@@ -14636,6 +14636,33 @@
       "published_at": "2026-12-23T03:06:55+00:00",
       "fetched_at": "2026-12-23T03:16:03+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "53b326a2553ac8c8": {
+      "id": "53b326a2553ac8c8",
+      "source_id": "entrepreneur",
+      "title": "How to Stop Comparing Yourself to Others and Enjoy the Success You’ve Earned",
+      "canonical_url": "https://entrepreneur.com/building-a-business/how-to-stop-comparing-yourself-to-others-and-enjoy-the-success-youve-earned",
+      "content_hash": "e22f47ab061d92a4296d603ad5dc54af",
+      "simhash": 11491351223262763774,
+      "tokens": [
+        "stop",
+        "compari",
+        "yoursel",
+        "others",
+        "enjoy",
+        "success",
+        "earned",
+        "one",
+        "simple",
+        "questio",
+        "stealin",
+        "wins",
+        "already"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-23T01:00:00+00:00",
+      "fetched_at": "2026-12-23T04:01:20+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
     }
   },
   "url_index": {
@@ -15144,7 +15171,8 @@
     "https://medicalxpress.com/news/2026-12-qa-adults-partner-gun-threats.html": "1b0957791976e68e",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson": "a036aeb7eaa72442",
     "https://entrepreneur.com/building-a-business/consumer-brands-cant-price-their-way-to-growth-anymore-heres-where-it-has-to-come-from-instead": "7492d4ecc6258321",
-    "https://habr.com/ru/articles/1123894": "8be3fb85a40cca54"
+    "https://habr.com/ru/articles/1123894": "8be3fb85a40cca54",
+    "https://entrepreneur.com/building-a-business/how-to-stop-comparing-yourself-to-others-and-enjoy-the-success-youve-earned": "53b326a2553ac8c8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -15652,6 +15680,7 @@
     "1044012fdd163565baf76defae14685b": "1b0957791976e68e",
     "52aa2a334ae2b1d79341291fd0496c8f": "a036aeb7eaa72442",
     "527efbfc9b72ae795c8d6de575efb116": "7492d4ecc6258321",
-    "fea2d01ea049968d85968ad25491bac5": "8be3fb85a40cca54"
+    "fea2d01ea049968d85968ad25491bac5": "8be3fb85a40cca54",
+    "e22f47ab061d92a4296d603ad5dc54af": "53b326a2553ac8c8"
   }
 }
