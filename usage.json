@@ -1,31 +1,31 @@
 {
   "daily": {
     "2026-12-23": {
-      "llm_input_tokens": 25505,
+      "llm_requests": 33,
+      "llm_input_tokens": 43404,
+      "llm_output_tokens": 7880,
       "llm_cache_hits": 0,
-      "threads_read_calls": 28,
-      "llm_requests": 19,
-      "llm_output_tokens": 4870,
       "threads_publish_calls": 0,
-      "quota_pauses": 33
+      "quota_pauses": 38,
+      "threads_read_calls": 29
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
       "llm_requests": 81,
+      "llm_input_tokens": 118275,
       "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
       "threads_publish_calls": 28,
-      "quota_pauses": 0
+      "quota_pauses": 0,
+      "threads_read_calls": 85
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
       "llm_requests": 151,
+      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
       "threads_publish_calls": 14,
-      "quota_pauses": 33
+      "quota_pauses": 33,
+      "threads_read_calls": 38
     }
   },
   "llm_cache": {
@@ -1032,12 +1032,68 @@
     "fa2eb62d7193d520408485f9e80d1664": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2025-12-02\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Медицина\",\n  \"corrected_text\": \"Китайские ученые научились собирать наночастицы прямо внутри митохондрий раковых клеток. Это запускает их гибель и активирует долгосрочный противоопухолевый иммунитет.\\n\\nМетод успешно протестирован исследовательской группой из Академии наук Китая и описан в Nature Nanotechnology.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-23T05:16:33+00:00"
+    },
+    "6728b863252cc3e6ef5638d0ca505b6d": {
+      "value": "[\n  {\n    \"id\": \"f55bdc5f36631f17\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Лабораторное исследование уязвимостей постквантовой криптографии\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b94bd43112cf6421\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 79,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока ранний лабораторный эксперимент с биологическими лазерами\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8e86ceee3c6e8fef\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 92,\n    \"interest\": 95,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7fd10673dcd0320c\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Археологическая находка, мало связана с технологиями или позитивными трендами будущего\"\n  },\n  {\n    \"id\": \"8c2438f7d376ecbe\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкотехническая новость для широкой аудитории Threads\"\n  },\n  {\n    \"id\": \"5eee5b646eb71d94\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Исследование на уровне нейробиологических моделей\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"281174f598cae6b1\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Концептуальный подход к мониторингу здоровья\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"90a64dda05bfed70\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 74,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1d007964e1110992\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"29ea55519ffa1bc8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 68,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T05:31:12+00:00"
+    },
+    "1b0c9431a5a24cb12bed11fb725eca84": {
+      "value": "{\"text\": \"Компания Mistral представила новую линейку Discovery, ориентированную на научные исследования и сложные вычисления.\\n\\nИнструмент создан для автоматизации лабораторных рутин и обработки больших массивов профильных данных с высокой точностью.\\n\\nДоступ к платформе открывается по запросу для исследовательских институтов и профильных лабораторий.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T05:31:13+00:00"
+    },
+    "28cc0f86bba60dbb42f7d33b8dbb6d51": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Компания Mistral представила новую линейку Discovery для научных исследований и сложных вычислений. Инструмент создан для автоматизации лабораторных рутин и обработки больших массивов профильных данных.\\n\\nДоступ к платформе открывается по запросу для исследовательских институтов и профильных лабораторий.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T05:31:15+00:00"
+    },
+    "97b9a33d64e1df4cf4fce806fbed2217": {
+      "value": "{\"text\": \"Бактериофаги успешно обходят защиту опасных бактерий Pseudomonas aeruginosa. Эти вирусы точечно уничтожают устойчивые к антибиотикам микробы, помогая бороться с тяжелыми инфекциями у ослабленных пациентов.\\n\\nУченые зафиксировали, что новый метод терапии подавляет защитные механизмы патогена в лабораторных тестах.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Это лабораторное исследование без готового результата для людей, слишком ранний этап для хороших новостей\"}",
+      "cached_at": "2026-12-23T05:31:20+00:00"
+    },
+    "b10c4083206e75d2500f1c0122511bf8": {
+      "value": "{\"text\": \"SpaceX впервые полностью вернула из орбитального полета обе ступени ракеты Starship — их поймала та же стартовая башня, с которой они взлетели. Это переводит многоразовость космических систем из стадии редких экспериментов в практическую плоскость.\\n\\nСистема успешно прошла летные испытания.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T05:31:22+00:00"
+    },
+    "2d9b612e1c4c75c7dcae36fd1724e0b7": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"SpaceX впервые полностью вернула из орбитального полета обе ступени ракеты Starship — их поймала стартовая башня, с которой они взлетели. Это переводит многоразовость космических систем в практическую плоскость.\\n\\nИспытания подтвердили работоспособность всей архитектуры комплекса.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T05:31:24+00:00"
+    },
+    "c79c72baef4264df06b2c19503fc518d": {
+      "value": "{\"text\": \"Французский разработчик Mistral выкатил новый максимальный тарифный план стоимостью 1800 долларов в месяц для ресурсоемких задач обработки текстов.\\n\\nПодписка рассчитана на крупные команды и непрерывную работу с большими объемами данных через фирменный интерфейс.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Мелкий тарифный релиз для узкого круга крупных компаний\"}",
+      "cached_at": "2026-12-23T05:31:26+00:00"
+    },
+    "58fc21c4e5bca2ebb0f1bb11118d81a0": {
+      "value": "{\"text\": \"Интервалы между вспышками опасных болезней от насекомых можно сократить с помощью умных датчиков и искусственного интеллекта.\\n\\nУченые из Гейдельбергского университета предложили объединить данные о погоде, поведении животных и экологии для раннего предупреждения эпидемий. Метод уже тестируют в пилотных регионах.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Это концептуальная статья (Perspective) с предложением подхода, а не событие с уже достигнутым конкретным положительным результатом. Не подходит под жесткие критерии рубрики.\"}",
+      "cached_at": "2026-12-23T05:31:28+00:00"
+    },
+    "4b2b5bfb451662a205c4aca54165b18b": {
+      "value": "{\"text\": \"Защита от взлома в чипах для постквантовой криптографии может неожиданно облегчить хакерским программам доступ к устройству.\\n\\nИсследователи из DGIST экспериментально доказали парадокс: передовая технология защиты алгоритма HQC в ряде условий упрощает атаки на микросхемы.\\n\\nЭксперименты прошли на этапе лабораторного тестирования чипов нового стандарта.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T05:31:30+00:00"
+    },
+    "ef854b7ccf40187deb9af33fbe2c2104": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Защита от взлома в чипах для постквантовой криптографии может неожиданно облегчить хакерским программам доступ к устройству.\\n\\nИсследователи из DGIST экспериментально доказали парадокс: передовая технология защиты алгоритма HQC в ряде условий упрощает атаки на микросхемы.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T05:31:32+00:00"
+    },
+    "ddb0785eebb5144a2183c33bc9375862": {
+      "value": "{\"text\": \"На Hacker News активно обсуждают новый экспериментальный язык программирования Blood, привлекший внимание разработчиков своей необычной концепцией управления памятью.\\n\\nПроект находится на ранней стадии обсуждения в сообществе и пока не имеет стабильных релизов для промышленного использования.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 6, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 9}, \"reject_reason\": \"Мало конкретных данных об ИИ, в основном обсуждение нишевого языка программирования.\"}",
+      "cached_at": "2026-12-23T05:31:34+00:00"
+    },
+    "4c44f5c9349306e1b56079518922be64": {
+      "value": "{\"text\": \"Ученые впервые доказали с помощью анализа ДНК, что моллюски наутилусы действительно умеют создавать жемчуг. Веками эти драгоценности продавали под видом редких находок, но реальных подтверждений природы их происхождения не было.\\n\\nИсследователи изучили микроструктуру жемчужин и подтвердили их подлинность генетически. Теперь происхождение этого редкого природного материала официально подтверждено наукой.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T05:31:36+00:00"
+    },
+    "83b6d787447cadfe095b46095d5fc990": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"Ученые впервые доказали с помощью анализа ДНК, что моллюски наутилусы действительно умеют создавать жемчуг. Веками эти драгоценности продавали без реальных подтверждений их происхождения.\\n\\nИсследователи изучили микроструктуру находок и подтвердили подлинность генетически. Результаты работы опубликованы в журнале Current Biology.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T05:31:37+00:00"
+    },
+    "2a71ca42d6fd5fcdd640d6f16e3de8f0": {
+      "value": "{\"text\": \"SpaceX успешно поймала супертяжелую ступень ракеты Starship на механические рычаги стартовой башни во время десятого испытательного полета. Это ключевой шаг к полному повторному использованию системы.\\n\\nСистема сработала в штатном режиме.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 7, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Не связано с искусственным интеллектом\"}",
+      "cached_at": "2026-12-23T05:31:40+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 153,
-      "estimated_minutes": 153
+      "runs": 154,
+      "estimated_minutes": 154
     }
   }
 }
