@@ -79,11 +79,10 @@ sources:
   language: ru
   priority: 7
   is_primary_source: false
-  enabled: true
-  availability: active
+  enabled: false
+  availability: unavailable
   fetch_method: rss
-  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
-    check.
+  terms_notes: SSL certificate verify failed on journal.tinkoff.ru RSS in Actions runners.
   reliability: 0.85
   topics:
   - money
@@ -1562,3 +1561,84 @@ sources:
   name: Google Trends API
   url: https://example.invalid
   rubric_hint: viral_news
+- id: good_news_network_alt
+  name: Good News Network (alt)
+  type: rss
+  url: https://www.goodnewsnetwork.org/category/news/feed/
+  rubric_hint: good_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics:
+  - positive
+  reliability: 0.7
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS.
+- id: reasons_to_be_cheerful
+  name: Reasons to be Cheerful
+  type: rss
+  url: https://reasonstobecheerful.world/feed/
+  rubric_hint: good_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics:
+  - positive
+  reliability: 0.75
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS solutions journalism.
+- id: optimist_daily
+  name: The Optimist Daily
+  type: rss
+  url: https://www.optimistdaily.com/feed/
+  rubric_hint: good_news
+  language: en
+  priority: 6
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics:
+  - positive
+  reliability: 0.65
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS.
+- id: producthunt_topics_ai
+  name: Product Hunt — AI
+  type: rss
+  url: https://www.producthunt.com/topics/artificial-intelligence/feed
+  rubric_hint: ai_tools
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics:
+  - tools
+  - ai
+  reliability: 0.7
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS of launches.
+- id: hf_papers
+  name: Hugging Face Daily Papers
+  type: rss
+  url: https://huggingface.co/papers/rss
+  rubric_hint: ai_tools
+  language: en
+  priority: 5
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics:
+  - ai
+  reliability: 0.55
+  is_primary_source: false
+  params: {}
+  terms_notes: May be paper-heavy; filter by interest.

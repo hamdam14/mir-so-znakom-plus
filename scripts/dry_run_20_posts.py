@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import tempfile
 from pathlib import Path
@@ -45,17 +46,39 @@ def _score(fa: FilterAssessment) -> float:
     return float(fa.interest_score) * 1.4 + float(fa.significance_score) * 0.6 + float(fa.quality_score) * 0.4
 
 
+def _event_fingerprint(title: str) -> str:
+    """Грубый ключ события: ловит дубли вроде двух SpaceX Starship catch."""
+    t = (title or "").lower()
+    tokens = [w for w in re.findall(r"[a-zа-яё0-9]+", t, flags=re.I) if len(w) > 3]
+    entities = []
+    for ent in (
+        "spacex", "starship", "openai", "chatgpt", "claude", "gemini", "nvidia",
+        "apple", "google", "netflix", "disney", "roblox", "avengers", "gta",
+    ):
+        if ent in t:
+            entities.append(ent)
+    core = sorted(set(entities + tokens[:8]))
+    return " ".join(core)[:100]
+
+
 def _pool(rubric: str, buckets: dict) -> list:
     primary = sorted(buckets.get(rubric, []), key=lambda p: _score(p[1]), reverse=True)
     extras: list = []
     if rubric == "ai_tools":
-        extras = sorted(buckets.get("ai_news", []), key=lambda p: _score(p[1]), reverse=True)
-    elif rubric == "viral_news":
+        # Инструменты: ai_news + viral (гаджеты) — но только ещё не занятые URL (см. used_urls)
         extras = sorted(
-            buckets.get("entertainment", []) + buckets.get("good_news", []),
+            buckets.get("ai_news", []) + buckets.get("viral_news", []),
             key=lambda p: _score(p[1]),
             reverse=True,
         )
+    elif rubric == "good_news":
+        extras = sorted(
+            buckets.get("viral_news", []) + buckets.get("entertainment", []),
+            key=lambda p: _score(p[1]),
+            reverse=True,
+        )
+    elif rubric == "viral_news":
+        extras = sorted(buckets.get("entertainment", []), key=lambda p: _score(p[1]), reverse=True)
     elif rubric == "business_news":
         extras = sorted(buckets.get("viral_news", []), key=lambda p: _score(p[1]), reverse=True)
     seen = {id(x[0]) for x in primary}
@@ -191,10 +214,22 @@ def main() -> None:
 
         report = []
         used_event_keys: set[str] = set()
+        used_urls_global: set[str] = set()
 
-        for rubric, need in TARGETS.items():
+        # Сначала дефицитные рубрики — чтобы не съесть общие пулы viral/ai_news
+        rubric_order = (
+            "ai_tools",
+            "good_news",
+            "entertainment",
+            "business_news",
+            "ai_news",
+            "viral_news",
+            "business_idea",
+        )
+
+        for rubric in rubric_order:
+            need = TARGETS[rubric]
             made = 0
-            used_urls: set[str] = set()
 
             if rubric == "business_idea":
                 for idx, (item, _fa) in enumerate(_biz_pool(buckets)):
@@ -217,21 +252,29 @@ def main() -> None:
                 if made >= need:
                     break
                 canon = (item.canonical_url or item.url or "").split("?")[0].rstrip("/")
-                if canon in used_urls:
+                if canon in used_urls_global:
                     continue
-                # Event-level dedup across rubrics (e.g. two SpaceX catch stories)
-                event_key = " ".join(
-                    w for w in (item.title or "").lower().split() if len(w) > 3
-                )[:80]
+                event_key = _event_fingerprint(item.title)
                 if event_key and event_key in used_event_keys:
                     print(f"[dedup-event] {rubric} {item.title[:70]}")
                     continue
                 if fa.rubric != rubric and not (
-                    (rubric == "ai_tools" and fa.rubric == "ai_news")
-                    or (rubric == "viral_news" and fa.rubric in ("entertainment", "good_news"))
+                    (rubric == "ai_tools" and fa.rubric in ("ai_news", "viral_news"))
+                    or (rubric == "good_news" and fa.rubric in ("viral_news", "entertainment"))
+                    or (rubric == "viral_news" and fa.rubric == "entertainment")
                     or (rubric == "business_news" and fa.rubric == "viral_news")
                 ):
                     continue
+                # good_news remap: только явно позитивные маркеры
+                if rubric == "good_news" and fa.rubric != "good_news":
+                    blob = f"{item.title} {item.summary[:300]}".lower()
+                    positive = (
+                        "save", "saved", "cure", "restore", "help", "protect", "record",
+                        "breakthrough", "good news", "rescue", "recover", "спаса", "лечен",
+                        "восстанов", "рекорд", "прорыв",
+                    )
+                    if not any(p in blob for p in positive):
+                        continue
                 forced = FilterAssessment(
                     item_id=fa.item_id,
                     accepted=True,
@@ -248,7 +291,7 @@ def main() -> None:
                     print(f"[reject] {rubric} {item.title[:70]}")
                     continue
                 report.append(_entry(post, item, cfg.media))
-                used_urls.add(canon)
+                used_urls_global.add(canon)
                 if event_key:
                     used_event_keys.add(event_key)
                 made += 1
