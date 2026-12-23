@@ -22250,6 +22250,45 @@
       "published_at": "2026-12-23T09:27:15+00:00",
       "fetched_at": "2026-12-23T09:31:08+00:00",
       "status": "queued"
+    },
+    "73c661d983499b63": {
+      "id": "73c661d983499b63",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект google/adk-go: An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility a",
+      "canonical_url": "https://github.com/google/adk-go",
+      "content_hash": "d7591c2625c0906e3ed7be0a9ff75c5c",
+      "simhash": 12550290776807859520,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "google",
+        "adk",
+        "code",
+        "toolkit",
+        "buildin",
+        "evaluat",
+        "deployi",
+        "sophist",
+        "agents",
+        "flexibi",
+        "репозит",
+        "github",
+        "9118",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "apache",
+        "описани",
+        "control",
+        "темы",
+        "a2a",
+        "sdk"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T09:50:26+00:00",
+      "fetched_at": "2026-12-23T09:53:18+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -22954,7 +22993,8 @@
     "https://nature.com/articles/d41586-026-04185-7": "2586805a1a2ff56f",
     "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": "df38809799b28bbe",
     "https://metr.org/blog/2026-12-22-anthropic-control-assessment": "eb0622a0b5092e94",
-    "https://habr.com/ru/articles/1124016": "1aa1dccc25cf023b"
+    "https://habr.com/ru/articles/1124016": "1aa1dccc25cf023b",
+    "https://github.com/google/adk-go": "73c661d983499b63"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -23658,6 +23698,7 @@
     "daaffad3bff40ddbd17d586f863b1ae5": "2586805a1a2ff56f",
     "efb6fb4df8732e187bd798d84caca0e2": "df38809799b28bbe",
     "59da100b5e2d049f3eeb4aace14f1a12": "eb0622a0b5092e94",
-    "fd54adb369111f772f96c2c4ba37044b": "1aa1dccc25cf023b"
+    "fd54adb369111f772f96c2c4ba37044b": "1aa1dccc25cf023b",
+    "d7591c2625c0906e3ed7be0a9ff75c5c": "73c661d983499b63"
   }
 }
