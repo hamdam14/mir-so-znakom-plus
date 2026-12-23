@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_requests": 151
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 168152,
-      "llm_output_tokens": 37585,
-      "llm_cache_hits": 0,
-      "quota_pauses": 41,
-      "threads_read_calls": 51,
-      "threads_publish_calls": 2,
-      "llm_requests": 118
-    },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
       "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
       "quota_pauses": 0,
       "threads_read_calls": 85,
+      "llm_requests": 81,
       "threads_publish_calls": 28,
-      "llm_requests": 81
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 39731,
+      "quota_pauses": 41,
+      "threads_read_calls": 51,
+      "llm_requests": 127,
+      "threads_publish_calls": 2,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 181929
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798
     }
   },
   "llm_cache": {
@@ -1428,12 +1428,48 @@
     "3ff322209e1af7d86290f49983d5538f": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 4, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 5, \"grammar\": 8}, \"reject_reason\": \"Надуманная бизнес-идея: продажа одежды со спектральными картами никак не связана с конкретным открытием древней звезды и выглядит как искусственная привязка.\", \"source_date\": \"2026-12-22\"}",
       "cached_at": "2026-12-23T10:19:08+00:00"
+    },
+    "74f7fb4215028eac799018ec944762c2": {
+      "value": "[\n  {\n    \"id\": \"6c692633fb55b68d\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая тема об администрировании академического сайта PubPeer, малоинтересная широкой публике.\"\n  },\n  {\n    \"id\": \"3f9b5f2ba44c3d1b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7248646d272ed8fb\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Материал ориентирован на разработчиков и IT-специалистов.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"515799935cde0851\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 15,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Заголовок-заглушка без конкретной новости или полезного исследования.\"\n  },\n  {\n    \"id\": \"23c6d321f2248702\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструмент с открытым исходным кодом для разработчиков и пользователей ПК.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T10:31:08+00:00"
+    },
+    "782380af6e7d76258c33e54df4e3bb94": {
+      "value": "{\"text\": \"Разработчики внедрили агентский поиск в корпоративную систему RAG, чтобы избавить пользователей от рутины точного формулирования запросов. Агент сам уточняет задачу и ищет документы в закрытом контуре компании.\\n\\nТакой подход сокращает расход токенов и позволяет использовать более компактные модели для внутренних задач. Решение работает на локальных мощностях без отправки данных во внешние сервисы.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T10:31:13+00:00"
+    },
+    "8dc7005418499b0d88bd7afaaa6f42bc": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является авторской статьей-опытом разработки (кейсом), а не конкретным свежим релизом, продуктом или измеримым событием индустрии.\"}",
+      "cached_at": "2026-12-23T10:31:14+00:00"
+    },
+    "373d3126625077b03a53db916f3b2849": {
+      "value": "{\"text\": \"В Англии нашли окаменевшие ткани возрастом 450 миллионов лет, которые не удается отнести ни к растениям, ни к животным, ни к грибам.\\n\\nУченые изучили остатки организмов, обуглившихся под слоем древнего вулканического пепла. Сейчас палеонтологи предполагают, что находка принадлежит к неизвестной тупиковой ветви эволюции.\\n\\nОбразцы сохранили клеточную структуру на микроуровне.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T10:31:20+00:00"
+    },
+    "4b9b48ebc2b532248f83ef3296a7fdd9": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Палеонтология\",\n  \"corrected_text\": \"В Англии нашли окаменевшие ткани возрастом 450 миллионов лет, которые не удается отнести ни к растениям, ни к животным, ни к грибам. Ученые изучили остатки организмов, обуглившихся под слоем древнего вулканического пепла.\\n\\nОбразцы сохранили клеточную структуру на микроуровне. Палеонтологи предполагают, что находка принадлежит к неизвестной тупиковой ветви эволюции.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:31:25+00:00"
+    },
+    "2b0c01ee0d657eac63d1ccda486ebad2": {
+      "value": "{\"text\": \"Вышел опенсорс-инструмент Say-it для работы с голосом и текстом. Программа поддерживает локальную и облачную диктовку, умеет переписывать выделенные фрагменты текста и выступать в роли помощника для чтения с экрана.\\n\\nПриложение написано на Rust и работает как кроссплатформенный инструмент с функциями коррекции субтитров и управления через плавающую панель. Исходный код доступен под лицензией GPL-3.0 на GitHub.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T10:31:38+00:00"
+    },
+    "1ca59152326185b8352ea11e87b6de34": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Вышел опенсорс-инструмент Say-it для работы с голосом и текстом. Программа поддерживает локальную и облачную диктовку, умеет переписывать выделенные фрагменты и выступать в роли помощника для чтения с экрана.\\n\\nПриложение написано на Rust и работает как кроссплатформенный инструмент с функциями коррекции субтитров и управления через плавающую панель. Исходный код проекта доступен на GitHub под лицензией GPL-3.0.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:31:55+00:00"
+    },
+    "7f74aed5619048b73e97cae80b87a425": {
+      "value": "{\"title\": \"Сервис оптимизации внутренних корпоративных данных\", \"text\": \"Компании сталкиваются с тем, что качество ответов ИИ-агентов падает при росте объема документов. Поиск по RAG-системам требует ювелирной подготовки данных, чтобы избежать лишних затрат на токены.\\n\\nПредложите B2B-услугу по структурированию и индексации закрытых корпоративных баз знаний для локальных ИИ. Доход формируется через разовый аудит архитектуры данных и настройку алгоритмов поиска.\\n\\nРиск: высокая зависимость от внутренней инфраструктуры клиента. Проверьте гипотезу, предложив услугу по оптимизации поиска для одной конкретной базы регламентов компании.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T10:32:08+00:00"
+    },
+    "064f3e06056023b5380d996b52cc163e": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Малый бизнес\",\n  \"corrected_text\": \"Корпоративные ИИ-агенты часто ошибаются при работе с большими базами данных, а неточный поиск приводит к перерасходу токенов. Решением для B2B станет услуга по профессиональной индексации и оптимизации закрытых баз знаний для локальных моделей.\\n\\nМонетизация строится на разовом аудите архитектуры данных и настройке алгоритмов поиска. Это позволяет компаниям снизить затраты на вычислительные мощности и повысить точность ответов.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 9,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T10:32:21+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 174,
-      "estimated_minutes": 174
+      "runs": 175,
+      "estimated_minutes": 175
     }
   }
 }
