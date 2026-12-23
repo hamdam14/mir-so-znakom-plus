@@ -2,30 +2,30 @@
   "daily": {
     "2026-12-23": {
       "quota_pauses": 41,
-      "llm_requests": 158,
+      "llm_output_tokens": 49629,
       "threads_read_calls": 62,
-      "llm_input_tokens": 224833,
+      "llm_input_tokens": 231635,
       "llm_cache_hits": 0,
       "threads_publish_calls": 6,
-      "llm_output_tokens": 48404
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
+      "llm_requests": 163
     },
     "2026-12-21": {
       "quota_pauses": 33,
-      "llm_requests": 151,
+      "llm_output_tokens": 38160,
       "threads_read_calls": 38,
       "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
+      "llm_requests": 151
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -1588,12 +1588,32 @@
     "c6168c46de4696e5a483f6e00cc184b7": {
       "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Малый бизнес\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 8,\n    \"interest\": 7,\n    \"usefulness\": 4,\n    \"naturalness\": 7,\n    \"grammar\": 9\n  },\n  \"reject_reason\": \"Идея не является жизнеспособной бизнес-моделью. Научное открытие единичного случая формирования жемчуга у наутилуса не создает рынка или спроса на сертификацию, так как наутилусы не являются объектом промышленного жемчужного промысла.\"\n}",
       "cached_at": "2026-12-23T12:03:33+00:00"
+    },
+    "239d743c3f01fa05478162b52b3767da": {
+      "value": "[\n  {\n    \"id\": \"6623f131013e4078\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"предложенная теоретическая концепция, требует практической апробации\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6be478ca791d4a0e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a67f25aa16aec606\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"негативная политическая и юридическая новость\"\n  },\n  {\n    \"id\": \"f90b5f60e04641a3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"не является новостью, обсуждение старой видеоигры\"\n  }\n]",
+      "cached_at": "2026-12-23T12:16:17+00:00"
+    },
+    "0be1de318a55b0c1bf6600e0a25caa7f": {
+      "value": "{\n  \"text\": \"Собаки помогают людям старше 50 лет медленнее терять эмоциональное равновесие. Исследование показало, что у владельцев собак симптомы депрессии растут значительно медленнее, чем у тех, кто живет без питомцев.\\n\\nУченые наблюдали за группой европейцев и выяснили, что кошки, птицы или рыбки не дают такого же эффекта. Владение собакой замедляет темпы ухудшения психического состояния у пожилых людей.\",\n  \"format\": \"fact_story\",\n  \"scores\": {\n    \"relevance\": 8,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:16:31+00:00"
+    },
+    "b4fbe6f5f14a01c58446dc7b58214275": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Медицина\",\n  \"corrected_text\": \"У владельцев собак в возрасте 50 лет и старше симптомы депрессии растут медленнее, чем у людей без питомцев. Исследование европейских ученых показало, что наличие собаки коррелирует с более стабильным психическим состоянием в долгосрочной перспективе.\\n\\nПри этом для владельцев кошек, птиц и рыбок аналогичной связи не зафиксировано. Наблюдение учитывало динамику жалоб на протяжении нескольких лет.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:16:46+00:00"
+    },
+    "c71f130f3dbf7a66f80fd48433b03477": {
+      "value": "{\n  \"text\": \"Исследователи из Гонконгского политехнического университета предложили концепцию Sovereign Interaction Design. Она устанавливает правила взаимодействия человека и ИИ-агентов, которые управляют рабочими процессами.\\n\\nСистема закрепляет за сотрудником право понимать логику задач, видеть реальное окружение и отклонять команды алгоритмов. Сейчас методика проходит стадию теоретической разработки.\",\n  \"format\": \"workflow_change\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:17:01+00:00"
+    },
+    "fc383e409813c3bd314e2c5334f06b29": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Исследователи из Гонконгского политехнического университета представили концепцию Sovereign Interaction Design. Она определяет правила взаимодействия человека и ИИ-агентов, управляющих рабочими процессами.\\n\\nСистема закрепляет за сотрудником право понимать логику задач, видеть реальное окружение и отклонять команды алгоритмов. Методика находится на стадии теоретической разработки.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T12:17:15+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 181,
-      "estimated_minutes": 181
+      "runs": 182,
+      "estimated_minutes": 182
     }
   }
 }
