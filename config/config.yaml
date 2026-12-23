@@ -160,10 +160,12 @@ filtering:
   filter_prompt_file: "config/prompts/filter_and_score.txt"
 
 style:
-  # Жёсткое ограничение Threads API — 500 символов (эмодзи считаются по UTF-8 байтам); запас 15 символов
-  max_post_length: 485
-  # Порог: интересность для широкой аудитории; научная значимость ≠ высокий score
-  min_editorial_score: 8.0
+  # Жёсткое ограничение Threads API — 500 символов; короче и живее (без шапки рубрики)
+  max_post_length: 420
+  # Единый порог итоговой редакционной оценки (раньше в конфиге было 8.0 при комментарии «8.5»)
+  min_editorial_score: 8.5
+  # Шапка рубрики только во внутренней аналитике — в публикуемый текст не вставляется
+  include_rubric_header_in_text: false
   # Первая строка = факт/крючок; шаблонные одинаковые зачины запрещены
   require_hook_first_line: true
   reject_identical_openings: true
@@ -172,6 +174,8 @@ style:
   editor_review_prompt_file: "config/prompts/editor_review.txt"
   # Максимум 15% GitHub-проектов в рубрике ai_news (не более 1 в сутки при квоте 7)
   max_github_share_in_ai_news: 0.15
+  # Разнообразие ленты: не более N постов с одного source_id за сутки
+  max_posts_per_source_per_day: 3
   # Тематический тег Threads API (topic_tag) и строгая политика изображений (только при подтверждённой лицензии)
   enable_threads_topic_tag: true
   enable_images_only_with_verified_license: true
@@ -202,6 +206,12 @@ style:
     - "Новая технология позволяет"
     - "Это важный шаг"
     - "Открывает новые горизонты"
+    - "Будущее уже здесь"
+    - "Меняет правила игры"
+    - "Исторический прорыв"
+    - "Идеальный момент"
+    - "Фантастика стала реальностью"
+    - "Фантастика превратилась в"
 
 llm:
   provider: "gemini"
@@ -220,10 +230,12 @@ llm:
   request_timeout_seconds: 30
   max_retries: 3
   min_seconds_between_calls: 2.0
-  # Строгий контроль бесплатных лимитов (0 евро — без биллинга; лимит Flash-Lite = 500 RPD, запас > 60% на ретраи и аудит)
+  # Строгий контроль бесплатных лимитов (0 €). Flash-Lite ≈ 500 RPD.
+  # 96 cron/сутки × max 2 LLM-вызова на пост при 20 постах + 1 scoring-batch ≈ << 180;
+  # guard режет день раньше hard-limit Google, биллинг не включаем.
   free_tier_guards:
     max_requests_per_day: 180
-    max_requests_per_run: 14
+    max_requests_per_run: 8
     max_input_tokens_per_day: 450000
     enable_response_cache: true
     pause_on_quota_exhausted: true
@@ -239,6 +251,9 @@ media:
   max_carousel_images: 5
   # Проверять HTML первоисточника на наличие разрешённых пресс-материалов / CC-лицензий
   inspect_source_page_metadata: true
+  # Fallback: поиск PD/CC на Wikimedia Commons по теме новости (с проверкой лицензии файла)
+  wikimedia_commons_search: true
+  wikimedia_commons_search_limit: 5
   # Бесплатный публичный HTTPS-хостинг сгенерированных карточек через отдельную ветку `media` в public-репозитории
   public_media_repo: "hamdam14/mir-so-znakom-plus"
   public_media_branch: "media"

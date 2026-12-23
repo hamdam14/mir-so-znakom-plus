@@ -428,6 +428,81 @@ def _extract_page_media_urls(page_url: str, html: str) -> Tuple[List[str], List[
     return images, videos
 
 
+def _commons_search_query(item: NewsItem) -> str:
+    """Короткий поисковый запрос по заголовку (латиница/цифры предпочтительнее для Commons)."""
+    raw = f"{item.title or ''} {item.source_name or ''}"
+    # Известные сущности — усиливаем точность поиска
+    boosts = []
+    low = raw.lower()
+    for token, boost in (
+        ("nasa", "NASA"),
+        ("artemis", "Artemis"),
+        ("spacex", "SpaceX Starship"),
+        ("starship", "Starship"),
+        ("esa", "ESA"),
+        ("hera", "Hera ESA asteroid"),
+        ("figure", "Figure robot"),
+        ("openai", "OpenAI"),
+        ("chatgpt", "ChatGPT"),
+        ("roman", "Nancy Grace Roman Space Telescope"),
+    ):
+        if token in low and boost not in boosts:
+            boosts.append(boost)
+    if boosts:
+        return " ".join(boosts[:3])
+    words = re.findall(r"[A-Za-z][A-Za-z0-9\-]{2,}", raw)
+    return " ".join(words[:6])
+
+
+def search_wikimedia_commons(
+    query: str,
+    session: Optional[requests.Session] = None,
+    timeout: int = 10,
+    limit: int = 5,
+) -> List[str]:
+    """Ищет файлы на Wikimedia Commons и возвращает URL оригиналов (upload.wikimedia.org)."""
+    q = (query or "").strip()
+    if len(q) < 3:
+        return []
+    sess = session or requests.Session()
+    headers = {"User-Agent": "MirSoZnakomPlusBot/2.0 (+https://github.com/hamdam14/mir-so-znakom-plus)"}
+    try:
+        resp = sess.get(
+            "https://commons.wikimedia.org/w/api.php",
+            params={
+                "action": "query",
+                "format": "json",
+                "generator": "search",
+                "gsrsearch": f"filetype:bitmap|drawing {q}",
+                "gsrlimit": limit,
+                "gsrnamespace": 6,
+                "prop": "imageinfo",
+                "iiprop": "url|mime|size|extmetadata",
+            },
+            headers=headers,
+            timeout=timeout,
+        )
+        if resp.status_code != 200:
+            return []
+        pages = ((resp.json().get("query") or {}).get("pages") or {})
+        urls: List[str] = []
+        for page in pages.values():
+            infos = page.get("imageinfo") or []
+            if not infos:
+                continue
+            info = infos[0]
+            mime = str(info.get("mime") or "").lower()
+            if mime not in ("image/jpeg", "image/png"):
+                continue
+            url = str(info.get("url") or "").strip()
+            if url and is_safe_http_url(url) and url not in urls:
+                urls.append(url)
+        return urls
+    except Exception as exc:
+        logger.debug("Commons search failed for %r: %s", q, exc)
+        return []
+
+
 def extract_and_verify_media_for_item(
     item: NewsItem,
     media_config: Dict[str, Any],
@@ -435,6 +510,7 @@ def extract_and_verify_media_for_item(
 ) -> Tuple[Optional[MediaAsset], List[Dict[str, str]]]:
     """Подбирает и проверяет лучшее ЛЕГАЛЬНОЕ фото или видео для новости.
 
+    Порядок: страница первоисточника / пресс-материалы → RSS-кандидаты → Wikimedia Commons search.
     Возвращает: (verified_asset_or_None, audit_log_entries).
     Если права конкретного кадра не подтверждены — возвращает None, и пост остаётся текстом.
     """
@@ -444,6 +520,8 @@ def extract_and_verify_media_for_item(
     min_img_width = int(media_config.get("min_image_width", 320))
     max_vid_bytes = int(media_config.get("max_video_bytes", 100 * 1024 * 1024))
     max_vid_dur = float(media_config.get("max_video_duration_seconds", 300))
+    commons_enabled = bool(media_config.get("wikimedia_commons_search", True))
+    commons_limit = int(media_config.get("wikimedia_commons_search_limit", 5))
 
     audit_log: List[Dict[str, str]] = []
     video_urls: List[str] = []
@@ -479,6 +557,16 @@ def extract_and_verify_media_for_item(
                 for u in p_imgs:
                     if u not in image_urls:
                         image_urls.append(u)
+                # Пресс-киты / галереи: ссылки на multimedia / images / press
+                for m in re.findall(
+                    r"""(?i)href=["']([^"']+(?:multimedia|press[-_]?kit|/images?/|/photos?/)[^"']*)["']""",
+                    page_html[:80000],
+                ):
+                    u = urljoin(r.url or item.url, m.strip())
+                    if is_safe_http_url(u) and u not in image_urls and not u.lower().endswith((".css", ".js")):
+                        # Не скачиваем HTML-галереи целиком — только прямые медиа из OG уже учтены;
+                        # оставляем URL в audit для трассировки
+                        audit_log.append({"url": u, "kind": "press_link", "status": "noted", "reason": "press_gallery_link"})
         except Exception as exc:
             logger.debug("Пропуск HTML-метаданных %s: %s", item.url, exc)
 
@@ -532,6 +620,36 @@ def extract_and_verify_media_for_item(
             image_assets.append(asset)
         else:
             audit_log.append({"url": iurl, "kind": "image", "status": "rejected", "reason": "technical_validation_failed"})
+
+    # Приоритет 3: Wikimedia Commons search по теме (только после проверки лицензии файла)
+    if not video_asset and not image_assets and commons_enabled:
+        query = _commons_search_query(item)
+        commons_urls = search_wikimedia_commons(query, session=sess, timeout=timeout, limit=commons_limit)
+        audit_log.append({"status": "commons_search", "query": query, "hits": str(len(commons_urls))})
+        for iurl in commons_urls:
+            ok_lic, lic_name, lic_url, credit, reason = verify_media_license(
+                iurl, source_page_url=item.url, page_html="", session=sess
+            )
+            if not ok_lic:
+                audit_log.append({"url": iurl, "kind": "image", "status": "rejected", "reason": reason})
+                continue
+            asset = validate_image_candidate(
+                iurl,
+                license_name=lic_name,
+                license_url=lic_url,
+                source_credit=credit,
+                session=sess,
+                max_bytes=max_img_bytes,
+                min_width=min_img_width,
+                timeout=timeout,
+            )
+            if asset is not None:
+                audit_log.append({"url": iurl, "kind": "image", "status": "accepted", "license": lic_name, "via": "commons"})
+                image_assets.append(asset)
+                if len(image_assets) >= int(media_config.get("max_carousel_images", 5)):
+                    break
+            else:
+                audit_log.append({"url": iurl, "kind": "image", "status": "rejected", "reason": "technical_validation_failed"})
 
     if video_asset is not None:
         return video_asset, audit_log

@@ -253,13 +253,12 @@ sources:
   rubric_hint: business_news
 - type: rss
   language: en
-  priority: 8
+  priority: 4
   is_primary_source: false
   enabled: true
   availability: active
   fetch_method: rss
-  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
-    check.
+  terms_notes: 'Public RSS; понижен приоритет — не доминировать в ленте. Медиа требует отдельной лицензии.'
   reliability: 0.75
   topics:
   - tech
@@ -500,13 +499,12 @@ sources:
   rubric_hint: good_news
 - type: rss
   language: en
-  priority: 8
+  priority: 4
   is_primary_source: false
   enabled: true
   availability: active
   fetch_method: rss
-  terms_notes: Public RSS / official site feed; republish news text with attribution only. Media still requires separate license
-    check.
+  terms_notes: 'Public RSS; понижен приоритет — не доминировать в ленте. Медиа требует отдельной лицензии.'
   reliability: 0.75
   topics:
   - startups
@@ -1642,3 +1640,155 @@ sources:
   is_primary_source: false
   params: {}
   terms_notes: May be paper-heavy; filter by interest.
+
+# --- Альтернативы Telegram-кандидатам (бесплатный RSS/сайт, без парсинга чужих TG) ---
+- id: tg_alt_tinkoff_journal
+  name: Т—Ж (сайт, alt для t.me/t_jrnl)
+  type: rss
+  url: https://journal.tinkoff.ru/feed/
+  rubric_hint: business_news
+  language: ru
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [business, personal_finance]
+  reliability: 0.85
+  is_primary_source: true
+  params: {}
+  terms_notes: 'Официальный RSS журнала Т—Ж; альтернатива Telegram t.me/t_jrnl без Bot API.'
+- id: tg_alt_igromania
+  name: Игромания (RSS, alt для t.me/igromania)
+  type: rss
+  url: https://www.igromania.ru/rss/news.xml
+  rubric_hint: entertainment
+  language: ru
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [games]
+  reliability: 0.8
+  is_primary_source: true
+  params: {}
+  terms_notes: 'Официальный RSS Игромании; альтернатива Telegram-каналу.'
+- id: tg_alt_dtf
+  name: DTF
+  type: rss
+  url: https://dtf.ru/rss/all
+  rubric_hint: entertainment
+  language: ru
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [games, internet_culture]
+  reliability: 0.8
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS; интернет-культура и игры.
+- id: tg_alt_vc_marketing
+  name: VC.ru — маркетинг
+  type: rss
+  url: https://vc.ru/marketing/rss
+  rubric_hint: business_news
+  language: ru
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [marketing, brands]
+  reliability: 0.75
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS VC.ru marketing.
+- id: guinness_world_records
+  name: Guinness World Records
+  type: rss
+  url: https://www.guinnessworldrecords.com/feeds/news
+  rubric_hint: viral_news
+  language: en
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [records, viral]
+  reliability: 0.85
+  is_primary_source: true
+  params: {}
+  terms_notes: Public news feed; рекорды и необычные события.
+- id: smithsonian_magazine
+  name: Smithsonian Magazine
+  type: rss
+  url: https://www.smithsonianmag.com/rss/
+  rubric_hint: viral_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [culture, science, unusual]
+  reliability: 0.8
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS.
+- id: marketingdive
+  name: Marketing Dive
+  type: rss
+  url: https://www.marketingdive.com/feeds/news/
+  rubric_hint: business_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [marketing, brands]
+  reliability: 0.75
+  is_primary_source: false
+  params: {}
+  terms_notes: Public RSS брендов и маркетинга.
+- id: figure_ai_news
+  name: Figure AI News
+  type: rss
+  url: https://www.figure.ai/news/rss.xml
+  rubric_hint: ai_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [robots, ai]
+  reliability: 0.9
+  is_primary_source: true
+  params: {}
+  terms_notes: 'Официальный блог Figure; если RSS 404 — collector отметит failure, не блокирует пайплайн.'
+- id: esa_multimedia
+  name: ESA Multimedia
+  type: rss
+  url: https://www.esa.int/rssfeed/Our_Activities/Space_Science
+  rubric_hint: viral_news
+  language: en
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [space]
+  reliability: 0.9
+  is_primary_source: true
+  params: {}
+  terms_notes: 'ESA RSS; медиа часто CC BY-SA — проверяется license gate.'
+- id: nasa_image_of_the_day
+  name: NASA Image of the Day
+  type: rss
+  url: https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss
+  rubric_hint: viral_news
+  language: en
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: rss
+  topics: [space, visuals]
+  reliability: 0.95
+  is_primary_source: true
+  params: {}
+  terms_notes: 'NASA IOTD — сильный кандидат на PD-визуалы после asset-level check.'

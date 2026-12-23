@@ -83,13 +83,22 @@ BANNED_BIZ_TEMPLATE_RE = re.compile(
     r"(?im)^\s*(проблема|аудитория|mvp|монетизация|сложность(\s+запуска)?)\s*:"
 )
 
-# Нейросетевые штампы и шаблонные пустые концовки, снижающие редакционную оценку качества
+# Нейросетевые штампы: hard-reject при попадании в итоговый текст
 AI_CLICHE_PATTERNS = [
     re.compile(r"(?i)это\s+важный\s+шаг"),
     re.compile(r"(?i)открывает\s+новые\s+горизонты"),
     re.compile(r"(?i)идеально\s+для"),
     re.compile(r"(?i)в\s+современном\s+мире"),
     re.compile(r"(?i)настоящий\s+прорыв"),
+    re.compile(r"(?i)историческ\w*\s+прорыв"),
+    re.compile(r"(?i)будущее\s+уже\s+здесь"),
+    re.compile(r"(?i)меня(ет|ют)\s+правила\s+игры"),
+    re.compile(r"(?i)меняет\s+правила\s+игры"),
+    re.compile(r"(?i)идеальный\s+момент"),
+    re.compile(r"(?i)фантастика\s+стал[ао]\s+реальностью"),
+    re.compile(r"(?i)фантастика\s+превратил[ао]сь\s+в"),
+    re.compile(r"(?i)границы\s+официально\s+стерт"),
+    re.compile(r"(?i)на\s+пороге\s+(нового|новой|эры|будущего)"),
     re.compile(r"(?i)золотая\s+жила"),
     re.compile(r"(?i)пассивный\s+доход"),
     re.compile(r"(?i)такие\s+поступки\s+показывают"),
@@ -100,6 +109,8 @@ AI_CLICHE_PATTERNS = [
     re.compile(r"(?i)будущих\s+мамочек"),
     re.compile(r"(?i)ценный\s+вклад\s+в\s+общее\s+дело"),
     re.compile(r"(?i)праздничного\s+настроения,\s+а\s+не\s+новые\s+научные"),
+    re.compile(r"(?i)реально\s+меня(ет|ют)\s+правила"),
+    re.compile(r"(?i)официально\s+подходит\s+к\s+концу"),
 ]
 
 # Необоснованные медицинские обещания и прямые врачебные рекомендации
@@ -108,7 +119,7 @@ MEDICAL_PROMISE_RE = re.compile(
     r"пейте\s+каждый\s+день|принимайте\s+ежедневно|заменит\s+врач|избавит\s+от\s+болезн)"
 )
 
-# Постоянное визуальное обозначение рубрик (M1R NEWS 2.0 §2)
+# Внутренние ярлыки рубрик (аналитика/карточки). В публикуемый текст НЕ вставляются.
 RUBRIC_HEADERS: Dict[str, str] = {
     "viral_news": "🔥 Вирусное",
     "ai_news": "🤖 ИИ и технологии",
@@ -141,23 +152,45 @@ def normalize_event_date(raw: Optional[str]) -> Optional[str]:
         return None
 
 
-def assemble_post_text(header: str, body: str, link_suffix: str, max_total: int = 498) -> str:
-    """Собирает итоговый пост (шапка рубрики + 2-3 абзаца + ссылка) строго в пределах 500 символов Threads."""
+def strip_rubric_header_prefix(body: str, header: str = "") -> str:
+    """Удаляет шапку рубрики из начала текста, если модель всё же её вставила."""
     clean_body = (body or "").strip()
+    candidates = []
     if header:
-        # Убираем возможный дубль шапки рубрики в начале текста
-        for candidate in (header, header.split(" ", 1)[-1]):
-            if candidate and clean_body.lower().startswith(candidate.lower()):
-                clean_body = clean_body[len(candidate):].lstrip(" \n:—–-")
-    prefix = f"{header}\n\n" if header else ""
+        candidates.append(header)
+        if " " in header:
+            candidates.append(header.split(" ", 1)[-1])
+    candidates.extend(RUBRIC_HEADERS.values())
+    for candidate in candidates:
+        if candidate and clean_body.lower().startswith(candidate.lower()):
+            clean_body = clean_body[len(candidate):].lstrip(" \n:—–-")
+            break
+    # Эмодзи-шапка без текста («🔥\n\n…»)
+    clean_body = re.sub(
+        r"^(?:🔥|🤖|💼|🛠|🎮|🌍|💡)\s*(?:Вирусное|ИИ и технологии|Бизнес и бренды|Полезный сервис|Кино и игры|Хорошие новости|Бизнес-идея)?\s*[\n:—–-]*",
+        "",
+        clean_body,
+        count=1,
+        flags=re.IGNORECASE,
+    ).strip()
+    return clean_body
+
+
+def assemble_post_text(header: str, body: str, link_suffix: str, max_total: int = 498) -> str:
+    """Собирает итоговый пост (тело + ссылка) строго в пределах 500 символов Threads.
+
+    Шапка рубрики в публикуемый текст не включается (header оставлен для совместимости API
+    и снятия возможных дублей из сырого body).
+    """
+    clean_body = strip_rubric_header_prefix(body, header=header)
     suffix = link_suffix or ""
     if suffix and suffix.strip() in clean_body:
         suffix = ""
-    reserved = threads_char_count(prefix) + threads_char_count(suffix)
+    reserved = threads_char_count(suffix)
     allowed_body = max(80, min(500, max_total) - reserved)
     if threads_char_count(clean_body) > allowed_body:
         clean_body = truncate_to_threads_limit(clean_body, max_chars=allowed_body)
-    return f"{prefix}{clean_body}{suffix}"
+    return f"{clean_body}{suffix}"
 
 
 # Программный контроль грубых опечаток и пропусков слов в русском тексте
@@ -196,12 +229,12 @@ def evaluate_editorial_quality(
     text: str,
     rubric: str,
     payload_scores: Optional[Dict[str, Any]] = None,
-    min_score: float = 8.0,
+    min_score: float = 8.5,
 ) -> Tuple[bool, float, str]:
     """Внутренняя редакционная оценка по 10-балльной шкале:
     актуальность, достоверность, интерес, полезность, естественность языка.
 
-    Публикации с итоговой оценкой ниже min_score (8.0/10) отклоняются.
+    Публикации с итоговой оценкой ниже min_score (по умолчанию 8.5/10) отклоняются.
     """
     if rubric == "business_idea":
         if FAKE_FINANCE_RE.search(text):
@@ -217,6 +250,10 @@ def evaluate_editorial_quality(
     if RUSSIAN_GRAMMAR_BUG_RE.search(text):
         return False, 5.0, "russian_grammar_or_typo_detected"
 
+    cliche_hits = [pat.pattern for pat in AI_CLICHE_PATTERNS if pat.search(text)]
+    if cliche_hits:
+        return False, 4.0, f"banned_ai_cliche({len(cliche_hits)})"
+
     criteria = ("relevance", "credibility", "interest", "usefulness", "naturalness")
     if isinstance(payload_scores, dict) and payload_scores:
         vals: Dict[str, float] = {}
@@ -229,8 +266,10 @@ def evaluate_editorial_quality(
             except (TypeError, ValueError):
                 continue
         if all(c in vals for c in criteria):
-            if vals["credibility"] < 8.0:
+            if vals["credibility"] < 8.5:
                 return False, round(sum(vals.values()) / len(vals), 2), f"low_credibility({vals['credibility']})"
+            if vals["interest"] < 8.0:
+                return False, round(sum(vals.values()) / len(vals), 2), f"low_interest({vals['interest']})"
             if "grammar" in vals and vals["grammar"] < 8.0:
                 return False, round(sum(vals.values()) / len(vals), 2), f"low_grammar({vals['grammar']})"
             lowest_k, lowest_v = min(vals.items(), key=lambda kv: kv[1])
@@ -242,14 +281,16 @@ def evaluate_editorial_quality(
     else:
         base_score = 8.5
 
-    # Детерминированные редакционные штрафы за ИИ-штампы и сплошной «кирпич» текста
+    # Детерминированные редакционные штрафы за сплошной «кирпич» и длинные тексты без крючка
     penalty = 0.0
-    cliche_hits = sum(1 for pat in AI_CLICHE_PATTERNS if pat.search(text))
-    penalty += cliche_hits * 0.8
-
     body_without_link = text.split("\n\nИсточник:")[0].strip()
     if len(body_without_link) > 200 and "\n\n" not in body_without_link:
         penalty += 0.6
+    first_line = body_without_link.split("\n", 1)[0].strip()
+    if len(first_line) > 180:
+        penalty += 0.4
+    if threads_char_count(body_without_link) > 420:
+        penalty += 0.3
 
     final_score = round(max(0.0, base_score - penalty), 2)
     if final_score < min_score:
@@ -281,6 +322,7 @@ def clean_post_text(text: str, config: AppConfig) -> str:
     # Убираем markdown-разметку, которая не рендерится в Threads
     cleaned = re.sub(r"\*\*(.*?)\*\*", r"\1", cleaned)
     cleaned = re.sub(r"__(.*?)__", r"\1", cleaned)
+    cleaned = strip_rubric_header_prefix(cleaned)
 
     if config.style.get("forbid_generic_ctas", True):
         cleaned = GENERIC_CTA_RE.sub("", cleaned).strip()
@@ -296,7 +338,7 @@ def clean_post_text(text: str, config: AppConfig) -> str:
     max_emojis = int(config.style.get("max_emojis_per_post", 1))
     cleaned = limit_emojis(cleaned, max_emojis=max_emojis)
 
-    max_len = min(500, int(config.style.get("max_post_length", 490)))
+    max_len = min(500, int(config.style.get("max_post_length", 420)))
     cleaned = truncate_to_threads_limit(cleaned, max_chars=max_len)
     return cleaned
 
@@ -465,7 +507,7 @@ class PostGenerator:
         if not valid:
             return False, final_text, 0.0, None, parsed_event_date, v_err
 
-        min_score = float(self.config.style.get("min_editorial_score", 8.0))
+        min_score = float(self.config.style.get("min_editorial_score", 8.5))
         ed_ok, ed_score, ed_err = evaluate_editorial_quality(
             final_text,
             rubric=rubric,
@@ -491,17 +533,17 @@ class PostGenerator:
             return None
 
         format_name, format_hint = self._pick_format(rubric)
-        header = get_rubric_header(self.config, rubric)
-        base_max = min(498, int(self.config.style.get("max_post_length", 485)))
+        # Шапка рубрики — только внутренняя метка; в текст поста не вставляем
+        header = ""
+        base_max = min(498, int(self.config.style.get("max_post_length", 420)))
         include_link = bool(self.config.style.get("include_link_in_text", True)) and bool(
             rubric_cfg.get("require_source_link", True)
         )
         clean_url = (item.canonical_url or item.url or "").strip()
         link_suffix = f"\n\nИсточник: {clean_url}" if (include_link and clean_url) else ""
-        header_overhead = threads_char_count(f"{header}\n\n") if header else 0
         link_overhead = threads_char_count(link_suffix) if link_suffix else 0
-        # Резервируем точное место под шапку рубрики и ссылку в лимите 500 символов Threads (с учётом UTF-8 эмодзи)
-        max_chars = max(140, base_max - header_overhead - link_overhead)
+        # Резервируем место под ссылку в лимите 500 символов Threads
+        max_chars = max(140, base_max - link_overhead)
 
         generated_text = ""
         ed_score = 8.5
@@ -546,19 +588,19 @@ class PostGenerator:
                 if not valid:
                     logger.warning("Сгенерированный пост по %s отклонён валидатором (%s)", item.id, v_err)
                     return None
-                min_ed = float(self.config.style.get("min_editorial_score", 8.0))
+                min_ed = float(self.config.style.get("min_editorial_score", 8.5))
                 ed_ok, ed_score, ed_err = evaluate_editorial_quality(
                     generated_text,
                     rubric=rubric,
                     payload_scores=payload.get("scores"),
                     min_score=min_ed,
                 )
-                # Near-miss по средней оценке: не режем до шеф-редактора —
+                # Near-miss: только допуск к правке шеф-редактором при оценке ≥ 8.2;
                 # итоговый порог 8.5 остаётся у слоя 2 после правки текста.
                 salvageable_near_miss = (
                     (not ed_ok)
                     and ed_err.startswith("editorial_score_below_threshold")
-                    and ed_score >= 8.0
+                    and ed_score >= 8.2
                 )
                 if not ed_ok and not salvageable_near_miss:
                     logger.warning(
@@ -693,13 +735,12 @@ class PostGenerator:
             if label and label not in past_titles:
                 past_titles.append(label)
 
-        header = get_rubric_header(self.config, "business_idea")
-        base_max = min(498, int(self.config.style.get("max_post_length", 485)))
+        header = ""  # шапка рубрики не публикуется
+        base_max = min(498, int(self.config.style.get("max_post_length", 420)))
         clean_url = ((trend_item.canonical_url or trend_item.url).strip() if trend_item else "")
         link_suffix = f"\n\nИсточник: {clean_url}" if clean_url else ""
-        header_overhead = threads_char_count(f"{header}\n\n") if header else 0
         link_overhead = threads_char_count(link_suffix) if link_suffix else 0
-        max_chars = max(140, base_max - header_overhead - link_overhead)
+        max_chars = max(140, base_max - link_overhead)
 
         title = ""
         text = ""
@@ -755,7 +796,7 @@ class PostGenerator:
                 text,
                 rubric="business_idea",
                 payload_scores=payload.get("scores"),
-                min_score=float(self.config.style.get("min_editorial_score", 8.0)),
+                min_score=float(self.config.style.get("min_editorial_score", 8.5)),
             )
             if not ed_ok:
                 logger.warning("Бизнес-идея отклонена редакционным контролем (%.2f/10: %s)", ed_score, ed_err)

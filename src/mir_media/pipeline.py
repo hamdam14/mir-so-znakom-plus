@@ -182,6 +182,18 @@ class MediaPipeline:
                 k = f"{p.rubric}:{p.topic_tag.lower()}"
                 topic_counts[k] = topic_counts.get(k, 0) + 1
 
+        # Разнообразие источников: не более N постов с одного источника (очередь + сегодняшние)
+        max_per_source = int(self.config.style.get("max_posts_per_source_per_day", 3))
+        source_counts: Dict[str, int] = {}
+        for p in existing_queue:
+            key = (p.source_name or "").lower().strip()
+            if key:
+                source_counts[key] = source_counts.get(key, 0) + 1
+        for p in self.store.load_published(dry_run=self.config.dry_run):
+            key = (p.source_name or "").lower().strip()
+            if key:
+                source_counts[key] = source_counts.get(key, 0) + 1
+
         new_posts: List[QueuedPost] = []
         generated_count = 0
         quota_paused = False
@@ -199,6 +211,10 @@ class MediaPipeline:
 
                 canon_key = (item.canonical_url or item.url or "").split("?")[0].rstrip("/")
                 if canon_key and canon_key in used_canonical_urls:
+                    continue
+
+                src_key = (item.source_name or item.source_id or "").lower().strip()
+                if src_key and source_counts.get(src_key, 0) >= max_per_source:
                     continue
 
                 is_gh = is_github_content(f"{item.title} {item.summary[:400]}", canon_key, item.source_id)
@@ -250,6 +266,8 @@ class MediaPipeline:
                     generated_count += 1
                     if canon_key:
                         used_canonical_urls.add(canon_key)
+                    if src_key:
+                        source_counts[src_key] = source_counts.get(src_key, 0) + 1
                     if rubric == "ai_news" and post_is_gh:
                         gh_in_ai_queue += 1
                     self.store.save_seen_items([item], statuses={item.id: "queued"})

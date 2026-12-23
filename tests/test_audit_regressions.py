@@ -410,7 +410,7 @@ def test_news_post_always_includes_canonical_source_link_within_500_chars(app_co
 
 
 def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> None:
-    """Новая редакционная политика: отклоняет оценки < 8/10, ИИ-штампы и старый шаблон бизнес-идеи."""
+    """Редакционная политика: порог 8.5, ИИ-штампы и старый шаблон бизнес-идеи."""
     from mir_media.llm.generator import evaluate_editorial_quality
 
     ok_low, score_low, _ = evaluate_editorial_quality(
@@ -419,7 +419,7 @@ def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> N
         payload_scores={"relevance": 7, "credibility": 8, "interest": 7, "usefulness": 7, "naturalness": 8},
     )
     assert ok_low is False
-    assert score_low < 8.0
+    assert score_low < 8.5
 
     ok_tpl, _, reason_tpl = evaluate_editorial_quality(
         "Проблема: сложно.\nАудитория: все.\nMVP: бот.\nМонетизация: подписка.\nСложность: низкая.",
@@ -437,7 +437,7 @@ def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> N
         payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 8, "naturalness": 9, "grammar": 10},
     )
     assert ok_good is True
-    assert score_good >= 8.0
+    assert score_good >= 8.5
 
     ok_med, _, reason_med = evaluate_editorial_quality(
         "Обычный сок свеклы защитит будущих мамочек от тяжелых осложнений.\n\nПейте каждый день.",
@@ -457,7 +457,7 @@ def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> N
 
 
 def test_rubric_headers_event_date_and_500_char_limit(app_config) -> None:
-    """Постоянные шапки рубрик + строгий лимит 500 символов Threads + запрет подстановки сегодняшней даты."""
+    """Шапка рубрики — внутренняя метка; в публикуемый текст не входит. Лимит Threads 500 + дата события."""
     from mir_media.llm.generator import assemble_post_text, get_rubric_header, normalize_event_date
     from mir_media.security import threads_char_count
 
@@ -480,9 +480,70 @@ def test_rubric_headers_event_date_and_500_char_limit(app_config) -> None:
         "\n\nИсточник: https://example.com/very-long-article-slug-2026",
         max_total=498,
     )
-    assert assembled.startswith("🔥 Вирусное\n\n")
+    assert not assembled.startswith("🔥")
+    assert "Вирусное" not in assembled[:40]
+    assert assembled.startswith("Первый абзац")
     assert "Источник: https://example.com/very-long-article-slug-2026" in assembled
     assert threads_char_count(assembled) <= 500
+
+
+def test_banned_ai_cliches_and_min_editorial_score_85(app_config) -> None:
+    from mir_media.llm.generator import evaluate_editorial_quality
+
+    min_ed = float(app_config.style.get("min_editorial_score", 8.5))
+    assert min_ed == 8.5
+
+    ok, score, reason = evaluate_editorial_quality(
+        "SpaceX поймала обе ступени Starship.\n\nБудущее уже здесь — и это только начало.",
+        rubric="viral_news",
+        payload_scores={
+            "relevance": 9,
+            "credibility": 9,
+            "interest": 9,
+            "usefulness": 8,
+            "naturalness": 9,
+        },
+        min_score=min_ed,
+    )
+    assert ok is False
+    assert "banned_ai_cliche" in reason
+
+    ok2, score2, _ = evaluate_editorial_quality(
+        "SpaceX впервые вернула на башню и ускоритель, и корабль после 16-го полёта Starship.\n\n"
+        "Обе ступени сели на одну площадку Starbase — следующий шаг, по словам компании, повторный полёт уже летавших аппаратов.",
+        rubric="viral_news",
+        payload_scores={
+            "relevance": 9,
+            "credibility": 9,
+            "interest": 9,
+            "usefulness": 8,
+            "naturalness": 9,
+        },
+        min_score=min_ed,
+    )
+    assert ok2 is True
+    assert score2 >= 8.5
+
+
+def test_trivial_xbox_outage_rejected() -> None:
+    from mir_media.filtering.quality import check_content_safety_and_quality
+    from mir_media.models import NewsItem
+
+    item = NewsItem(
+        id="xb1",
+        source_id="the_verge",
+        source_name="The Verge",
+        rubric_hint="entertainment",
+        title="Xbox Live is back online after a global outage",
+        url="https://www.theverge.com/example-xbox-outage",
+        canonical_url="https://www.theverge.com/example-xbox-outage",
+        summary="Microsoft restored Xbox Live sign-in after hours of downtime.",
+        published_at="2026-12-22T10:00:00+00:00",
+        fetched_at="2026-12-22T10:05:00+00:00",
+    )
+    ok, reason = check_content_safety_and_quality(item)
+    assert ok is False
+    assert reason == "trivial_service_outage_or_routine"
 
 
 def test_opinion_qa_and_content_github_detection() -> None:

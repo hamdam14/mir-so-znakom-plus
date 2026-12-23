@@ -25,7 +25,6 @@ from mir_media.filtering.dedup import enrich_dedup_fields  # noqa: E402
 from mir_media.llm.gemini_client import GeminiClient  # noqa: E402
 from mir_media.llm.generator import PostGenerator  # noqa: E402
 from mir_media.media.extractor import extract_and_verify_media_for_item  # noqa: E402
-from mir_media.models import FilterAssessment  # noqa: E402
 from mir_media.security import threads_char_count  # noqa: E402
 from mir_media.storage import StateStore  # noqa: E402
 
@@ -265,35 +264,10 @@ def main() -> None:
                 if event_key and event_key in used_event_keys:
                     print(f"[dedup-event] {rubric} {item.title[:70]}")
                     continue
-                if fa.rubric != rubric and not (
-                    (rubric == "ai_tools" and fa.rubric in ("ai_news", "viral_news"))
-                    or (rubric == "good_news" and fa.rubric in ("viral_news", "entertainment"))
-                    or (rubric == "viral_news" and fa.rubric == "entertainment")
-                    or (rubric == "business_news" and fa.rubric == "viral_news")
-                ):
+                # Рубрику не подменяем ради квоты: только совпадение fa.rubric
+                if fa.rubric != rubric:
                     continue
-                # good_news remap: только явно позитивные маркеры
-                if rubric == "good_news" and fa.rubric != "good_news":
-                    blob = f"{item.title} {item.summary[:300]}".lower()
-                    positive = (
-                        "save", "saved", "cure", "restore", "help", "protect", "record",
-                        "breakthrough", "good news", "rescue", "recover", "спаса", "лечен",
-                        "восстанов", "рекорд", "прорыв",
-                    )
-                    if not any(p in blob for p in positive):
-                        continue
-                forced = FilterAssessment(
-                    item_id=fa.item_id,
-                    accepted=True,
-                    rubric=rubric,
-                    significance_score=fa.significance_score,
-                    interest_score=fa.interest_score,
-                    quality_score=fa.quality_score,
-                    evidence_level=fa.evidence_level,
-                    caution_note=fa.caution_note,
-                    reject_reason="",
-                )
-                post = generator.generate_news_post(item, forced)
+                post = generator.generate_news_post(item, fa)
                 if post is None:
                     print(f"[reject] {rubric} {item.title[:70]}")
                     continue
