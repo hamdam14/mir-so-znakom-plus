@@ -49,16 +49,23 @@ def _score(fa: FilterAssessment) -> float:
 def _event_fingerprint(title: str) -> str:
     """Грубый ключ события: ловит дубли вроде двух SpaceX Starship catch."""
     t = (title or "").lower()
-    tokens = [w for w in re.findall(r"[a-zа-яё0-9]+", t, flags=re.I) if len(w) > 3]
+    # Явные кластеры одного события
+    if "spacex" in t or "starship" in t:
+        if any(k in t for k in ("catch", "caught", "recover", "booster", "ловил", "поим", "ступен")):
+            return "event:spacex_starship_catch"
+        if "starship" in t:
+            return "event:spacex_starship"
     entities = []
     for ent in (
-        "spacex", "starship", "openai", "chatgpt", "claude", "gemini", "nvidia",
-        "apple", "google", "netflix", "disney", "roblox", "avengers", "gta",
+        "openai", "chatgpt", "claude", "gemini", "nvidia", "apple", "google",
+        "netflix", "disney", "roblox", "avengers", "gta", "figure",
     ):
         if ent in t:
             entities.append(ent)
-    core = sorted(set(entities + tokens[:8]))
-    return " ".join(core)[:100]
+    tokens = [w for w in re.findall(r"[a-zа-яё0-9]+", t, flags=re.I) if len(w) > 3]
+    if entities:
+        return "event:" + "_".join(sorted(set(entities))) + ":" + "_".join(tokens[:4])
+    return " ".join(tokens[:10])[:100]
 
 
 def _pool(rubric: str, buckets: dict) -> list:
@@ -309,6 +316,40 @@ def main() -> None:
         daily = usage.get("daily") or {}
         day_key = sorted(daily.keys())[-1] if daily else ""
         day_usage = daily.get(day_key, {})
+        missing = [k for k, n in TARGETS.items() if by_rubric.get(k, 0) < n]
+        shortfall = {
+            k: TARGETS[k] - by_rubric.get(k, 0) for k in missing
+        }
+        acceptance = {
+            "status": "complete" if not missing else "content_shortfall",
+            "posts_ready": len(report),
+            "posts_target": 20,
+            "by_rubric": by_rubric,
+            "targets": TARGETS,
+            "missing_rubrics": missing,
+            "shortfall": shortfall,
+            "with_licensed_media": with_media,
+            "llm_requests": day_usage.get("llm_requests"),
+            "collect": {
+                "items": len(items),
+                "accepted": len(accepted),
+                "rejected": len(rejected),
+                "ok_sources": stats.get("ok_sources"),
+                "total_sources": stats.get("total_sources"),
+            },
+            "bucket_sizes": {k: len(v) for k, v in buckets.items()},
+            "sources_active": len(sources_report["active"]),
+            "sources_unavailable": len(sources_report["unavailable"]),
+            "note": (
+                "Нехватка качественных новостей по рубрикам — редакционный результат, "
+                "не технический сбой. Достоверность не ослаблялась."
+                if missing
+                else "Квоты 7 рубрик заполнены."
+            ),
+        }
+        (preview / "acceptance_report.json").write_text(
+            json.dumps(acceptance, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
         print(
             f"posts={len(report)} by_rubric={by_rubric} with_media={with_media} "
             f"llm_requests={day_usage.get('llm_requests')} out={out}"
@@ -317,11 +358,15 @@ def main() -> None:
             f"sources_active={len(sources_report['active'])} "
             f"sources_unavailable={len(sources_report['unavailable'])}"
         )
-        if len(report) < 20:
-            raise SystemExit(f"Нужно 20 постов для приёмки, получено {len(report)}: {by_rubric}")
-        missing = [k for k, n in TARGETS.items() if by_rubric.get(k, 0) < n]
+        print(f"acceptance_status={acceptance['status']} missing={missing}")
+        # SPEC §24: меньше 20 качественных ≠ техническое падение системы
+        if not report:
+            raise SystemExit("TECHNICAL: ни одного поста не принято — проверьте Gemini/фильтры")
         if missing:
-            raise SystemExit(f"Не заполнены рубрики {missing}: {by_rubric}")
+            print(
+                f"CONTENT_SHORTFALL: готово {len(report)}/20, не хватает {shortfall}. "
+                "Workflow успешен; см. acceptance_report.json"
+            )
 
 
 if __name__ == "__main__":
