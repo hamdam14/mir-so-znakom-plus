@@ -1,4 +1,6 @@
-name: Editorial Quality Batch Preview (5 per rubric, NO Threads publish)
+# LEGACY: старая 5-рубричная превью-выборка. Не использовать для приёмки M1R NEWS 2.0.
+# Актуальный dry-run: dry_run_m1r_2_0.yml (20 постов / 7 рубрик, только workflow_dispatch).
+name: "LEGACY — Editorial batch preview (manual only, burns Gemini)"
 
 on:
   workflow_dispatch:

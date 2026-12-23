@@ -1,17 +1,9 @@
-name: M1R NEWS 2.0 — isolated dry-run (20 posts, NO publish)
+# Единственный актуальный Gemini dry-run M1R NEWS 2.0 (SPEC §24).
+# Только ручной запуск — НЕ на pull_request/push (экономия бесплатной квоты Gemini).
+name: M1R NEWS 2.0 — dry-run 20 posts (manual, NO publish)
 
 on:
   workflow_dispatch:
-  pull_request:
-    types: [opened, synchronize, reopened]
-    paths:
-      - ".github/workflows/dry_run_m1r_2_0.yml"
-      - "scripts/dry_run_20_posts.py"
-      - "scripts/dry_run_15_posts.py"
-      - "docs/M1R_NEWS_2_0_SPEC.md"
-      - "config/prompts/**"
-      - "config/sources.yaml"
-      - "config/config.yaml"
 
 permissions:
   contents: read
@@ -34,7 +26,7 @@ jobs:
           pip install -r requirements.txt
           pip install --no-deps -e .
 
-      - name: Generate 20 posts via Gemini (DRY_RUN, no Threads)
+      - name: Generate up to 20 posts via Gemini (DRY_RUN, no Threads)
         env:
           DRY_RUN: "true"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
