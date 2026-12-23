@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50
-    },
-    "2026-12-23": {
-      "threads_read_calls": 56,
-      "llm_requests": 143,
-      "llm_output_tokens": 44178,
-      "llm_input_tokens": 204238,
-      "quota_pauses": 41,
-      "threads_publish_calls": 4,
-      "llm_cache_hits": 0
-    },
     "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_requests": 81,
+      "quota_pauses": 0,
       "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
-      "quota_pauses": 0,
       "threads_publish_calls": 28,
-      "llm_cache_hits": 274
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_requests": 81
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_requests": 151
+    },
+    "2026-12-23": {
+      "quota_pauses": 41,
+      "llm_output_tokens": 45842,
+      "llm_input_tokens": 211308,
+      "threads_publish_calls": 4,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 58,
+      "llm_requests": 148
     }
   },
   "llm_cache": {
@@ -1528,12 +1528,32 @@
     "ca14cdf0b76090bf08bfd04bb5cf61ca": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Наука\",\n  \"corrected_text\": \"Ученые зафиксировали 100 новых гравитационных волн, возникших при столкновении черных дыр в миллионах световых лет от Земли. Сигналы поймали с помощью сети наземных детекторов. Сейчас астрофизики анализируют данные для уточнения моделей формирования космических объектов.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-23T11:16:46+00:00"
+    },
+    "7bf50870075e6fce5a153377fc64e15c": {
+      "value": "[\n  {\n    \"id\": \"3fc8521cb0deb840\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"66f346427e0c4ba2\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b5d6e8f0cabd3592\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"экспериментальные данные в сельском хозяйстве\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d9fd52cd94337764\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"критика без конкретного события или конструктивного решения\"\n  },\n  {\n    \"id\": \"eddca22f2c4a3cc4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"негативная рыночная аналитика, не соответствующая формату медиа\"\n  },\n  {\n    \"id\": \"9f14e582ee85436a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"узкоспециализированная финансовая аналитика рынка недвижимости\"\n  },\n  {\n    \"id\": \"ea0c814590e51f99\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"bafc4f58b2443d8f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"политический скандал и регулирование\"\n  },\n  {\n    \"id\": \"b230253ad1082226\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"ограничения в использовании моделей для исследований\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T11:31:26+00:00"
+    },
+    "b09214c987fb83b61381ca5856ca6747": {
+      "value": "{\"text\": \"Агенты Meta Muse теперь умеют общаться между собой. Новая сеть Muse Network позволяет вашим цифровым помощникам связываться с агентами коллег или близких для совместной работы над общими задачами.\\n\\nСистема работает в фоновом режиме: агенты обмениваются данными и координируют действия, чтобы синхронизировать ваши графики или проекты без участия человека. Функция уже доступна пользователям платформы.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T11:31:38+00:00"
+    },
+    "7c6191b164a3e336be2bd07491deaae8": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-22\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Агенты Meta Muse получили возможность общаться между собой. Новая сеть Muse Network позволяет цифровым помощникам связываться с агентами коллег или близких для совместной работы. Система работает в фоновом режиме: ИИ обмениваются данными и координируют действия, чтобы синхронизировать графики или проекты без участия пользователя. Функция уже доступна на платформе.\",\n  \"scores\": {\n    \"relevance\": 10,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T11:31:52+00:00"
+    },
+    "0d326faea6c698a85d542e516d3a64c6": {
+      "value": "{\n  \"text\": \"Anthropic выпустила обновленные модели Claude Opus 5.6 и Sonnet 5.6 для программирования и профессиональных задач. Разработчики позиционируют их как инструменты с повышенной точностью для повседневной работы.\\n\\nКомпания ввела ограничения на использование моделей в исследованиях, связанных с разработкой других систем ИИ. Доступ к новым версиям открыт через API и веб-интерфейс согласно текущим тарифам.\",\n  \"format\": \"practical_takeaway\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T11:32:05+00:00"
+    },
+    "187acd2405e32487a92ccb1a4c2950e5": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-21\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Anthropic представила модели Claude Opus 5.6 и Sonnet 5.6, ориентированные на программирование и профессиональные задачи. Разработчики заявляют о повышенной точности инструментов.\\n\\nОдновременно компания ввела ограничения: новые модели запрещено использовать для исследований в области разработки других систем ИИ. Доступ открыт через API и веб-интерфейс.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-23T11:32:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 178,
-      "estimated_minutes": 178
+      "runs": 179,
+      "estimated_minutes": 179
     }
   }
 }
