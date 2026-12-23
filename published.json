@@ -628,6 +628,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "46d0fade09f839c6",
+      "idempotency_key": "da148490c8f52db33d6815e3",
+      "media_id": "18380593444215774",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhTHbFLlHvY",
+      "rubric": "good_news",
+      "title": "Собаки уменьшили симптомы депрессии у людей",
+      "text": "🌍 Хорошие новости\n\nУ владельцев собак в возрасте 50 лет и старше симптомы депрессии растут медленнее, чем у людей без питомцев. Исследование европейских ученых показало, что наличие собаки коррелирует с более стабильным психическим состоянием в долгосрочной перспективе.\n\nПри этом для владельцев кошек, птиц и рыбок аналогичной связи не зафиксировано. Наблюдение учитывало динамику жалоб на протяжении нескольких лет.\n\nИсточник: https://naked-science.ru/article/psy/dogs-depression",
+      "source_url": "https://naked-science.ru/article/psy/dogs-depression",
+      "source_name": "Naked Science",
+      "published_at": "2026-12-23T17:01:27+00:00",
+      "published_local_hour": 20,
+      "format_name": "fact_story",
+      "content_hash": "39dae9c0d5bedceb69e9a741ced5a724",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -802,6 +822,12 @@
     "31cf3df09129d273e0cff390": {
       "media_id": "18135249262699928",
       "published_at": "2026-12-23T16:16:15+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "da148490c8f52db33d6815e3": {
+      "media_id": "18380593444215774",
+      "published_at": "2026-12-23T17:01:27+00:00",
       "rubric": "good_news",
       "dry_run": false
     }
