@@ -1,31 +1,31 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_requests": 151
+    "2026-12-23": {
+      "threads_publish_calls": 0,
+      "llm_cache_hits": 0,
+      "llm_requests": 83,
+      "llm_input_tokens": 119466,
+      "llm_output_tokens": 29377,
+      "threads_read_calls": 44,
+      "quota_pauses": 38
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
       "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
       "llm_cache_hits": 274,
-      "llm_requests": 81
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "quota_pauses": 0
     },
-    "2026-12-23": {
-      "llm_output_tokens": 28230,
-      "quota_pauses": 38,
-      "threads_publish_calls": 0,
-      "threads_read_calls": 43,
-      "llm_input_tokens": 116474,
-      "llm_cache_hits": 0,
-      "llm_requests": 81
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -1280,12 +1280,20 @@
     "947ed6d77cea9e2cf50cdb86c1bf8fa5": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Разработчики столкнулись с неожиданной проблемой голосового ИИ-агента на живых созвонах в Яндекс Телемосте. Бот исправно слушал встречу, но за десять минут не произнес ни слова.\\n\\nПричиной стала пауза на размышление всего в одну секунду. В живом разговоре люди воспринимают ее как зависание, начинают говорить дальше, а детектор речи сбрасывает готовый ответ.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-23T09:01:28+00:00"
+    },
+    "4df381ecbe9bb905b1d55621f4a3bc0a": {
+      "value": "[\n  {\n    \"id\": \"d58a491f1afd69fd\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8c5b2acf93d7d40a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"41c5d5cc2d9e1f23\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"итоги года/промо-материал издания, нет отдельного новостного события\"\n  },\n  {\n    \"id\": \"b96463935e9548e3\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 74,\n    \"interest\": 79,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b7c85f4edca92b4a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"новость про удаление мода по требованию правообладателя, не подходит по позитивной тематике\"\n  },\n  {\n    \"id\": \"ce05cc680934be26\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"рекламно-аналитическая статья/колонка о рисках, а не позитивная новость об ИИ\"\n  },\n  {\n    \"id\": \"a4457c911f9a0c16\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 68,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"86cf240079454b05\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"74fb4298c1d1661d\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-23T09:16:13+00:00"
+    },
+    "2d8eb50d4e654191e65b97ed4f3f6d00": {
+      "value": "{\"text\": \"Полноценные научные роботы-исследователи переходят от концептов к практике. Первые такие системы вроде робота Adam уже способны самостоятельно выдвигать гипотезы, ставить эксперименты с дрожжами и анализировать генетические данные.\\n\\nТехнология автоматизирует рутину в лабораториях, но требует строгого контроля исходных данных для исключения ошибок в вычислениях.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 6, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Материал является аналитическим обзором старых исследований (робот Adam упоминается из середины нулевых), а не свежим практическим релизом инструмента.\"}",
+      "cached_at": "2026-12-23T09:16:15+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 168,
-      "estimated_minutes": 168
+      "runs": 169,
+      "estimated_minutes": 169
     }
   }
 }
