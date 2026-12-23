@@ -1,31 +1,31 @@
 {
   "daily": {
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
       "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
       "llm_output_tokens": 25930,
-      "threads_read_calls": 85
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274
     },
     "2026-12-23": {
-      "llm_cache_hits": 0,
-      "llm_requests": 73,
-      "llm_input_tokens": 104048,
-      "threads_publish_calls": 0,
+      "llm_input_tokens": 106123,
+      "llm_output_tokens": 25504,
+      "threads_read_calls": 41,
       "quota_pauses": 38,
-      "llm_output_tokens": 24517,
-      "threads_read_calls": 40
+      "threads_publish_calls": 0,
+      "llm_requests": 74,
+      "llm_cache_hits": 0
     },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
       "llm_output_tokens": 38160,
-      "threads_read_calls": 38
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_cache_hits": 50
     }
   },
   "llm_cache": {
@@ -1248,12 +1248,16 @@
     "54db5c908bf74be2ad50c212691a826f": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Благотворительность\", \"corrected_text\": \"В Пенсильвании анонимный благотворитель опустил в рождественский котелок Армии Спасения редкую золотую монету Свободы стоимостью около двух тысяч долларов.\\n\\nТакие тайные пожертвования золота во время праздников стали ежегодной традицией поддержки нуждающихся.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-23T08:17:32+00:00"
+    },
+    "32fb00dde73a41c67c71a9c43b5cee55": {
+      "value": "[\n  {\n    \"id\": \"2955dcfd12a90e7a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Рекламный тизер-кампания\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"912caf48e0bcdc77\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая новость об энергетических аукционах и ценах в США, не подходит по формат.\"\n  },\n  {\n    \"id\": \"d58a491f1afd69fd\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5543e9f4c8a9cbb1\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзорный материал с экскурсии по заводам, мало конкретного прорывного события.\"\n  },\n  {\n    \"id\": \"7281ee1c8097b7e2\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3f9b5f2ba44c3d1b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"57ff65272533e35c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 84,\n    \"interest\": 86,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5b603046df2cb2fe\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Корпоративные перестановки и смена инвесторов, мало интереса для широкой аудитории.\"\n  },\n  {\n    \"id\": \"0a722e6b7111c9b0\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Промо-анонс телевизионного сериала National Geographic.\"\n  }\n]",
+      "cached_at": "2026-12-23T08:31:09+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 165,
-      "estimated_minutes": 165
+      "runs": 166,
+      "estimated_minutes": 166
     }
   }
 }
