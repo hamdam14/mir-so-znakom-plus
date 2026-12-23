@@ -595,12 +595,12 @@ class PostGenerator:
                     payload_scores=payload.get("scores"),
                     min_score=min_ed,
                 )
-                # Near-miss: только допуск к правке шеф-редактором при оценке ≥ 8.2;
-                # итоговый порог 8.5 остаётся у слоя 2 после правки текста.
+                # Near-miss: черновик с заниженными LLM-scores (часто 7.5–8.4) идёт к шеф-редактору;
+                # итоговый порог 8.5 остаётся у слоя 2 после правки. Штампы/credibility hard-reject не salvage.
                 salvageable_near_miss = (
                     (not ed_ok)
                     and ed_err.startswith("editorial_score_below_threshold")
-                    and ed_score >= 8.2
+                    and ed_score >= 7.5
                 )
                 if not ed_ok and not salvageable_near_miss:
                     logger.warning(
