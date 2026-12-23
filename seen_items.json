@@ -35340,6 +35340,42 @@
       "published_at": "2026-12-23T21:00:01+00:00",
       "fetched_at": "2026-12-23T21:01:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "26b0541303a72652": {
+      "id": "26b0541303a72652",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Cotal-AI/Cotal: The open standard for agent coordination",
+      "canonical_url": "https://github.com/Cotal-AI/Cotal",
+      "content_hash": "8a9ceee1a8101f7488fdd5df22e01130",
+      "simhash": 12036597002528256328,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "cotal",
+        "standar",
+        "agent",
+        "coordin",
+        "репозит",
+        "github",
+        "436",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "a2a",
+        "communi",
+        "mesh",
+        "orchest",
+        "skills"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T21:14:13+00:00",
+      "fetched_at": "2026-12-23T21:16:04+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -36372,7 +36408,8 @@
     "https://github.com/homeassistant-ai/ha-mcp": "5f6ff1fe24ba36a0",
     "https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html": "41a1d6a0fce9210d",
     "https://phys.org/news/2026-12-friendly-amber.html": "66245bcd07e05174",
-    "https://medicalxpress.com/news/2026-12-higher-inflammation-marker-faster-cognitive.html": "918c895b4f05a7c8"
+    "https://medicalxpress.com/news/2026-12-higher-inflammation-marker-faster-cognitive.html": "918c895b4f05a7c8",
+    "https://github.com/Cotal-AI/Cotal": "26b0541303a72652"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -37404,6 +37441,7 @@
     "1eee937dac0747d84d71bd66e8784572": "5f6ff1fe24ba36a0",
     "73feaaf923bba980c25a47bcef039c1e": "41a1d6a0fce9210d",
     "b51fdff4c8e1ba26c046260850fefa82": "66245bcd07e05174",
-    "01da60076daa237f82c777924c0ae6cb": "918c895b4f05a7c8"
+    "01da60076daa237f82c777924c0ae6cb": "918c895b4f05a7c8",
+    "8a9ceee1a8101f7488fdd5df22e01130": "26b0541303a72652"
   }
 }
