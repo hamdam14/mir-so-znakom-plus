@@ -1799,6 +1799,36 @@
       "event_date": "2026-12-22",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "35362d154f9ff715",
+      "idempotency_key": "25fd30d6c1718f2bde134603",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nВышла новая версия Ideogram 4.6 с функцией Layerize. Инструмент превращает любую плоскую картинку в многослойный файл с отдельно редактируемыми объектами и текстом.\n\nФункция извлекает графические элементы в удобном для дизайнеров и иллюстраторов формате прямо из растрового изображения в веб-интерфейсе платформы.\n\nИсточник: https://producthunt.com/products/ideogram",
+      "source_url": "https://www.producthunt.com/products/ideogram",
+      "source_name": "Product Hunt",
+      "source_item_id": "caa6e8fa5eb16e72",
+      "title": "Ideogram 4.6 Layerize",
+      "quality_score": 93.3,
+      "significance_score": 69.1,
+      "interest_score": 76.4,
+      "format_name": "practical_takeaway",
+      "created_at": "2026-12-23T08:46:26+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "d23efe2a29dc2cc9b46fcea1e06c1f07",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-22",
+      "editorial_score": 9.33,
+      "editorial_notes": ""
     }
   ]
 }

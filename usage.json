@@ -2,30 +2,30 @@
   "daily": {
     "2026-12-22": {
       "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
       "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
       "quota_pauses": 0,
-      "threads_publish_calls": 28,
       "llm_requests": 81,
-      "llm_cache_hits": 274
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 106123,
-      "llm_output_tokens": 25504,
-      "threads_read_calls": 41,
-      "quota_pauses": 38,
-      "threads_publish_calls": 0,
-      "llm_requests": 74,
-      "llm_cache_hits": 0
+      "threads_publish_calls": 28
     },
     "2026-12-21": {
       "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
       "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
       "quota_pauses": 33,
-      "threads_publish_calls": 14,
       "llm_requests": 151,
-      "llm_cache_hits": 50
+      "threads_publish_calls": 14
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 110576,
+      "threads_read_calls": 42,
+      "llm_output_tokens": 26822,
+      "llm_cache_hits": 0,
+      "quota_pauses": 38,
+      "llm_requests": 77,
+      "threads_publish_calls": 0
     }
   },
   "llm_cache": {
@@ -1252,12 +1252,24 @@
     "32fb00dde73a41c67c71a9c43b5cee55": {
       "value": "[\n  {\n    \"id\": \"2955dcfd12a90e7a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Рекламный тизер-кампания\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"912caf48e0bcdc77\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая новость об энергетических аукционах и ценах в США, не подходит по формат.\"\n  },\n  {\n    \"id\": \"d58a491f1afd69fd\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5543e9f4c8a9cbb1\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзорный материал с экскурсии по заводам, мало конкретного прорывного события.\"\n  },\n  {\n    \"id\": \"7281ee1c8097b7e2\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3f9b5f2ba44c3d1b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"57ff65272533e35c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 84,\n    \"interest\": 86,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5b603046df2cb2fe\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Корпоративные перестановки и смена инвесторов, мало интереса для широкой аудитории.\"\n  },\n  {\n    \"id\": \"0a722e6b7111c9b0\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Промо-анонс телевизионного сериала National Geographic.\"\n  }\n]",
       "cached_at": "2026-12-23T08:31:09+00:00"
+    },
+    "e63faa13158acf3d3449a17802486dbd": {
+      "value": "[\n  {\n    \"id\": \"8ab1665538e4a829\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 25,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это реклама краудфандингового гаджета с Kickstarter, не подходит по формату.\"\n  },\n  {\n    \"id\": \"d58a491f1afd69fd\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1a5918c2aef8b0e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a9d6c8ef4b96e5ad\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка материалов и курс/практикум, а не самостоятельная новость об ИИ.\"\n  },\n  {\n    \"id\": \"728bed632567499f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Оценка получена с помощью компьютерного моделирования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3f9b5f2ba44c3d1b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"669ec66fc67920ce\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 90,\n    \"interest\": 95,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"695d745311aac0d7\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"caa6e8fa5eb16e72\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"63dbfa598f84ea0a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это технический релиз репозитория на GitHub, слишком узко для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-23T08:46:20+00:00"
+    },
+    "5ada6b34ad02e5ccf447568499e44081": {
+      "value": "{\"text\": \"Вышла новая версия Ideogram 4.6 с функцией Layerize. Теперь генератор умеет превращать любую плоскую картинку в многослойный файл с отдельно редактируемыми объектами и текстом.\\n\\nИнструмент извлекает графические элементы в editable-формат для дизайнеров и иллюстраторов прямо из растрового изображения. Функция уже доступна пользователям платформы в веб-интерфейсе.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T08:46:24+00:00"
+    },
+    "267b2ed4dce3e1c3ecf7c6021942bb8d": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышла новая версия Ideogram 4.6 с функцией Layerize. Инструмент превращает любую плоскую картинку в многослойный файл с отдельно редактируемыми объектами и текстом.\\n\\nФункция извлекает графические элементы в удобном для дизайнеров и иллюстраторов формате прямо из растрового изображения в веб-интерфейсе платформы.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-23T08:46:26+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 166,
-      "estimated_minutes": 166
+      "runs": 167,
+      "estimated_minutes": 167
     }
   }
 }
