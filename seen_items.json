@@ -49615,6 +49615,79 @@
       "published_at": "2026-12-24T21:59:30+00:00",
       "fetched_at": "2026-12-24T22:01:09+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "194da36f0c0461c3": {
+      "id": "194da36f0c0461c3",
+      "source_id": "bbc_science_env",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "canonical_url": "https://bbc.co.uk/news/articles/c96228krg7leo?at_campaign=rss&at_medium=RSS",
+      "content_hash": "2fddf5b841860ccd2171ee0bb0aab48a",
+      "simhash": 16153075588543374337,
+      "tokens": [
+        "spendin",
+        "christm",
+        "day",
+        "island",
+        "100",
+        "million",
+        "crabs",
+        "scots",
+        "based",
+        "scienti",
+        "her",
+        "working"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-24T22:02:12+00:00",
+      "fetched_at": "2026-12-24T22:16:02+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "f76bd2945f968fed": {
+      "id": "f76bd2945f968fed",
+      "source_id": "new_atlas",
+      "title": "Compact tiny house offers affordable take on small living",
+      "canonical_url": "https://newatlas.com/tiny-houses/upgraded-prototype-20-dragon-tiny-homes",
+      "content_hash": "60878495a664a63291abbcf28cfb60d3",
+      "simhash": 8135399652755095568,
+      "tokens": [
+        "compact",
+        "tiny",
+        "house",
+        "offers",
+        "afforda",
+        "take",
+        "small",
+        "living",
+        "everyon",
+        "needs",
+        "room",
+        "whole",
+        "family",
+        "model",
+        "designe",
+        "those",
+        "people",
+        "combini",
+        "very",
+        "frame",
+        "open",
+        "space",
+        "saving",
+        "interio",
+        "also",
+        "feature",
+        "remarka",
+        "modest",
+        "price",
+        "tag",
+        "continu",
+        "reading",
+        "categor"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-24T22:00:00+00:00",
+      "fetched_at": "2026-12-24T22:16:01+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -51011,7 +51084,9 @@
     "https://bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS": "640c3f21bb3fca6d",
     "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains": "dc761df6e4154597",
     "https://bbc.co.uk/news/videos/cm5yyx78dqego?at_campaign=rss&at_medium=RSS": "7b3f4d2c9176c5ff",
-    "https://github.com/civitai/civitai": "f41f233627e1a446"
+    "https://github.com/civitai/civitai": "f41f233627e1a446",
+    "https://bbc.co.uk/news/articles/c96228krg7leo?at_campaign=rss&at_medium=RSS": "194da36f0c0461c3",
+    "https://newatlas.com/tiny-houses/upgraded-prototype-20-dragon-tiny-homes": "f76bd2945f968fed"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -52407,6 +52482,8 @@
     "180ceccfee91ade2330e11b714fe698d": "640c3f21bb3fca6d",
     "542d8a750fcac7bc6995aaedda442e06": "dc761df6e4154597",
     "2e441c38bfd3ac59262561111abfb8ae": "7b3f4d2c9176c5ff",
-    "83e8ddc48b69bb1fbbcd36decfe0303d": "f41f233627e1a446"
+    "83e8ddc48b69bb1fbbcd36decfe0303d": "f41f233627e1a446",
+    "2fddf5b841860ccd2171ee0bb0aab48a": "194da36f0c0461c3",
+    "60878495a664a63291abbcf28cfb60d3": "f76bd2945f968fed"
   }
 }
