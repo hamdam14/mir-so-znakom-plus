@@ -38287,6 +38287,67 @@
       "published_at": "2026-12-24T00:00:05+00:00",
       "fetched_at": "2026-12-24T02:34:05+00:00",
       "status": "queued"
+    },
+    "5151ee4d4ae6d575": {
+      "id": "5151ee4d4ae6d575",
+      "source_id": "hacker_news_api",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "canonical_url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "content_hash": "a1e02f68d23686cbf35208e735ab89bc",
+      "simhash": 11254845631971655176,
+      "tokens": [
+        "dea",
+        "rule",
+        "permane",
+        "allows",
+        "control",
+        "substan",
+        "prescri",
+        "via",
+        "telehea",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T21:18:15+00:00",
+      "fetched_at": "2026-12-24T02:46:06+00:00",
+      "status": "rejected:Тема регулирования фармацевтики и деятельности DEA не соответствует профилю научно-технологического медиа."
+    },
+    "1ea6943fbadfd779": {
+      "id": "1ea6943fbadfd779",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Shpigford/nurb: Agentic CAD for 3D printing",
+      "canonical_url": "https://github.com/Shpigford/nurb",
+      "content_hash": "5c32ac77ed08483480b415aafbac1df4",
+      "simhash": 2714460504005694280,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "shpigfo",
+        "nurb",
+        "agentic",
+        "cad",
+        "printin",
+        "репозит",
+        "github",
+        "733",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "noasser",
+        "описани",
+        "темы"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T02:44:32+00:00",
+      "fetched_at": "2026-12-24T02:46:07+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -39394,7 +39455,9 @@
     "https://habr.com/ru/articles/1123454": "865a78201ca9ced1",
     "https://bbc.co.uk/news/articles/c84gg2ew9rdgo?at_campaign=rss&at_medium=RSS": "867a79240224d30a",
     "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill": "04130e782e82de6c",
-    "https://optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free": "1588fb052c004993"
+    "https://optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free": "1588fb052c004993",
+    "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e": "5151ee4d4ae6d575",
+    "https://github.com/Shpigford/nurb": "1ea6943fbadfd779"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -40501,6 +40564,8 @@
     "95b1f7166b9170c4b71a55389c6ea368": "865a78201ca9ced1",
     "37452c89d6736a050f365d9d42963eed": "867a79240224d30a",
     "85e4b48368d70d531062c429cf5503f4": "04130e782e82de6c",
-    "501db448a56a2b1fe1968872a6bf87d3": "1588fb052c004993"
+    "501db448a56a2b1fe1968872a6bf87d3": "1588fb052c004993",
+    "a1e02f68d23686cbf35208e735ab89bc": "5151ee4d4ae6d575",
+    "5c32ac77ed08483480b415aafbac1df4": "1ea6943fbadfd779"
   }
 }
