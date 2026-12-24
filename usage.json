@@ -1,40 +1,40 @@
 {
   "daily": {
     "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
       "llm_requests": 81,
-      "llm_cache_hits": 274
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 18722,
-      "llm_input_tokens": 84705,
-      "threads_publish_calls": 16,
+      "llm_input_tokens": 118275,
       "quota_pauses": 0,
-      "threads_read_calls": 67,
-      "llm_requests": 73,
-      "llm_cache_hits": 0
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85
     },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
       "llm_requests": 151,
-      "llm_cache_hits": 50
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
       "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
       "llm_requests": 259,
-      "llm_cache_hits": 12
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 16,
+      "llm_cache_hits": 0,
+      "llm_requests": 78,
+      "llm_input_tokens": 91513,
+      "quota_pauses": 0,
+      "llm_output_tokens": 20320,
+      "threads_read_calls": 67
     }
   },
   "llm_cache": {
@@ -2005,12 +2005,32 @@
     "b4a2273b5093c7cc945ad3049616c873": {
       "value": "[\n  {\n    \"id\": \"71d6a3b9d041272e\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это промо-подборка/реклама книги, а не конкретная новость или прорыв.\"\n  },\n  {\n    \"id\": \"009eca756d3bf71b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструмент с открытым исходным кодом, требующий локальной настройки.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"adf12ed54b5f3aa3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент для разработчиков.\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T09:22:03+00:00"
+    },
+    "876bc10408b8744331a3205a32f5638d": {
+      "value": "[\n  {\n    \"id\": \"5b68500a6ff71af2\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"683daf02060f849d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкий материал о разногласиях в оценках разработки, не подходит по формату.\"\n  },\n  {\n    \"id\": \"cf9888248b6252db\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативный оттенок и сомнительная корреляция (проблемный сон и видеоигры).\"\n  },\n  {\n    \"id\": \"20b93cabbe05b17f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"73cf4e0a4263036e\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная биологическая новость о паразитах собак, малоинтересная широкой аудитории.\"\n  },\n  {\n    \"id\": \"c53d38a329cd5027\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкий личный опыт написания локального расширения, маломасштабное событие.\"\n  },\n  {\n    \"id\": \"d2971f394b50465e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 83,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"625de840229aa21a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тяжелая медицинская тема (рак поджелудочной железы), не подходит под формат позитивных новостей.\"\n  },\n  {\n    \"id\": \"a27091c84f724bd3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Просто карточка репозитория на GitHub без полноценной новостной истории.\"\n  }\n]",
+      "cached_at": "2026-12-24T09:46:11+00:00"
+    },
+    "f181b7bc52f029c67f10577491d1eb48": {
+      "value": "{\"text\": \"В геймдеве внедрили ИИ-агента для Slack, который отвечает на любые вопросы сотрудников по корпоративным данным. Теперь аналитики не собирают отчеты вручную, а управляют пайплайнами генерации.\\n\\nРешение развернуто внутри компании на базе кастомных скриптов.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7}, \"reject_reason\": \"Это личная статья-кейс разработчика на Хабре с описанием внутреннего процесса компании, а не мировой релиз нового инструмента или модели.\"}",
+      "cached_at": "2026-12-24T09:46:14+00:00"
+    },
+    "e7f044987394d2c4df4b33a922af494f": {
+      "value": "{\"text\": \"Нейросеть сгенерировала полноценный курс по Python за 23 минуты — получилось 113 шагов и 30 задач. Эксперты проверили материалы и выяснили, где алгоритм допустил методические ошибки.\\n\\nИИ отлично справляется со структурой и кодом, но программа требует серьезной доработки преподавателями для реального обучения новичков. Эксперимент завершился в декабре 2026 года.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T09:46:18+00:00"
+    },
+    "3e91a1ab0c1ca18f204e67ac83fed3dc": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 7}, \"reject_reason\": \"Материал является аналитической статьей/разбором эксперимента («почему это ещё не обучение»), а не событием с конкретным положительным результатом. Для рубрики ai_news нужны подтвержденные релизы или прорывы, а здесь описан сырой эксперимент с критикой методических ошибок ИИ.\"}",
+      "cached_at": "2026-12-24T09:46:20+00:00"
+    },
+    "ba149104896b90b45af9c72b10d9b43b": {
+      "value": "{\"text\": \"Большие наборы автотестов часто начинают тормозить разработку: вместо минут пайплайн идет сорок минут, а инженеры тратят часы на разбор упавших проверок.\\n\\nРешением становится связка умного отбора тестов по изменениям в коде, анализа падений через дифф с прошлым успешным запуском и протокола MCP для подключения ИИ-агентов к CI/CD.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Статья является аналитическим обзором практик, а не релизом конкретного ИИ-инструмента или модели.\"}",
+      "cached_at": "2026-12-24T09:46:22+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 269,
-      "estimated_minutes": 269
+      "runs": 270,
+      "estimated_minutes": 270
     }
   }
 }
