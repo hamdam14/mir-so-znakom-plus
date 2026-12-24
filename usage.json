@@ -1,40 +1,40 @@
 {
   "daily": {
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100
+    },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
       "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "llm_requests": 151
+      "threads_read_calls": 38
     },
     "2026-12-24": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 29173,
-      "threads_read_calls": 79,
-      "threads_publish_calls": 22,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 137015,
-      "llm_requests": 113
+      "llm_output_tokens": 30535,
+      "quota_pauses": 0,
+      "llm_requests": 119,
+      "threads_publish_calls": 24,
+      "llm_input_tokens": 144842,
+      "threads_read_calls": 82
     },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
       "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
       "llm_input_tokens": 118275,
-      "llm_requests": 81
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259
+      "threads_read_calls": 85
     }
   },
   "llm_cache": {
@@ -2165,12 +2165,36 @@
     "5e3e0fd31f7034a01598408d94d2880e": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Источник представляет собой обзорную статью-кейс от экспертов компании, а не конкретный свежий релиз продукта или научное открытие. Событие описано в формате описания подхода и технологии, что больше подходит для технического блога, а не для новостной рубрики об ИИ.\"}",
       "cached_at": "2026-12-24T12:31:22+00:00"
+    },
+    "94fafddd0495a7cdc8e6842b95ce8758": {
+      "value": "[\n  {\n    \"id\": \"02bd87e129430ac9\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Исследование на популяции долгожителей, причинно-следственные связи продолжают изучаться\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a9d6a45bb6a9330d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Юридический запрет гаджетов — судебная новость и негатив, не подходит под позитивный формат медиа\"\n  },\n  {\n    \"id\": \"dd33abeeb471c418\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"fa3007c73a413f30\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Важное техническое изменение для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"adf12ed54b5f3aa3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект с открытым исходным кодом\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T12:46:23+00:00"
+    },
+    "d4a905c219ea942c0ba6fce398c180c6": {
+      "value": "{\"text\": \"Нейтральные исследования и общие рассуждения о связи кишечника и мозга без конкретных измеримых результатов не подходят под строгие критерии рубрики.\\n\\nЖдем появления подтвержденных практических итогов работы.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 7}, \"reject_reason\": \"Нейтральное исследование без конкретного позитивного результата и измеримого эффекта\"}",
+      "cached_at": "2026-12-24T12:46:28+00:00"
+    },
+    "db8b283d26a832c797665293b30fb4d7": {
+      "value": "{\"text\": \"Астрономы впервые заметили редкое космическое явление — гравитационную линзу, которая исказила свет далекой галактики в правильную спираль. Такой эффект возникает, когда массивный объект идеально выстраивается на луче зрения с фоновым источником.\\n\\nЭто помогло обнаружить черную дыру гигантского размера: ее масса в 23 миллиарда раз превышает солнечную. Объект зафиксирован в ходе архивных астрономических наблюдений.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T12:46:36+00:00"
+    },
+    "570021b0287b4aff73eb5f76b854b3c0": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Астрономы впервые заметили редкое космическое явление — гравитационную линзу, которая исказила свет далекой галактики в правильную спираль. Такой эффект возникает, когда массивный объект идеально выстраивается на луче зрения с фоновым источником.\\n\\nЭто помогло обнаружить черную дыру гигантского размера: ее масса в 23 миллиарда раз превышает солнечную. Объект зафиксирован в ходе архивных астрономических наблюдений.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T12:46:40+00:00"
+    },
+    "d62689a234061a99906434f0ce64afc4": {
+      "value": "{\"text\": \"Anthropic обновила модели до Structured Outputs v2, отключив жесткую гарантию соответствия ответов JSON-схеме. Это затронуло и JSON-режимы, и строгий вызов инструментов.\\n\\nПри несовпадении схемы API все равно выставляет счет за генерацию токенов. Разработчикам рекомендуют обновить логику приложений до перехода на новые версии.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T12:46:47+00:00"
+    },
+    "d9df4697dbb1c1aada34c563b3963a59": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Anthropic перевела модели на Structured Outputs v2, убрав жесткую гарантию соответствия ответов JSON-схеме. Изменение затронуло JSON-режимы и вызов инструментов, причем API списывает токены даже за неудачную генерацию.\\n\\nРазработчикам советуют срочно обновить логику приложений до перехода на новые версии систем.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T12:46:51+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 281,
-      "estimated_minutes": 281
+      "runs": 282,
+      "estimated_minutes": 282
     }
   }
 }

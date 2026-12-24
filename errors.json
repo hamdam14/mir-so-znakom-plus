@@ -1,20 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-22T02:46:05+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 22 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-22T03:01:02+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 23 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-22T03:16:05+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2084,20 @@
       "component": "threads_api",
       "severity": "warning",
       "message": "Достигнут лимит публикаций Threads за 24 часа (20/20)",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-24T12:46:17+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 259 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-24T12:46:59+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации 5b80e8c66bbf1833: Threads API HTTP 400 (code=-1): Fatal",
       "details": {}
     }
   ]
