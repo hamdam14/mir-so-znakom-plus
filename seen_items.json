@@ -38451,6 +38451,40 @@
       "published_at": "2026-12-24T02:53:52+00:00",
       "fetched_at": "2026-12-24T03:01:01+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "d4b1cd2af47e6576": {
+      "id": "d4b1cd2af47e6576",
+      "source_id": "cleantechnica",
+      "title": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
+      "canonical_url": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation",
+      "content_hash": "2dd587f8329dbe3a79d80429f534e481",
+      "simhash": 487322757941052800,
+      "tokens": [
+        "spacex",
+        "stateme",
+        "ukraine",
+        "fails",
+        "save",
+        "ceo",
+        "elon",
+        "musk",
+        "congres",
+        "members",
+        "some",
+        "questio",
+        "credit",
+        "kyle",
+        "field",
+        "via",
+        "cleante",
+        "archive",
+        "post",
+        "appeare"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-24T03:05:38+00:00",
+      "fetched_at": "2026-12-24T03:16:08+00:00",
+      "status": "rejected:Политический контекст и конфликт, не соответствует формату позитивного медиа."
     }
   },
   "url_index": {
@@ -39563,7 +39597,8 @@
     "https://github.com/Shpigford/nurb": "1ea6943fbadfd779",
     "https://devin.ai/blog/neon-vs-opus": "838fa5ff7af04bf3",
     "https://github.com/XiaomingX/indie-hacker-tools-plus": "429cebfceeb1d81b",
-    "https://newatlas.com/medical-devices/noodles-tapeworms-shrink-medical-implants": "22e7d9b06482dac9"
+    "https://newatlas.com/medical-devices/noodles-tapeworms-shrink-medical-implants": "22e7d9b06482dac9",
+    "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation": "d4b1cd2af47e6576"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -40675,6 +40710,7 @@
     "5c32ac77ed08483480b415aafbac1df4": "1ea6943fbadfd779",
     "e732fa5608895b633a497727dd27ac84": "838fa5ff7af04bf3",
     "ed7a985fa7c4ddfaab95dafca6eb1d79": "429cebfceeb1d81b",
-    "f957958f2c897f23492cc3854e8f0543": "22e7d9b06482dac9"
+    "f957958f2c897f23492cc3854e8f0543": "22e7d9b06482dac9",
+    "2dd587f8329dbe3a79d80429f534e481": "d4b1cd2af47e6576"
   }
 }
