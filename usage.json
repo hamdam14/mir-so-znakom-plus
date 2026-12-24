@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38
+    "2026-12-24": {
+      "llm_requests": 154,
+      "threads_read_calls": 98,
+      "llm_input_tokens": 193461,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 40915,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0
     },
     "2026-12-23": {
-      "threads_publish_calls": 26,
       "llm_requests": 259,
-      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
       "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
       "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
+      "llm_cache_hits": 12
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50
     },
     "2026-12-22": {
-      "threads_publish_calls": 28,
       "llm_requests": 81,
-      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
       "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
-    },
-    "2026-12-24": {
       "threads_publish_calls": 28,
-      "llm_requests": 147,
-      "llm_output_tokens": 38905,
-      "llm_input_tokens": 183711,
+      "llm_output_tokens": 25930,
       "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 98
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -2301,12 +2301,40 @@
     "f171b52d8d2a553a7eced0c4899e546b": {
       "value": "[\n  {\n    \"id\": \"c74de6e2df8f8cfe\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d74d31cb650bb67c\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Закрытие неофициального игрового порта не подходит под тематику позитивного научно-технологического медиа\"\n  },\n  {\n    \"id\": \"5e86f12904b33812\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это новость об отзыве партии кошачьего корма из-за сальмонеллеза, явный негатив\"\n  },\n  {\n    \"id\": \"d4c279d2bf7fbb04\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политический конфликт и обвинения вокруг Starlink, не соответствует формату позитивного медиа\"\n  },\n  {\n    \"id\": \"45c063f1b22b9e01\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практический кейс применения ИИ на хакатоне\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3b56df6cb8e56298\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d3e5d162b6126d20\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 86,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6ef5bc76604122ee\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ca519dc7f510c904\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал больше похож на развлекательное интервью/промо шоу, мало технологической пользы\"\n  },\n  {\n    \"id\": \"93e69ba4717d93b5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T14:16:31+00:00"
+    },
+    "8f7ddef704f7ace6303a9c1d5344a13b": {
+      "value": "[\n  {\n    \"id\": \"9da9e53d6c085464\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Приложение находится на стадии сбора данных\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b5114dde6c436f38\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Научное исследование слуха и когнитивных функций\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c74de6e2df8f8cfe\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"165ffc12e6321f32\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал посвящен рынку недвижимости США и локальным ценам на жилье, не подходит под тематику позитивных технологий и науки.\"\n  },\n  {\n    \"id\": \"3c6114c8efae5f04\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c1aef82bde7e5892\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Промежуточные результаты эксперимента\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"45c063f1b22b9e01\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Разработка в рамках хакатона\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3b56df6cb8e56298\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Локальный эксперимент на стыке лингвистики и ИИ\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d3e5d162b6126d20\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"961a95bd81cbe9f3\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T14:31:06+00:00"
+    },
+    "546e2e453f12be52cddc1186c96c07cf": {
+      "value": "{\"text\": \"Раньше внезапное дежавю казалось необъяснимым сбоем памяти, а ученые могли изучать его только в лаборатории.\\n\\nТеперь исследователи из Сент-Эндрюсского университета запустили приложение DejaSeer, которое собирает данные для масштабного изучения этого феномена и помогает прогнозировать такие моменты.\\n\\nПрограмма уже доступна для пользователей смартфонов по всему миру.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нейтральная новость о сборе данных для исследования без конкретного измеримого позитивного результата для человека.\"}",
+      "cached_at": "2026-12-24T14:31:13+00:00"
+    },
+    "9ea416098c9db99cacdb052f8eddc2e5": {
+      "value": "{\"text\": \"Раньше космические туманности выглядели для нас как тусклые пятна, но теперь телескоп Чандра показал звездное скопление в деталях.\\n\\nОбсерватория запечатлела скопление NGC 2264, где молодые звезды сияют сквозь газовое облако точно новогодняя гирлянда.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 5, \"usefulness\": 3, \"naturalness\": 8}, \"reject_reason\": \"Нет конкретного положительного результата, спасения, медицины или улучшения жизни. Это просто красивая астрономическая фотография, не подходящая под жесткие критерии рубрики полезных и позитивных новостей.\"}",
+      "cached_at": "2026-12-24T14:31:16+00:00"
+    },
+    "0ec3542064224c276c8c09a69ccf5ce7": {
+      "value": "{\"text\": \"Раньше врачи не могли быстро фиксировать, когда пожилой человек теряет нить разговора из-за усталости. Ученые из Mass General Brigham выяснили, что размер зрачка точно показывает момент ментального сбоя при восприятии речи.\\n\\nЭто поможет создавать умные слуховые аппараты, которые подстраиваются под уровень концентрации пользователя в реальном времени.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Нейтральное научное исследование без конкретного позитивного результата для изменения качества жизни прямо сейчас.\"}",
+      "cached_at": "2026-12-24T14:31:22+00:00"
+    },
+    "45ef7fa157bfc2e8e9b3a86a9de8a54e": {
+      "value": "{\"text\": \"Раньше из-за потепления климата животным в районе истока реки Колумбия было всё труднее находить пути для миграции и безопасные места обитания.\\n\\nТеперь ученые подтвердили, что сохранившиеся здесь непрерывные лесные и водно-болотные угодья создают надежный природный коридор для миграции десятков видов птиц и млекопитающих.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T14:31:26+00:00"
+    },
+    "19a806c41eee5396086bab7beb946a99": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Ученые зафиксировали, что непрерывные лесные и водно-болотные угодья в районе истока реки Колумбия в Канаде формируют устойчивый природный коридор для миграции десятков видов птиц и млекопитающих.\\n\\nЭкосистема сохраняет естественную связность ландшафтов, позволяя животным безопасно перемещаться на фоне изменяющегося климата.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T14:31:29+00:00"
+    },
+    "faf1164a54a688c16e227082d246f771": {
+      "value": "{\"text\": \"Почти сорок лет ученые не могли рассмотреть в деталях фермент, который вырабатывает большую часть метана на Земле. \\n\\nТеперь рентген впервые зафиксировал его активное состояние на атомном уровне. Это поможет точнее управлять процессами выработки энергии в микробиологии.\\n\\nПервый снимок фермента сделали после почти 40 лет поисков.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное научное исследование без конкретного позитивного результата для экологии или качества жизни на данном этапе\"}",
+      "cached_at": "2026-12-24T14:31:32+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 288,
-      "estimated_minutes": 288
+      "runs": 289,
+      "estimated_minutes": 289
     }
   }
 }

@@ -3269,6 +3269,36 @@
       "event_date": "2026-12-24",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "d0bbb9f48ff62dd5",
+      "idempotency_key": "6b1e02c7d23fb69ddfb12893",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nУченые зафиксировали, что непрерывные лесные и водно-болотные угодья в районе истока реки Колумбия в Канаде формируют устойчивый природный коридор для миграции десятков видов птиц и млекопитающих.\n\nЭкосистема сохраняет естественную связность ландшафтов, позволяя животным безопасно перемещаться на фоне изменяющегося климата.\n\nИсточник: https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms",
+      "source_url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+      "source_name": "Mongabay Conservation News",
+      "source_item_id": "961a95bd81cbe9f3",
+      "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
+      "quality_score": 88.3,
+      "significance_score": 66.6,
+      "interest_score": 67.3,
+      "format_name": "contrast_progress",
+      "created_at": "2026-12-24T14:31:30+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "64267cdb9b4c7d7be298577337ff2dd4",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2026-12-24",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
