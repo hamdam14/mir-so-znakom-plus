@@ -1,31 +1,40 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "quota_pauses": 466
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "quota_pauses": 0
-    },
     "2026-12-21": {
-      "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
       "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_requests": 151,
       "threads_read_calls": 38,
-      "quota_pauses": 33
+      "llm_output_tokens": 38160
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 8085,
+      "llm_requests": 5,
+      "threads_publish_calls": 0,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 0,
+      "llm_output_tokens": 1841,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
     }
   },
   "llm_cache": {
@@ -1704,12 +1713,32 @@
     "fbc7b037a70adec50f8bb03481635826": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-22\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Бизнес-идея\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 2, \"credibility\": 9, \"interest\": 3, \"usefulness\": 2, \"naturalness\": 5, \"grammar\": 9}, \"reject_reason\": \"Событие не является бизнес-идеей. Новость о спасении ребенка в Аризоне — это социальная хроника, а не повод для запуска стартапа. Черновик пытается притянуть трагический инцидент к продаже гаджетов, что выглядит неуместно.\", \"why_interesting\": \"Событие само по себе эмоциональное, но не подходит под рубрику бизнес-идей.\"}",
       "cached_at": "2026-12-23T12:48:52+00:00"
+    },
+    "7e4f6a4100fa1d3e8d3aa388e07535fa": {
+      "value": "[\n  {\n    \"id\": \"20b302a114bb6d6a\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9fc9bcc7576225a4\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"29ad7abab1e6f140\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"технический инструмент для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"22ba86fc01da2fcb\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"развлекательный контент, не несущий практической или научной ценности\"\n  },\n  {\n    \"id\": \"81e7f16177c03ba0\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"политическая тематика\"\n  },\n  {\n    \"id\": \"fa2865a458ec1485\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"политическая тематика и законодательные инициативы\"\n  },\n  {\n    \"id\": \"a9b7691f2be0eb0d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"спекулятивный финансовый контент\"\n  },\n  {\n    \"id\": \"1b0786018e61e432\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"корпоративный конфликт, не является позитивной новостью\"\n  },\n  {\n    \"id\": \"1bc1e94cf4bb383b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"история успеха в формате бизнес-блога, слишком узкая тематика\"\n  },\n  {\n    \"id\": \"7bb23ef942244b66\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"субъективные размышления, отсутствие практической пользы\"\n  }\n]",
+      "cached_at": "2026-12-24T00:01:21+00:00"
+    },
+    "a6be7b7c3f4ac9f6706a6af344c667cd": {
+      "value": "{\n  \"text\": \"HPE внедрила ИИ-инструмент для управления расходами на облачные сервисы. Теперь инженеры могут запрашивать данные о затратах на разных платформах через естественный язык, минуя ожидание отчетов от аналитиков.\\n\\nСистема работает как семантический слой поверх данных AWS, преобразуя текстовые запросы в точные финансовые метрики. Решение доступно для корпоративных клиентов AWS.\",\n  \"format\": \"release_brief\",\n  \"scores\": {\n    \"relevance\": 8,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T00:01:34+00:00"
+    },
+    "db9be54432ed5e235b7db0640baacba3": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"HPE внедрила ИИ-инструмент для управления расходами на облачные сервисы. Теперь инженеры могут запрашивать данные о затратах на разных платформах через естественный язык, минуя ожидание отчетов от аналитиков. Система работает как семантический слой поверх данных AWS, преобразуя запросы в метрики.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T00:01:47+00:00"
+    },
+    "1d5eff50cfb550d697a94f54ed426f19": {
+      "value": "{\n  \"title\": \"Консалтинг по внедрению ИИ-политик\",\n  \"text\": \"Исследования показывают разрыв: сотрудники активно используют ИИ в быту, но боятся применять его в офисе из-за отсутствия четких правил. Компании тратят бюджеты на обучение навыкам, которые у персонала уже есть.\\n\\nПредлагаю услуги по разработке внутренних гайдлайнов и политик безопасности использования ИИ для малого бизнеса. Модель дохода: разовая оплата за аудит рисков и составление регламента работы с данными.\\n\\nРиск в том, что компании могут предпочесть стандартные шаблоны из сети. Проверить спрос можно, предложив бесплатный экспресс-аудит одной бизнес-задачи.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 9,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T00:02:00+00:00"
+    },
+    "7ebd4dbda24b0b42c6dad0a8fdd4a756": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"Сотрудники активно используют ИИ в быту, но избегают его на работе из-за отсутствия правил. Компании тратят бюджеты на обучение, хотя проблема в нехватке регламентов. Бизнес-идея: консалтинг по разработке политик безопасности и гайдлайнов для внедрения ИИ. Модель дохода: разовая оплата за аудит рисков и создание внутренних инструкций для сотрудников.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T00:02:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 229,
-      "estimated_minutes": 229
+      "runs": 230,
+      "estimated_minutes": 230
     }
   }
 }
