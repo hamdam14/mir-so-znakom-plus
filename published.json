@@ -990,6 +990,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "a4316b5272fa38dd",
+      "idempotency_key": "ff431844f253b73f3121732c",
+      "media_id": "18182902960457939",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhUx328lnUK",
+      "rubric": "business_idea",
+      "title": "Консалтинг по внедрению ИИ-политик",
+      "text": "💡 Бизнес-идея дня\n\nСотрудники активно используют ИИ в быту, но избегают его на работе из-за отсутствия правил. Компании тратят бюджеты на обучение, хотя проблема в нехватке регламентов. Бизнес-идея: консалтинг по разработке политик безопасности и гайдлайнов для внедрения ИИ. Модель дохода: разовая оплата за аудит рисков и создание внутренних инструкций для сотрудников.\n\nИсточник: https://fastcompany.com/91663266/your-ai-training-budget-is-solving-the-wrong-problem",
+      "source_url": "https://www.fastcompany.com/91663266/your-ai-training-budget-is-solving-the-wrong-problem",
+      "source_name": "Fast Company",
+      "published_at": "2026-12-24T08:31:26+00:00",
+      "published_local_hour": 11,
+      "format_name": "trend_hypothesis",
+      "content_hash": "7fb1b7b51c279356f7b19e8325163170",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1219,6 +1239,12 @@
       "media_id": "17984856957167734",
       "published_at": "2026-12-24T07:46:54+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "ff431844f253b73f3121732c": {
+      "media_id": "18182902960457939",
+      "published_at": "2026-12-24T08:31:26+00:00",
+      "rubric": "business_idea",
       "dry_run": false
     }
   }

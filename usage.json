@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0
-    },
     "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
       "llm_requests": 151,
-      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
       "llm_output_tokens": 38160,
-      "quota_pauses": 33
-    },
-    "2026-12-24": {
-      "threads_read_calls": 59,
-      "llm_input_tokens": 73141,
-      "threads_publish_calls": 12,
-      "llm_requests": 63,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 16433,
-      "quota_pauses": 0
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
       "llm_requests": 259,
-      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
       "llm_output_tokens": 79590,
-      "quota_pauses": 466
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-24": {
+      "llm_requests": 67,
+      "threads_read_calls": 63,
+      "llm_output_tokens": 17213,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 14,
+      "quota_pauses": 0,
+      "llm_input_tokens": 78034
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275
     }
   },
   "llm_cache": {
@@ -1965,12 +1965,28 @@
     "722bd1d6ed9078fc9580b1b049f2f474": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 5, \"grammar\": 9}, \"reject_reason\": \"Продукт с Product Hunt представляет собой очередной сомнительный сторонний релиз (обертку или концепт) без подтвержденного масштабного влияния, а описание содержит типичные маркетинговые клише об 'автоматическом выделении задач', что не дотягивает до высоких стандартов рубрики AI-новостей.\"}",
       "cached_at": "2026-12-24T08:17:36+00:00"
+    },
+    "58f8aa14b4bbbdf4c81374deae6f3935": {
+      "value": "[\n  {\n    \"id\": \"ed7301d6e18b896f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"71befe13cc851b99\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f8cde1e088925a3b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T08:31:09+00:00"
+    },
+    "dbbd12eaa404296be3a7da8ca5efd080": {
+      "value": "{\"text\": \"Генетический анализ музейной шкуры загадочного пятнистого льва марози 1931 года добычи показал, что это обычный африканский лев.\\n\\nУченые секвенировали ДНК животного из Восточной Африки и окончательно опровергли гипотезу о его гибридном происхождении или принадлежности к отдельному виду кошачьих.\\n\\nИсследование опубликовано в журнале iScience.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 9}, \"reject_reason\": \"Тема относится к биологии и зоологии, а не к инновациям, инженерии или технологиям из списка рубрики.\"}",
+      "cached_at": "2026-12-24T08:31:10+00:00"
+    },
+    "7edd76f0311dce1291604db19b6b4f45": {
+      "value": "{\"text\": \"Китайские графические процессоры добираются до российских дата-центров и проходят первые реальные тесты на совместимость с привычным софтом. Инженеры проверяют их в задачах инференса, чтобы понять реальную производительность при высоких нагрузках.\\n\\nПолноценная интеграция в инфраструктуру зависит от стабильности драйверов и адаптации под открытые библиотеки, тестирование которых сейчас только набирает обороты.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T08:31:16+00:00"
+    },
+    "5b4d89a14856af7a7aa5199f18695ca5": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал представляет собой обзор дискуссии с конференции без готового завершенного результата или прорывного продуктового релиза. Событие носит обсужденческий, а не измеримый результативный характер, что нарушает требования к жесткой новизне и конкретике для инноваций.\"}",
+      "cached_at": "2026-12-24T08:31:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 264,
-      "estimated_minutes": 264
+      "runs": 265,
+      "estimated_minutes": 265
     }
   }
 }
