@@ -1210,6 +1210,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "20a2cf2c83f86481",
+      "idempotency_key": "151f288a0b7e86c311f00aeb",
+      "media_id": "18662178103051286",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhV4PCMGlbU",
+      "rubric": "good_news",
+      "title": "В Египте нашли три саркофага с именами сына и жены Рамсеса II",
+      "text": "🌍 Хорошие новости\n\nАрхеологи раскопали в некрополе Саккара три редких саркофага эпохи Нового царства. Раньше имена царицы Исетнофрет I и ее сына Хаэмуасета находили лишь на стенах гробниц, а теперь ученые обнаружили их реальные погребальные камеры.\n\nВнутри запечатанных помещений отлично сохранились древние алебастровые сосуды, амулеты и массивный гранитный саркофаг царицы.\n\nИсточник: https://naked-science.ru/article/archeology/saqqara-khaemwaset",
+      "source_url": "https://naked-science.ru/article/archeology/saqqara-khaemwaset",
+      "source_name": "Naked Science",
+      "published_at": "2026-12-24T18:46:26+00:00",
+      "published_local_hour": 21,
+      "format_name": "contrast_progress",
+      "content_hash": "c75c397d8ebc0fdbcd839930d6df2de3",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1505,6 +1525,12 @@
       "media_id": "18089559152391957",
       "published_at": "2026-12-24T18:01:26+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "151f288a0b7e86c311f00aeb": {
+      "media_id": "18662178103051286",
+      "published_at": "2026-12-24T18:46:26+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
