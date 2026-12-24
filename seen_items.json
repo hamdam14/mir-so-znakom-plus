@@ -38777,6 +38777,28 @@
       "published_at": "2026-12-24T04:30:21+00:00",
       "fetched_at": "2026-12-24T04:31:06+00:00",
       "status": "rejected:Это технический репозиторий для разработчиков, а не новостное событие для широкой аудитории."
+    },
+    "75908c50afe1fdbb": {
+      "id": "75908c50afe1fdbb",
+      "source_id": "sifted_eu",
+      "title": "12 Days of Siftmas: looking back on Sifted’s 2026 track record",
+      "canonical_url": "https://sifted.eu/articles/12-days-of-siftmas-2026",
+      "content_hash": "c17767670cbb5d35f80b16fddf090caf",
+      "simhash": 15463340299679450118,
+      "tokens": [
+        "days",
+        "siftmas",
+        "looking",
+        "back",
+        "sifted",
+        "2026",
+        "track",
+        "record"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-24T05:00:43+00:00",
+      "fetched_at": "2026-12-24T05:01:05+00:00",
+      "status": "rejected:Это подборка итогов года и промо-материал, не несущий практической ценности или конкретной новости."
     }
   },
   "url_index": {
@@ -39898,7 +39920,8 @@
     "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats": "c3425beef5925c65",
     "https://github.com/mlflow/mlflow": "f1650c35d947e638",
     "https://github.com/mastra-ai/mastra": "b6835dd5a04fe736",
-    "https://github.com/NPC-Worldwide/npcpy": "16073ce1b9de1c91"
+    "https://github.com/NPC-Worldwide/npcpy": "16073ce1b9de1c91",
+    "https://sifted.eu/articles/12-days-of-siftmas-2026": "75908c50afe1fdbb"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -41019,6 +41042,7 @@
     "2b5047e07ecd3f9e3964a32ee0408ed7": "c3425beef5925c65",
     "f56b5cf12644fe730a22eac11b82a9c7": "f1650c35d947e638",
     "397c0539bf1bb4f9c39a380e3764b782": "b6835dd5a04fe736",
-    "e092c6e513effe08132c9672aa834975": "16073ce1b9de1c91"
+    "e092c6e513effe08132c9672aa834975": "16073ce1b9de1c91",
+    "c17767670cbb5d35f80b16fddf090caf": "75908c50afe1fdbb"
   }
 }
