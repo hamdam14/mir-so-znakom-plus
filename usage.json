@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-24": {
-      "threads_read_calls": 98,
-      "llm_input_tokens": 196577,
-      "llm_output_tokens": 41989,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_requests": 156,
-      "threads_publish_calls": 28
-    },
     "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
       "llm_requests": 81,
-      "threads_publish_calls": 28
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_publish_calls": 26
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930
     },
     "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
       "llm_requests": 151,
-      "threads_publish_calls": 14
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-24": {
+      "llm_requests": 162,
+      "llm_input_tokens": 205147,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 102,
+      "quota_pauses": 0,
+      "threads_publish_calls": 30,
+      "llm_output_tokens": 43688
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590
     }
   },
   "llm_cache": {
@@ -2337,12 +2337,36 @@
     "74fab366133f169c9636ff433832ce97": {
       "value": "{\"text\": \"Раньше ученые не понимали, почему наш мозг учится иначе, чем у других приматов.\\n\\nИсследователи из Гарварда выяснили ключевые генетические отличия созревания нервных клеток человека, отвечающие за память и мышление.\\n\\nРабота охватила анализ тканей мозга.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 7}, \"reject_reason\": \"Нет конкретного положительного результата, спасения или улучшения качества жизни. Это чистое фундаментальное исследование без практического применения на данном этапе.\"}",
       "cached_at": "2026-12-24T14:46:13+00:00"
+    },
+    "81221029e0c9162ce19e1a114a9e265f": {
+      "value": "[\n  {\n    \"id\": \"64f3356bc5059414\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 68,\n    \"interest\": 65,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Исследование на ранней стадии анализа генетических связей.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0ecbf6658c9f253e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 62,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Эксперименты проведены на плодовых мушках (дрозофилах).\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c74de6e2df8f8cfe\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5bac03e958f5f442\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это авторская колонку-мнение (колонка блогера) с пожеланиями к автоконцерну, а не реальный научный или технологический факт.\"\n  },\n  {\n    \"id\": \"a0b46fcdc830923a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"45c063f1b22b9e01\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0c3dccfe5ce411d3\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dd2a9a5416ddb9c4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект на этапе завершения проектирования и наземных испытаний.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d375423dc063872e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T15:01:28+00:00"
+    },
+    "4db2617653c1751861d2770f4b260e34": {
+      "value": "{\"text\": \"Археологи раскопали в некрополе Саккара три редких саркофага эпохи Нового царства. Раньше имена царицы Исетнофрет I и ее сына Хаэмуасета находили лишь на стенах гробниц, а теперь ученые обнаружили их реальные погребальные камеры.\\n\\nВнутри запечатанных помещений отлично сохранились древние алебастровые сосуды, амулеты и массивный гранитный саркофаг.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T15:01:33+00:00"
+    },
+    "32fc90604cf24a2ea52d15c909ffde9e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Археология\", \"corrected_text\": \"Археологи раскопали в некрополе Саккара три редких саркофага эпохи Нового царства. Раньше имена царицы Исетнофрет I и ее сына Хаэмуасета находили лишь на стенах гробниц, а теперь ученые обнаружили их реальные погребальные камеры.\\n\\nВнутри запечатанных помещений отлично сохранились древние алебастровые сосуды, амулеты и массивный гранитный саркофаг царицы.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T15:01:35+00:00"
+    },
+    "cdd3f4cd9c177edfe86456ed1efeefcf": {
+      "value": "{\"text\": \"В лесах китайской провинции Юньнань ботаники нашли новый вид деревьев высотой до пяти метров.\\n\\nRано считалось, что этот регион уже полностью изучен учеными. Теперь редкое растение Orophea wuana официально внесено в научные каталоги.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T15:01:38+00:00"
+    },
+    "ffc46e1e822132c7d3a4143d4b402508": {
+      "value": "{\"text\": \"Ученые нашли общие генетические механизмы, связывающие склонность к депрессии с болезнями сердца и обмена веществ.\\n\\nРаньше врачи лечили эти состояния раздельно. Теперь понимание общих биологических процессов поможет разрабатывать совместную профилактику сразу для нескольких групп заболеваний.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 4, \"usefulness\": 5, \"naturalness\": 7}, \"reject_reason\": \"Это раннее научное исследование о связи генетических факторов без конкретного измеримого результата лечения или помощи людям прямо сейчас.\"}",
+      "cached_at": "2026-12-24T15:01:42+00:00"
+    },
+    "a8d92f59337c2ec5c6ee6bbb9085b912": {
+      "value": "{\"text\": \"Раньше механизмы влияния обмена веществ на сон изучали годами. Теперь ученые выяснили на дрозофилах, как конкретные ферменты регулируют потребность во сне.\\n\\nЭксперименты показали прямую связь между клеточной энергией и нейронными цепями бодрствования.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Базовое научное исследование на мушках без готового прикладного результата для человека, высокий риск низкой значимости для широкой аудитории.\"}",
+      "cached_at": "2026-12-24T15:01:48+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 290,
-      "estimated_minutes": 290
+      "runs": 291,
+      "estimated_minutes": 291
     }
   }
 }
