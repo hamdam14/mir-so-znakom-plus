@@ -37864,6 +37864,72 @@
       "published_at": "2026-12-24T00:48:52+00:00",
       "fetched_at": "2026-12-24T01:01:06+00:00",
       "status": "queued"
+    },
+    "70b5fb1fb3af88a1": {
+      "id": "70b5fb1fb3af88a1",
+      "source_id": "hacker_news_api",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "canonical_url": "https://micjm.com/blog/opus-5.6-most-condescending",
+      "content_hash": "8836984581ec0d5dba4514b97c02348d",
+      "simhash": 10385498794699151178,
+      "tokens": [
+        "opus",
+        "passes",
+        "most",
+        "condesc",
+        "model",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "139",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T23:53:32+00:00",
+      "fetched_at": "2026-12-24T01:31:07+00:00",
+      "status": "rejected:Субъективное мнение/шутка, не является новостным фактом."
+    },
+    "6c5e9d1155961333": {
+      "id": "6c5e9d1155961333",
+      "source_id": "mongabay",
+      "title": "Getting up close and personal with Tasmania’s tallest trees",
+      "canonical_url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees",
+      "content_hash": "66013dbeecc34ebb70e07f224788c818",
+      "simhash": 4277099917199743899,
+      "tokens": [
+        "getting",
+        "close",
+        "persona",
+        "tasmani",
+        "tallest",
+        "trees",
+        "hobart",
+        "austral",
+        "island",
+        "roughly",
+        "size",
+        "sri",
+        "lanka",
+        "souther",
+        "state",
+        "home",
+        "diverse",
+        "range",
+        "forest",
+        "systems",
+        "northwe",
+        "tarkine",
+        "largest",
+        "tract",
+        "tempera",
+        "rainfor",
+        "east"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-24T01:10:14+00:00",
+      "fetched_at": "2026-12-24T01:31:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -38960,7 +39026,9 @@
     "https://simonwillison.net/2026/Dec/22/llm-anthropic": "f252e1635725352f",
     "https://pagedout.institute/download/PagedOut_010.pdf": "e680ba24ebb42420",
     "https://quin.fyi/posts/skymall.html": "b810e37cb0f20982",
-    "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap": "569797bc2d297c9e"
+    "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap": "569797bc2d297c9e",
+    "https://micjm.com/blog/opus-5.6-most-condescending": "70b5fb1fb3af88a1",
+    "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees": "6c5e9d1155961333"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -40056,6 +40124,8 @@
     "a2b7a44fe4f2dfad7353b7af5d79e2d7": "f252e1635725352f",
     "31b3ad9df0bbaa68f1c50d90f59c3967": "e680ba24ebb42420",
     "031389283f91450acac726bc5508746f": "b810e37cb0f20982",
-    "14c48ba78a59cca597cec98faab15d3d": "569797bc2d297c9e"
+    "14c48ba78a59cca597cec98faab15d3d": "569797bc2d297c9e",
+    "8836984581ec0d5dba4514b97c02348d": "70b5fb1fb3af88a1",
+    "66013dbeecc34ebb70e07f224788c818": "6c5e9d1155961333"
   }
 }
