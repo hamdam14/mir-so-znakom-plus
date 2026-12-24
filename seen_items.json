@@ -37930,6 +37930,86 @@
       "published_at": "2026-12-24T01:10:14+00:00",
       "fetched_at": "2026-12-24T01:31:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "318b1e27ac0547da": {
+      "id": "318b1e27ac0547da",
+      "source_id": "aws_ml",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "content_hash": "1e4c018fff8a8e6a115535e27c17774e",
+      "simhash": 2351796294589197334,
+      "tokens": [
+        "bring",
+        "third",
+        "party",
+        "guardra",
+        "agents",
+        "amazon",
+        "bedrock",
+        "agentco",
+        "support",
+        "apply",
+        "securit",
+        "checks",
+        "provide",
+        "already",
+        "use",
+        "agent",
+        "prompts",
+        "model",
+        "respons",
+        "tool",
+        "interac",
+        "policy",
+        "makes",
+        "final",
+        "allow",
+        "deny",
+        "decisio",
+        "outside"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T01:38:04+00:00",
+      "fetched_at": "2026-12-24T01:46:08+00:00",
+      "status": "rejected:below_threshold(q=61.6,s=65.5,i=56.8)"
+    },
+    "31a448516c410bc2": {
+      "id": "31a448516c410bc2",
+      "source_id": "cleantechnica",
+      "title": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
+      "canonical_url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027",
+      "content_hash": "592e6876dd8b04a9cd37711adb574388",
+      "simhash": 6012535727208620744,
+      "tokens": [
+        "america",
+        "solar",
+        "energy",
+        "society",
+        "opens",
+        "call",
+        "partici",
+        "2027",
+        "present",
+        "invited",
+        "share",
+        "researc",
+        "project",
+        "ideas",
+        "nationa",
+        "confere",
+        "august",
+        "colorad",
+        "school",
+        "mines",
+        "boulder",
+        "ases",
+        "opened",
+        "sunshi"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-24T01:36:08+00:00",
+      "fetched_at": "2026-12-24T01:46:06+00:00",
+      "status": "rejected:это анонс конференции, а не научное событие или прорыв"
     }
   },
   "url_index": {
@@ -39028,7 +39108,9 @@
     "https://quin.fyi/posts/skymall.html": "b810e37cb0f20982",
     "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap": "569797bc2d297c9e",
     "https://micjm.com/blog/opus-5.6-most-condescending": "70b5fb1fb3af88a1",
-    "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees": "6c5e9d1155961333"
+    "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees": "6c5e9d1155961333",
+    "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": "318b1e27ac0547da",
+    "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027": "31a448516c410bc2"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -40126,6 +40208,8 @@
     "031389283f91450acac726bc5508746f": "b810e37cb0f20982",
     "14c48ba78a59cca597cec98faab15d3d": "569797bc2d297c9e",
     "8836984581ec0d5dba4514b97c02348d": "70b5fb1fb3af88a1",
-    "66013dbeecc34ebb70e07f224788c818": "6c5e9d1155961333"
+    "66013dbeecc34ebb70e07f224788c818": "6c5e9d1155961333",
+    "1e4c018fff8a8e6a115535e27c17774e": "318b1e27ac0547da",
+    "592e6876dd8b04a9cd37711adb574388": "31a448516c410bc2"
   }
 }

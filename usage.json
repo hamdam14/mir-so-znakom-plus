@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_requests": 16,
-      "llm_input_tokens": 21248,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 0,
-      "llm_output_tokens": 5365,
-      "quota_pauses": 0,
-      "threads_read_calls": 34
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "threads_read_calls": 100
-    },
     "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
       "llm_requests": 151,
       "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
       "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "threads_read_calls": 38
+      "quota_pauses": 33
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 5750,
+      "threads_publish_calls": 0,
+      "llm_requests": 17,
+      "llm_input_tokens": 22336,
+      "threads_read_calls": 34,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0
     },
     "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
       "llm_requests": 81,
       "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
       "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "threads_read_calls": 85
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -1777,12 +1777,16 @@
     "f989c51e5437fe273d4a33cb935285c4": {
       "value": "{\"text\": \"В австралийском штате Тасмания начали масштабную программу по защите древних эвкалиптовых лесов. Власти официально ограничили хозяйственную деятельность в ключевых ареалах обитания, чтобы сохранить самые высокие деревья региона.\\n\\nЭти меры помогут уберечь уникальную экосистему от вырубки. Теперь под охраной государства находятся тысячи гектаров леса, что гарантирует сохранение среды для редких видов животных.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 5, \"usefulness\": 6, \"naturalness\": 9}, \"reject_reason\": \"Новость не является свежей (событие носит общий описательный характер без конкретного прорывного факта или новой инициативы, произошедшей в последние 48 часов) и не имеет четкого измеримого результата для людей.\"}",
       "cached_at": "2026-12-24T01:31:35+00:00"
+    },
+    "3248127e58066f0668209a9b86a01ded": {
+      "value": "[\n  {\n    \"id\": \"318b1e27ac0547da\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"29ad7abab1e6f140\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"технический инструмент для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"31a448516c410bc2\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"это анонс конференции, а не научное событие или прорыв\"\n  },\n  {\n    \"id\": \"3c46096818549174\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T01:46:22+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 236,
-      "estimated_minutes": 236
+      "runs": 237,
+      "estimated_minutes": 237
     }
   }
 }
