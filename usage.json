@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798
-    },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
       "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
       "llm_requests": 81,
-      "llm_input_tokens": 118275
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33
     },
     "2026-12-24": {
-      "llm_output_tokens": 14762,
-      "threads_publish_calls": 12,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
       "threads_read_calls": 59,
-      "llm_requests": 56,
-      "llm_input_tokens": 64878
+      "llm_input_tokens": 73141,
+      "threads_publish_calls": 12,
+      "llm_requests": 63,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 16433,
+      "quota_pauses": 0
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
       "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
       "llm_requests": 259,
-      "llm_input_tokens": 305685
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466
     }
   },
   "llm_cache": {
@@ -1937,12 +1937,40 @@
     "8f8f34b9320b39fc126caf0dcdab5ac9": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Скорость фотосинтеза на квадратный метр листьев по всему миру выросла на четверть с 1980-х годов. Климатические модели долгое время ошибочно предполагали, что с ростом углекислого газа эффективность зелени упадет.\\n\\nСпутниковые данные опровергли это: растения перерабатывают углерод на десятки процентов интенсивнее, чем считалось ранее, что напрямую влияет на урожаи и лесные экосистемы.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-24T08:01:10+00:00"
+    },
+    "7cd9d671f04af09fe98188e4c1bd128b": {
+      "value": "[\n  {\n    \"id\": \"a4308f022a616b30\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это личный блог-пост / эссе об использовании ИИ для учебы, а не значимая новость или факт.\"\n  },\n  {\n    \"id\": \"981eb577e5a4eb62\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5bb76e9d5cdbb57f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это спекулятивная статья-рассуждение («давайте похулиганим»), а не конкретная новость.\"\n  },\n  {\n    \"id\": \"5efc22e74f711018\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный нишевый инструмент для музыкантов.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ad75d25b691f3fa2\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d3280282cacd02a2\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"93e69ba4717d93b5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент для разработчиков и создателей ИИ-агентов.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T08:17:03+00:00"
+    },
+    "b7b640839a8ddb40ddc763c12bdcb973": {
+      "value": "{\"text\": \"Платформа Roblox выпустила инструмент Build, который собирает игровые миры прямо по текстовому описанию со смартфона.\\n\\nПользователь описывает идею в чате, а нейросеть генерирует трехмерную сцену на ходу. Функция уже доступна в мобильном приложении сервиса без дополнительных настроек.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T08:17:14+00:00"
+    },
+    "e646d8763fe7a2998a28b0ce6d13e9bc": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Платформа Roblox выпустила инструмент Build, который собирает игровые миры по текстовому описанию со смартфона. Пользователь описывает идею в чате, а нейросеть генерирует трехмерную сцену на ходу.\\n\\nФункция уже работает в мобильном приложении сервиса без дополнительных настроек.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T08:17:19+00:00"
+    },
+    "829cd5332d4e20e5ae1a770c4f330305": {
+      "value": "{\"text\": \"В московском торговом центре «Авиапарк» заработала первая цифровая капсула «Сбера» с ИИ-ассистентом и встроенной экспресс-диагностикой организма.\\n\\nЗакуток совмещает функции защищенного от шума мини-офиса с банкоматом и медицинского пункта, где можно быстро проверить основные показатели здоровья без очередей в поликлинику.\\n\\nПроект работает в формате пилотного тестирования.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Тема ближе к ритейлу и банковским услугам, чем к глубоким технологическим инновациям, но подходит под рубрику.\"}",
+      "cached_at": "2026-12-24T08:17:26+00:00"
+    },
+    "5f8029f94b696bca6913541ecaf60456": {
+      "value": "{\"text\": \"Музыканты больше не будут вручную рисовать аппликатуры аккордов для разборов. Стартап Clips Collect выпустил инструмент, который автоматически синхронизирует схемы аккордов с видеозаписью игры на гитаре. Программа распознает пальцы и аудиодорожку, создавая интерактивный трек без ручного монтажа. Релиз состоялся в декабре 2026 года.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 9}, \"reject_reason\": \"Слишком нишевый продукт для широкой аудитории инноваций.\"}",
+      "cached_at": "2026-12-24T08:17:27+00:00"
+    },
+    "f55cd33b45966688971b81c7f9a53ef2": {
+      "value": "{\"text\": \"Вышел новый ассистент ChatGPT Dot for Meetings, который подключается к рабочим встречам и фиксирует следующие шаги.\\n\\nИнструмент автоматически выделяет задачи после созвона и помогает быстрее переходить от обсуждений к реализации без ручной записи итогов.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T08:17:29+00:00"
+    },
+    "722bd1d6ed9078fc9580b1b049f2f474": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 5, \"grammar\": 9}, \"reject_reason\": \"Продукт с Product Hunt представляет собой очередной сомнительный сторонний релиз (обертку или концепт) без подтвержденного масштабного влияния, а описание содержит типичные маркетинговые клише об 'автоматическом выделении задач', что не дотягивает до высоких стандартов рубрики AI-новостей.\"}",
+      "cached_at": "2026-12-24T08:17:36+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 263,
-      "estimated_minutes": 263
+      "runs": 264,
+      "estimated_minutes": 264
     }
   }
 }

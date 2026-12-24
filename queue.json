@@ -2819,6 +2819,36 @@
       "event_date": "2026-12-24",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "c3a4c0e2c79d7c9b",
+      "idempotency_key": "04c15a0625f5801bc54e52c8",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nПлатформа Roblox выпустила инструмент Build, который собирает игровые миры по текстовому описанию со смартфона. Пользователь описывает идею в чате, а нейросеть генерирует трехмерную сцену на ходу.\n\nФункция уже работает в мобильном приложении сервиса без дополнительных настроек.\n\nИсточник: https://producthunt.com/products/roblox",
+      "source_url": "https://www.producthunt.com/products/roblox",
+      "source_name": "Product Hunt",
+      "source_item_id": "ad75d25b691f3fa2",
+      "title": "Roblox Build",
+      "quality_score": 90.0,
+      "significance_score": 69.1,
+      "interest_score": 78.5,
+      "format_name": "workflow_change",
+      "created_at": "2026-12-24T08:17:19+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "2ff56cbb396b571d1466a52de28449f9",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-23",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
