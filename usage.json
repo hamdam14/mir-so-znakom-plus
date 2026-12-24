@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14
-    },
     "2026-12-24": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 37764,
+      "llm_input_tokens": 38456,
+      "threads_publish_calls": 2,
+      "llm_requests": 33,
       "threads_read_calls": 38,
-      "llm_requests": 32,
-      "llm_output_tokens": 9323,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 2
+      "llm_output_tokens": 9439,
+      "quota_pauses": 0
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33
     },
     "2026-12-23": {
-      "quota_pauses": 466,
       "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
       "llm_requests": 259,
-      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
       "llm_cache_hits": 12,
-      "threads_publish_calls": 26
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466
     },
     "2026-12-22": {
-      "quota_pauses": 0,
       "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
       "llm_requests": 81,
-      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
       "llm_cache_hits": 274,
-      "threads_publish_calls": 28
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -1841,12 +1841,16 @@
     "9e48f45c7f3c8cdb901970cba96de5f1": {
       "value": "[\n  {\n    \"id\": \"f1650c35d947e638\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это техническая документация инструмента для разработчиков, а не новостное событие для широкой аудитории.\"\n  },\n  {\n    \"id\": \"b6835dd5a04fe736\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 15,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Технический релиз фреймворка, не является событием с высокой значимостью для массового читателя.\"\n  }\n]",
       "cached_at": "2026-12-24T04:16:18+00:00"
+    },
+    "8625946487b610c9e24043bfccd7080f": {
+      "value": "[\n  {\n    \"id\": \"16073ce1b9de1c91\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 15,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это технический репозиторий для разработчиков, а не новостное событие для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-24T04:31:21+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 248,
-      "estimated_minutes": 248
+      "runs": 249,
+      "estimated_minutes": 249
     }
   }
 }

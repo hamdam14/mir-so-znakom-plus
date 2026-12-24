@@ -38735,6 +38735,48 @@
       "published_at": "2026-12-24T04:14:22+00:00",
       "fetched_at": "2026-12-24T04:16:05+00:00",
       "status": "rejected:Технический релиз фреймворка, не является событием с высокой значимостью для массового читателя."
+    },
+    "16073ce1b9de1c91": {
+      "id": "16073ce1b9de1c91",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект NPC-Worldwide/npcpy: The python library for research and development in NLP, multimodal LLMs, Agents, ML, Knowledge Graphs, and more.",
+      "canonical_url": "https://github.com/NPC-Worldwide/npcpy",
+      "content_hash": "e092c6e513effe08132c9672aa834975",
+      "simhash": 2765979020057539400,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "npc",
+        "worldwi",
+        "npcpy",
+        "python",
+        "library",
+        "researc",
+        "develop",
+        "nlp",
+        "multimo",
+        "llms",
+        "agents",
+        "knowled",
+        "graphs",
+        "репозит",
+        "github",
+        "1539",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "llm",
+        "mcp",
+        "client"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T04:30:21+00:00",
+      "fetched_at": "2026-12-24T04:31:06+00:00",
+      "status": "rejected:Это технический репозиторий для разработчиков, а не новостное событие для широкой аудитории."
     }
   },
   "url_index": {
@@ -39855,7 +39897,8 @@
     "https://habr.com/ru/companies/simbirsoft/articles/1123896": "1aec81e26e36e390",
     "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats": "c3425beef5925c65",
     "https://github.com/mlflow/mlflow": "f1650c35d947e638",
-    "https://github.com/mastra-ai/mastra": "b6835dd5a04fe736"
+    "https://github.com/mastra-ai/mastra": "b6835dd5a04fe736",
+    "https://github.com/NPC-Worldwide/npcpy": "16073ce1b9de1c91"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -40975,6 +41018,7 @@
     "94a9d9f07035aa6ec0bbdf99ec2e3853": "1aec81e26e36e390",
     "2b5047e07ecd3f9e3964a32ee0408ed7": "c3425beef5925c65",
     "f56b5cf12644fe730a22eac11b82a9c7": "f1650c35d947e638",
-    "397c0539bf1bb4f9c39a380e3764b782": "b6835dd5a04fe736"
+    "397c0539bf1bb4f9c39a380e3764b782": "b6835dd5a04fe736",
+    "e092c6e513effe08132c9672aa834975": "16073ce1b9de1c91"
   }
 }
