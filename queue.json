@@ -2609,6 +2609,36 @@
       "event_date": "2026-12-24",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "0a3df314cc4fcf2a",
+      "idempotency_key": "ab74782e153beb934aaa0679",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nOpenAI начала изучать, как группы ИИ-агентов выстраивают социальные связи и проявляют творческий подход при совместной работе. Исследователи анализируют взаимодействие автономных систем в закрытой среде без участия человека.\n\nЦель проекта — понять механизмы контроля и согласования целей, когда ИИ действует как часть коллектива. Результаты исследования находятся на стадии внутреннего тестирования.\n\nИсточник: https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source_name": "OpenAI News",
+      "source_item_id": "b63d06f06364caed",
+      "title": "A Sonnet for Another Machine",
+      "quality_score": 88.3,
+      "significance_score": 81.7,
+      "interest_score": 86.1,
+      "format_name": "release_brief",
+      "created_at": "2026-12-24T02:16:43+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "1a2cd3074aad9b352b0209cc61ea1300",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-23",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_output_tokens": 5848,
-      "quota_pauses": 0,
-      "llm_input_tokens": 22999,
-      "threads_publish_calls": 0,
-      "threads_read_calls": 34,
-      "llm_requests": 18,
-      "llm_cache_hits": 0
-    },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
       "llm_requests": 81,
-      "llm_cache_hits": 274
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "threads_read_calls": 85
     },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
       "llm_requests": 151,
-      "llm_cache_hits": 50
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "threads_read_calls": 38
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_requests": 21,
+      "llm_input_tokens": 26456,
+      "llm_output_tokens": 6546,
+      "threads_publish_calls": 0,
+      "quota_pauses": 0,
+      "threads_read_calls": 34
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
       "llm_requests": 259,
-      "llm_cache_hits": 12
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "threads_read_calls": 100
     }
   },
   "llm_cache": {
@@ -1785,12 +1785,24 @@
     "4cae45f06644e93ceff96c2ad00d7e91": {
       "value": "[\n  {\n    \"id\": \"29ad7abab1e6f140\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"технический инструмент для разработчиков\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T02:01:30+00:00"
+    },
+    "046f91b924e98ab5d3174a242e3bb8de": {
+      "value": "[\n  {\n    \"id\": \"b63d06f06364caed\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f8b9793d7a2737b5\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический инструмент для разработчиков БД\"\n  },\n  {\n    \"id\": \"b206f437509d0a84\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Техническая документация/релиз инструмента для enterprise-разработчиков, не является широкой новостью\"\n  }\n]",
+      "cached_at": "2026-12-24T02:16:17+00:00"
+    },
+    "b12e7e6e2cd19ebc2d4b63ab109aaff3": {
+      "value": "{\"text\": \"OpenAI начала изучать, как группы ИИ-агентов выстраивают социальные связи и проявляют творческий подход при совместной работе. Исследователи анализируют, как автономные системы взаимодействуют друг с другом в закрытой среде без прямого участия человека.\\n\\nЦель проекта — понять механизмы контроля и согласования целей, когда ИИ начинает действовать как часть коллектива. Результаты пока находятся на стадии внутреннего тестирования.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T02:16:30+00:00"
+    },
+    "2731b1202e62dc9426f5914958d9ad23": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"OpenAI начала изучать, как группы ИИ-агентов выстраивают социальные связи и проявляют творческий подход при совместной работе. Исследователи анализируют взаимодействие автономных систем в закрытой среде без участия человека.\\n\\nЦель проекта — понять механизмы контроля и согласования целей, когда ИИ действует как часть коллектива. Результаты исследования находятся на стадии внутреннего тестирования.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T02:16:43+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 238,
-      "estimated_minutes": 238
+      "runs": 239,
+      "estimated_minutes": 239
     }
   }
 }
