@@ -1090,6 +1090,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "cf0dbea2b821740b",
+      "idempotency_key": "4f0c4159e298bccfbe6d5002",
+      "media_id": "18102253193679247",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhVZYVHlWW3",
+      "rubric": "good_news",
+      "title": "Too many Australians may be avoiding their 'poo test'—a new saliva DNA test could change that",
+      "text": "🌍 Хорошие новости\n\nАвстралийские ученые разработали ДНК-тест по слюне для ранней диагностики рака кишечника. Метод создан как альтернатива процедурам, которых многие избегают из-за дискомфорта.\n\nПри выявлении болезни на ранней стадии выживаемость достигает 95 процентов.\n\nИсточник: https://medicalxpress.com/news/2026-12-australians-poo-saliva-dna.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-australians-poo-saliva-dna.html",
+      "source_name": "Medical Xpress",
+      "published_at": "2026-12-24T14:16:50+00:00",
+      "published_local_hour": 17,
+      "format_name": "human_impact",
+      "content_hash": "3edcbae8cebd45f0e35fdc77fc9fe0b5",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1348,6 +1368,12 @@
     "e4bef12b134ce74212ec62dc": {
       "media_id": "17919181545477062",
       "published_at": "2026-12-24T11:47:04+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "4f0c4159e298bccfbe6d5002": {
+      "media_id": "18102253193679247",
+      "published_at": "2026-12-24T14:16:50+00:00",
       "rubric": "good_news",
       "dry_run": false
     }

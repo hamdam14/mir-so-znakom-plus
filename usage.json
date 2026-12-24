@@ -1,40 +1,40 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "llm_cache_hits": 50
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
       "threads_publish_calls": 26,
-      "llm_cache_hits": 12
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "llm_cache_hits": 274
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
     },
     "2026-12-24": {
-      "llm_output_tokens": 37893,
-      "llm_requests": 146,
+      "threads_publish_calls": 28,
+      "llm_requests": 147,
+      "llm_output_tokens": 38905,
+      "llm_input_tokens": 183711,
       "quota_pauses": 0,
-      "threads_read_calls": 95,
-      "llm_input_tokens": 181552,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 0,
+      "threads_read_calls": 98
     }
   },
   "llm_cache": {
@@ -2297,12 +2297,16 @@
     "59459ee4867a7b3a533939dd9b305b8f": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Для оценки ответов языковых моделей создан бенчмарк FOLBench на базе классической формальной логики. Инструмент переводит смыслы в логические утверждения, заменяя сравнение слов и субъективную оценку другими нейросетями.\\n\\nМетод пока представлен в виде препринта на arXiv и находится на стадии научных исследований.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-24T14:01:38+00:00"
+    },
+    "f171b52d8d2a553a7eced0c4899e546b": {
+      "value": "[\n  {\n    \"id\": \"c74de6e2df8f8cfe\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d74d31cb650bb67c\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Закрытие неофициального игрового порта не подходит под тематику позитивного научно-технологического медиа\"\n  },\n  {\n    \"id\": \"5e86f12904b33812\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это новость об отзыве партии кошачьего корма из-за сальмонеллеза, явный негатив\"\n  },\n  {\n    \"id\": \"d4c279d2bf7fbb04\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политический конфликт и обвинения вокруг Starlink, не соответствует формату позитивного медиа\"\n  },\n  {\n    \"id\": \"45c063f1b22b9e01\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практический кейс применения ИИ на хакатоне\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3b56df6cb8e56298\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d3e5d162b6126d20\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 86,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6ef5bc76604122ee\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ca519dc7f510c904\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал больше похож на развлекательное интервью/промо шоу, мало технологической пользы\"\n  },\n  {\n    \"id\": \"93e69ba4717d93b5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T14:16:31+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 287,
-      "estimated_minutes": 287
+      "runs": 288,
+      "estimated_minutes": 288
     }
   }
 }
