@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590
-    },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_requests": 151,
       "threads_read_calls": 38,
-      "llm_output_tokens": 38160
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275
     },
     "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 34691,
-      "threads_publish_calls": 0,
-      "quota_pauses": 0,
-      "llm_requests": 29,
       "threads_read_calls": 34,
-      "llm_output_tokens": 8381
+      "llm_requests": 30,
+      "threads_publish_calls": 0,
+      "llm_output_tokens": 8883,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 36089
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685
     }
   },
   "llm_cache": {
@@ -1829,12 +1829,16 @@
     "4d5ebf48c4c5e4bf777bfecb6fdc7b90": {
       "value": "[\n  {\n    \"id\": \"d337503900406122\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"инструмент для разработчиков и бизнеса, требует технической интеграции\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T03:31:22+00:00"
+    },
+    "83d5250636fac68b7e7b7cfa2367d403": {
+      "value": "[\n  {\n    \"id\": \"1aec81e26e36e390\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"402a1d5dabef0527\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это политически окрашенное мнение/обсуждение, не несущее практической или научной ценности.\"\n  },\n  {\n    \"id\": \"2fa36e73208a6f9e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4ccd464fe715f5fe\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это образовательная дорожная карта (список ссылок), а не новостное событие.\"\n  },\n  {\n    \"id\": \"7fdbbaa7cfe4a292\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка материалов для подготовки к собеседованию, не является новостью.\"\n  }\n]",
+      "cached_at": "2026-12-24T03:46:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 245,
-      "estimated_minutes": 245
+      "runs": 246,
+      "estimated_minutes": 246
     }
   }
 }
