@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-24": {
-      "threads_publish_calls": 24,
-      "threads_read_calls": 84,
-      "llm_output_tokens": 31258,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_input_tokens": 148110,
-      "llm_requests": 122
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259
-    },
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
       "quota_pauses": 33,
       "llm_input_tokens": 201798,
-      "llm_requests": 151
+      "llm_requests": 151,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 86,
+      "threads_publish_calls": 24,
+      "quota_pauses": 0,
+      "llm_input_tokens": 160592,
+      "llm_requests": 131,
+      "llm_output_tokens": 33581
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930
     }
   },
   "llm_cache": {
@@ -2201,12 +2201,48 @@
     "bd97494c392f0b8c31d213b0c7b482ea": {
       "value": "{\"text\": \"Археологи нашли в китайской пустыне сеть древних каналов длиной 243 километра, которые питали водой поселения монгольских войск.\\n\\nСистема размером с 11 тысяч футбольных полей доставляла воду в засушливые районы для выращивания зерна прямо посреди пустыни. Находка охватывает площадь в 11 тысяч футбольных полей.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Археология и древняя история не относятся к инновациям, инженерии будущего, медицине или стартапам.\"}",
       "cached_at": "2026-12-24T13:01:15+00:00"
+    },
+    "559ee43e46459396eeb7858cb2827064": {
+      "value": "[\n  {\n    \"id\": \"14c7ef6da60d42cd\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"76cc5b841c5f9c0d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Судебные запреты и правовые споры не подходят под позитивный формат медиа\"\n  },\n  {\n    \"id\": \"cfce8bb1705fee77\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"59f9b8fd3790e37a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личный опыт разработки, слишком узкая тема\"\n  },\n  {\n    \"id\": \"e26962a85cb81388\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Судебные иски и корпоративные скандалы не соответствуют позитивной повестке\"\n  },\n  {\n    \"id\": \"5ab2bf38568ee07d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 55,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мнения и рассуждения о качестве контента, нет конкретного практического прорыва\"\n  },\n  {\n    \"id\": \"b7b6c831a667b928\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c110c26c79a28696\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"32dcfcfd101ca561\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Подборка ретроспективных итогов года, не является актуальным научным событием\"\n  }\n]",
+      "cached_at": "2026-12-24T13:16:12+00:00"
+    },
+    "3d2271d33c992b3c2c281930e977a628": {
+      "value": "{\"text\": \"Близнецы Кейс и Купер, родившиеся на 23-й неделе с весом чуть более 700 граммов каждый, наконец воссоединились дома.\\n\\nМальчики провели в реанимации новорожденных 509 дней после экстренного кесарева сечения в декабре 2024 года.\\n\\nТеперь оба брата впервые встретили Рождество под одной крышей с родителями.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 10, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T13:16:16+00:00"
+    },
+    "94ce4bde2a3e6bc911637d01f48fba85": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-24\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Медицина\",\n  \"corrected_text\": \"Близнецы Кейс и Купер, родившиеся на 23-й неделе с весом чуть более 700 граммов каждый, наконец воссоединились дома.\\n\\nМальчики провели в реанимации новорожденных 509 дней после экстренного кесарева сечения в декабре 2024 года. Теперь оба брата впервые встретили Рождество под одной крышей с родителями.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T13:16:19+00:00"
+    },
+    "2a7eddec00fbe2ead95f5e9d7966b20d": {
+      "value": "{\"text\": \"Мобильные разработчики сократили цикл фикса фичей с 8,5 до 6 дней с помощью ИИ-агента. Модель научили самостоятельно находить и исправлять ошибки в интерфейсе, а также переписывать экраны на Jetpack Compose без ручного вмешательства.\\n\\nЭксперимент провели на реальной задаче по переносу экрана корзины.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T13:16:22+00:00"
+    },
+    "a242a2a12ecdec7c1475c7f965ba626c": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Источник является личным опытом/статьей на Хабре (How-to, рассказ об опыте внутренней разработки), а не новостью о глобальном релизе или значимом отраслевом событии.\"}",
+      "cached_at": "2026-12-24T13:16:24+00:00"
+    },
+    "24178cd2afce96f134440bda63f4da60": {
+      "value": "{\"text\": \"Биологи впервые смогли точно подтвердить происхождение жемчужины из моллюска наутилуса с помощью анализа древней ДНК. Обычно состав редких жемчужин узнают только по структуре, но этот метод повреждает находку.\\n\\nИсследователи выделили ДНК из органических остатков внутри жемчужины и сравнили её с геномом наутилуса. Технология позволяет изучать уникальные образцы из музеев без риска их разрушить.\\n\\nТочность генетической идентификации составила 99 процентов.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T13:16:25+00:00"
+    },
+    "fa16e6246e6902c6910319c3e52e4f42": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-24\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Наука\",\n  \"corrected_text\": \"Биологи впервые смогли точно подтвердить происхождение жемчужины из моллюска наутилуса с помощью анализа древней ДНК. Обычно состав редких жемчужин узнают только по структуре, но этот метод повреждает находку.\\n\\nИсследователи выделили ДНК из органических остатков внутри жемчужины и сравнили её с геномом наутилуса. Технология позволяет изучать уникальные музейные образцы без риска их разрушить.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T13:16:31+00:00"
+    },
+    "5de4190670e0af9811b2e1574c5eb624": {
+      "value": "{\"text\": \"Японская компания MetaReal обязала сотрудников использовать искусственный интеллект для большинства рабочих задач. Без помощи нейросетей разрешено выполнять только три типа операций.\\n\\nЗа отказ использовать ИИ в остальных процессах работникам снижают оценки эффективности. Новое правило уже действует внутри компании.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T13:16:32+00:00"
+    },
+    "e7ae8dd16f8039ecac7e5cb4d97ab889": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Японская компания MetaReal обязала сотрудников использовать искусственный интеллект для большинства рабочих задач. Без помощи нейросетей разрешено выполнять только три типа операций.\\n\\nЗа отказ использовать ИИ в остальных процессах работникам снижают оценки эффективности. Новое правило уже действует внутри компании.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T13:16:36+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 283,
-      "estimated_minutes": 283
+      "runs": 284,
+      "estimated_minutes": 284
     }
   }
 }

@@ -1,20 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-22T03:38:22+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 26 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-22T04:01:05+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 27 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-22T04:16:22+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2095,6 +2081,20 @@
     },
     {
       "timestamp": "2026-12-24T13:01:16+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации 5b80e8c66bbf1833: Контейнер 18103106396139099 завершился со статусом ERROR: ERROR",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-24T13:16:05+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 261 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-24T13:16:36+00:00",
       "component": "threads_api",
       "severity": "error",
       "message": "Ошибка публикации 5b80e8c66bbf1833: Контейнер 18103106396139099 завершился со статусом ERROR: ERROR",
