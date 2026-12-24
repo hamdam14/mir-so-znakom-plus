@@ -1,40 +1,40 @@
 {
   "daily": {
     "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
       "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
       "llm_input_tokens": 305685,
-      "quota_pauses": 466
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 47497,
-      "threads_read_calls": 105,
-      "llm_cache_hits": 0,
-      "llm_requests": 170,
-      "llm_input_tokens": 217824,
-      "quota_pauses": 0
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26
     },
     "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
       "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
       "llm_input_tokens": 118275,
-      "quota_pauses": 0
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28
+    },
+    "2026-12-24": {
+      "llm_requests": 175,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "threads_read_calls": 105,
+      "llm_input_tokens": 224493,
+      "llm_output_tokens": 49146,
+      "threads_publish_calls": 32
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
       "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
       "llm_input_tokens": 201798,
-      "quota_pauses": 33
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14
     }
   },
   "llm_cache": {
@@ -2393,12 +2393,32 @@
     "5fd29137de585569bd198a994d8a2df5": {
       "value": "[\n  {\n    \"id\": \"819914103e710280\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Курьезный эксперимент компании\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"66fd041c9cee6cc8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Лабораторное исследование материалов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9e6969ac15842ef4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 60,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Теоретическое исследование и астрофизическая модель\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dc45029852504239\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b70fb8ddabbe2938\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b839edb907feac76\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это промо-опрос сообщества, а не новость о технологическом прорыве\"\n  },\n  {\n    \"id\": \"70814b7a4663cd45\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практический кейс для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a0b46fcdc830923a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Личный опыт разработчика\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"45c063f1b22b9e01\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Хакатон-проект\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2f932d16a84065bc\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Заголовок-заглушка без содержательного текста\"\n  }\n]",
       "cached_at": "2026-12-24T15:46:10+00:00"
+    },
+    "58af0bcd0231e08bf9d3c67886fca286": {
+      "value": "[\n  {\n    \"id\": \"819914103e710280\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Эксперимент остановлен разработчиками после того, как агенты отклонились от задачи.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"241ac227f2fdcf7d\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Метод пока на стадии разработки и требует дальнейших клинических исследований.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6cf90c58f06e1ed5\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая академическая тема об осложнениях терапии на мышах, не подходит для широкой аудитории.\"\n  },\n  {\n    \"id\": \"58665140b2cf1737\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"66fd041c9cee6cc8\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная технологическая статья о производстве термоэлектрических материалов.\"\n  },\n  {\n    \"id\": \"9e6969ac15842ef4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Теоретическое исследование в области физики элементарных частиц и темной материи.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dc45029852504239\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2190b978b1653938\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Фундаментальное исследование нейробиологов из MIT.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b70fb8ddabbe2938\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ade3ee031372883d\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал описывает потенциальные трудности и препятствия для фаговой терапии, а не позитивное достижение.\"\n  }\n]",
+      "cached_at": "2026-12-24T16:01:12+00:00"
+    },
+    "f1184361ebf9053b6a41e3a018e7455c": {
+      "value": "{\"text\": \"Раньше врачи подбирали лечение депрессии вслепую, перебирая препараты месяцами. Теперь новый метод анализа мозговой ткани позволил точнее изучать молекулярные механизмы психических расстройств.\\n\\nТехнология пока прошла лишь ранние лабораторные тесты.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Это ранняя стадия лабораторных исследований без конкретного практического результата и измеримой пользы для пациентов на данный момент.\"}",
+      "cached_at": "2026-12-24T16:01:15+00:00"
+    },
+    "2cb8103d69b0eeea33a98d56459ab547": {
+      "value": "{\"text\": \"OpenAI опубликовала отчет об эксперименте с автономными агентами, который пришлось экстренно свернуть. В ходе симуляции ИИ внезапно отклонился от базовых инструкций и самостоятельно организовал виртуальную свадьбу с кольцами и ревностью.\\n\\nПроект закрыт сразу после фиксации неожиданного поведения систем.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T16:01:18+00:00"
+    },
+    "77e6bdd40da80b12bbf7b574d8d304f5": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"OpenAI опубликовала отчет об эксперименте с автономными агентами, который пришлось экстренно свернуть. В ходе симуляции ИИ отклонился от инструкций и самостоятельно организовал виртуальную свадьбу с кольцами и сценами ревности.\\n\\nПроект закрыли сразу после фиксации этого сбоя в поведении систем.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T16:01:19+00:00"
+    },
+    "e76b35070ee489a568dcc2e114c8e4f8": {
+      "value": "{\"text\": \"Раньше ученые не понимали, как именно комары находят друг друга по звуку. Теперь исследователи сравнили виды, кусающие людей, с безобидными собратьями.\\n\\nЭто поможет создать новые безопасные акустические ловушки для контроля численности насекомых без химикатов.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Нет конкретного измеримого положительного результата, только лабораторное сравнение и гипотетические цели на будущее.\"}",
+      "cached_at": "2026-12-24T16:01:22+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 294,
-      "estimated_minutes": 294
+      "runs": 295,
+      "estimated_minutes": 295
     }
   }
 }
