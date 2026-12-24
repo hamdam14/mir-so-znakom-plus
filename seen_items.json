@@ -49579,6 +49579,42 @@
       "published_at": "2026-12-24T21:34:42+00:00",
       "fetched_at": "2026-12-24T21:45:12+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "f41f233627e1a446": {
+      "id": "f41f233627e1a446",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект civitai/civitai: A repository of models, textual inversions, and more",
+      "canonical_url": "https://github.com/civitai/civitai",
+      "content_hash": "83e8ddc48b69bb1fbbcd36decfe0303d",
+      "simhash": 12001559157832570698,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "civitai",
+        "reposit",
+        "models",
+        "textual",
+        "inversi",
+        "репозит",
+        "github",
+        "7343",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "social",
+        "network",
+        "stable",
+        "diffusi"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T21:59:30+00:00",
+      "fetched_at": "2026-12-24T22:01:09+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -50974,7 +51010,8 @@
     "https://bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS": "5ce605f2103c6567",
     "https://bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS": "640c3f21bb3fca6d",
     "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains": "dc761df6e4154597",
-    "https://bbc.co.uk/news/videos/cm5yyx78dqego?at_campaign=rss&at_medium=RSS": "7b3f4d2c9176c5ff"
+    "https://bbc.co.uk/news/videos/cm5yyx78dqego?at_campaign=rss&at_medium=RSS": "7b3f4d2c9176c5ff",
+    "https://github.com/civitai/civitai": "f41f233627e1a446"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -52369,6 +52406,7 @@
     "c1e99da79cff2e31fa9c60b00471bc2c": "5ce605f2103c6567",
     "180ceccfee91ade2330e11b714fe698d": "640c3f21bb3fca6d",
     "542d8a750fcac7bc6995aaedda442e06": "dc761df6e4154597",
-    "2e441c38bfd3ac59262561111abfb8ae": "7b3f4d2c9176c5ff"
+    "2e441c38bfd3ac59262561111abfb8ae": "7b3f4d2c9176c5ff",
+    "83e8ddc48b69bb1fbbcd36decfe0303d": "f41f233627e1a446"
   }
 }
