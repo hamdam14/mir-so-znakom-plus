@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-24": {
-      "threads_read_calls": 41,
-      "llm_cache_hits": 0,
-      "llm_requests": 37,
-      "quota_pauses": 0,
-      "threads_publish_calls": 4,
-      "llm_output_tokens": 10291,
-      "llm_input_tokens": 43003
-    },
     "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
       "llm_requests": 151,
       "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
       "llm_requests": 259,
       "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 10509,
+      "llm_input_tokens": 43856,
+      "llm_requests": 38,
+      "quota_pauses": 0,
+      "threads_read_calls": 45,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 6
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28
     }
   },
   "llm_cache": {
@@ -1861,12 +1861,16 @@
     "60c75b5a060ef9826473ec806e0fb36f": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-24\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Робототехника\",\n  \"corrected_text\": \"Разработчик научил домашнего робота понимать естественную речь и самостоятельно планировать уборку. Ранее машина выполняла только жестко прописанные алгоритмы, но теперь разбивает задачу вроде «принеси бокорезы» на цепочку действий. Робот на базе Raspberry Pi и Jetson Orin использует стереокамеру для ориентации в пространстве. Проект проходит тестирование в домашних условиях.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-24T05:16:46+00:00"
+    },
+    "f39425da4173c5e2d3633ecbe6b5a587": {
+      "value": "[\n  {\n    \"id\": \"2615421f3f445fa7\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"концептуальное исследование на ранней стадии\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f1adcc20727eb435\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"материал носит пессимистичный, субъективный характер и содержит жалобы на индустрию\"\n  }\n]",
+      "cached_at": "2026-12-24T05:31:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 252,
-      "estimated_minutes": 252
+      "runs": 253,
+      "estimated_minutes": 253
     }
   }
 }

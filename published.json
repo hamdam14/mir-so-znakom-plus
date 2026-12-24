@@ -930,6 +930,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "317609da4d9f168a",
+      "idempotency_key": "bc4713d7c9be85faec918e3a",
+      "media_id": "18138398935743425",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhUdRlQFrU8",
+      "rubric": "innovations",
+      "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+      "text": "🚀 Инновации\n\nДевятнадцать новых моделей китайских электромобилей успешно прошли краш-тесты Euro NCAP, получив максимальные пять звезд. Это полностью опровергает распространенный миф о низкой безопасности машин из КНР.\n\nИнженеры испытали прочность кузова и работу систем помощи водителю. Все протестированные образцы подтвердили соответствие жестким европейским стандартам.\n\nИсточник: https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap",
+      "source_url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
+      "source_name": "Electrek (EV & Clean Energy)",
+      "published_at": "2026-12-24T05:31:27+00:00",
+      "published_local_hour": 8,
+      "format_name": "how_it_works",
+      "content_hash": "14c48ba78a59cca597cec98faab15d3d",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1141,6 +1161,12 @@
       "media_id": "17912971311670577",
       "published_at": "2026-12-24T04:46:12+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "bc4713d7c9be85faec918e3a": {
+      "media_id": "18138398935743425",
+      "published_at": "2026-12-24T05:31:27+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
