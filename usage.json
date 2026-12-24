@@ -1,40 +1,40 @@
 {
   "daily": {
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 7357,
+      "quota_pauses": 0,
+      "llm_requests": 25,
+      "llm_input_tokens": 31109,
+      "threads_publish_calls": 0,
+      "threads_read_calls": 34
+    },
     "2026-12-23": {
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
       "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_requests": 259,
       "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
       "threads_read_calls": 100
     },
     "2026-12-22": {
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
       "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85
-    },
-    "2026-12-24": {
-      "llm_requests": 22,
+      "llm_output_tokens": 25930,
       "quota_pauses": 0,
-      "llm_output_tokens": 6764,
-      "threads_publish_calls": 0,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 27281,
-      "threads_read_calls": 34
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85
     }
   },
   "llm_cache": {
@@ -1801,12 +1801,24 @@
     "bd2e80b864381b2393baa3b2848b152b": {
       "value": "[\n  {\n    \"id\": \"865a78201ca9ced1\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость сфокусирована на негативном аспекте (блокировки, санкции, суды), что не соответствует редакционной политике позитивного медиа.\"\n  },\n  {\n    \"id\": \"867a79240224d30a\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T02:31:22+00:00"
+    },
+    "6eb51312bffc45a4b9b0ff9d850cb828": {
+      "value": "[\n  {\n    \"id\": \"1588fb052c004993\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"04130e782e82de6c\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость содержит политический подтекст, экономические жалобы и не фокусируется на конкретной технологической инновации.\"\n  }\n]",
+      "cached_at": "2026-12-24T02:34:20+00:00"
+    },
+    "9c3b3200d38cf6b790ce523f6a3a9a30": {
+      "value": "{\"text\": \"В Таиланде увеличили субсидию на установку солнечных панелей для частных домов до 75 тысяч батов. Это на 50 процентов больше прежней суммы, а порог мощности для участия в программе снизили до 3 киловатт.\\n\\nБлагодаря новым правилам многие семьи смогут установить домашние электростанции практически бесплатно. Выплата покрывает значительную часть расходов на оборудование.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 10, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T02:34:34+00:00"
+    },
+    "3f3ff66f2b5ff7533feeddd2732e2dbd": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-24\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Энергетика\",\n  \"corrected_text\": \"В Таиланде увеличили субсидию на установку солнечных панелей для частных домов до 75 тысяч батов. Это на 50% больше прежней суммы, а минимальный порог мощности для участия в программе снизили до 3 кВт.\\n\\nБлагодаря обновленным правилам многие семьи смогут установить домашние электростанции практически бесплатно, так как выплата покрывает основную часть расходов на оборудование.\",\n  \"scores\": {\n    \"relevance\": 10,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 9,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T02:34:47+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 240,
-      "estimated_minutes": 240
+      "runs": 241,
+      "estimated_minutes": 241
     }
   }
 }

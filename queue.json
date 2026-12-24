@@ -2639,6 +2639,36 @@
       "event_date": "2026-12-23",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "116c48698d5903be",
+      "idempotency_key": "9c7268a416ef7eda46a03d36",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nВ Таиланде увеличили субсидию на установку солнечных панелей для частных домов до 75 тысяч батов. Это на 50% больше прежней суммы, а минимальный порог мощности для участия в программе снизили до 3 кВт.\n\nИсточник: https://optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free",
+      "source_url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
+      "source_name": "The Optimist Daily",
+      "source_item_id": "1588fb052c004993",
+      "title": "Thailand’s bigger rooftop solar subsidy could make small systems free",
+      "quality_score": 95.0,
+      "significance_score": 71.3,
+      "interest_score": 78.8,
+      "format_name": "human_impact",
+      "created_at": "2026-12-24T02:34:47+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "501db448a56a2b1fe1968872a6bf87d3",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Энергетика",
+      "event_date": "2026-12-24",
+      "editorial_score": 9.5,
+      "editorial_notes": ""
     }
   ]
 }
