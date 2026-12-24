@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 13665,
-      "llm_output_tokens": 3560,
-      "llm_requests": 9,
-      "threads_publish_calls": 0,
-      "threads_read_calls": 34,
-      "quota_pauses": 0
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "quota_pauses": 0
-    },
     "2026-12-23": {
+      "threads_read_calls": 100,
       "llm_cache_hits": 12,
       "llm_input_tokens": 305685,
+      "quota_pauses": 466,
       "llm_output_tokens": 79590,
-      "llm_requests": 259,
       "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "quota_pauses": 466
+      "llm_requests": 259
+    },
+    "2026-12-24": {
+      "threads_read_calls": 34,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 14679,
+      "quota_pauses": 0,
+      "llm_output_tokens": 4003,
+      "threads_publish_calls": 0,
+      "llm_requests": 10
     },
     "2026-12-21": {
+      "threads_read_calls": 38,
       "llm_cache_hits": 50,
       "llm_input_tokens": 201798,
+      "quota_pauses": 33,
       "llm_output_tokens": 38160,
-      "llm_requests": 151,
       "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "quota_pauses": 33
+      "llm_requests": 151
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -1749,12 +1749,16 @@
     "0159edeabcaf792efd89fc303ed6e3d6": {
       "value": "[\n  {\n    \"id\": \"29ad7abab1e6f140\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент для разработчиков и энтузиастов оптимизации LLM\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c7366ff3903d1cd1\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Советы по маркетингу и подкастингу не соответствуют тематике научно-технологического медиа\"\n  },\n  {\n    \"id\": \"cb2fb6faec235af4\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Корпоративные советы по HR и менеджменту не являются новостью или инновацией\"\n  },\n  {\n    \"id\": \"f252e1635725352f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Обновление инструментария для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6a531a3b586b8476\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Open-source проект, требует самостоятельной установки\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T00:31:15+00:00"
+    },
+    "09113c3ba66d8e28f093e201c28bbf66": {
+      "value": "[\n  {\n    \"id\": \"29ad7abab1e6f140\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент для разработчиков, требует высокой технической экспертизы.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e680ba24ebb42420\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный журнал по кибербезопасности, не является новостным событием широкого интереса.\"\n  },\n  {\n    \"id\": \"b810e37cb0f20982\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 15,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Техническое расследование истории IP-адресов не несет практической ценности для широкой аудитории.\"\n  },\n  {\n    \"id\": \"f67484316c9ebd6c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент для автоматизации взаимодействия с API, полезен для разработчиков ПО.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T00:46:30+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 232,
-      "estimated_minutes": 232
+      "runs": 233,
+      "estimated_minutes": 233
     }
   }
 }

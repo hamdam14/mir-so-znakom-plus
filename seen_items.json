@@ -37771,6 +37771,52 @@
       "published_at": "2026-12-22T23:53:09+00:00",
       "fetched_at": "2026-12-24T00:31:01+00:00",
       "status": "rejected:below_threshold(q=58.3,s=60.7,i=55.3)"
+    },
+    "e680ba24ebb42420": {
+      "id": "e680ba24ebb42420",
+      "source_id": "hacker_news_api",
+      "title": "Paged Out Issue #10 [pdf]",
+      "canonical_url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "content_hash": "31b3ad9df0bbaa68f1c50d90f59c3967",
+      "simhash": 767111731326514186,
+      "tokens": [
+        "paged",
+        "issue",
+        "pdf",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "125",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T20:57:30+00:00",
+      "fetched_at": "2026-12-24T00:46:16+00:00",
+      "status": "rejected:Узкоспециализированный журнал по кибербезопасности, не является новостным событием широкого интереса."
+    },
+    "b810e37cb0f20982": {
+      "id": "b810e37cb0f20982",
+      "source_id": "hacker_news_api",
+      "title": "What happened to SkyMall's IP addresses?",
+      "canonical_url": "https://quin.fyi/posts/skymall.html",
+      "content_hash": "031389283f91450acac726bc5508746f",
+      "simhash": 14571273511899944090,
+      "tokens": [
+        "happene",
+        "skymall",
+        "address",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T17:58:39+00:00",
+      "fetched_at": "2026-12-24T00:46:16+00:00",
+      "status": "rejected:Техническое расследование истории IP-адресов не несет практической ценности для широкой аудитории."
     }
   },
   "url_index": {
@@ -38864,7 +38910,9 @@
     "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars": "fddd13ecaaf1f735",
     "https://entrepreneur.com/building-a-business/marketing/starting-a-podcast-make-these-5-moves-before-you-hit-record": "c7366ff3903d1cd1",
     "https://entrepreneur.com/leadership/5-holiday-stressors-your-team-brings-back-to-work-in-january-and-how-leaders-can-defuse-them": "cb2fb6faec235af4",
-    "https://simonwillison.net/2026/Dec/22/llm-anthropic": "f252e1635725352f"
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic": "f252e1635725352f",
+    "https://pagedout.institute/download/PagedOut_010.pdf": "e680ba24ebb42420",
+    "https://quin.fyi/posts/skymall.html": "b810e37cb0f20982"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -39957,6 +40005,8 @@
     "166ecb31776ade7781cfa62281b5e1c8": "fddd13ecaaf1f735",
     "fc50830a288ebe68d2f8ae1a1c6fe55d": "c7366ff3903d1cd1",
     "368d06176dcb1cdbeb81a89e7efcb591": "cb2fb6faec235af4",
-    "a2b7a44fe4f2dfad7353b7af5d79e2d7": "f252e1635725352f"
+    "a2b7a44fe4f2dfad7353b7af5d79e2d7": "f252e1635725352f",
+    "31b3ad9df0bbaa68f1c50d90f59c3967": "e680ba24ebb42420",
+    "031389283f91450acac726bc5508746f": "b810e37cb0f20982"
   }
 }
