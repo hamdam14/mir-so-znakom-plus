@@ -48937,6 +48937,51 @@
       "published_at": "2026-12-24T19:00:00+00:00",
       "fetched_at": "2026-12-24T19:16:03+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "359578b8bd9dd10c": {
+      "id": "359578b8bd9dd10c",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект lobehub/awesome-rsi: A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&",
+      "canonical_url": "https://github.com/lobehub/awesome-rsi",
+      "content_hash": "ed42e5fac30e34dec8006f989bf60447",
+      "simhash": 3928220590661185869,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "lobehub",
+        "awesome",
+        "rsi",
+        "curated",
+        "researc",
+        "map",
+        "recursi",
+        "self",
+        "improve",
+        "models",
+        "agents",
+        "harness",
+        "embodie",
+        "systems",
+        "automat",
+        "репозит",
+        "github",
+        "1349",
+        "звёзд",
+        "язык",
+        "указан",
+        "лицензи",
+        "cc0",
+        "описани",
+        "benchma",
+        "safety",
+        "темы",
+        "agi"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T19:30:34+00:00",
+      "fetched_at": "2026-12-24T19:31:06+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -50316,7 +50361,8 @@
     "https://habr.com/ru/companies/otus/articles/1124514": "310e907a5555170f",
     "https://nplus1.ru/news/2026/12/24/protein-mineralization": "09b95d9c20330afa",
     "https://space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line": "345b86d7ae966f08",
-    "https://space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us": "5ce11dc114a2d35c"
+    "https://space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us": "5ce11dc114a2d35c",
+    "https://github.com/lobehub/awesome-rsi": "359578b8bd9dd10c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -51695,6 +51741,7 @@
     "01dfe23acd2c3cba18c48b09075acdf6": "310e907a5555170f",
     "d270e015fa7b1f5d9d1465bc819d53a5": "09b95d9c20330afa",
     "fd1d031903feea53f48bb68737b64622": "345b86d7ae966f08",
-    "dbc47f11ee40655751eaa6649221a5e1": "5ce11dc114a2d35c"
+    "dbc47f11ee40655751eaa6649221a5e1": "5ce11dc114a2d35c",
+    "ed42e5fac30e34dec8006f989bf60447": "359578b8bd9dd10c"
   }
 }

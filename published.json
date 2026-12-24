@@ -1230,6 +1230,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "6e1858ded9988c5f",
+      "idempotency_key": "a940b1daa0b477f2330157b1",
+      "media_id": "18177224641460831",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhV9Y3JmVKr",
+      "rubric": "ai_news",
+      "title": "AI agents are building business relationships without you",
+      "text": "🤖 Новости ИИ\n\nБольше половины всего интернет-трафика теперь приходится на ботов и автономных агентов. На этом фоне меняется подход к продвижению: OpenAI запустила инструмент Businesses в ChatGPT.\n\nОн позволяет компаниям отслеживать свою видимость в чат-ботах и привлекать клиентов с помощью ИИ. Покупатели все чаще используют агентов для поиска и сравнения продуктов.\n\nИсточник: https://fastcompany.com/91663311/ai-agents-are-building-business-relationships-without-you",
+      "source_url": "https://www.fastcompany.com/91663311/ai-agents-are-building-business-relationships-without-you",
+      "source_name": "Fast Company",
+      "published_at": "2026-12-24T19:31:22+00:00",
+      "published_local_hour": 22,
+      "format_name": "practical_takeaway",
+      "content_hash": "1d0702abb5cf615716555a43a6fd0946",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1531,6 +1551,12 @@
       "media_id": "18662178103051286",
       "published_at": "2026-12-24T18:46:26+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "a940b1daa0b477f2330157b1": {
+      "media_id": "18177224641460831",
+      "published_at": "2026-12-24T19:31:22+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
