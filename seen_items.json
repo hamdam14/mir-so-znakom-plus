@@ -49761,6 +49761,99 @@
       "published_at": "2026-12-23T20:34:29+00:00",
       "fetched_at": "2026-12-24T22:31:03+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "35d9c23272a51c79": {
+      "id": "35d9c23272a51c79",
+      "source_id": "electrek_ev",
+      "title": "One of the US’s largest solar farms just added 2 million panels",
+      "canonical_url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
+      "content_hash": "48f95613040a31340a55c62278762d1e",
+      "simhash": 17360347591842929027,
+      "tokens": [
+        "one",
+        "largest",
+        "solar",
+        "farms",
+        "added",
+        "million",
+        "panels",
+        "indiana",
+        "mammoth",
+        "another",
+        "900",
+        "megawat",
+        "capacit",
+        "bringin",
+        "giant",
+        "farm",
+        "gigawat"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-24T22:31:06+00:00",
+      "fetched_at": "2026-12-24T22:46:06+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "076f42f1638e211e": {
+      "id": "076f42f1638e211e",
+      "source_id": "techcrunch_ai",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "canonical_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "content_hash": "4cd4901c0717c97140f7817628f51f4e",
+      "simhash": 4030234915533528580,
+      "tokens": [
+        "defense",
+        "openai",
+        "anti",
+        "capital",
+        "poet",
+        "agents",
+        "these",
+        "strayed",
+        "far",
+        "off",
+        "task",
+        "ended",
+        "polyamo",
+        "video",
+        "game",
+        "wedding",
+        "help",
+        "delight",
+        "priorit",
+        "art",
+        "compani",
+        "work"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "fetched_at": "2026-12-24T22:46:05+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "3b86ea73099ccbe1": {
+      "id": "3b86ea73099ccbe1",
+      "source_id": "hacker_news_api",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "canonical_url": "https://openwall.com/lists/oss-security/2026/12/24/12",
+      "content_hash": "5377870068e9c5ae75e0f8a8cfd3c755",
+      "simhash": 1887625378060604960,
+      "tokens": [
+        "backdoo",
+        "upstrea",
+        "anacron",
+        "since",
+        "dec",
+        "2025",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "131",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T19:48:05+00:00",
+      "fetched_at": "2026-12-24T22:46:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -51161,7 +51254,10 @@
     "https://bbc.co.uk/news/articles/c96228krg7leo?at_campaign=rss&at_medium=RSS": "194da36f0c0461c3",
     "https://newatlas.com/tiny-houses/upgraded-prototype-20-dragon-tiny-homes": "f76bd2945f968fed",
     "https://github.com/blazickjp/arxiv-mcp-server": "dd3457080a785eb1",
-    "https://adam.am/saysans": "9f0f6a6db3eeadec"
+    "https://adam.am/saysans": "9f0f6a6db3eeadec",
+    "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth": "35d9c23272a51c79",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents": "076f42f1638e211e",
+    "https://openwall.com/lists/oss-security/2026/12/24/12": "3b86ea73099ccbe1"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -52561,6 +52657,9 @@
     "2fddf5b841860ccd2171ee0bb0aab48a": "194da36f0c0461c3",
     "60878495a664a63291abbcf28cfb60d3": "f76bd2945f968fed",
     "a0055c6e5857e7959d20cc54479425b3": "dd3457080a785eb1",
-    "f8f3462e23ed28d48c5562d1fd089ed7": "9f0f6a6db3eeadec"
+    "f8f3462e23ed28d48c5562d1fd089ed7": "9f0f6a6db3eeadec",
+    "48f95613040a31340a55c62278762d1e": "35d9c23272a51c79",
+    "4cd4901c0717c97140f7817628f51f4e": "076f42f1638e211e",
+    "5377870068e9c5ae75e0f8a8cfd3c755": "3b86ea73099ccbe1"
   }
 }
