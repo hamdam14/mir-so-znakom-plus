@@ -38657,6 +38657,84 @@
       "published_at": "2026-12-23T18:12:10+00:00",
       "fetched_at": "2026-12-24T04:01:09+00:00",
       "status": "rejected:Корпоративная сделка поглощения не является значимым технологическим прорывом для широкой аудитории."
+    },
+    "f1650c35d947e638": {
+      "id": "f1650c35d947e638",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, eva",
+      "canonical_url": "https://github.com/mlflow/mlflow",
+      "content_hash": "f56b5cf12644fe730a22eac11b82a9c7",
+      "simhash": 11821477240385459009,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "mlflow",
+        "enginee",
+        "platfor",
+        "agents",
+        "llms",
+        "models",
+        "enables",
+        "teams",
+        "sizes",
+        "debug",
+        "eva",
+        "репозит",
+        "github",
+        "29625",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "apache",
+        "описани",
+        "evaluat",
+        "monitor",
+        "optimiz",
+        "product",
+        "qua"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T04:13:47+00:00",
+      "fetched_at": "2026-12-24T04:16:05+00:00",
+      "status": "rejected:Это техническая документация инструмента для разработчиков, а не новостное событие для широкой аудитории."
+    },
+    "b6835dd5a04fe736": {
+      "id": "b6835dd5a04fe736",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект mastra-ai/mastra: Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+      "canonical_url": "https://github.com/mastra-ai/mastra",
+      "content_hash": "397c0539bf1bb4f9c39a380e3764b782",
+      "simhash": 2651080809784956749,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "mastra",
+        "modern",
+        "typescr",
+        "framewo",
+        "powered",
+        "applica",
+        "agents",
+        "репозит",
+        "github",
+        "30362",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "noasser",
+        "описани",
+        "темы",
+        "chatbot",
+        "evals",
+        "javascr"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T04:14:22+00:00",
+      "fetched_at": "2026-12-24T04:16:05+00:00",
+      "status": "rejected:Технический релиз фреймворка, не является событием с высокой значимостью для массового читателя."
     }
   },
   "url_index": {
@@ -39775,7 +39853,9 @@
     "https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap": "4ccd464fe715f5fe",
     "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions": "7fdbbaa7cfe4a292",
     "https://habr.com/ru/companies/simbirsoft/articles/1123896": "1aec81e26e36e390",
-    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats": "c3425beef5925c65"
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats": "c3425beef5925c65",
+    "https://github.com/mlflow/mlflow": "f1650c35d947e638",
+    "https://github.com/mastra-ai/mastra": "b6835dd5a04fe736"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -40893,6 +40973,8 @@
     "cc64ba022a3fbf9dc955163e68aa414e": "4ccd464fe715f5fe",
     "16e1a0ce1d4b0cd772e51182149fed2c": "7fdbbaa7cfe4a292",
     "94a9d9f07035aa6ec0bbdf99ec2e3853": "1aec81e26e36e390",
-    "2b5047e07ecd3f9e3964a32ee0408ed7": "c3425beef5925c65"
+    "2b5047e07ecd3f9e3964a32ee0408ed7": "c3425beef5925c65",
+    "f56b5cf12644fe730a22eac11b82a9c7": "f1650c35d947e638",
+    "397c0539bf1bb4f9c39a380e3764b782": "b6835dd5a04fe736"
   }
 }
