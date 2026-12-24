@@ -2789,6 +2789,36 @@
       "event_date": "2026-12-24",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "8073c67b733dda8f",
+      "idempotency_key": "b38b6507d4fc3d6a8f397847",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nСкорость фотосинтеза на квадратный метр листьев по всему миру выросла на четверть с 1980-х годов. Климатические модели долгое время ошибочно предполагали, что с ростом углекислого газа эффективность зелени упадет.\n\nСпутниковые данные опровергли это: растения перерабатывают углерод на десятки процентов интенсивнее, чем считалось ранее, что напрямую влияет на урожаи и лесные экосистемы.\n\nИсточник: https://naked-science.ru/article/biology/fotosintez-uskorilsya",
+      "source_url": "https://naked-science.ru/article/biology/fotosintez-uskorilsya",
+      "source_name": "Naked Science",
+      "source_item_id": "82ffc7845941fad5",
+      "title": "Фотосинтез по всему миру ускорился на четверть",
+      "quality_score": 90.0,
+      "significance_score": 77.1,
+      "interest_score": 77.8,
+      "format_name": "future_shift",
+      "created_at": "2026-12-24T08:01:10+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "2cd37099364c5c26de5e3e4a3dad04e6",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2026-12-24",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

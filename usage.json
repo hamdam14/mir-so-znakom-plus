@@ -1,40 +1,40 @@
 {
   "daily": {
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798
+    },
     "2026-12-22": {
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
       "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
       "llm_cache_hits": 274,
-      "threads_read_calls": 85
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275
     },
     "2026-12-24": {
-      "llm_requests": 53,
+      "llm_output_tokens": 14762,
       "threads_publish_calls": 12,
-      "quota_pauses": 0,
-      "llm_output_tokens": 14062,
-      "llm_input_tokens": 61076,
       "llm_cache_hits": 0,
-      "threads_read_calls": 59
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38
+      "quota_pauses": 0,
+      "threads_read_calls": 59,
+      "llm_requests": 56,
+      "llm_input_tokens": 64878
     },
     "2026-12-23": {
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
       "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
       "llm_cache_hits": 12,
-      "threads_read_calls": 100
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685
     }
   },
   "llm_cache": {
@@ -1925,12 +1925,24 @@
     "4bc5ae70a594b0e7e8a6ca7b7c4dff22": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-24\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Вышла модель Neutrino-2 с 26 миллиардами параметров, оптимизированная для сложных логических задач. Она занимает всего 4,8 ГБ памяти, что позволяет запускать её на обычном потребительском железе без потери качества рассуждений.\\n\\nРазработчики добились такой компактности за счет новых методов квантования. Модель доступна для локального использования, что позволяет работать с ней в офлайн-режиме на ноутбуках.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 9,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-24T07:46:43+00:00"
+    },
+    "dfbf4d450c03831da0b3277a1a11abc4": {
+      "value": "[\n  {\n    \"id\": \"f429215511146eed\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Ретроспективное обсуждение старых технологий, нет актуального новостного события или значимого практического прорыва.\"\n  },\n  {\n    \"id\": \"82ffc7845941fad5\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"29c06218a0c6f5ef\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный кейс разработки (логирование в Kubernetes), интерес в основном для узкого круга DevOps-инженеров.\"\n  }\n]",
+      "cached_at": "2026-12-24T08:01:06+00:00"
+    },
+    "64c13944aab41f65c1afccb99680bf3f": {
+      "value": "{\"text\": \"Скорость фотосинтеза на квадратный метр листьев по всему миру выросла на четверть с 1980-х годов.\\n\\nКлиматические модели долгое время ошибочно предполагали, что с ростом углекислого газа эффективность зелени упадет. Спутниковые данные показали обратное: растения перерабатывают углерод гораздо интенсивнее, чем считалось.\\n\\nУченые недооценивали общую производительность растительности на десятки процентов.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T08:01:08+00:00"
+    },
+    "8f8f34b9320b39fc126caf0dcdab5ac9": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Скорость фотосинтеза на квадратный метр листьев по всему миру выросла на четверть с 1980-х годов. Климатические модели долгое время ошибочно предполагали, что с ростом углекислого газа эффективность зелени упадет.\\n\\nСпутниковые данные опровергли это: растения перерабатывают углерод на десятки процентов интенсивнее, чем считалось ранее, что напрямую влияет на урожаи и лесные экосистемы.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T08:01:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 262,
-      "estimated_minutes": 262
+      "runs": 263,
+      "estimated_minutes": 263
     }
   }
 }
