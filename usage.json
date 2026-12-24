@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274
-    },
     "2026-12-24": {
-      "llm_requests": 5,
-      "llm_input_tokens": 8085,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 12479,
+      "llm_requests": 8,
       "threads_read_calls": 34,
-      "threads_publish_calls": 0,
       "quota_pauses": 0,
-      "llm_output_tokens": 1841,
-      "llm_cache_hits": 0
+      "threads_publish_calls": 0,
+      "llm_output_tokens": 3035
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160
     },
     "2026-12-23": {
-      "llm_requests": 259,
+      "llm_cache_hits": 12,
       "llm_input_tokens": 305685,
+      "llm_requests": 259,
       "threads_read_calls": 100,
-      "threads_publish_calls": 26,
       "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930
     }
   },
   "llm_cache": {
@@ -1733,12 +1733,24 @@
     "7ebd4dbda24b0b42c6dad0a8fdd4a756": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-23\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"Сотрудники активно используют ИИ в быту, но избегают его на работе из-за отсутствия правил. Компании тратят бюджеты на обучение, хотя проблема в нехватке регламентов. Бизнес-идея: консалтинг по разработке политик безопасности и гайдлайнов для внедрения ИИ. Модель дохода: разовая оплата за аудит рисков и создание внутренних инструкций для сотрудников.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-24T00:02:18+00:00"
+    },
+    "3ddf8562339467029ec56eaf5bdb509a": {
+      "value": "[\n  {\n    \"id\": \"fddd13ecaaf1f735\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"29ad7abab1e6f140\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"техническое решение для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3e5ecb54d3670a65\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"устаревшая новость (2021 год), низкая актуальность\"\n  },\n  {\n    \"id\": \"732974413a9684d8\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком узкая тема, отсутствие выраженного события\"\n  },\n  {\n    \"id\": \"c829c1e02c595a47\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"бытовые советы, не соответствует тематике медиа\"\n  },\n  {\n    \"id\": \"49ded5c58a93f975\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 15,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"финансовая аналитика, не является позитивной новостью\"\n  },\n  {\n    \"id\": \"c4c42db94ae9e441\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 25,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"рекламно-обзорный характер, узкая ниша\"\n  },\n  {\n    \"id\": \"e4c19b11c1066731\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"инструмент для разработчиков ИИ-агентов\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T00:16:19+00:00"
+    },
+    "c60a0ed90dd74c157978367a311654f2": {
+      "value": "{\n  \"text\": \"Марсоход Curiosity завершил 5124-й сол на поверхности Красной планеты, продолжая геологические исследования в конце 2026 года. Аппарат работает как автономный геолог: он бурит породу, собирает образцы и анализирует их химический состав прямо на месте. Сейчас команда планирует работу на следующие две недели. За 14 лет миссии ровер преодолел более 30 километров пути.\",\n  \"format\": \"how_it_works\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 10,\n    \"interest\": 8,\n    \"usefulness\": 7,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T00:16:32+00:00"
+    },
+    "e005ff163c15cff5159371a43df9f98d": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Космос\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 4,\n    \"credibility\": 9,\n    \"interest\": 5,\n    \"usefulness\": 5,\n    \"naturalness\": 8,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"Отсутствует конкретное свежее событие. Описание текущей рутинной работы марсохода, который находится на планете много лет, не является новостным поводом для рубрики инноваций. Это плановый отчет о деятельности, а не прорыв или запуск.\"\n}",
+      "cached_at": "2026-12-24T00:16:45+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 230,
-      "estimated_minutes": 230
+      "runs": 231,
+      "estimated_minutes": 231
     }
   }
 }
