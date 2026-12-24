@@ -970,6 +970,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "260f9379f7ebc49c",
+      "idempotency_key": "1d455ae4ca89d6405996ce7f",
+      "media_id": "17984856957167734",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhUsxZXldUF",
+      "rubric": "good_news",
+      "title": "Arizona to host a rapid-response sterile fly facility to fight flesh-eating screwworm",
+      "text": "🌍 Хорошие новости\n\nВ Аризоне открывают центр по производству стерильных мух для борьбы с мясной мухой. Биологический метод предполагает выпуск насекомых, которые спариваются с дикими особями, не давая потомства. Это позволит сократить популяцию паразита, угрожающего скоту и диким животным в регионе.\n\nИсточник: https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html",
+      "source_url": "https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html",
+      "source_name": "Phys.org — Biology & Nature",
+      "published_at": "2026-12-24T07:46:54+00:00",
+      "published_local_hour": 10,
+      "format_name": "contrast_progress",
+      "content_hash": "1f82870c7dcc6eba2ce9d7501a61b4da",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1193,6 +1213,12 @@
       "media_id": "18113553608623421",
       "published_at": "2026-12-24T06:16:27+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "1d455ae4ca89d6405996ce7f": {
+      "media_id": "17984856957167734",
+      "published_at": "2026-12-24T07:46:54+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }

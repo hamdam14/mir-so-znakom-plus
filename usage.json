@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_requests": 151
-    },
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
       "quota_pauses": 0,
       "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_requests": 81
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_requests": 259
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
     },
     "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 57461,
-      "threads_read_calls": 55,
+      "llm_requests": 53,
+      "threads_publish_calls": 12,
       "quota_pauses": 0,
-      "llm_output_tokens": 13332,
-      "threads_publish_calls": 10,
-      "llm_requests": 50
+      "llm_output_tokens": 14062,
+      "llm_input_tokens": 61076,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 59
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
     }
   },
   "llm_cache": {
@@ -1913,12 +1913,24 @@
     "1c54fbd3069b5d3d04985db88d0d7bdf": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"В Аризоне открывают центр по производству стерильных мух для борьбы с мясной мухой. Биологический метод предполагает выпуск насекомых, которые спариваются с дикими особями, не давая потомства. Это позволит сократить популяцию паразита, угрожающего скоту и диким животным в регионе.\\n\\nМинистерство сельского хозяйства США выбрало штат для заполнения географического пробела в системе защиты от вредителей.\",\n  \"scores\": {\n    \"relevance\": 10,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-24T07:31:42+00:00"
+    },
+    "7c63e0cfcdcfec41d9be785a74b3a4ae": {
+      "value": "[\n  {\n    \"id\": \"7151d13c83214c18\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dc982a7cdc475908\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7980712348cacd6b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка учебных материалов и гайд по прохождению собеседований, а не событие или новость.\"\n  }\n]",
+      "cached_at": "2026-12-24T07:46:17+00:00"
+    },
+    "1e46a04dcd8ccb21d1aaabed5502f1e6": {
+      "value": "{\n  \"text\": \"Вышла модель Neutrino-2 с 26 миллиардами параметров, оптимизированная для сложных логических задач. Она занимает всего 4.8 ГБ памяти, что позволяет запускать её на обычном потребительском железе без потери качества рассуждений.\\n\\nРазработчики добились такой компактности за счет новых методов квантования. Модель доступна для локального использования, что делает ее пригодной для работы в офлайн-режиме на ноутбуках.\",\n  \"format\": \"workflow_change\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 9,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T07:46:30+00:00"
+    },
+    "4bc5ae70a594b0e7e8a6ca7b7c4dff22": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-24\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Вышла модель Neutrino-2 с 26 миллиардами параметров, оптимизированная для сложных логических задач. Она занимает всего 4,8 ГБ памяти, что позволяет запускать её на обычном потребительском железе без потери качества рассуждений.\\n\\nРазработчики добились такой компактности за счет новых методов квантования. Модель доступна для локального использования, что позволяет работать с ней в офлайн-режиме на ноутбуках.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 9,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T07:46:43+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 261,
-      "estimated_minutes": 261
+      "runs": 262,
+      "estimated_minutes": 262
     }
   }
 }

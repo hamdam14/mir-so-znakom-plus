@@ -2078,6 +2078,13 @@
       "severity": "error",
       "message": "Ошибка публикации c1e6fc4fb71dc3d1: Контейнер 18103056890139099 завершился со статусом ERROR: ERROR",
       "details": {}
+    },
+    {
+      "timestamp": "2026-12-24T07:46:03+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 239 раз(а) подряд: HTTP 403",
+      "details": {}
     }
   ]
 }
