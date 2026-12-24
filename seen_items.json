@@ -40644,6 +40644,54 @@
       "published_at": "2026-12-23T18:16:17+00:00",
       "fetched_at": "2026-12-24T09:16:07+00:00",
       "status": "rejected:Продуктовая реклама/запуск приложения (Product Hunt), не новость."
+    },
+    "71d6a3b9d041272e": {
+      "id": "71d6a3b9d041272e",
+      "source_id": "fast_company",
+      "title": "5 things video games get right about building better businesses",
+      "canonical_url": "https://fastcompany.com/91654634/video-game-design-building-better-businesses",
+      "content_hash": "afa76fc3362c204ae8cb3d1b513e9375",
+      "simhash": 13008648374471328256,
+      "tokens": [
+        "things",
+        "video",
+        "games",
+        "get",
+        "right",
+        "buildin",
+        "better",
+        "busines",
+        "below",
+        "bing",
+        "gordon",
+        "chloe",
+        "share",
+        "five",
+        "key",
+        "insight",
+        "book",
+        "everybo",
+        "wins",
+        "teach",
+        "making",
+        "product",
+        "people",
+        "love",
+        "cofound",
+        "electro",
+        "arts",
+        "served",
+        "chief",
+        "creativ",
+        "officer",
+        "helping",
+        "build",
+        "franchi"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-24T09:00:00+00:00",
+      "fetched_at": "2026-12-24T09:21:57+00:00",
+      "status": "rejected:Это промо-подборка/реклама книги, а не конкретная новость или прорыв."
     }
   },
   "url_index": {
@@ -41815,7 +41863,8 @@
     "https://producthunt.com/products/railway-2": "6a1226c7c11879a0",
     "https://producthunt.com/products/flights-by-the-weather-channel": "8ae3ff25bb1a4242",
     "https://happyeconews.com/philippine-blue-economy-enterprises": "76d1acb966b13001",
-    "https://producthunt.com/products/dji-live-bridge": "5fd062959881dc79"
+    "https://producthunt.com/products/dji-live-bridge": "5fd062959881dc79",
+    "https://fastcompany.com/91654634/video-game-design-building-better-businesses": "71d6a3b9d041272e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -42986,6 +43035,7 @@
     "dacca28dde0f0997405697dc8f9ce8e1": "6a1226c7c11879a0",
     "5e86caf46d4d42c93749f8c6b0b54d7b": "8ae3ff25bb1a4242",
     "9b09e8c351ac6e4ec42427176871192d": "76d1acb966b13001",
-    "1f6936aa0e4aa47a113f60cd7babb7bb": "5fd062959881dc79"
+    "1f6936aa0e4aa47a113f60cd7babb7bb": "5fd062959881dc79",
+    "afa76fc3362c204ae8cb3d1b513e9375": "71d6a3b9d041272e"
   }
 }

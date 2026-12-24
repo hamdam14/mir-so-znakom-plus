@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100
-    },
     "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
       "llm_output_tokens": 25930,
-      "threads_read_calls": 85
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_cache_hits": 274
     },
     "2026-12-24": {
+      "llm_output_tokens": 18722,
+      "llm_input_tokens": 84705,
       "threads_publish_calls": 16,
-      "llm_cache_hits": 0,
-      "llm_requests": 72,
-      "llm_input_tokens": 83575,
       "quota_pauses": 0,
-      "llm_output_tokens": 18402,
-      "threads_read_calls": 67
+      "threads_read_calls": 67,
+      "llm_requests": 73,
+      "llm_cache_hits": 0
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_cache_hits": 50
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_cache_hits": 12
     }
   },
   "llm_cache": {
@@ -2001,12 +2001,16 @@
     "2ba8e2d73902c22672d6e62b9746b33d": {
       "value": "[\n  {\n    \"id\": \"5fd062959881dc79\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Продуктовая реклама/запуск приложения (Product Hunt), не новость.\"\n  },\n  {\n    \"id\": \"7b3bae634fb2c8b6\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект на GitHub\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"41a07b91b2d79b85\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Open-source приложение для локального запуска моделей\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T09:16:13+00:00"
+    },
+    "b4a2273b5093c7cc945ad3049616c873": {
+      "value": "[\n  {\n    \"id\": \"71d6a3b9d041272e\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это промо-подборка/реклама книги, а не конкретная новость или прорыв.\"\n  },\n  {\n    \"id\": \"009eca756d3bf71b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструмент с открытым исходным кодом, требующий локальной настройки.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"adf12ed54b5f3aa3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент для разработчиков.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T09:22:03+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 268,
-      "estimated_minutes": 268
+      "runs": 269,
+      "estimated_minutes": 269
     }
   }
 }
