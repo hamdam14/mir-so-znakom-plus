@@ -1,40 +1,40 @@
 {
   "daily": {
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151
+    },
     "2026-12-24": {
       "llm_cache_hits": 0,
-      "llm_input_tokens": 126534,
-      "threads_read_calls": 78,
+      "llm_input_tokens": 127797,
+      "quota_pauses": 0,
       "threads_publish_calls": 22,
-      "llm_output_tokens": 27097,
-      "llm_requests": 105,
-      "quota_pauses": 0
+      "llm_output_tokens": 27645,
+      "threads_read_calls": 78,
+      "llm_requests": 106
     },
     "2026-12-22": {
       "llm_cache_hits": 274,
       "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
+      "quota_pauses": 0,
       "threads_publish_calls": 28,
       "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "quota_pauses": 0
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "quota_pauses": 33
+      "threads_read_calls": 85,
+      "llm_requests": 81
     },
     "2026-12-23": {
       "llm_cache_hits": 12,
       "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
+      "quota_pauses": 466,
       "threads_publish_calls": 26,
       "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "quota_pauses": 466
+      "threads_read_calls": 100,
+      "llm_requests": 259
     }
   },
   "llm_cache": {
@@ -2133,12 +2133,16 @@
     "0b4d2e99a32fa67c069ab25944269eb9": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 7}, \"reject_reason\": \"Материал основан на личном опыте разработчика (pet-project), адаптирующего чужую модель для личных нужд, что не дотягивает до уровня значимых новостей ИИ для широкой аудитории.\"}",
       "cached_at": "2026-12-24T11:46:52+00:00"
+    },
+    "a214d2970a15cfaf93a33fa11bc21a93": {
+      "value": "[\n  {\n    \"id\": \"10f4973e8731be23\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 88,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Концепция на стадии обсуждения и планирования.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5d54098cbae21379\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал больше о негативном влиянии шума на природу, чем о позитивных созидательных новостях.\"\n  },\n  {\n    \"id\": \"d73cb6fcd6a177cd\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный технический релиз репозитория для разработчиков.\"\n  },\n  {\n    \"id\": \"20943dd07d57c742\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент с открытым исходным кодом для конфиденциальных заметок.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"66f392f44c18c9e1\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный инструмент для анализа китайского фондового рынка.\"\n  }\n]",
+      "cached_at": "2026-12-24T12:01:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 278,
-      "estimated_minutes": 278
+      "runs": 279,
+      "estimated_minutes": 279
     }
   }
 }
