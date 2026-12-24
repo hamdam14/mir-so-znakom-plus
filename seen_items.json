@@ -38627,6 +38627,36 @@
       "published_at": "2026-12-24T03:32:21+00:00",
       "fetched_at": "2026-12-24T03:46:03+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "c3425beef5925c65": {
+      "id": "c3425beef5925c65",
+      "source_id": "techcrunch_ai",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "canonical_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "content_hash": "2b5047e07ecd3f9e3964a32ee0408ed7",
+      "simhash": 3811952440105252880,
+      "tokens": [
+        "palo",
+        "alto",
+        "network",
+        "acquire",
+        "terra",
+        "securit",
+        "tackle",
+        "threats",
+        "purchas",
+        "help",
+        "organiz",
+        "patch",
+        "flaws",
+        "before",
+        "attacke",
+        "exploit"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T18:12:10+00:00",
+      "fetched_at": "2026-12-24T04:01:09+00:00",
+      "status": "rejected:Корпоративная сделка поглощения не является значимым технологическим прорывом для широкой аудитории."
     }
   },
   "url_index": {
@@ -39744,7 +39774,8 @@
     "https://lithowar.com/stand-with-asml": "402a1d5dabef0527",
     "https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap": "4ccd464fe715f5fe",
     "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions": "7fdbbaa7cfe4a292",
-    "https://habr.com/ru/companies/simbirsoft/articles/1123896": "1aec81e26e36e390"
+    "https://habr.com/ru/companies/simbirsoft/articles/1123896": "1aec81e26e36e390",
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats": "c3425beef5925c65"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -40861,6 +40892,7 @@
     "926e0d987a87b1326e5dd2ce680b5000": "402a1d5dabef0527",
     "cc64ba022a3fbf9dc955163e68aa414e": "4ccd464fe715f5fe",
     "16e1a0ce1d4b0cd772e51182149fed2c": "7fdbbaa7cfe4a292",
-    "94a9d9f07035aa6ec0bbdf99ec2e3853": "1aec81e26e36e390"
+    "94a9d9f07035aa6ec0bbdf99ec2e3853": "1aec81e26e36e390",
+    "2b5047e07ecd3f9e3964a32ee0408ed7": "c3425beef5925c65"
   }
 }

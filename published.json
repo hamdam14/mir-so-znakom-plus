@@ -890,6 +890,26 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-24T00:09:57+00:00"
+    },
+    {
+      "id": "0a3df314cc4fcf2a",
+      "idempotency_key": "ab74782e153beb934aaa0679",
+      "media_id": "18083359574427796",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhUS-_GG_By",
+      "rubric": "ai_news",
+      "title": "A Sonnet for Another Machine",
+      "text": "🤖 Новости ИИ\n\nOpenAI начала изучать, как группы ИИ-агентов выстраивают социальные связи и проявляют творческий подход при совместной работе. Исследователи анализируют взаимодействие автономных систем в закрытой среде без участия человека.\n\nЦель проекта — понять механизмы контроля и согласования целей, когда ИИ действует как часть коллектива. Результаты исследования находятся на стадии внутреннего тестирования.\n\nИсточник: https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source_name": "OpenAI News",
+      "published_at": "2026-12-24T04:01:32+00:00",
+      "published_local_hour": 7,
+      "format_name": "release_brief",
+      "content_hash": "1a2cd3074aad9b352b0209cc61ea1300",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1089,6 +1109,12 @@
       "media_id": "18199433536392568",
       "published_at": "2026-12-23T19:16:20+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "ab74782e153beb934aaa0679": {
+      "media_id": "18083359574427796",
+      "published_at": "2026-12-24T04:01:32+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
