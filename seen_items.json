@@ -49469,6 +49469,80 @@
       "published_at": "2026-12-24T20:54:43+00:00",
       "fetched_at": "2026-12-24T21:01:03+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "640c3f21bb3fca6d": {
+      "id": "640c3f21bb3fca6d",
+      "source_id": "bbc_science_env",
+      "title": "Thousands of US flights delayed by Christmas Eve storm",
+      "canonical_url": "https://bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS",
+      "content_hash": "180ceccfee91ade2330e11b714fe698d",
+      "simhash": 7521785841441300519,
+      "tokens": [
+        "thousan",
+        "flights",
+        "delayed",
+        "christm",
+        "eve",
+        "storm",
+        "alongsi",
+        "travel",
+        "disrupt",
+        "flood",
+        "warning",
+        "place",
+        "coastal",
+        "areas",
+        "canada",
+        "includi",
+        "parts",
+        "connect"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-24T21:22:33+00:00",
+      "fetched_at": "2026-12-24T21:31:07+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "dc761df6e4154597": {
+      "id": "dc761df6e4154597",
+      "source_id": "mongabay",
+      "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+      "canonical_url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains",
+      "content_hash": "542d8a750fcac7bc6995aaedda442e06",
+      "simhash": 14915156159973533236,
+      "tokens": [
+        "magenta",
+        "orchid",
+        "discove",
+        "highlig",
+        "rich",
+        "biodive",
+        "tanzani",
+        "mountai",
+        "botanis",
+        "species",
+        "flowers",
+        "single",
+        "broad",
+        "leaf",
+        "growing",
+        "within",
+        "spray",
+        "zone",
+        "rushing",
+        "water",
+        "two",
+        "valleys",
+        "south",
+        "udzungw",
+        "other",
+        "populat",
+        "orchids",
+        "estimat"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-24T21:12:24+00:00",
+      "fetched_at": "2026-12-24T21:31:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -50861,7 +50935,9 @@
     "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html": "cd793360c532d858",
     "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records": "b8cc02647240de70",
     "https://techxplore.com/news/2026-12-internet-unpaid-gift-hackers-problem.html": "7a1811d7a1368895",
-    "https://bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS": "5ce605f2103c6567"
+    "https://bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS": "5ce605f2103c6567",
+    "https://bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS": "640c3f21bb3fca6d",
+    "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains": "dc761df6e4154597"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -52253,6 +52329,8 @@
     "959bd1989663b458838992b4a368fc8c": "cd793360c532d858",
     "b32b1d4719509335a1074de576563f96": "b8cc02647240de70",
     "314f3913e4318b06a1a5b12a7f251718": "7a1811d7a1368895",
-    "c1e99da79cff2e31fa9c60b00471bc2c": "5ce605f2103c6567"
+    "c1e99da79cff2e31fa9c60b00471bc2c": "5ce605f2103c6567",
+    "180ceccfee91ade2330e11b714fe698d": "640c3f21bb3fca6d",
+    "542d8a750fcac7bc6995aaedda442e06": "dc761df6e4154597"
   }
 }
