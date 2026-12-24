@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "threads_read_calls": 86,
-      "threads_publish_calls": 24,
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
       "quota_pauses": 0,
-      "llm_input_tokens": 160592,
-      "llm_requests": 131,
-      "llm_output_tokens": 33581
+      "llm_requests": 81
     },
     "2026-12-23": {
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
       "threads_publish_calls": 26,
-      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
       "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_requests": 259
     },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_requests": 151
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 35360,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 168384,
+      "threads_read_calls": 89,
       "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930
+      "llm_requests": 137
     }
   },
   "llm_cache": {
@@ -2237,12 +2237,36 @@
     "e7ae8dd16f8039ecac7e5cb4d97ab889": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Японская компания MetaReal обязала сотрудников использовать искусственный интеллект для большинства рабочих задач. Без помощи нейросетей разрешено выполнять только три типа операций.\\n\\nЗа отказ использовать ИИ в остальных процессах работникам снижают оценки эффективности. Новое правило уже действует внутри компании.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-24T13:16:36+00:00"
+    },
+    "0f74aba25e2340f4daf6cd68d23c829c": {
+      "value": "[\n  {\n    \"id\": \"42535a60bc7f1671\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a2926691ab0d3774\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкая тема подкаста и образовательной политики США, малоинтересно широкой аудитории\"\n  },\n  {\n    \"id\": \"d5e724a4eb167b5b\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    /opt/u,\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Критика стартапа и скандальные разборы не подходят по позитивному тону медиа\"\n  },\n  {\n    \"id\": \"1aace265ce8a74f2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная новость о платных API и ограничениях от Samsung\"\n  },\n  {\n    \"id\": \"e7365e1ad736b166\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a557e9245a15bda4\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Маркетинговые рассуждения общей бизнес-тематики без конкретного технологического прорыва\"\n  },\n  {\n    \"id\": \"878f9d230cabe11f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6548df9c91ee064d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"12a2886e8064ed96\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тяжелый медицинский кейс о болезни и осложнениях, не подходит под формат позитивных новостей\"\n  },\n  {\n    \"id\": \"37d44b2cd73bb041\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Историческая справка (1978 год), не является свежим инновационным или практичным событием\"\n  }\n]",
+      "cached_at": "2026-12-24T13:31:09+00:00"
+    },
+    "7d5b37f8c63ad30ec2eceb9578861cd6": {
+      "value": "{\"text\": \"Исследователи из Университета Флиндерса выяснили, что регулярное волонтерство помогает пожилым людям обрести новых друзей и избавиться от чувства одиночества.\\n\\nУченые опросили участников благотворительных проектов и зафиксировали у них рост чувства общности и появление четкой цели в жизни. Программа охватила сотни австралийских пенсионеров.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 7, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T13:31:11+00:00"
+    },
+    "15db3b7d10e55aac340453975488a02b": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Источник описывает общее социологическое исследование о пользе волонтерства к празднику без прорыва, конкретного изобретения или измеримого технологического/научного продукта, что не подходит под строгие критерии рубрики good_news.\"}",
+      "cached_at": "2026-12-24T13:31:12+00:00"
+    },
+    "3d65bcf82594a1a7dd15fdba33b8ca34": {
+      "value": "{\"text\": \"Samsung перенесла доступ к API платформы SmartThings в платную зону. Изменения затрагивают разработчиков умного дома и сторонние интеграции, которые ранее использовали бесплатные интерфейсы управления устройствами. Новые тарифы уже вступили в силу для всех пользователей экосистемы.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Новость относится к IoT и API устройств, а не напрямую к искусственному интеллекту.\"}",
+      "cached_at": "2026-12-24T13:31:15+00:00"
+    },
+    "427463820436fa42190e99395b995df2": {
+      "value": "{\"text\": \"Биологи выяснили, что у гвинейских павианов возраст оказался важнее социального ранга при создании семьи.\\n\\nИсследователи проанализировали поведение групп животных и установили: зрелые самцы привлекают больше внимания самок и чаще становятся отцами, чем молодые лидеры.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 3, \"credibility\": 8, \"interest\": 4, \"usefulness\": 2, \"naturalness\": 8}, \"reject_reason\": \"Нет конкретного позитивного результата, спасения природы или улучшения качества жизни. Это чисто научное зоологическое наблюдение без прикладной пользы для людей.\"}",
+      "cached_at": "2026-12-24T13:31:17+00:00"
+    },
+    "135a6d606a0d9372225fc34dbeea0af6": {
+      "value": "{\"text\": \"Сбер представил операционную модель Vibe PPM для управления проектами, где исполнение задач полностью делегировано ИИ-агентам.\\n\\nВ этой системе человек задает общее намерение, а ИИ самостоятельно координирует проекты, программы и портфели без участия классических менеджеров среднего звена.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Мелкий технический патч без интереса для широкой аудитории или статья-мнение\"}",
+      "cached_at": "2026-12-24T13:31:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 284,
-      "estimated_minutes": 284
+      "runs": 285,
+      "estimated_minutes": 285
     }
   }
 }
