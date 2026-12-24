@@ -40622,6 +40622,28 @@
       "published_at": "2026-12-24T09:00:00+00:00",
       "fetched_at": "2026-12-24T09:01:03+00:00",
       "status": "queued"
+    },
+    "5fd062959881dc79": {
+      "id": "5fd062959881dc79",
+      "source_id": "product_hunt",
+      "title": "Stream My Drone",
+      "canonical_url": "https://producthunt.com/products/dji-live-bridge",
+      "content_hash": "1f6936aa0e4aa47a113f60cd7babb7bb",
+      "simhash": 4827903550494103681,
+      "tokens": [
+        "stream",
+        "drone",
+        "live",
+        "dji",
+        "phone",
+        "compute",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T18:16:17+00:00",
+      "fetched_at": "2026-12-24T09:16:07+00:00",
+      "status": "rejected:Продуктовая реклама/запуск приложения (Product Hunt), не новость."
     }
   },
   "url_index": {
@@ -41792,7 +41814,8 @@
     "https://habr.com/ru/articles/1124546": "cd536c1ed516c1b4",
     "https://producthunt.com/products/railway-2": "6a1226c7c11879a0",
     "https://producthunt.com/products/flights-by-the-weather-channel": "8ae3ff25bb1a4242",
-    "https://happyeconews.com/philippine-blue-economy-enterprises": "76d1acb966b13001"
+    "https://happyeconews.com/philippine-blue-economy-enterprises": "76d1acb966b13001",
+    "https://producthunt.com/products/dji-live-bridge": "5fd062959881dc79"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -42962,6 +42985,7 @@
     "1a60d6cdf03042675bfaacb40364674d": "cd536c1ed516c1b4",
     "dacca28dde0f0997405697dc8f9ce8e1": "6a1226c7c11879a0",
     "5e86caf46d4d42c93749f8c6b0b54d7b": "8ae3ff25bb1a4242",
-    "9b09e8c351ac6e4ec42427176871192d": "76d1acb966b13001"
+    "9b09e8c351ac6e4ec42427176871192d": "76d1acb966b13001",
+    "1f6936aa0e4aa47a113f60cd7babb7bb": "5fd062959881dc79"
   }
 }

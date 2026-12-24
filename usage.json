@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50
-    },
     "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
       "llm_requests": 259,
       "llm_input_tokens": 305685,
       "quota_pauses": 466,
       "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12
+      "threads_read_calls": 100
     },
     "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
       "llm_requests": 81,
       "llm_input_tokens": 118275,
       "quota_pauses": 0,
       "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274
+      "threads_read_calls": 85
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38
     },
     "2026-12-24": {
-      "llm_requests": 71,
-      "llm_input_tokens": 82657,
+      "threads_publish_calls": 16,
+      "llm_cache_hits": 0,
+      "llm_requests": 72,
+      "llm_input_tokens": 83575,
       "quota_pauses": 0,
-      "llm_output_tokens": 18092,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 63,
-      "llm_cache_hits": 0
+      "llm_output_tokens": 18402,
+      "threads_read_calls": 67
     }
   },
   "llm_cache": {
@@ -1997,12 +1997,16 @@
     "ec25523b109c88e49c0fc49515f6e1b8": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Пять филиппинских экостартапов отобрали для программы поддержки океанической экономики. Проекты занимаются дайвингом с акулами и переработкой пластика.\\n\\nИх подготовят к встрече с инвесторами для привлечения финансирования. Всего отбор прошли 5 компаний из 79 претендентов при поддержке UNDP и Канады.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-24T09:01:11+00:00"
+    },
+    "2ba8e2d73902c22672d6e62b9746b33d": {
+      "value": "[\n  {\n    \"id\": \"5fd062959881dc79\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Продуктовая реклама/запуск приложения (Product Hunt), не новость.\"\n  },\n  {\n    \"id\": \"7b3bae634fb2c8b6\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект на GitHub\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"41a07b91b2d79b85\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Open-source приложение для локального запуска моделей\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T09:16:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 267,
-      "estimated_minutes": 267
+      "runs": 268,
+      "estimated_minutes": 268
     }
   }
 }

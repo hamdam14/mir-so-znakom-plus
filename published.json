@@ -1010,6 +1010,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "5ed4e6438b4df2ab",
+      "idempotency_key": "ff3ceef829ec0ca18d18cb77",
+      "media_id": "18422023882093491",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhU3A4YFdjT",
+      "rubric": "ai_news",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "text": "🤖 Новости ИИ\n\nВышла модель Neutrino-2 с 26 миллиардами параметров, оптимизированная для сложных логических задач. Она занимает всего 4,8 ГБ памяти, что позволяет запускать её на обычном потребительском железе без потери качества рассуждений.\n\nРазработчики добились такой компактности за счет новых методов квантования. Модель доступна для локального использования, что позволяет работать с ней в офлайн-режиме на ноутбуках.\n\nИсточник: https://fermionresearch.com/research/neutrino-2",
+      "source_url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "source_name": "Hacker News (Official Firebase API)",
+      "published_at": "2026-12-24T09:16:22+00:00",
+      "published_local_hour": 12,
+      "format_name": "workflow_change",
+      "content_hash": "390b2e94c7303229869aedbe82f8e31b",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1245,6 +1265,12 @@
       "media_id": "18182902960457939",
       "published_at": "2026-12-24T08:31:26+00:00",
       "rubric": "business_idea",
+      "dry_run": false
+    },
+    "ff3ceef829ec0ca18d18cb77": {
+      "media_id": "18422023882093491",
+      "published_at": "2026-12-24T09:16:22+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
