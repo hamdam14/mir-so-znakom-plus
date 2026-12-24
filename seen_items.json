@@ -39214,6 +39214,52 @@
       "published_at": "2026-12-24T05:57:52+00:00",
       "fetched_at": "2026-12-24T06:01:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "65d8002e121418b6": {
+      "id": "65d8002e121418b6",
+      "source_id": "habr_ai",
+      "title": "Юнит-тесты — всё. И это хорошо",
+      "canonical_url": "https://habr.com/ru/articles/1124186",
+      "content_hash": "2ed7e00d54b7e7cded02623994be1a32",
+      "simhash": 1465646684503081307,
+      "tokens": [
+        "юнит",
+        "тесты",
+        "всё",
+        "хорошо",
+        "всю",
+        "свою",
+        "карьеру",
+        "много",
+        "времени",
+        "посвяща",
+        "тестам",
+        "всем",
+        "видам",
+        "2016",
+        "году",
+        "выступа",
+        "mobius",
+        "докладо",
+        "пишем",
+        "тестиру",
+        "код",
+        "чистую",
+        "архитек",
+        "выстраи",
+        "чтобы",
+        "можно",
+        "было",
+        "покрыва",
+        "тестами",
+        "позже",
+        "сделали",
+        "фреймво"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T06:01:03+00:00",
+      "fetched_at": "2026-12-24T06:16:05+00:00",
+      "status": "rejected:Это субъективное мнение автора, а не новостное событие или технологический прорыв."
     }
   },
   "url_index": {
@@ -40346,7 +40392,8 @@
     "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find": "c33d2d1964419e5d",
     "https://github.com/ubikron/Awesome-AI-OSINT": "811537cac44a56b2",
     "https://github.com/openairymax/agentrt": "6c9b2f99ae9e1ae5",
-    "https://habr.com/ru/articles/1124414": "b3a9c7f0e3cf3c7b"
+    "https://habr.com/ru/articles/1124414": "b3a9c7f0e3cf3c7b",
+    "https://habr.com/ru/articles/1124186": "65d8002e121418b6"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -41478,6 +41525,7 @@
     "e78e29e02a45ca6d903a2a33b4886497": "c33d2d1964419e5d",
     "1fbfc2bb6227882ade2b98e0b3fd5531": "811537cac44a56b2",
     "526a1da9c7750c95ffe2be9cc1b6ebd4": "6c9b2f99ae9e1ae5",
-    "c9814122341ab07279c96d3e137cd62a": "b3a9c7f0e3cf3c7b"
+    "c9814122341ab07279c96d3e137cd62a": "b3a9c7f0e3cf3c7b",
+    "2ed7e00d54b7e7cded02623994be1a32": "65d8002e121418b6"
   }
 }

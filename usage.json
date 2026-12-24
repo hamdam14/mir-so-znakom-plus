@@ -1,40 +1,40 @@
 {
   "daily": {
     "2026-12-22": {
-      "llm_requests": 81,
+      "threads_publish_calls": 28,
       "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
       "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
       "quota_pauses": 0,
-      "threads_publish_calls": 28
+      "llm_requests": 81
     },
     "2026-12-21": {
-      "llm_requests": 151,
+      "threads_publish_calls": 14,
       "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
       "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
       "quota_pauses": 33,
-      "threads_publish_calls": 14
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26
+      "llm_requests": 151
     },
     "2026-12-24": {
-      "llm_requests": 41,
-      "threads_read_calls": 45,
-      "llm_input_tokens": 46734,
+      "threads_publish_calls": 8,
+      "threads_read_calls": 48,
+      "llm_output_tokens": 11312,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 11198,
+      "llm_input_tokens": 47476,
       "quota_pauses": 0,
-      "threads_publish_calls": 6
+      "llm_requests": 42
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_requests": 259
     }
   },
   "llm_cache": {
@@ -1877,12 +1877,16 @@
     "c0aaf8a7dba33b07f7841c4cf20d8a66": {
       "value": "{\"text\": \"Профессия переводчика трансформируется в сторону постредактирования. Специалисты все чаще проверяют тексты, сгенерированные нейросетями, вместо самостоятельного перевода с нуля.\\n\\nРабота сместилась от ручного набора к контролю качества ИИ-результатов. Это требует навыков фактчекинга и глубокого понимания контекста, чтобы исправлять ошибки, которые все еще допускают современные языковые модели.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Новость является личным мнением и описанием процесса, а не конкретным релизом или обновлением инструмента.\"}",
       "cached_at": "2026-12-24T06:01:34+00:00"
+    },
+    "0537b4bb5619247240c1d6ce625a77fa": {
+      "value": "[\n  {\n    \"id\": \"65d8002e121418b6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективное мнение автора, а не новостное событие или технологический прорыв.\"\n  }\n]",
+      "cached_at": "2026-12-24T06:16:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 255,
-      "estimated_minutes": 255
+      "runs": 256,
+      "estimated_minutes": 256
     }
   }
 }
