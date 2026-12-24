@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466
-    },
-    "2026-12-24": {
-      "threads_read_calls": 70,
-      "llm_output_tokens": 22171,
-      "llm_cache_hits": 0,
-      "llm_requests": 85,
-      "llm_input_tokens": 99854,
-      "threads_publish_calls": 18,
-      "quota_pauses": 0
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33
-    },
     "2026-12-22": {
+      "llm_requests": 81,
       "threads_read_calls": 85,
       "llm_output_tokens": 25930,
       "llm_cache_hits": 274,
-      "llm_requests": 81,
+      "quota_pauses": 0,
       "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0
+      "threads_publish_calls": 28
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14
+    },
+    "2026-12-24": {
+      "llm_requests": 88,
+      "threads_read_calls": 73,
+      "llm_output_tokens": 22802,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_input_tokens": 103297,
+      "threads_publish_calls": 20
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26
     }
   },
   "llm_cache": {
@@ -2053,12 +2053,24 @@
     "0ddead11509484f124a45ed694d99e55": {
       "value": "{\"text\": \"В Шотландии жители смогли увидеть последнее суперлуние уходящего года, известное как Холодная Луна.\\n\\nНесмотря на облачную погоду, метеорологи-любители поймали редкие кадры яркого астрономического явления в ночном небе.\\n\\nПик видимости пришелся на вечер среды.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 8}, \"reject_reason\": \"Это нейтральное природное явление без конкретного позитивного результата (спасение, медицина, улучшение жизни), не подходит под жесткие критерии рубрики хороших новостей.\"}",
       "cached_at": "2026-12-24T10:31:06+00:00"
+    },
+    "bad17e75e4b3024eadcabcd80bf0a4f6": {
+      "value": "[\n  {\n    \"id\": \"52a21a056d4fad3a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"34e9f84cafb0e9c3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это аналитическая статья/разбор проблем рынка труда, а не позитивная технологическая новость или прорыв.\"\n  },\n  {\n    \"id\": \"a3d55407d4c764e7\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока лабораторный эксперимент, до массового производства далеко\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T10:46:11+00:00"
+    },
+    "0fce284f7d37e307779aba747adcf96b": {
+      "value": "{\"text\": \"Телескоп Hubble впервые зафиксировал, как мощное магнитное поле звезды буквально сдирает газовую оболочку с пролетающей рядом планеты и закручивает её в гигантскую воронку.\\n\\nУчёные наблюдали этот процесс в реальном времени. Газ с планеты течёт прямо к светилу по силовым линиям магнитно-гравитационного моста.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T10:46:13+00:00"
+    },
+    "041201b4252aec69714f901b23abfec3": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Телескоп Hubble зафиксировал, как мощное магнитное поле звезды сдирает газовую оболочку с планеты и закручивает её в воронку.\\n\\nГаз течет к светилу прямо по силовым линиям магнитно-гравитационного моста.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T10:46:15+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 273,
-      "estimated_minutes": 273
+      "runs": 274,
+      "estimated_minutes": 274
     }
   }
 }

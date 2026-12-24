@@ -1,9 +1,9 @@
 {
   "token_updated_at": null,
   "token_expires_at": null,
-  "last_publish_at": "2026-12-24T10:01:31+00:00",
+  "last_publish_at": "2026-12-24T10:46:24+00:00",
   "last_dry_run_publish_at": "2026-12-21T13:05:12+00:00",
-  "last_run_at": "2026-12-24T10:31:06+00:00",
+  "last_run_at": "2026-12-24T10:46:24+00:00",
   "alerts_sent": {},
   "monetization_revenue_count": 0,
   "monetization_revenue_refs": [],
@@ -32,7 +32,6 @@
       "contrast_progress"
     ],
     "ai_news": [
-      "release_brief",
       "practical_takeaway",
       "workflow_change",
       "release_brief",
@@ -41,6 +40,7 @@
       "workflow_change",
       "practical_takeaway",
       "release_brief",
+      "workflow_change",
       "workflow_change"
     ],
     "innovations": [

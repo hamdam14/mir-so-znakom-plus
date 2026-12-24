@@ -1050,6 +1050,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "c3a4c0e2c79d7c9b",
+      "idempotency_key": "04c15a0625f5801bc54e52c8",
+      "media_id": "18125469632466526",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhVBUUTEbYc",
+      "rubric": "ai_news",
+      "title": "Roblox Build",
+      "text": "🤖 Новости ИИ\n\nПлатформа Roblox выпустила инструмент Build, который собирает игровые миры по текстовому описанию со смартфона. Пользователь описывает идею в чате, а нейросеть генерирует трехмерную сцену на ходу.\n\nФункция уже работает в мобильном приложении сервиса без дополнительных настроек.\n\nИсточник: https://producthunt.com/products/roblox",
+      "source_url": "https://www.producthunt.com/products/roblox",
+      "source_name": "Product Hunt",
+      "published_at": "2026-12-24T10:46:24+00:00",
+      "published_local_hour": 13,
+      "format_name": "workflow_change",
+      "content_hash": "2ff56cbb396b571d1466a52de28449f9",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1297,6 +1317,12 @@
       "media_id": "18144169744714526",
       "published_at": "2026-12-24T10:01:31+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "04c15a0625f5801bc54e52c8": {
+      "media_id": "18125469632466526",
+      "published_at": "2026-12-24T10:46:24+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
