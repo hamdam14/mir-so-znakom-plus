@@ -2,39 +2,39 @@
   "daily": {
     "2026-12-21": {
       "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
       "llm_input_tokens": 201798,
-      "llm_requests": 151,
+      "threads_read_calls": 38,
       "quota_pauses": 33,
+      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
-      "threads_read_calls": 38
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 12605,
-      "llm_input_tokens": 53520,
-      "llm_requests": 47,
-      "quota_pauses": 0,
-      "threads_publish_calls": 10,
-      "threads_read_calls": 53
+      "llm_requests": 151
     },
     "2026-12-22": {
       "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
-      "llm_requests": 81,
+      "threads_read_calls": 85,
       "quota_pauses": 0,
+      "llm_output_tokens": 25930,
       "threads_publish_calls": 28,
-      "threads_read_calls": 85
+      "llm_requests": 81
     },
     "2026-12-23": {
       "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
       "llm_input_tokens": 305685,
-      "llm_requests": 259,
+      "threads_read_calls": 100,
       "quota_pauses": 466,
+      "llm_output_tokens": 79590,
       "threads_publish_calls": 26,
-      "threads_read_calls": 100
+      "llm_requests": 259
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 57461,
+      "threads_read_calls": 55,
+      "quota_pauses": 0,
+      "llm_output_tokens": 13332,
+      "threads_publish_calls": 10,
+      "llm_requests": 50
     }
   },
   "llm_cache": {
@@ -1901,12 +1901,24 @@
     "63c599957dddd523ea02e6c5d4bc9f23": {
       "value": "[\n  {\n    \"id\": \"c23d10cfb14e03db\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Инструкция по оплате сервиса не является технологической новостью или общественно значимым событием.\"\n  },\n  {\n    \"id\": \"de4f15dc8c4ba503\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный кейс по менеджменту, не подходящий под формат научно-технологического медиа.\"\n  },\n  {\n    \"id\": \"bb94977810d59e20\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект находится на ранней стадии разработки.\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T07:16:37+00:00"
+    },
+    "e4b7924080037f6d43eac152d9d1888d": {
+      "value": "[\n  {\n    \"id\": \"1bbb4743e1bb56cd\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7039b474655ff31f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это корпоративный блог-пост с описанием процесса разработки, а не новостное событие\"\n  },\n  {\n    \"id\": \"15b7af91996ddb98\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструментарий для разработчиков, ориентированный на экосистему Apple\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T07:31:16+00:00"
+    },
+    "cc1e647436fdc706802b33affbed2764": {
+      "value": "{\"text\": \"В Аризоне запускают центр по производству стерильных мух для борьбы с опасным паразитом — мясной мухой. Раньше вредители бесконтрольно размножались, нанося вред скоту и диким животным, но теперь их популяцию начнут подавлять биологическим методом.\\n\\nСпециалисты выпускают стерильных насекомых, которые спариваются с дикими особями, не давая потомства. Это позволит остановить распространение паразита в регионе.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 10, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T07:31:29+00:00"
+    },
+    "1c54fbd3069b5d3d04985db88d0d7bdf": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"В Аризоне открывают центр по производству стерильных мух для борьбы с мясной мухой. Биологический метод предполагает выпуск насекомых, которые спариваются с дикими особями, не давая потомства. Это позволит сократить популяцию паразита, угрожающего скоту и диким животным в регионе.\\n\\nМинистерство сельского хозяйства США выбрало штат для заполнения географического пробела в системе защиты от вредителей.\",\n  \"scores\": {\n    \"relevance\": 10,\n    \"credibility\": 10,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T07:31:42+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 260,
-      "estimated_minutes": 260
+      "runs": 261,
+      "estimated_minutes": 261
     }
   }
 }
