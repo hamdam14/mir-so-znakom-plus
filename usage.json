@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38
-    },
     "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 30535,
-      "quota_pauses": 0,
-      "llm_requests": 119,
       "threads_publish_calls": 24,
-      "llm_input_tokens": 144842,
-      "threads_read_calls": 82
+      "threads_read_calls": 84,
+      "llm_output_tokens": 31258,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_input_tokens": 148110,
+      "llm_requests": 122
     },
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_requests": 81,
       "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
       "llm_input_tokens": 118275,
-      "threads_read_calls": 85
+      "llm_requests": 81
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
     }
   },
   "llm_cache": {
@@ -2189,12 +2189,24 @@
     "d9df4697dbb1c1aada34c563b3963a59": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-21\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Anthropic перевела модели на Structured Outputs v2, убрав жесткую гарантию соответствия ответов JSON-схеме. Изменение затронуло JSON-режимы и вызов инструментов, причем API списывает токены даже за неудачную генерацию.\\n\\nРазработчикам советуют срочно обновить логику приложений до перехода на новые версии систем.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-24T12:46:51+00:00"
+    },
+    "e7a8d16a7853a086fb19bc41c966088a": {
+      "value": "[\n  {\n    \"id\": \"26adcc298fe27ea8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Обзорный материал об архитектуре и нейронауке\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"cbabffc8f0d5e6b1\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"174d9cf9e70a4698\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная и нейтральная медицинская новость, малоинтересна широкой аудитории Threads\"\n  },\n  {\n    \"id\": \"6a531a3b586b8476\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект с открытым исходным кодом от независимого разработчика\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T13:01:09+00:00"
+    },
+    "ca3f7e2056d3be06040e1aabbd54c85a": {
+      "value": "{\"text\": \"Плохая архитектура утомляет мозг и снижает продуктивность без нашего ведома.\\n\\nУченые выяснили, как именно планировка пространств, свет и вентиляция влияют на уровень стресса и концентрацию. На основе этих данных проектируют новые здания, где люди реже чувствуют усталость.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 8}, \"reject_reason\": \"Обзорный материал без конкретного позитивного результата и события.\"}",
+      "cached_at": "2026-12-24T13:01:13+00:00"
+    },
+    "bd97494c392f0b8c31d213b0c7b482ea": {
+      "value": "{\"text\": \"Археологи нашли в китайской пустыне сеть древних каналов длиной 243 километра, которые питали водой поселения монгольских войск.\\n\\nСистема размером с 11 тысяч футбольных полей доставляла воду в засушливые районы для выращивания зерна прямо посреди пустыни. Находка охватывает площадь в 11 тысяч футбольных полей.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Археология и древняя история не относятся к инновациям, инженерии будущего, медицине или стартапам.\"}",
+      "cached_at": "2026-12-24T13:01:15+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 282,
-      "estimated_minutes": 282
+      "runs": 283,
+      "estimated_minutes": 283
     }
   }
 }
