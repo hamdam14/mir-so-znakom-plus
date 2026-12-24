@@ -2669,6 +2669,36 @@
       "event_date": "2026-12-24",
       "editorial_score": 9.5,
       "editorial_notes": ""
+    },
+    {
+      "id": "e0b42df75a645d1d",
+      "idempotency_key": "a66b79c4750df25a0d441ca2",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nРазработчик научил домашнего робота понимать естественную речь и самостоятельно планировать уборку. Ранее машина выполняла только жестко прописанные алгоритмы, но теперь разбивает задачу вроде «принеси бокорезы» на цепочку действий. Робот на базе Raspberry Pi и Jetson Orin использует стереокамеру для ориентации в пространстве. Проект проходит тестирование в домашних условиях.\n\nИсточник: https://habr.com/ru/articles/1124462",
+      "source_url": "https://habr.com/ru/articles/1124462/?utm_campaign=1124462&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "49de7180600a326e",
+      "title": "Jeweler: как я за год собрал домашнего робота с манипулятором, который сам убирает вещи. Часть 3",
+      "quality_score": 84.0,
+      "significance_score": 64.3,
+      "interest_score": 82.3,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-24T05:16:46+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "3ccae832bb40ac80f4ca246b8c7f1e76",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Робототехника",
+      "event_date": "2026-12-24",
+      "editorial_score": 8.4,
+      "editorial_notes": ""
     }
   ]
 }

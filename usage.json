@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259
-    },
     "2026-12-24": {
-      "threads_publish_calls": 4,
       "threads_read_calls": 41,
-      "llm_output_tokens": 9557,
       "llm_cache_hits": 0,
+      "llm_requests": 37,
       "quota_pauses": 0,
-      "llm_input_tokens": 39058,
-      "llm_requests": 34
+      "threads_publish_calls": 4,
+      "llm_output_tokens": 10291,
+      "llm_input_tokens": 43003
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798
     },
     "2026-12-22": {
-      "threads_publish_calls": 28,
       "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
       "llm_cache_hits": 274,
+      "llm_requests": 81,
       "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685
     }
   },
   "llm_cache": {
@@ -1849,12 +1849,24 @@
     "c7ea92a8ddce208ce356594fce6c4654": {
       "value": "[\n  {\n    \"id\": \"75908c50afe1fdbb\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка итогов года и промо-материал, не несущий практической ценности или конкретной новости.\"\n  }\n]",
       "cached_at": "2026-12-24T05:01:18+00:00"
+    },
+    "0fafaad644cb6c2360afac0483b93848": {
+      "value": "[\n  {\n    \"id\": \"7bec92e1fd8b0d0a\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тема социального неравенства и профсоюзных споров не соответствует позитивной повестке медиа.\"\n  },\n  {\n    \"id\": \"49de7180600a326e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"личный проект энтузиаста, не промышленное решение\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"54963748eb8e71dc\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 15,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"материал представляет собой рефлексию о прогнозах, не является самостоятельным новостным событием.\"\n  }\n]",
+      "cached_at": "2026-12-24T05:16:20+00:00"
+    },
+    "c28cea380996840f45dd03a6de4643d1": {
+      "value": "{\"text\": \"Энтузиаст научил домашнего робота понимать естественную речь и самостоятельно планировать уборку. Ранее машина умела выполнять только жестко прописанные алгоритмы, но теперь она разбивает задачу вроде «принеси бокорезы» на цепочку действий.\\n\\nРобот на базе Raspberry Pi и Jetson Orin использует стереокамеру для ориентации в пространстве. Это частная разработка, существующая в единственном экземпляре, которая сейчас проходит этап тестирования в домашних условиях.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T05:16:33+00:00"
+    },
+    "60c75b5a060ef9826473ec806e0fb36f": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-24\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Робототехника\",\n  \"corrected_text\": \"Разработчик научил домашнего робота понимать естественную речь и самостоятельно планировать уборку. Ранее машина выполняла только жестко прописанные алгоритмы, но теперь разбивает задачу вроде «принеси бокорезы» на цепочку действий. Робот на базе Raspberry Pi и Jetson Orin использует стереокамеру для ориентации в пространстве. Проект проходит тестирование в домашних условиях.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T05:16:46+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 251,
-      "estimated_minutes": 251
+      "runs": 252,
+      "estimated_minutes": 252
     }
   }
 }
