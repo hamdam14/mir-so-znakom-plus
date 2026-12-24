@@ -49688,6 +49688,79 @@
       "published_at": "2026-12-24T22:00:00+00:00",
       "fetched_at": "2026-12-24T22:16:01+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "dd3457080a785eb1": {
+      "id": "dd3457080a785eb1",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект blazickjp/arxiv-mcp-server: A local MCP server for agent literature work. Original-LaTeX section reads, BibTeX from arXiv metadata, and topic watche",
+      "canonical_url": "https://github.com/blazickjp/arxiv-mcp-server",
+      "content_hash": "a0055c6e5857e7959d20cc54479425b3",
+      "simhash": 2831548688555382270,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "blazick",
+        "arxiv",
+        "mcp",
+        "server",
+        "local",
+        "agent",
+        "literat",
+        "work",
+        "origina",
+        "latex",
+        "section",
+        "reads",
+        "bibtex",
+        "metadat",
+        "topic",
+        "watche",
+        "репозит",
+        "github",
+        "3358",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "apache",
+        "описани",
+        "watches",
+        "papers",
+        "stay",
+        "disk",
+        "search"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T22:29:47+00:00",
+      "fetched_at": "2026-12-24T22:31:03+00:00",
+      "status": "rejected:below_threshold(q=53.8,s=41.0,i=69.5)"
+    },
+    "9f0f6a6db3eeadec": {
+      "id": "9f0f6a6db3eeadec",
+      "source_id": "hacker_news_api",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "canonical_url": "https://adam.am/saysans",
+      "content_hash": "f8f3462e23ed28d48c5562d1fd089ed7",
+      "simhash": 10096243861598008330,
+      "tokens": [
+        "show",
+        "say",
+        "sans",
+        "see",
+        "english",
+        "sounds",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "125",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T20:34:29+00:00",
+      "fetched_at": "2026-12-24T22:31:03+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -51086,7 +51159,9 @@
     "https://bbc.co.uk/news/videos/cm5yyx78dqego?at_campaign=rss&at_medium=RSS": "7b3f4d2c9176c5ff",
     "https://github.com/civitai/civitai": "f41f233627e1a446",
     "https://bbc.co.uk/news/articles/c96228krg7leo?at_campaign=rss&at_medium=RSS": "194da36f0c0461c3",
-    "https://newatlas.com/tiny-houses/upgraded-prototype-20-dragon-tiny-homes": "f76bd2945f968fed"
+    "https://newatlas.com/tiny-houses/upgraded-prototype-20-dragon-tiny-homes": "f76bd2945f968fed",
+    "https://github.com/blazickjp/arxiv-mcp-server": "dd3457080a785eb1",
+    "https://adam.am/saysans": "9f0f6a6db3eeadec"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -52484,6 +52559,8 @@
     "2e441c38bfd3ac59262561111abfb8ae": "7b3f4d2c9176c5ff",
     "83e8ddc48b69bb1fbbcd36decfe0303d": "f41f233627e1a446",
     "2fddf5b841860ccd2171ee0bb0aab48a": "194da36f0c0461c3",
-    "60878495a664a63291abbcf28cfb60d3": "f76bd2945f968fed"
+    "60878495a664a63291abbcf28cfb60d3": "f76bd2945f968fed",
+    "a0055c6e5857e7959d20cc54479425b3": "dd3457080a785eb1",
+    "f8f3462e23ed28d48c5562d1fd089ed7": "9f0f6a6db3eeadec"
   }
 }
