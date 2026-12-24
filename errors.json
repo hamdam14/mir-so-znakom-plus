@@ -1,13 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-22T08:01:13+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 43 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-22T08:16:03+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2091,13 @@
       "component": "collector",
       "severity": "warning",
       "message": "Источник robot_report (The Robot Report) недоступен 273 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-24T16:30:59+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 274 раз(а) подряд: HTTP 403",
       "details": {}
     }
   ]

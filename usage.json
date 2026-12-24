@@ -1,40 +1,40 @@
 {
   "daily": {
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12
+    },
     "2026-12-24": {
+      "llm_requests": 177,
+      "llm_input_tokens": 228410,
+      "threads_publish_calls": 34,
+      "threads_read_calls": 109,
+      "llm_output_tokens": 51108,
       "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_requests": 176,
-      "threads_read_calls": 105,
-      "llm_input_tokens": 226438,
-      "llm_output_tokens": 50152
+      "llm_cache_hits": 0
     },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
       "llm_requests": 151,
-      "threads_read_calls": 38,
       "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50
     },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
       "llm_requests": 81,
-      "threads_read_calls": 85,
       "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -2417,12 +2417,16 @@
     "ec6ffa8812b77f541faba71556491eae": {
       "value": "[\n  {\n    \"id\": \"58665140b2cf1737\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9e6969ac15842ef4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 60,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Теоретическое исследование и анализ данных\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dc45029852504239\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 67,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2190b978b1653938\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Фундаментальное неврологическое исследование\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b70fb8ddabbe2938\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"83d80458e646b313\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это анонс локального мероприятия и встречи креаторов, не подходит по формату для широкой аудитории\"\n  },\n  {\n    \"id\": \"6534b240f326de51\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 55,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"38ffe67de510e4d3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 88,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Требуется подтверждение масштабного внедрения\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"267f5f9fa8e196f9\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективный блог-пост с личным тестированием моделей, недостаточно новостного повода\"\n  },\n  {\n    \"id\": \"f84559c3ad93eb8d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мнение-колонка об итогах года, содержащая излишне негативный и тревожный оттенок\"\n  }\n]",
       "cached_at": "2026-12-24T16:16:10+00:00"
+    },
+    "acc703ef6933d33f118e87feea53bac9": {
+      "value": "[\n  {\n    \"id\": \"1365c1be442cb6b3\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о том, как раковые клетки сопротивляются лечению, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"58665140b2cf1737\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9e6969ac15842ef4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 65,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Теоретическое исследование и анализ данных.\"\n  },\n  {\n    \"id\": \"dc45029852504239\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2190b978b1653938\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 72,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b70fb8ddabbe2938\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8bcb6ab24e37989c\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 60,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Регулирование психоделических препаратов и потенциальное одобрение FDA — слишком специфическая медицинская тема с неопределенным статусом.\"\n  },\n  {\n    \"id\": \"d4deaa57d91000e8\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"70814b7a4663cd45\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a0b46fcdc830923a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T16:31:06+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 296,
-      "estimated_minutes": 296
+      "runs": 297,
+      "estimated_minutes": 297
     }
   }
 }

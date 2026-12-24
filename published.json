@@ -1150,6 +1150,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "6542b8a7a4147ceb",
+      "idempotency_key": "47236700e5c0068010b0794b",
+      "media_id": "18141436423738081",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhVoyErEfCY",
+      "rubric": "good_news",
+      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+      "text": "🌍 Хорошие новости\n\nТрое заключенных по дороге на работу заметили дым и бросились в горящий дом. Они вынесли двух и четырехлетнего ребенка вместе с бабушкой, а замерзающим детям отдали свои толстовки.\n\nМужчины отбывают наказание за мелкие правонарушения в окружном центре Логана.\n\nИсточник: https://goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home",
+      "source_url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-24T16:31:16+00:00",
+      "published_local_hour": 19,
+      "format_name": "contrast_progress",
+      "content_hash": "fa2fd9681271ff658fe727ad0ca4cc9d",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1427,6 +1447,12 @@
       "media_id": "17982375398931411",
       "published_at": "2026-12-24T15:46:16+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "47236700e5c0068010b0794b": {
+      "media_id": "18141436423738081",
+      "published_at": "2026-12-24T16:31:16+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
