@@ -1070,6 +1070,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "591cd9e8ba0d62ef",
+      "idempotency_key": "e4bef12b134ce74212ec62dc",
+      "media_id": "17919181545477062",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhVIQXVG8j0",
+      "rubric": "good_news",
+      "title": "From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors",
+      "text": "🌍 Хорошие новости\n\nПять филиппинских экостартапов отобрали для программы поддержки океанической экономики. Проекты занимаются дайвингом с акулами и переработкой пластика.\n\nИх подготовят к встрече с инвесторами для привлечения финансирования. Всего отбор прошли 5 компаний из 79 претендентов при поддержке UNDP и Канады.\n\nИсточник: https://happyeconews.com/philippine-blue-economy-enterprises",
+      "source_url": "https://happyeconews.com/philippine-blue-economy-enterprises/",
+      "source_name": "Happy Eco News",
+      "published_at": "2026-12-24T11:47:04+00:00",
+      "published_local_hour": 14,
+      "format_name": "fact_story",
+      "content_hash": "9b09e8c351ac6e4ec42427176871192d",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1323,6 +1343,12 @@
       "media_id": "18125469632466526",
       "published_at": "2026-12-24T10:46:24+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "e4bef12b134ce74212ec62dc": {
+      "media_id": "17919181545477062",
+      "published_at": "2026-12-24T11:47:04+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }

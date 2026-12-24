@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685
-    },
     "2026-12-24": {
-      "threads_publish_calls": 20,
-      "quota_pauses": 0,
-      "llm_output_tokens": 26122,
-      "threads_read_calls": 74,
       "llm_cache_hits": 0,
-      "llm_requests": 101,
-      "llm_input_tokens": 120855
+      "llm_input_tokens": 126534,
+      "threads_read_calls": 78,
+      "threads_publish_calls": 22,
+      "llm_output_tokens": 27097,
+      "llm_requests": 105,
+      "quota_pauses": 0
     },
     "2026-12-22": {
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
       "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
       "llm_requests": 81,
-      "llm_input_tokens": 118275
+      "quota_pauses": 0
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "quota_pauses": 33
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "quota_pauses": 466
     }
   },
   "llm_cache": {
@@ -2117,12 +2117,28 @@
     "93a48289ac0d5b4cacc8fa63af3e4103": {
       "value": "[\n  {\n    \"id\": \"acb2f8b953006736\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это рекламная или промо-подсказка стороннего сервиса (Raindrop.io), а не масштабное научно-технологическое событие.\"\n  },\n  {\n    \"id\": \"91ac3d04ca5968f2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективная колонка/размышление автора, а не конкретная новость или прорыв в ИИ.\"\n  },\n  {\n    \"id\": \"89e0d4df36e2b6dc\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Просто подборка документальных фильмов о дизайне, не подходит по тематике под науку, технологии и созидание.\"\n  },\n  {\n    \"id\": \"c4ad700c2cd0d783\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 15,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Развлекательный пост про вирусный промпт, нет практической или научной ценности.\"\n  },\n  {\n    \"id\": \"fd73e448820056f7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзорная статья-мнение о работе с ИИ, слишком размытый формат без единого четкого информационного повода.\"\n  },\n  {\n    \"id\": \"fe987241f2d557f4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Байтовая история с Reddit про пьяного пользователя и ИИ, не подходит по формату для качественного медиа.\"\n  },\n  {\n    \"id\": \"fa7e04c0ff2f87f6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 15,\n    \"interest\": 25,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Эмоциональный пост о личных отказах от подписок и проблемах с верификацией (KYC), малоинтересно широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-24T11:31:08+00:00"
+    },
+    "d295761144371e520c2ad7bef932f2b4": {
+      "value": "[\n  {\n    \"id\": \"bef854445c3b81ed\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"86e02d43bded0666\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Коммерческая расписание-информация о магазинах, не подходит под тематику медиа.\"\n  },\n  {\n    \"id\": \"ed3bc10ddda97870\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о введении ограничений и требований аккаунта, не несет позитивного технологического прорыва.\"\n  },\n  {\n    \"id\": \"d0c4a37c31fac6ac\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"969d6d2f2f0fb556\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T11:46:35+00:00"
+    },
+    "e38140fd8e72375cc2514ab8c3018e89": {
+      "value": "{\"text\": \"Самая большая суперлуна 2026 года взошла над планетой в декабре. Холодная луна осветила ночное небо, а фотографы со всего мира запечатлели редкое небесное явление.\\n\\nМаксимальное сближение Луны с Землей сделало спутник визуально ярче и крупнее обычного.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Это красивое природное явление, но у него нет конкретного положительного результата для людей или природы (спасение, улучшение жизни, научное достижение), поэтому новость не подходит под жесткие критерии рубрики.\"}",
+      "cached_at": "2026-12-24T11:46:41+00:00"
+    },
+    "9048e0f3d7b7daa4697c07ac944d6185": {
+      "value": "{\"text\": \"Разработчик перенес локальную языковую модель BlueTTS прямо на смартфоны через Android-движок BlueVoice TTS. Синтез речи работает без отправки данных на сервер и оплаты API-запросов.\\n\\nПервые тесты на процессоре и через ускорение NNAPI показали стабильную работу на мобильных устройствах без привязки к облачным сервисам.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T11:46:47+00:00"
+    },
+    "0b4d2e99a32fa67c069ab25944269eb9": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 7}, \"reject_reason\": \"Материал основан на личном опыте разработчика (pet-project), адаптирующего чужую модель для личных нужд, что не дотягивает до уровня значимых новостей ИИ для широкой аудитории.\"}",
+      "cached_at": "2026-12-24T11:46:52+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 277,
-      "estimated_minutes": 277
+      "runs": 278,
+      "estimated_minutes": 278
     }
   }
 }
