@@ -40560,6 +40560,68 @@
       "published_at": "2026-12-23T18:20:09+00:00",
       "fetched_at": "2026-12-24T08:46:08+00:00",
       "status": "rejected:Слишком узкоспециализированный продукт (обсуждение на Product Hunt без развернутого релиза для широкой аудитории)."
+    },
+    "8ae3ff25bb1a4242": {
+      "id": "8ae3ff25bb1a4242",
+      "source_id": "product_hunt",
+      "title": "Flights by The Weather Channel",
+      "canonical_url": "https://producthunt.com/products/flights-by-the-weather-channel",
+      "content_hash": "5e86caf46d4d42c93749f8c6b0b54d7b",
+      "simhash": 16899170917379360837,
+      "tokens": [
+        "flights",
+        "weather",
+        "channel",
+        "know",
+        "flight",
+        "late",
+        "only",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-23T18:15:22+00:00",
+      "fetched_at": "2026-12-24T09:01:04+00:00",
+      "status": "rejected:Это промо-анонс коммерческого продукта или релиза, мало значимости для широкой аудитории"
+    },
+    "76d1acb966b13001": {
+      "id": "76d1acb966b13001",
+      "source_id": "happy_eco_news",
+      "title": "From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors",
+      "canonical_url": "https://happyeconews.com/philippine-blue-economy-enterprises",
+      "content_hash": "9b09e8c351ac6e4ec42427176871192d",
+      "simhash": 10846680893452628326,
+      "tokens": [
+        "shark",
+        "dives",
+        "plastic",
+        "credits",
+        "five",
+        "philipp",
+        "blue",
+        "economy",
+        "enterpr",
+        "prepare",
+        "meet",
+        "investo",
+        "happy",
+        "eco",
+        "get",
+        "boost",
+        "rare",
+        "undp",
+        "canada",
+        "select",
+        "ocean",
+        "friendl",
+        "busines",
+        "applica",
+        "prog"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-24T09:00:00+00:00",
+      "fetched_at": "2026-12-24T09:01:03+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -41728,7 +41790,9 @@
     "https://habr.com/ru/companies/rubytech/articles/1124100": "71befe13cc851b99",
     "https://naked-science.ru/article/column/mutatsiya-v-zagadochnom-fermente": "36875594cf2409b0",
     "https://habr.com/ru/articles/1124546": "cd536c1ed516c1b4",
-    "https://producthunt.com/products/railway-2": "6a1226c7c11879a0"
+    "https://producthunt.com/products/railway-2": "6a1226c7c11879a0",
+    "https://producthunt.com/products/flights-by-the-weather-channel": "8ae3ff25bb1a4242",
+    "https://happyeconews.com/philippine-blue-economy-enterprises": "76d1acb966b13001"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -42896,6 +42960,8 @@
     "de690484ee1f79142cedf703219f5557": "71befe13cc851b99",
     "dc6bc4e5c99397105701ff3cf18afb19": "36875594cf2409b0",
     "1a60d6cdf03042675bfaacb40364674d": "cd536c1ed516c1b4",
-    "dacca28dde0f0997405697dc8f9ce8e1": "6a1226c7c11879a0"
+    "dacca28dde0f0997405697dc8f9ce8e1": "6a1226c7c11879a0",
+    "5e86caf46d4d42c93749f8c6b0b54d7b": "8ae3ff25bb1a4242",
+    "9b09e8c351ac6e4ec42427176871192d": "76d1acb966b13001"
   }
 }

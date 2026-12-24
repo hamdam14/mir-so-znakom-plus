@@ -2849,6 +2849,36 @@
       "event_date": "2026-12-23",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "591cd9e8ba0d62ef",
+      "idempotency_key": "e4bef12b134ce74212ec62dc",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nПять филиппинских экостартапов отобрали для программы поддержки океанической экономики. Проекты занимаются дайвингом с акулами и переработкой пластика.\n\nИх подготовят к встрече с инвесторами для привлечения финансирования. Всего отбор прошли 5 компаний из 79 претендентов при поддержке UNDP и Канады.\n\nИсточник: https://happyeconews.com/philippine-blue-economy-enterprises",
+      "source_url": "https://happyeconews.com/philippine-blue-economy-enterprises/",
+      "source_name": "Happy Eco News",
+      "source_item_id": "76d1acb966b13001",
+      "title": "From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors",
+      "quality_score": 86.7,
+      "significance_score": 70.1,
+      "interest_score": 70.8,
+      "format_name": "fact_story",
+      "created_at": "2026-12-24T09:01:11+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "9b09e8c351ac6e4ec42427176871192d",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2026-12-24",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }

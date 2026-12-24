@@ -3,38 +3,38 @@
     "2026-12-21": {
       "llm_requests": 151,
       "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
       "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33
+      "llm_cache_hits": 50
     },
     "2026-12-23": {
       "llm_requests": 259,
       "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
       "threads_publish_calls": 26,
       "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466
+      "llm_cache_hits": 12
     },
     "2026-12-22": {
       "llm_requests": 81,
       "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
       "threads_publish_calls": 28,
       "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0
+      "llm_cache_hits": 274
     },
     "2026-12-24": {
-      "llm_requests": 68,
-      "llm_input_tokens": 78817,
+      "llm_requests": 71,
+      "llm_input_tokens": 82657,
+      "quota_pauses": 0,
+      "llm_output_tokens": 18092,
       "threads_publish_calls": 14,
       "threads_read_calls": 63,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 17467,
-      "quota_pauses": 0
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -1985,12 +1985,24 @@
     "ea5099d3dcb0a153159cf100c43ae165": {
       "value": "[\n  {\n    \"id\": \"cd536c1ed516c1b4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 15,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личные размышления автора и обсуждение организационных писем, нет конкретного полезного или технологического события.\"\n  },\n  {\n    \"id\": \"6a1226c7c11879a0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Узкоспециализированный инструмент для разработчиков\",\n    \"reject_reason\": \"Слишком узкоспециализированный продукт (обсуждение на Product Hunt без развернутого релиза для широкой аудитории).\"\n  }\n]",
       "cached_at": "2026-12-24T08:46:18+00:00"
+    },
+    "7fb98fc63ca0ef71b8940b18cfbf25cf": {
+      "value": "[\n  {\n    \"id\": \"76d1acb966b13001\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8ae3ff25bb1a4242\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это промо-анонс коммерческого продукта или релиза, мало значимости для широкой аудитории\"\n  },\n  {\n    \"id\": \"5d71ff8cca7205f3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструмент для разработчиков\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T09:01:08+00:00"
+    },
+    "7a09ee8202729216d54069d4947978e7": {
+      "value": "{\"text\": \"Пять филиппинских экостартапов отобрали для программы поддержки океанической экономики.\\n\\nПроекты занимаются дайвингом с акулами и переработкой пластика. Их подготовят к встрече с инвесторами для привлечения финансирования.\\n\\nВсего отбор прошли 5 компаний из 79 претендентов.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T09:01:09+00:00"
+    },
+    "ec25523b109c88e49c0fc49515f6e1b8": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Пять филиппинских экостартапов отобрали для программы поддержки океанической экономики. Проекты занимаются дайвингом с акулами и переработкой пластика.\\n\\nИх подготовят к встрече с инвесторами для привлечения финансирования. Всего отбор прошли 5 компаний из 79 претендентов при поддержке UNDP и Канады.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T09:01:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 266,
-      "estimated_minutes": 266
+      "runs": 267,
+      "estimated_minutes": 267
     }
   }
 }
