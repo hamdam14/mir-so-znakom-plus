@@ -38993,6 +38993,56 @@
       "published_at": "2026-12-24T05:18:13+00:00",
       "fetched_at": "2026-12-24T05:31:04+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "a542236cb1dc2022": {
+      "id": "a542236cb1dc2022",
+      "source_id": "habr_ai",
+      "title": "Новые нейросети: сокращаем веса, оживляем нейроны и квантуем без проблем",
+      "canonical_url": "https://habr.com/ru/articles/1124388",
+      "content_hash": "7d6d50d0e82e2199a5b0484a0d3219df",
+      "simhash": 10357875798346204818,
+      "tokens": [
+        "нейросе",
+        "сокраща",
+        "веса",
+        "оживляе",
+        "нейроны",
+        "квантуе",
+        "проблем",
+        "последн",
+        "десять",
+        "лет",
+        "глубоко",
+        "обучени",
+        "держитс",
+        "связке",
+        "softmax",
+        "relu",
+        "gelu",
+        "layerno",
+        "платит",
+        "гигабай",
+        "лишних",
+        "весов",
+        "поломка",
+        "битном",
+        "квантов",
+        "этом",
+        "посте",
+        "краткий",
+        "обзор",
+        "нового",
+        "вариаци",
+        "подхода",
+        "сети",
+        "кирхгоф",
+        "которог",
+        "кла"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T05:46:01+00:00",
+      "fetched_at": "2026-12-24T05:46:06+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -40120,7 +40170,8 @@
     "https://sifted.eu/articles/european-tech-predictions-for-2026-review": "54963748eb8e71dc",
     "https://habr.com/ru/articles/1124462": "49de7180600a326e",
     "https://habr.com/ru/articles/1123312": "f1adcc20727eb435",
-    "https://newatlas.com/technology/food-scraps-fungi-build-homes-martians": "2615421f3f445fa7"
+    "https://newatlas.com/technology/food-scraps-fungi-build-homes-martians": "2615421f3f445fa7",
+    "https://habr.com/ru/articles/1124388": "a542236cb1dc2022"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -41247,6 +41298,7 @@
     "f660488636f158a2f8920f2b7f78c2c1": "54963748eb8e71dc",
     "3ccae832bb40ac80f4ca246b8c7f1e76": "49de7180600a326e",
     "833877947ea1da5f47ef510c997d6ed0": "f1adcc20727eb435",
-    "96088aa1474a529ab7cfd9bc876f40aa": "2615421f3f445fa7"
+    "96088aa1474a529ab7cfd9bc876f40aa": "2615421f3f445fa7",
+    "7d6d50d0e82e2199a5b0484a0d3219df": "a542236cb1dc2022"
   }
 }
