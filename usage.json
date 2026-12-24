@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275
-    },
     "2026-12-21": {
-      "llm_requests": 151,
       "quota_pauses": 33,
-      "threads_publish_calls": 14,
       "llm_output_tokens": 38160,
       "threads_read_calls": 38,
+      "threads_publish_calls": 14,
       "llm_cache_hits": 50,
-      "llm_input_tokens": 201798
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
     },
     "2026-12-24": {
-      "llm_requests": 109,
       "quota_pauses": 0,
+      "llm_output_tokens": 29173,
+      "threads_read_calls": 79,
       "threads_publish_calls": 22,
-      "llm_output_tokens": 28335,
-      "threads_read_calls": 78,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 131999
+      "llm_input_tokens": 137015,
+      "llm_requests": 113
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259
     }
   },
   "llm_cache": {
@@ -2149,12 +2149,28 @@
     "20ec562f9536b21dad4089d82092449e": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Разработчики внедрили LLM-агента для поддержки B2B-платформы микромобильности в Telegram. Бот автоматически заводит обращения из чатов, собирает логи через MCP-сервер и готовит черновик ответа вместе с вердиктом за пару минут.\\n\\nЗа первый месяц работы система обработала 52 обращения, значительно сократив время инженеров на ручной сбор технического контекста.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-24T12:16:18+00:00"
+    },
+    "a28eafa1f03480f2b317a1b0c61cb1ef": {
+      "value": "[\n  {\n    \"id\": \"5c65008ed412bcdd\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о связи показателей крови с депрессией при волчанке не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"d0ed8e7aefbb7006\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dcc0ae41dba2bdcf\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная тема о проблемах с вымышленными ссылками и ошибках нейросетей в науке.\"\n  },\n  {\n    \"id\": \"e959ca388361cf3d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T12:31:12+00:00"
+    },
+    "9d6ce99857da1b1e91c2b7e2d1d52e2b": {
+      "value": "{\"text\": \"Nvidia официально объявила о переходе в статус разработчика передовых языковых моделей. Компания планирует создавать собственные базовые системы наряду с выпуском ускорителей.\\n\\nПервые релизы обещают представить уже в следующем году.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Мало конкретных данных об инструменте для практики, больше похоже на стратегическое заявление компании.\"}",
+      "cached_at": "2026-12-24T12:31:14+00:00"
+    },
+    "b2a3d40dbfed0af48ecd4a3b48de6582": {
+      "value": "{\"text\": \"Специалисты Positive Technologies научили ИИ-агентов разбирать инциденты безопасности с помощью протокола MCP. Агенты собирают данные из песочницы и почтовых фильтров по обычному текстовому запросу.\\n\\nИнструмент автоматически находит причины блокировки писем и срабатывания защитных механизмов, избавляя аналитиков от ручного поиска по логам.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T12:31:18+00:00"
+    },
+    "5e3e0fd31f7034a01598408d94d2880e": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Источник представляет собой обзорную статью-кейс от экспертов компании, а не конкретный свежий релиз продукта или научное открытие. Событие описано в формате описания подхода и технологии, что больше подходит для технического блога, а не для новостной рубрики об ИИ.\"}",
+      "cached_at": "2026-12-24T12:31:22+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 280,
-      "estimated_minutes": 280
+      "runs": 281,
+      "estimated_minutes": 281
     }
   }
 }

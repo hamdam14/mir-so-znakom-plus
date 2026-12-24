@@ -3021,7 +3021,7 @@
       "published_at": null,
       "content_hash": "7dfd8d6d69b0715a1405e767cc6ee9dd",
       "attempts": 0,
-      "last_error": "",
+      "last_error": "Достигнут лимит публикаций Threads за 24 часа (20/20)",
       "is_sponsored": false,
       "disclosure_label": "",
       "partner_id": null,
