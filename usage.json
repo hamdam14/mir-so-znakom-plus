@@ -2,39 +2,39 @@
   "daily": {
     "2026-12-21": {
       "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33
     },
     "2026-12-23": {
       "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
       "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-24": {
-      "llm_requests": 67,
-      "threads_read_calls": 63,
-      "llm_output_tokens": 17213,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 14,
-      "quota_pauses": 0,
-      "llm_input_tokens": 78034
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466
     },
     "2026-12-22": {
       "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0
+    },
+    "2026-12-24": {
+      "llm_requests": 68,
+      "llm_input_tokens": 78817,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 63,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 17467,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -1981,12 +1981,16 @@
     "5b4d89a14856af7a7aa5199f18695ca5": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал представляет собой обзор дискуссии с конференции без готового завершенного результата или прорывного продуктового релиза. Событие носит обсужденческий, а не измеримый результативный характер, что нарушает требования к жесткой новизне и конкретике для инноваций.\"}",
       "cached_at": "2026-12-24T08:31:18+00:00"
+    },
+    "ea5099d3dcb0a153159cf100c43ae165": {
+      "value": "[\n  {\n    \"id\": \"cd536c1ed516c1b4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 15,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личные размышления автора и обсуждение организационных писем, нет конкретного полезного или технологического события.\"\n  },\n  {\n    \"id\": \"6a1226c7c11879a0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Узкоспециализированный инструмент для разработчиков\",\n    \"reject_reason\": \"Слишком узкоспециализированный продукт (обсуждение на Product Hunt без развернутого релиза для широкой аудитории).\"\n  }\n]",
+      "cached_at": "2026-12-24T08:46:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 265,
-      "estimated_minutes": 265
+      "runs": 266,
+      "estimated_minutes": 266
     }
   }
 }
