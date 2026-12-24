@@ -2879,6 +2879,36 @@
       "event_date": "2026-12-24",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "9d5b97c267eff5f8",
+      "idempotency_key": "04c24203ead34df6f6f36872",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nИнженеры из Массачусетского технологического института предложили превращать пластиковый мусор в пищевые ингредиенты. На лабораторном этапе полимеры расщепляют на молекулы, которые служат питательной средой для полезных микроорганизмов. В США ежегодно производят более 40 миллионов тонн пластиковых отходов, и новый метод может стать способом их переработки. Технология находится на стадии ранних экспериментов.\n\nИсточник: https://phys.org/news/2026-12-plastic-food-ingredients.html",
+      "source_url": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
+      "source_name": "Phys.org — Biology & Nature",
+      "source_item_id": "0c10416a9f88913a",
+      "title": "An unlikely transformation: Turning plastic waste into food ingredients",
+      "quality_score": 90.0,
+      "significance_score": 79.5,
+      "interest_score": 83.6,
+      "format_name": "future_shift",
+      "created_at": "2026-12-24T10:01:25+00:00",
+      "status": "published",
+      "creation_id": "18103080506139099",
+      "published_media_id": "18144169744714526",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhU8L78lqUM",
+      "published_at": "2026-12-24T10:01:31+00:00",
+      "content_hash": "1e1d6dfe1dcbd1eb9a12ad99385d33bf",
+      "attempts": 1,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2026-12-24",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

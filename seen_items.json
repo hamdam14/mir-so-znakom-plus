@@ -41078,6 +41078,87 @@
       "published_at": "2026-12-24T09:42:32+00:00",
       "fetched_at": "2026-12-24T09:46:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "7509b9b0e4fdfa93": {
+      "id": "7509b9b0e4fdfa93",
+      "source_id": "habr_ai",
+      "title": "Смешанное квантование в условиях ограничений на бортовом нейронном процессоре (NPU)",
+      "canonical_url": "https://habr.com/ru/companies/navio/articles/1124596",
+      "content_hash": "1579c2e38d76511b3f0f917ada176c94",
+      "simhash": 14639418874460614066,
+      "tokens": [
+        "смешанн",
+        "квантов",
+        "условия",
+        "огранич",
+        "бортово",
+        "нейронн",
+        "процесс",
+        "npu",
+        "привет",
+        "команда",
+        "встроен",
+        "искусст",
+        "интелле",
+        "edge",
+        "navio",
+        "занимае",
+        "оптимиз",
+        "произво",
+        "стека",
+        "автоном",
+        "транспо",
+        "нейросе",
+        "автомоб",
+        "считают",
+        "борту",
+        "облаке",
+        "каждой",
+        "модели",
+        "конвейе",
+        "есть"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T09:49:00+00:00",
+      "fetched_at": "2026-12-24T10:01:08+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "0c10416a9f88913a": {
+      "id": "0c10416a9f88913a",
+      "source_id": "phys_biology",
+      "title": "An unlikely transformation: Turning plastic waste into food ingredients",
+      "canonical_url": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
+      "content_hash": "1e1d6dfe1dcbd1eb9a12ad99385d33bf",
+      "simhash": 17498036431327490621,
+      "tokens": [
+        "unlikel",
+        "transfo",
+        "turning",
+        "plastic",
+        "waste",
+        "food",
+        "ingredi",
+        "every",
+        "year",
+        "united",
+        "states",
+        "produce",
+        "million",
+        "metric",
+        "tons",
+        "team",
+        "mit",
+        "enginee",
+        "wants",
+        "turn",
+        "some",
+        "somethi",
+        "eaten"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-24T10:00:01+00:00",
+      "fetched_at": "2026-12-24T10:01:06+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -42259,7 +42340,9 @@
     "https://github.com/oblien/openship": "a27091c84f724bd3",
     "https://habr.com/ru/companies/oleg-bunin/articles/1123638": "d2971f394b50465e",
     "https://habr.com/ru/articles/1122958": "20b93cabbe05b17f",
-    "https://habr.com/ru/articles/1124592": "5b68500a6ff71af2"
+    "https://habr.com/ru/articles/1124592": "5b68500a6ff71af2",
+    "https://habr.com/ru/companies/navio/articles/1124596": "7509b9b0e4fdfa93",
+    "https://phys.org/news/2026-12-plastic-food-ingredients.html": "0c10416a9f88913a"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -43440,6 +43523,8 @@
     "19a9d662171f9d8e5a87905b8fe42c18": "a27091c84f724bd3",
     "94b46ca93e15e9eef82d87a0e222186a": "d2971f394b50465e",
     "ce33e2e273c12ec526181371f5d78b2b": "20b93cabbe05b17f",
-    "6b24741a90f05b5e3cd0de9158b4826a": "5b68500a6ff71af2"
+    "6b24741a90f05b5e3cd0de9158b4826a": "5b68500a6ff71af2",
+    "1579c2e38d76511b3f0f917ada176c94": "7509b9b0e4fdfa93",
+    "1e1d6dfe1dcbd1eb9a12ad99385d33bf": "0c10416a9f88913a"
   }
 }

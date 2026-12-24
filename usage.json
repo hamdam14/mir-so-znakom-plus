@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685
     },
     "2026-12-21": {
       "threads_publish_calls": 14,
       "llm_cache_hits": 50,
       "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
       "llm_output_tokens": 38160,
-      "threads_read_calls": 38
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798
     },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275
     },
     "2026-12-24": {
-      "threads_publish_calls": 16,
+      "threads_publish_calls": 18,
       "llm_cache_hits": 0,
-      "llm_requests": 78,
-      "llm_input_tokens": 91513,
+      "llm_requests": 82,
+      "llm_output_tokens": 21030,
+      "threads_read_calls": 70,
       "quota_pauses": 0,
-      "llm_output_tokens": 20320,
-      "threads_read_calls": 67
+      "llm_input_tokens": 96163
     }
   },
   "llm_cache": {
@@ -2025,12 +2025,28 @@
     "ba149104896b90b45af9c72b10d9b43b": {
       "value": "{\"text\": \"Большие наборы автотестов часто начинают тормозить разработку: вместо минут пайплайн идет сорок минут, а инженеры тратят часы на разбор упавших проверок.\\n\\nРешением становится связка умного отбора тестов по изменениям в коде, анализа падений через дифф с прошлым успешным запуском и протокола MCP для подключения ИИ-агентов к CI/CD.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Статья является аналитическим обзором практик, а не релизом конкретного ИИ-инструмента или модели.\"}",
       "cached_at": "2026-12-24T09:46:22+00:00"
+    },
+    "ec8eaf8d323746dfcf7f0f297d254ffb": {
+      "value": "[\n  {\n    \"id\": \"0c10416a9f88913a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока только лабораторный этап и концепция\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7509b9b0e4fdfa93\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"технический материал для узких специалистов\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T10:01:11+00:00"
+    },
+    "28be37dd429d46e7a8c23419855ce6a1": {
+      "value": "{\"text\": \"Команда Navio применила смешанное квантование INT8 и INT16 для нейросетей на бортовых процессорах беспилотников.\\n\\nПодход позволяет сохранить точность восприятия дороги на уровне шестнадцатибитных моделей и скорость восьмибитных вычислений без ручного перебора слоев.\\n\\nМетод уже внедрен в конвейер автономного транспорта компании.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Техническая статья для узких специалистов по оптимизации NPU, оценка ниже порога полезности для широкой аудитории\"}",
+      "cached_at": "2026-12-24T10:01:22+00:00"
+    },
+    "37ddb33eff1eee0f09ec7e55ff0ae9be": {
+      "value": "{\"text\": \"Инженеры из Массачусетса предложили превращать пластиковый мусор в пищевые ингредиенты. На лабораторном этапе полимеры расщепляют на молекулы, пригодные для питания микроорганизмов. Технология находится на стадии ранних экспериментов. В США ежегодно производят более 40 миллионов тонн пластиковых отходов.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T10:01:23+00:00"
+    },
+    "9411cff5516ecdbe36f5546dd20f809e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Инженеры из Массачусетского технологического института предложили превращать пластиковый мусор в пищевые ингредиенты. На лабораторном этапе полимеры расщепляют на молекулы, которые служат питательной средой для полезных микроорганизмов.\\n\\nВ США ежегодно производят более 40 миллионов тонн пластиковых отходов, и новый метод может стать способом их переработки. Технология находится на стадии ранних экспериментов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T10:01:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 270,
-      "estimated_minutes": 270
+      "runs": 271,
+      "estimated_minutes": 271
     }
   }
 }
