@@ -37817,6 +37817,53 @@
       "published_at": "2026-12-23T17:58:39+00:00",
       "fetched_at": "2026-12-24T00:46:16+00:00",
       "status": "rejected:Техническое расследование истории IP-адресов не несет практической ценности для широкой аудитории."
+    },
+    "569797bc2d297c9e": {
+      "id": "569797bc2d297c9e",
+      "source_id": "electrek_ev",
+      "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+      "canonical_url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap",
+      "content_hash": "14c48ba78a59cca597cec98faab15d3d",
+      "simhash": 16612670983878545931,
+      "tokens": [
+        "another",
+        "myth",
+        "busted",
+        "chinese",
+        "cars",
+        "scored",
+        "stars",
+        "euro",
+        "ncap",
+        "somewhe",
+        "guy",
+        "pit",
+        "vipers",
+        "recordi",
+        "faceboo",
+        "video",
+        "front",
+        "seat",
+        "his",
+        "pickup",
+        "claimin",
+        "evs",
+        "inheren",
+        "unsafe",
+        "unfortu",
+        "him",
+        "ninetee",
+        "models",
+        "tested",
+        "aced",
+        "brutall",
+        "demandi",
+        "saf"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-24T00:48:52+00:00",
+      "fetched_at": "2026-12-24T01:01:06+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -38912,7 +38959,8 @@
     "https://entrepreneur.com/leadership/5-holiday-stressors-your-team-brings-back-to-work-in-january-and-how-leaders-can-defuse-them": "cb2fb6faec235af4",
     "https://simonwillison.net/2026/Dec/22/llm-anthropic": "f252e1635725352f",
     "https://pagedout.institute/download/PagedOut_010.pdf": "e680ba24ebb42420",
-    "https://quin.fyi/posts/skymall.html": "b810e37cb0f20982"
+    "https://quin.fyi/posts/skymall.html": "b810e37cb0f20982",
+    "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap": "569797bc2d297c9e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -40007,6 +40055,7 @@
     "368d06176dcb1cdbeb81a89e7efcb591": "cb2fb6faec235af4",
     "a2b7a44fe4f2dfad7353b7af5d79e2d7": "f252e1635725352f",
     "31b3ad9df0bbaa68f1c50d90f59c3967": "e680ba24ebb42420",
-    "031389283f91450acac726bc5508746f": "b810e37cb0f20982"
+    "031389283f91450acac726bc5508746f": "b810e37cb0f20982",
+    "14c48ba78a59cca597cec98faab15d3d": "569797bc2d297c9e"
   }
 }

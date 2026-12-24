@@ -2579,6 +2579,36 @@
       "event_date": "2026-12-23",
       "editorial_score": 8.4,
       "editorial_notes": ""
+    },
+    {
+      "id": "317609da4d9f168a",
+      "idempotency_key": "bc4713d7c9be85faec918e3a",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nДевятнадцать новых моделей китайских электромобилей успешно прошли краш-тесты Euro NCAP, получив максимальные пять звезд. Это полностью опровергает распространенный миф о низкой безопасности машин из КНР.\n\nИнженеры испытали прочность кузова и работу систем помощи водителю. Все протестированные образцы подтвердили соответствие жестким европейским стандартам.\n\nИсточник: https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap",
+      "source_url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
+      "source_name": "Electrek (EV & Clean Energy)",
+      "source_item_id": "569797bc2d297c9e",
+      "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+      "quality_score": 90.0,
+      "significance_score": 72.4,
+      "interest_score": 79.5,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-24T01:01:34+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "14c48ba78a59cca597cec98faab15d3d",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Транспорт",
+      "event_date": "2026-12-24",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
