@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160
-    },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
       "llm_requests": 81,
       "threads_read_calls": 85,
-      "llm_output_tokens": 25930
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14
     },
     "2026-12-23": {
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
       "llm_requests": 259,
       "threads_read_calls": 100,
-      "llm_output_tokens": 79590
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26
     },
     "2026-12-24": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 6,
-      "llm_input_tokens": 44561,
-      "llm_cache_hits": 0,
-      "llm_requests": 39,
+      "llm_requests": 41,
       "threads_read_calls": 45,
-      "llm_output_tokens": 10617
+      "llm_input_tokens": 46734,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 11198,
+      "quota_pauses": 0,
+      "threads_publish_calls": 6
     }
   },
   "llm_cache": {
@@ -1869,12 +1869,20 @@
     "14d742b06118dbfdf0387b1173100223": {
       "value": "[\n  {\n    \"id\": \"a542236cb1dc2022\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"технология находится на стадии теоретического исследования и экспериментального подхода\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T05:46:19+00:00"
+    },
+    "2033c7595188918f2b44531fba39ce6b": {
+      "value": "[\n  {\n    \"id\": \"b3a9c7f0e3cf3c7b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c33d2d1964419e5d\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"новость о незаконной торговле животными является негативной повесткой\"\n  },\n  {\n    \"id\": \"811537cac44a56b2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"это просто список ссылок, а не новостное событие\"\n  },\n  {\n    \"id\": \"6c9b2f99ae9e1ae5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 60,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"проект на ранней стадии разработки, требует проверки стабильности\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T06:01:20+00:00"
+    },
+    "c0aaf8a7dba33b07f7841c4cf20d8a66": {
+      "value": "{\"text\": \"Профессия переводчика трансформируется в сторону постредактирования. Специалисты все чаще проверяют тексты, сгенерированные нейросетями, вместо самостоятельного перевода с нуля.\\n\\nРабота сместилась от ручного набора к контролю качества ИИ-результатов. Это требует навыков фактчекинга и глубокого понимания контекста, чтобы исправлять ошибки, которые все еще допускают современные языковые модели.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Новость является личным мнением и описанием процесса, а не конкретным релизом или обновлением инструмента.\"}",
+      "cached_at": "2026-12-24T06:01:34+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 254,
-      "estimated_minutes": 254
+      "runs": 255,
+      "estimated_minutes": 255
     }
   }
 }
