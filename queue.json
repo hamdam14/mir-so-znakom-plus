@@ -2699,6 +2699,36 @@
       "event_date": "2026-12-24",
       "editorial_score": 8.4,
       "editorial_notes": ""
+    },
+    {
+      "id": "c1e6fc4fb71dc3d1",
+      "idempotency_key": "b74c287224c036e8a539c760",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nООН отметила три масштабных проекта по восстановлению земель в Бразилии, Сахеле и Саудовской Аравии. Инициативы получили награды на конференции UNCCD COP17 за вклад в борьбу с деградацией почв.\n\nПлан предусматривает восстановление 5 миллионов гектаров земли к 2030 году. Реализация проектов направлена на улучшение условий жизни для миллионов местных жителей.\n\nИсточник: https://happyeconews.com/un-world-restoration-flagships-land-restoration",
+      "source_url": "https://happyeconews.com/un-world-restoration-flagships-land-restoration/",
+      "source_name": "Happy Eco News",
+      "source_item_id": "3eae2517eae0216a",
+      "title": "UN World Restoration Flagships Land Restoration Awards Honor Brazil, the Sahel, and Saudi Arabia",
+      "quality_score": 90.0,
+      "significance_score": 77.1,
+      "interest_score": 69.1,
+      "format_name": "contrast_progress",
+      "created_at": "2026-12-24T07:02:18+00:00",
+      "status": "container_created",
+      "creation_id": "18103056890139099",
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "eb5c6384a40212244a2f1a8d70fd646a",
+      "attempts": 1,
+      "last_error": "Threads API HTTP 400 (code=-1): Fatal",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2026-12-24",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

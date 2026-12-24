@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-24": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 48569,
-      "threads_publish_calls": 8,
-      "llm_cache_hits": 0,
-      "llm_requests": 43,
-      "threads_read_calls": 48,
-      "llm_output_tokens": 11653
-    },
     "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
       "quota_pauses": 466,
       "llm_input_tokens": 305685,
       "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590
+      "threads_read_calls": 100
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 12274,
+      "llm_cache_hits": 0,
+      "llm_requests": 46,
+      "quota_pauses": 0,
+      "llm_input_tokens": 52385,
+      "threads_publish_calls": 10,
+      "threads_read_calls": 51
     },
     "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
       "quota_pauses": 33,
       "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160
+      "threads_read_calls": 38
     },
     "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
       "quota_pauses": 0,
       "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
+      "threads_read_calls": 85
     }
   },
   "llm_cache": {
@@ -1885,12 +1885,24 @@
     "bf20f09a2d6c9bc0542f5dd0e6aeb2c1": {
       "value": "[\n  {\n    \"id\": \"fb93d5130bab08d8\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал носит рекламный характер и сфокусирован на инструментах для обхода ограничений, что не соответствует концепции медиа.\"\n  },\n  {\n    \"id\": \"250874d9b6ad0cd5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 5,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это художественный рассказ/блог, не несущий практической или технологической ценности.\"\n  },\n  {\n    \"id\": \"f723333f0fc0cfe4\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Учебный проект по обучению RL-агента, находится на стадии разработки.\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T06:31:20+00:00"
+    },
+    "aefbe11ca9c3296fef466165206c7631": {
+      "value": "[\n  {\n    \"id\": \"3eae2517eae0216a\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"51449bbebdcb2329\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективное мнение, отсутствие конкретных технологических событий или новостей.\"\n  }\n]",
+      "cached_at": "2026-12-24T07:01:51+00:00"
+    },
+    "3665c12605f8de8887b9fe632b79031d": {
+      "value": "{\n  \"text\": \"Раньше деградация земель в Бразилии, Сахеле и Саудовской Аравии лишала фермеров урожая и разрушала экосистемы. Теперь ООН отметила три масштабных проекта, которые меняют ситуацию.\\n\\nКоманды получили награды за восстановление почв. План предусматривает возвращение к жизни 5 миллионов гектаров земли до 2030 года, что улучшит условия жизни для миллионов местных жителей.\",\n  \"format\": \"contrast_progress\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 10,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T07:02:06+00:00"
+    },
+    "08f6eaa659dd1047f469bad9df2d0382": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-24\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"ООН отметила три масштабных проекта по восстановлению земель в Бразилии, Сахеле и Саудовской Аравии. Инициативы получили награды на конференции UNCCD COP17 за вклад в борьбу с деградацией почв.\\n\\nПлан предусматривает восстановление 5 миллионов гектаров земли к 2030 году. Реализация проектов направлена на улучшение условий жизни для миллионов местных жителей.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 10,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T07:02:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 258,
-      "estimated_minutes": 258
+      "runs": 259,
+      "estimated_minutes": 259
     }
   }
 }

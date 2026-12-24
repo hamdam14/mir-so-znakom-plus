@@ -39445,6 +39445,77 @@
       "published_at": "2026-12-24T06:17:14+00:00",
       "fetched_at": "2026-12-24T06:31:06+00:00",
       "status": "rejected:below_threshold(q=52.6,s=49.1,i=56.8)"
+    },
+    "51449bbebdcb2329": {
+      "id": "51449bbebdcb2329",
+      "source_id": "habr_ai",
+      "title": "Какие прогнозы об ИИ на 2026 год сбылись, а какие нет",
+      "canonical_url": "https://habr.com/ru/articles/1123474",
+      "content_hash": "4b541aaf38d5359ef25b120a7aa13735",
+      "simhash": 15350549254159548003,
+      "tokens": [
+        "какие",
+        "прогноз",
+        "2026",
+        "год",
+        "сбылись",
+        "нет",
+        "кажется",
+        "начали",
+        "забыват",
+        "каким",
+        "был",
+        "искусст",
+        "интелле",
+        "далеком",
+        "2023",
+        "году",
+        "развити",
+        "тогда",
+        "давали",
+        "общем",
+        "провери",
+        "спойлер",
+        "плохо",
+        "нас",
+        "убежд"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T07:01:04+00:00",
+      "fetched_at": "2026-12-24T07:01:06+00:00",
+      "status": "rejected:Субъективное мнение, отсутствие конкретных технологических событий или новостей."
+    },
+    "3eae2517eae0216a": {
+      "id": "3eae2517eae0216a",
+      "source_id": "happy_eco_news",
+      "title": "UN World Restoration Flagships Land Restoration Awards Honor Brazil, the Sahel, and Saudi Arabia",
+      "canonical_url": "https://happyeconews.com/un-world-restoration-flagships-land-restoration",
+      "content_hash": "eb5c6384a40212244a2f1a8d70fd646a",
+      "simhash": 1573359445803936164,
+      "tokens": [
+        "world",
+        "restora",
+        "flagshi",
+        "land",
+        "awards",
+        "honor",
+        "brazil",
+        "sahel",
+        "saudi",
+        "arabia",
+        "happy",
+        "eco",
+        "honored",
+        "three",
+        "initiat",
+        "unccd",
+        "cop17",
+        "committ"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-24T07:00:00+00:00",
+      "fetched_at": "2026-12-24T07:01:05+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -40582,7 +40653,9 @@
     "https://naked-science.ru/article/column/bolshe-belka": "8a55a934ed5fffb2",
     "https://habr.com/ru/articles/1124486": "fb93d5130bab08d8",
     "https://habr.com/ru/articles/1124484": "250874d9b6ad0cd5",
-    "https://habr.com/ru/articles/1124424": "f723333f0fc0cfe4"
+    "https://habr.com/ru/articles/1124424": "f723333f0fc0cfe4",
+    "https://habr.com/ru/articles/1123474": "51449bbebdcb2329",
+    "https://happyeconews.com/un-world-restoration-flagships-land-restoration": "3eae2517eae0216a"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -41719,6 +41792,8 @@
     "479acf280bb86db4986898a82ad1427a": "8a55a934ed5fffb2",
     "d046d09f4db5fd4b0701fe2e004d394f": "fb93d5130bab08d8",
     "39d4b10984af514a844fb79fab044a10": "250874d9b6ad0cd5",
-    "99ddf3609ecce6f22c50d269504be96c": "f723333f0fc0cfe4"
+    "99ddf3609ecce6f22c50d269504be96c": "f723333f0fc0cfe4",
+    "4b541aaf38d5359ef25b120a7aa13735": "51449bbebdcb2329",
+    "eb5c6384a40212244a2f1a8d70fd646a": "3eae2517eae0216a"
   }
 }

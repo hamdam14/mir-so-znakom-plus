@@ -2036,6 +2036,20 @@
       "severity": "warning",
       "message": "Источник robot_report (The Robot Report) недоступен 235 раз(а) подряд: HTTP 403",
       "details": {}
+    },
+    {
+      "timestamp": "2026-12-24T07:01:05+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 236 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-24T07:02:26+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации c1e6fc4fb71dc3d1: Threads API HTTP 400 (code=-1): Fatal",
+      "details": {}
     }
   ]
 }
