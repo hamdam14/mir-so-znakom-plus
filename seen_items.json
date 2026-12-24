@@ -49543,6 +49543,42 @@
       "published_at": "2026-12-24T21:12:24+00:00",
       "fetched_at": "2026-12-24T21:31:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "7b3f4d2c9176c5ff": {
+      "id": "7b3f4d2c9176c5ff",
+      "source_id": "bbc_science_env",
+      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "canonical_url": "https://bbc.co.uk/news/videos/cm5yyx78dqego?at_campaign=rss&at_medium=RSS",
+      "content_hash": "2e441c38bfd3ac59262561111abfb8ae",
+      "simhash": 15870738452279140996,
+      "tokens": [
+        "christm",
+        "eve",
+        "spacewa",
+        "crew",
+        "encount",
+        "repeate",
+        "problem",
+        "during",
+        "urgent",
+        "repair",
+        "meant",
+        "replace",
+        "faulty",
+        "pump",
+        "interna",
+        "space",
+        "station",
+        "iss",
+        "deraile",
+        "finicky",
+        "connect",
+        "nasa"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-24T21:34:42+00:00",
+      "fetched_at": "2026-12-24T21:45:12+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -50937,7 +50973,8 @@
     "https://techxplore.com/news/2026-12-internet-unpaid-gift-hackers-problem.html": "7a1811d7a1368895",
     "https://bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS": "5ce605f2103c6567",
     "https://bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS": "640c3f21bb3fca6d",
-    "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains": "dc761df6e4154597"
+    "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains": "dc761df6e4154597",
+    "https://bbc.co.uk/news/videos/cm5yyx78dqego?at_campaign=rss&at_medium=RSS": "7b3f4d2c9176c5ff"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -52331,6 +52368,7 @@
     "314f3913e4318b06a1a5b12a7f251718": "7a1811d7a1368895",
     "c1e99da79cff2e31fa9c60b00471bc2c": "5ce605f2103c6567",
     "180ceccfee91ade2330e11b714fe698d": "640c3f21bb3fca6d",
-    "542d8a750fcac7bc6995aaedda442e06": "dc761df6e4154597"
+    "542d8a750fcac7bc6995aaedda442e06": "dc761df6e4154597",
+    "2e441c38bfd3ac59262561111abfb8ae": "7b3f4d2c9176c5ff"
   }
 }
