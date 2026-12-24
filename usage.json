@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_input_tokens": 174022,
-      "llm_output_tokens": 36480,
-      "threads_read_calls": 93,
-      "llm_requests": 141,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50
     },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
       "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
       "llm_requests": 259,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
       "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466
+      "llm_cache_hits": 12
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
       "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
       "llm_requests": 81,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0
+      "llm_cache_hits": 274
     },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33
+    "2026-12-24": {
+      "llm_output_tokens": 37893,
+      "llm_requests": 146,
+      "quota_pauses": 0,
+      "threads_read_calls": 95,
+      "llm_input_tokens": 181552,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -2277,12 +2277,32 @@
     "696c75884ebc2aa50805a817835b5d97": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Больше половины всего интернет-трафика теперь приходится на ботов и автономных агентов. На этом фоне меняется подход к продвижению: OpenAI запустила инструмент Businesses в ChatGPT.\\n\\nОн позволяет компаниям отслеживать свою видимость в чат-ботах и привлекать клиентов с помощью ИИ. Покупатели все чаще используют агентов для поиска и сравнения продуктов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-24T13:46:12+00:00"
+    },
+    "12f859724bb7c97457ba4eceeb54fa1b": {
+      "value": "[\n  {\n    \"id\": \"c74de6e2df8f8cfe\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5017c234372a90c3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"89ac717df6dc9a76\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Новый метод слюнного теста пока внедряется в практику.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f2f5a2fd58503ad0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективное эссе и рассуждения, а не конкретная новость или научный факт.\"\n  },\n  {\n    \"id\": \"d3e5d162b6126d20\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a560dae18d274af6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Корпоративный блог-пост / методология выбора инструментов, нет прорывного события.\"\n  },\n  {\n    \"id\": \"6ef5bc76604122ee\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"14abbaacddc350dd\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычная карточка репозитория на GitHub, недостаточно для полноценного материала.\"\n  }\n]",
+      "cached_at": "2026-12-24T14:01:16+00:00"
+    },
+    "0ea27ef1ffa05226a20a67ba16e01eb9": {
+      "value": "{\"text\": \"Австралийские ученые разработали ДНК-тест по слюне для ранней диагностики рака кишечника. Он создан как альтернатива неприятным процедурам, которых многие избегают.\\n\\nПри выявлении болезни на ранней стадии наступает выздоровление в 95 процентах случаев.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T14:01:20+00:00"
+    },
+    "8005a106fc65e0e42139b6982e7f2cda": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Австралийские ученые разработали ДНК-тест по слюне для ранней диагностики рака кишечника. Метод создан как альтернатива процедурам, которых многие избегают из-за дискомфорта.\\n\\nПри выявлении болезни на ранней стадии выживаемость достигает 95 процентов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T14:01:28+00:00"
+    },
+    "083ea1d1f1fbb0888e756d42bbb561a7": {
+      "value": "{\"text\": \"Для проверки текстов от языковых моделей создали бенчмарк FOLBench на базе классической формальной логики.\\n\\nИнструмент переводит смыслы в логические утверждения, уходя от сравнения слов и субъективной оценки другими нейронами.\\n\\nМетод пока представлен в виде научной статьи на arXiv.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T14:01:35+00:00"
+    },
+    "59459ee4867a7b3a533939dd9b305b8f": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Для оценки ответов языковых моделей создан бенчмарк FOLBench на базе классической формальной логики. Инструмент переводит смыслы в логические утверждения, заменяя сравнение слов и субъективную оценку другими нейросетями.\\n\\nМетод пока представлен в виде препринта на arXiv и находится на стадии научных исследований.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T14:01:38+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 286,
-      "estimated_minutes": 286
+      "runs": 287,
+      "estimated_minutes": 287
     }
   }
 }
