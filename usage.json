@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 12274,
-      "llm_cache_hits": 0,
-      "llm_requests": 46,
-      "quota_pauses": 0,
-      "llm_input_tokens": 52385,
-      "threads_publish_calls": 10,
-      "threads_read_calls": 51
-    },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
       "llm_requests": 151,
       "quota_pauses": 33,
-      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
       "threads_read_calls": 38
     },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 12605,
+      "llm_input_tokens": 53520,
+      "llm_requests": 47,
+      "quota_pauses": 0,
+      "threads_publish_calls": 10,
+      "threads_read_calls": 53
+    },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
       "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
       "llm_requests": 81,
       "quota_pauses": 0,
-      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
       "threads_read_calls": 85
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100
     }
   },
   "llm_cache": {
@@ -1897,12 +1897,16 @@
     "08f6eaa659dd1047f469bad9df2d0382": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-24\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"ООН отметила три масштабных проекта по восстановлению земель в Бразилии, Сахеле и Саудовской Аравии. Инициативы получили награды на конференции UNCCD COP17 за вклад в борьбу с деградацией почв.\\n\\nПлан предусматривает восстановление 5 миллионов гектаров земли к 2030 году. Реализация проектов направлена на улучшение условий жизни для миллионов местных жителей.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 10,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-24T07:02:18+00:00"
+    },
+    "63c599957dddd523ea02e6c5d4bc9f23": {
+      "value": "[\n  {\n    \"id\": \"c23d10cfb14e03db\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Инструкция по оплате сервиса не является технологической новостью или общественно значимым событием.\"\n  },\n  {\n    \"id\": \"de4f15dc8c4ba503\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный кейс по менеджменту, не подходящий под формат научно-технологического медиа.\"\n  },\n  {\n    \"id\": \"bb94977810d59e20\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект находится на ранней стадии разработки.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T07:16:37+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 259,
-      "estimated_minutes": 259
+      "runs": 260,
+      "estimated_minutes": 260
     }
   }
 }
