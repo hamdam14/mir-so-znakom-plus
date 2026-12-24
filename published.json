@@ -18,14 +18,14 @@
       "is_sponsored": false,
       "partner_id": null,
       "metrics": {
-        "views": 52,
+        "views": 59,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-22T02:03:14+00:00"
+      "metrics_updated_at": "2026-12-24T00:09:47+00:00"
     },
     {
       "id": "4fc220afd2676cf4",
@@ -52,7 +52,7 @@
         "quotes": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-22T02:03:14+00:00"
+      "metrics_updated_at": "2026-12-24T00:09:48+00:00"
     },
     {
       "id": "be33bc065a9ce148",
@@ -79,7 +79,7 @@
         "quotes": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-22T02:03:14+00:00"
+      "metrics_updated_at": "2026-12-24T00:09:48+00:00"
     },
     {
       "id": "66d88470307c6955",
@@ -106,7 +106,7 @@
         "quotes": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-22T02:03:14+00:00"
+      "metrics_updated_at": "2026-12-24T00:09:48+00:00"
     },
     {
       "id": "cd61d46b73bcfaf2",
@@ -126,14 +126,14 @@
       "is_sponsored": false,
       "partner_id": null,
       "metrics": {
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-22T02:03:15+00:00"
+      "metrics_updated_at": "2026-12-24T00:09:49+00:00"
     },
     {
       "id": "519a2a15c67e4053",
@@ -160,7 +160,7 @@
         "quotes": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-22T02:03:15+00:00"
+      "metrics_updated_at": "2026-12-24T00:09:49+00:00"
     },
     {
       "id": "6ed08e543e3962a4",
@@ -187,7 +187,7 @@
         "quotes": 0,
         "shares": 0
       },
-      "metrics_updated_at": "2026-12-22T02:03:15+00:00"
+      "metrics_updated_at": "2026-12-24T00:09:49+00:00"
     },
     {
       "id": "67b67a2bf3d18c31",
@@ -206,8 +206,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:50+00:00"
     },
     {
       "id": "8c01c8e41c9cf1c2",
@@ -226,8 +233,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:50+00:00"
     },
     {
       "id": "ece659ce436cd6b4",
@@ -246,8 +260,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:50+00:00"
     },
     {
       "id": "c8c358d9975c4e7f",
@@ -266,8 +287,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:50+00:00"
     },
     {
       "id": "282b42a974298979",
@@ -286,8 +314,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:51+00:00"
     },
     {
       "id": "dcbbd6fce45aea9f",
@@ -306,8 +341,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:51+00:00"
     },
     {
       "id": "1564896a950e7390",
@@ -326,8 +368,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:51+00:00"
     },
     {
       "id": "a6732fb7ea2a7c0f",
@@ -346,8 +395,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:52+00:00"
     },
     {
       "id": "914b0e3448001f4d",
@@ -366,8 +422,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:52+00:00"
     },
     {
       "id": "cc744349f2a5169d",
@@ -386,8 +449,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:52+00:00"
     },
     {
       "id": "af87bc9a1b50f671",
@@ -406,8 +476,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:52+00:00"
     },
     {
       "id": "7b4902c5ca76a6f6",
@@ -426,8 +503,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:53+00:00"
     },
     {
       "id": "f84bfd3aa9384b73",
@@ -446,8 +530,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:53+00:00"
     },
     {
       "id": "b835644121f40182",
@@ -466,8 +557,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:53+00:00"
     },
     {
       "id": "bcdeb912648b0bf7",
@@ -486,8 +584,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:54+00:00"
     },
     {
       "id": "41c70f6808399bb5",
@@ -506,8 +611,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 8,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:54+00:00"
     },
     {
       "id": "b6388c060983f69a",
@@ -526,8 +638,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:54+00:00"
     },
     {
       "id": "8ef35091dc281d55",
@@ -546,8 +665,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:55+00:00"
     },
     {
       "id": "72cd54e3ae0d504f",
@@ -566,8 +692,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:55+00:00"
     },
     {
       "id": "0400876fce17f55b",
@@ -586,8 +719,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:55+00:00"
     },
     {
       "id": "a6eee1df4641c66c",
@@ -606,8 +746,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:55+00:00"
     },
     {
       "id": "e37c3f4f08a20703",
@@ -626,8 +773,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:56+00:00"
     },
     {
       "id": "46d0fade09f839c6",
@@ -646,8 +800,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:56+00:00"
     },
     {
       "id": "346bab7133a4caaa",
@@ -666,8 +827,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:56+00:00"
     },
     {
       "id": "ccc590cba6fa3541",
@@ -686,8 +854,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:57+00:00"
     },
     {
       "id": "b6b5459435434ad3",
@@ -706,8 +881,15 @@
       "dry_run": false,
       "is_sponsored": false,
       "partner_id": null,
-      "metrics": {},
-      "metrics_updated_at": null
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "metrics_updated_at": "2026-12-24T00:09:57+00:00"
     }
   ],
   "idempotency_keys": {
