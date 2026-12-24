@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-24": {
-      "threads_read_calls": 102,
-      "threads_publish_calls": 30,
-      "llm_input_tokens": 213977,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 45509,
-      "llm_requests": 168,
-      "quota_pauses": 0
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "quota_pauses": 33
-    },
     "2026-12-22": {
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
       "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
       "llm_cache_hits": 274,
       "llm_output_tokens": 25930,
-      "llm_requests": 81,
+      "quota_pauses": 0
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 215935,
+      "llm_requests": 169,
+      "threads_publish_calls": 30,
+      "threads_read_calls": 102,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 46514,
       "quota_pauses": 0
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
       "llm_cache_hits": 12,
       "llm_output_tokens": 79590,
-      "llm_requests": 259,
       "quota_pauses": 466
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -2385,12 +2385,16 @@
     "0c657faca0cfd7d65be4b2b382ca2e6c": {
       "value": "{\"text\": \"В Таиланде открыли новый вид пауков-грязевиков, которые прячутся от хищников с помощью плотного слоя почвы.\\n\\nРаньше таких особей не замечали в природе, а теперь ученые подтвердили маскировку у взрослых особей и молодняка.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нет конкретного измеримого позитивного результата для экологии или людей, просто описание нового вида.\"}",
       "cached_at": "2026-12-24T15:16:20+00:00"
+    },
+    "5898768ebb9f905760be351f1aaca855": {
+      "value": "[\n  {\n    \"id\": \"deb3d20fcf55ec3d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Интересный курьезный эксперимент от разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dc45029852504239\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b70fb8ddabbe2938\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6534b240f326de51\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6f0f374b62d42952\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал о негативных последствиях изменения климата, не подходит под формат позитивных новостей\"\n  },\n  {\n    \"id\": \"a0b46fcdc830923a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Личный практический кейс разработчика\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"af27acc80f2bf446\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная инструкция/реклама услуг по настройке заметок\"\n  },\n  {\n    \"id\": \"499242ca839d82f9\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 45,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о контрабанде и нелегальной торговле животных, много негатива\"\n  },\n  {\n    \"id\": \"45c063f1b22b9e01\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Хакатон-прототип\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c9ce98e8bcd91a4d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком короткое обсуждение, мало деталей и практической ценности\"\n  }\n]",
+      "cached_at": "2026-12-24T15:31:16+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 292,
-      "estimated_minutes": 292
+      "runs": 293,
+      "estimated_minutes": 293
     }
   }
 }
