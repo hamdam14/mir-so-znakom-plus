@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-23": {
+    "2026-12-24": {
+      "llm_input_tokens": 174022,
+      "llm_output_tokens": 36480,
+      "threads_read_calls": 93,
+      "llm_requests": 141,
       "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
       "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
       "threads_read_calls": 100,
-      "llm_cache_hits": 12,
       "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
       "quota_pauses": 466
     },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "quota_pauses": 33
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 35360,
-      "llm_input_tokens": 168384,
-      "threads_read_calls": 91,
-      "llm_cache_hits": 0,
-      "llm_requests": 137,
-      "quota_pauses": 0
-    },
     "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
       "threads_read_calls": 85,
-      "llm_cache_hits": 274,
       "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
       "quota_pauses": 0
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -2261,12 +2261,28 @@
     "135a6d606a0d9372225fc34dbeea0af6": {
       "value": "{\"text\": \"Сбер представил операционную модель Vibe PPM для управления проектами, где исполнение задач полностью делегировано ИИ-агентам.\\n\\nВ этой системе человек задает общее намерение, а ИИ самостоятельно координирует проекты, программы и портфели без участия классических менеджеров среднего звена.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Мелкий технический патч без интереса для широкой аудитории или статья-мнение\"}",
       "cached_at": "2026-12-24T13:31:18+00:00"
+    },
+    "988d803c9aec56055376d362e0da04f9": {
+      "value": "[\n  {\n    \"id\": \"45617dea1c72de61\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a2926691ab0d3774\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая тема медиа-подкаста и политики образования, мало практики для широкой аудитории\"\n  },\n  {\n    \"id\": \"d5e724a4eb167b5b\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал строится вокруг критики, споров и возможных преувеличений стартапа, не подходит для позитивного медиа\"\n  },\n  {\n    \"id\": \"a557e9245a15bda4\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие рассуждения и маркетинговые тренды фитнес-индустрии без конкретного прорывного события\"\n  },\n  {\n    \"id\": \"878f9d230cabe11f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"12a2886e8064ed96\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тяжелая медицинская новость о редком тяжелом осложнении болезни, не подходит по критерию позитива и пользы\"\n  }\n]",
+      "cached_at": "2026-12-24T13:46:06+00:00"
+    },
+    "5e99551823c672e9acbf804abc73cb64": {
+      "value": "{\"text\": \"В Японии разработали доступную программу для офисов, которая помогает сотрудникам больше двигаться в течение дня без дорогого оборудования.\\n\\nТестирование показало снижение уровня стресса и рост продуктивности у участников.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 4, \"usefulness\": 5, \"naturalness\": 7}, \"reject_reason\": \"Новость описывает только разработку программы без конкретных результатов масштабного внедрения и измеримой пользы, выглядит как описание научной концепции.\"}",
+      "cached_at": "2026-12-24T13:46:07+00:00"
+    },
+    "9b0db3c7ddb6dd0339e289bca49407e1": {
+      "value": "{\"text\": \"Больше половины всего интернет-трафика теперь приходится на ботов и автономных агентов. На этом фоне меняется подход к продвижению: OpenAI запустила инструмент Businesses в ChatGPT.\\n\\nОн позволяет компаниям отслеживать свою видимость в чат-ботах и развертывать агентов для работы с потенциальными клиентами. Покупатели все чаще используют ИИ для поиска и сравнения продуктов напрямую.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T13:46:10+00:00"
+    },
+    "696c75884ebc2aa50805a817835b5d97": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Больше половины всего интернет-трафика теперь приходится на ботов и автономных агентов. На этом фоне меняется подход к продвижению: OpenAI запустила инструмент Businesses в ChatGPT.\\n\\nОн позволяет компаниям отслеживать свою видимость в чат-ботах и привлекать клиентов с помощью ИИ. Покупатели все чаще используют агентов для поиска и сравнения продуктов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T13:46:12+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 285,
-      "estimated_minutes": 285
+      "runs": 286,
+      "estimated_minutes": 286
     }
   }
 }
