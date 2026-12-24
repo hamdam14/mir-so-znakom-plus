@@ -50149,6 +50149,42 @@
       "published_at": "2026-12-24T23:14:26+00:00",
       "fetched_at": "2026-12-24T23:16:00+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "324321a8a2267779": {
+      "id": "324321a8a2267779",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Twigpine/openclaude: Open terminal for any LLM",
+      "canonical_url": "https://github.com/Twigpine/openclaude",
+      "content_hash": "b7cb857dd26fa62640109eb45ec00657",
+      "simhash": 2741167321651770732,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "twigpin",
+        "opencla",
+        "termina",
+        "any",
+        "llm",
+        "репозит",
+        "github",
+        "34880",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "noasser",
+        "описани",
+        "темы",
+        "agent",
+        "tools",
+        "cli",
+        "coding"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T23:30:23+00:00",
+      "fetched_at": "2026-12-24T23:31:04+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -51560,7 +51596,8 @@
     "https://astralcodexten.com/p/the-hard-problem-of-consciousness": "a1e4b5c17f80361e",
     "https://github.com/0xPlaygrounds/rig": "2b1c199832099d20",
     "https://github.com/mock-server/mockserver-monorepo": "a6f341a155fa6f4f",
-    "https://bbc.co.uk/news/articles/cmx22n1ekdz3o?at_campaign=rss&at_medium=RSS": "38a4cedcf7fd87f3"
+    "https://bbc.co.uk/news/articles/cmx22n1ekdz3o?at_campaign=rss&at_medium=RSS": "38a4cedcf7fd87f3",
+    "https://github.com/Twigpine/openclaude": "324321a8a2267779"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -52971,6 +53008,7 @@
     "9153fe24a8c9e8a73f25a61f8f29bb09": "a1e4b5c17f80361e",
     "911529dd521e3abd887da3e3346d3d01": "2b1c199832099d20",
     "907d1d7d512071f0a8f884eac3615985": "a6f341a155fa6f4f",
-    "8da2f90f245a8c4b9823ad00ca317f00": "38a4cedcf7fd87f3"
+    "8da2f90f245a8c4b9823ad00ca317f00": "38a4cedcf7fd87f3",
+    "b7cb857dd26fa62640109eb45ec00657": "324321a8a2267779"
   }
 }
