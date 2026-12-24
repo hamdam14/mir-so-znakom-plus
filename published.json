@@ -1190,6 +1190,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "95883646e088a619",
+      "idempotency_key": "1f22592b11f2cad2a6dbe854",
+      "media_id": "18089559152391957",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhVzFbYFtgi",
+      "rubric": "innovations",
+      "title": "Астрономы обнаружили первую спираль Эйнштейна",
+      "text": "🚀 Инновации\n\nАстрономы впервые заметили редкое космическое явление — гравитационную линзу, которая исказила свет далекой галактики в правильную спираль. Такой эффект возникает, когда массивный объект идеально выстраивается на луче зрения с фоновым источником. Это помогло обнаружить черную дыру гигантского размера: ее масса в 23 миллиарда раз превышает солнечную.\n\nИсточник: https://naked-science.ru/article/astronomy/obnaruzhili-pervuyu-spiral",
+      "source_url": "https://naked-science.ru/article/astronomy/obnaruzhili-pervuyu-spiral",
+      "source_name": "Naked Science",
+      "published_at": "2026-12-24T18:01:26+00:00",
+      "published_local_hour": 21,
+      "format_name": "how_it_works",
+      "content_hash": "d0edfaf7c74d0293e5148c81c44e8c8c",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1479,6 +1499,12 @@
       "media_id": "17947739181406303",
       "published_at": "2026-12-24T17:16:14+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "1f22592b11f2cad2a6dbe854": {
+      "media_id": "18089559152391957",
+      "published_at": "2026-12-24T18:01:26+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

@@ -47409,6 +47409,73 @@
       "published_at": "2026-12-24T17:40:04+00:00",
       "fetched_at": "2026-12-24T17:46:02+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "e3abf917839ed064": {
+      "id": "e3abf917839ed064",
+      "source_id": "phys_biology",
+      "title": "How a parasite rewrites the rules of protein production",
+      "canonical_url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
+      "content_hash": "dd115893de6b20380302faa4de94b858",
+      "simhash": 6120793500220652855,
+      "tokens": [
+        "parasit",
+        "rewrite",
+        "rules",
+        "protein",
+        "product",
+        "molecul",
+        "machine",
+        "cells",
+        "use",
+        "make",
+        "remarka",
+        "similar",
+        "across",
+        "living",
+        "organis",
+        "yet",
+        "researc",
+        "whitehe",
+        "institu",
+        "found",
+        "single",
+        "celled",
+        "regulat",
+        "quite",
+        "differe",
+        "human",
+        "reveali"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-24T18:00:02+00:00",
+      "fetched_at": "2026-12-24T18:01:04+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "09a7e6a475893087": {
+      "id": "09a7e6a475893087",
+      "source_id": "hacker_news_api",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "canonical_url": "https://mackgrenfell.com/berlin-wall",
+      "content_hash": "f241c439a18c75d6fb3cb39801176f66",
+      "simhash": 149342459680273418,
+      "tokens": [
+        "show",
+        "rebuilt",
+        "berlin",
+        "wall",
+        "1984",
+        "graffit",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "134",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T11:07:04+00:00",
+      "fetched_at": "2026-12-24T18:01:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -48747,7 +48814,9 @@
     "https://news.un.org/feed/view/en/story/2026/12/1169073": "23b92e071cb26e50",
     "https://news.un.org/feed/view/en/story/2026/12/1169063": "fded019d10f31a5a",
     "https://sciencedaily.com/releases/2026/12/261221073211.htm": "40075847586e23c4",
-    "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html": "da71ceeb95fe89d7"
+    "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html": "da71ceeb95fe89d7",
+    "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html": "e3abf917839ed064",
+    "https://mackgrenfell.com/berlin-wall": "09a7e6a475893087"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -50085,6 +50154,8 @@
     "601760dc841045e72d65fbcda85f0e23": "23b92e071cb26e50",
     "29a5557da07da7356091d62e3b3e9d67": "fded019d10f31a5a",
     "dd7e78fa38c98c458795fd71063ab1da": "40075847586e23c4",
-    "467b6c2ee1e92a006d921d28980b57ef": "da71ceeb95fe89d7"
+    "467b6c2ee1e92a006d921d28980b57ef": "da71ceeb95fe89d7",
+    "dd115893de6b20380302faa4de94b858": "e3abf917839ed064",
+    "f241c439a18c75d6fb3cb39801176f66": "09a7e6a475893087"
   }
 }
