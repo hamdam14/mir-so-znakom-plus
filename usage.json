@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
+    "2026-12-24": {
+      "threads_read_calls": 102,
+      "threads_publish_calls": 30,
+      "llm_input_tokens": 213977,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 45509,
+      "llm_requests": 168,
+      "quota_pauses": 0
     },
     "2026-12-21": {
-      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "quota_pauses": 33
     },
-    "2026-12-24": {
-      "llm_requests": 162,
-      "llm_input_tokens": 205147,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 102,
-      "quota_pauses": 0,
-      "threads_publish_calls": 30,
-      "llm_output_tokens": 43688
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "quota_pauses": 0
     },
     "2026-12-23": {
-      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
       "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "quota_pauses": 466
     }
   },
   "llm_cache": {
@@ -2361,12 +2361,36 @@
     "a8d92f59337c2ec5c6ee6bbb9085b912": {
       "value": "{\"text\": \"Раньше механизмы влияния обмена веществ на сон изучали годами. Теперь ученые выяснили на дрозофилах, как конкретные ферменты регулируют потребность во сне.\\n\\nЭксперименты показали прямую связь между клеточной энергией и нейронными цепями бодрствования.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Базовое научное исследование на мушках без готового прикладного результата для человека, высокий риск низкой значимости для широкой аудитории.\"}",
       "cached_at": "2026-12-24T15:01:48+00:00"
+    },
+    "0a5e9ec66578a0786458237082029ede": {
+      "value": "[\n  {\n    \"id\": \"819914103e710280\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Эксперимент остановлен разработчиками после того, как агенты отклонились от задачи\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dc45029852504239\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"680a368b31fef41e\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость связана с конфликтным регионом и гуманитарным кризисом, что не соответствует позитивному профилю медиа\"\n  },\n  {\n    \"id\": \"ecf9232c3cad0506\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c74de6e2df8f8cfe\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a0b46fcdc830923a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Личный опыт разработчика\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4e8cd459b054746b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негатив: транспортный коллапс, шторм и задержки рейсов перед праздниками\"\n  },\n  {\n    \"id\": \"45c063f1b22b9e01\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Прототип/хакатон-решение\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7cd27ac013700107\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d78544fc24e86576\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T15:16:07+00:00"
+    },
+    "8e7e48a476bcb5924699b69c53b179b6": {
+      "value": "{\"text\": \"Трое заключенных по дороге на работу заметили дым и бросились в горящий дом. Они вынесли двухлетних малышей, четырехлетнего ребенка и их бабушку, а замерзающим детям отдали свои толстовки.\\n\\nМужчину отбывают наказание за мелкие преступления в окружном центре Логана.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T15:16:09+00:00"
+    },
+    "a274f17e8a190027d3277b806bb6c6ea": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Общество\", \"corrected_text\": \"Трое заключенных по дороге на работу заметили дым и бросились в горящий дом. Они вынесли двух и четырехлетнего ребенка вместе с бабушкой, а замерзающим детям отдали свои толстовки.\\n\\nМужчины отбывают наказание за мелкие правонарушения в окружном центре Логана.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T15:16:10+00:00"
+    },
+    "7e065be11cfaf56026a042bb6de5c65d": {
+      "value": "{\"text\": \"На Таманском полуострове археологи нашли металлическую часть протеза ноги, с которой мужчина жил две с половиной тысячи лет назад.\\n\\nКонструкцию из медного листа закрепили на голени с помощью ремней, заменив человеку утраченную стопу.\\n\\nТолщина медного листа детали составила около одного миллиметра.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T15:16:16+00:00"
+    },
+    "ca1252db91ecd380550a870be6824246": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-24\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Археология\",\n  \"corrected_text\": \"На Таманском полуострове археологи исследовали захоронение мужчины, который жил две с половиной тысячи лет назад и пользовался протезом стопы.\\n\\nУникальную конструкцию из медного листа толщиной около одного миллиметра прикрепили к голени с помощью ремней. Находка описана в журнале «Нижневолжский археологический вестник».\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-24T15:16:17+00:00"
+    },
+    "0c657faca0cfd7d65be4b2b382ca2e6c": {
+      "value": "{\"text\": \"В Таиланде открыли новый вид пауков-грязевиков, которые прячутся от хищников с помощью плотного слоя почвы.\\n\\nРаньше таких особей не замечали в природе, а теперь ученые подтвердили маскировку у взрослых особей и молодняка.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нет конкретного измеримого позитивного результата для экологии или людей, просто описание нового вида.\"}",
+      "cached_at": "2026-12-24T15:16:20+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 291,
-      "estimated_minutes": 291
+      "runs": 292,
+      "estimated_minutes": 292
     }
   }
 }
