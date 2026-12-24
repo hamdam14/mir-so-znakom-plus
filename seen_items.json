@@ -48982,6 +48982,38 @@
       "published_at": "2026-12-24T19:30:34+00:00",
       "fetched_at": "2026-12-24T19:31:06+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "17b1f7e40c535363": {
+      "id": "17b1f7e40c535363",
+      "source_id": "medicalxpress",
+      "title": "FDA authorizes 2 tests to screen urine for xylazine",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-fda-authorizes-screen-urine-xylazine.html",
+      "content_hash": "ff1ecf8cf047458f94e9cf944e315038",
+      "simhash": 4195368570101783340,
+      "tokens": [
+        "fda",
+        "authori",
+        "tests",
+        "screen",
+        "urine",
+        "xylazin",
+        "food",
+        "drug",
+        "adminis",
+        "granted",
+        "marketi",
+        "two",
+        "based",
+        "drugs",
+        "abuse",
+        "detect",
+        "veterin",
+        "sedativ"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-24T19:40:01+00:00",
+      "fetched_at": "2026-12-24T19:46:25+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -50362,7 +50394,8 @@
     "https://nplus1.ru/news/2026/12/24/protein-mineralization": "09b95d9c20330afa",
     "https://space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line": "345b86d7ae966f08",
     "https://space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us": "5ce11dc114a2d35c",
-    "https://github.com/lobehub/awesome-rsi": "359578b8bd9dd10c"
+    "https://github.com/lobehub/awesome-rsi": "359578b8bd9dd10c",
+    "https://medicalxpress.com/news/2026-12-fda-authorizes-screen-urine-xylazine.html": "17b1f7e40c535363"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -51742,6 +51775,7 @@
     "d270e015fa7b1f5d9d1465bc819d53a5": "09b95d9c20330afa",
     "fd1d031903feea53f48bb68737b64622": "345b86d7ae966f08",
     "dbc47f11ee40655751eaa6649221a5e1": "5ce11dc114a2d35c",
-    "ed42e5fac30e34dec8006f989bf60447": "359578b8bd9dd10c"
+    "ed42e5fac30e34dec8006f989bf60447": "359578b8bd9dd10c",
+    "ff1ecf8cf047458f94e9cf944e315038": "17b1f7e40c535363"
   }
 }
