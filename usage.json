@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
+    "2026-12-24": {
       "quota_pauses": 0,
-      "llm_requests": 81
+      "llm_cache_hits": 0,
+      "threads_read_calls": 48,
+      "threads_publish_calls": 8,
+      "llm_output_tokens": 11653,
+      "llm_requests": 43,
+      "llm_input_tokens": 48569
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
       "quota_pauses": 33,
-      "llm_requests": 151
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 8,
-      "threads_read_calls": 48,
-      "llm_output_tokens": 11312,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 47476,
-      "quota_pauses": 0,
-      "llm_requests": 42
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798
     },
     "2026-12-23": {
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
       "quota_pauses": 466,
-      "llm_requests": 259
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275
     }
   },
   "llm_cache": {
@@ -1881,12 +1881,16 @@
     "0537b4bb5619247240c1d6ce625a77fa": {
       "value": "[\n  {\n    \"id\": \"65d8002e121418b6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективное мнение автора, а не новостное событие или технологический прорыв.\"\n  }\n]",
       "cached_at": "2026-12-24T06:16:18+00:00"
+    },
+    "bf20f09a2d6c9bc0542f5dd0e6aeb2c1": {
+      "value": "[\n  {\n    \"id\": \"fb93d5130bab08d8\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал носит рекламный характер и сфокусирован на инструментах для обхода ограничений, что не соответствует концепции медиа.\"\n  },\n  {\n    \"id\": \"250874d9b6ad0cd5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 5,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это художественный рассказ/блог, не несущий практической или технологической ценности.\"\n  },\n  {\n    \"id\": \"f723333f0fc0cfe4\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Учебный проект по обучению RL-агента, находится на стадии разработки.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T06:31:20+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 256,
-      "estimated_minutes": 256
+      "runs": 257,
+      "estimated_minutes": 257
     }
   }
 }
