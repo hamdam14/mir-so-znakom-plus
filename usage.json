@@ -2,39 +2,39 @@
   "daily": {
     "2026-12-24": {
       "llm_cache_hits": 0,
-      "llm_input_tokens": 12479,
-      "llm_requests": 8,
-      "threads_read_calls": 34,
-      "quota_pauses": 0,
+      "llm_input_tokens": 13665,
+      "llm_output_tokens": 3560,
+      "llm_requests": 9,
       "threads_publish_calls": 0,
-      "llm_output_tokens": 3035
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
+      "threads_read_calls": 34,
+      "quota_pauses": 0
     },
     "2026-12-22": {
       "llm_cache_hits": 274,
       "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
       "llm_requests": 81,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
       "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
+      "threads_read_calls": 85,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "quota_pauses": 466
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -1745,12 +1745,16 @@
     "e005ff163c15cff5159371a43df9f98d": {
       "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-23\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Космос\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 4,\n    \"credibility\": 9,\n    \"interest\": 5,\n    \"usefulness\": 5,\n    \"naturalness\": 8,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"Отсутствует конкретное свежее событие. Описание текущей рутинной работы марсохода, который находится на планете много лет, не является новостным поводом для рубрики инноваций. Это плановый отчет о деятельности, а не прорыв или запуск.\"\n}",
       "cached_at": "2026-12-24T00:16:45+00:00"
+    },
+    "0159edeabcaf792efd89fc303ed6e3d6": {
+      "value": "[\n  {\n    \"id\": \"29ad7abab1e6f140\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент для разработчиков и энтузиастов оптимизации LLM\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c7366ff3903d1cd1\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Советы по маркетингу и подкастингу не соответствуют тематике научно-технологического медиа\"\n  },\n  {\n    \"id\": \"cb2fb6faec235af4\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Корпоративные советы по HR и менеджменту не являются новостью или инновацией\"\n  },\n  {\n    \"id\": \"f252e1635725352f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Обновление инструментария для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6a531a3b586b8476\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Open-source проект, требует самостоятельной установки\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T00:31:15+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 231,
-      "estimated_minutes": 231
+      "runs": 232,
+      "estimated_minutes": 232
     }
   }
 }

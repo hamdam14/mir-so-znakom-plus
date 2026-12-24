@@ -37679,6 +37679,98 @@
       "published_at": "2026-12-23T22:42:08+00:00",
       "fetched_at": "2026-12-24T00:16:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "c7366ff3903d1cd1": {
+      "id": "c7366ff3903d1cd1",
+      "source_id": "entrepreneur",
+      "title": "Starting a Podcast? Make These 5 Moves Before You Hit Record.",
+      "canonical_url": "https://entrepreneur.com/building-a-business/marketing/starting-a-podcast-make-these-5-moves-before-you-hit-record",
+      "content_hash": "fc50830a288ebe68d2f8ae1a1c6fe55d",
+      "simhash": 2077614495639395127,
+      "tokens": [
+        "startin",
+        "podcast",
+        "make",
+        "these",
+        "moves",
+        "before",
+        "hit",
+        "record",
+        "right",
+        "strateg",
+        "far",
+        "attract",
+        "listene",
+        "build",
+        "authori",
+        "open",
+        "doors",
+        "drive",
+        "busines",
+        "growth"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-23T19:00:00+00:00",
+      "fetched_at": "2026-12-24T00:31:02+00:00",
+      "status": "rejected:Советы по маркетингу и подкастингу не соответствуют тематике научно-технологического медиа"
+    },
+    "cb2fb6faec235af4": {
+      "id": "cb2fb6faec235af4",
+      "source_id": "entrepreneur",
+      "title": "5 Holiday Stressors Your Team Brings Back to Work in January — and How Leaders Can Defuse Them",
+      "canonical_url": "https://entrepreneur.com/leadership/5-holiday-stressors-your-team-brings-back-to-work-in-january-and-how-leaders-can-defuse-them",
+      "content_hash": "368d06176dcb1cdbeb81a89e7efcb591",
+      "simhash": 2632822393517464913,
+      "tokens": [
+        "holiday",
+        "stresso",
+        "team",
+        "brings",
+        "back",
+        "work",
+        "january",
+        "leaders",
+        "defuse",
+        "learn",
+        "address",
+        "five",
+        "common",
+        "post",
+        "affecti",
+        "help",
+        "start",
+        "year",
+        "stronge",
+        "footing"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-23T18:00:00+00:00",
+      "fetched_at": "2026-12-24T00:31:02+00:00",
+      "status": "rejected:Корпоративные советы по HR и менеджменту не являются новостью или инновацией"
+    },
+    "f252e1635725352f": {
+      "id": "f252e1635725352f",
+      "source_id": "simon_willison",
+      "title": "llm-anthropic 0.32",
+      "canonical_url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "content_hash": "a2b7a44fe4f2dfad7353b7af5d79e2d7",
+      "simhash": 11471611706285755657,
+      "tokens": [
+        "llm",
+        "anthrop",
+        "release",
+        "added",
+        "models",
+        "claude",
+        "opus",
+        "sonnet",
+        "110",
+        "tags"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-22T23:53:09+00:00",
+      "fetched_at": "2026-12-24T00:31:01+00:00",
+      "status": "rejected:below_threshold(q=58.3,s=60.7,i=55.3)"
     }
   },
   "url_index": {
@@ -38769,7 +38861,10 @@
     "https://fastcompany.com/91663294/why-you-shouldnt-bring-up-estate-planning-at-the-holiday-table": "c829c1e02c595a47",
     "https://fastcompany.com/91663118/restaurant-winners-and-losers-of-2026-how-stocks-performed-for-beloved-fast-food-and-casual-dining-chains": "49ded5c58a93f975",
     "https://habr.com/ru/companies/leadertask/articles/1124296": "c4c42db94ae9e441",
-    "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars": "fddd13ecaaf1f735"
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars": "fddd13ecaaf1f735",
+    "https://entrepreneur.com/building-a-business/marketing/starting-a-podcast-make-these-5-moves-before-you-hit-record": "c7366ff3903d1cd1",
+    "https://entrepreneur.com/leadership/5-holiday-stressors-your-team-brings-back-to-work-in-january-and-how-leaders-can-defuse-them": "cb2fb6faec235af4",
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic": "f252e1635725352f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -39859,6 +39954,9 @@
     "f016bdd318c6eab31ea3f03d10776c59": "c829c1e02c595a47",
     "5ad75309238d15cca45101a5591279d4": "49ded5c58a93f975",
     "670f7c8b9650512805ce0a0e69a3ab48": "c4c42db94ae9e441",
-    "166ecb31776ade7781cfa62281b5e1c8": "fddd13ecaaf1f735"
+    "166ecb31776ade7781cfa62281b5e1c8": "fddd13ecaaf1f735",
+    "fc50830a288ebe68d2f8ae1a1c6fe55d": "c7366ff3903d1cd1",
+    "368d06176dcb1cdbeb81a89e7efcb591": "cb2fb6faec235af4",
+    "a2b7a44fe4f2dfad7353b7af5d79e2d7": "f252e1635725352f"
   }
 }
