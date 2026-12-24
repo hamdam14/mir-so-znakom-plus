@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_requests": 151
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 127797,
-      "quota_pauses": 0,
-      "threads_publish_calls": 22,
-      "llm_output_tokens": 27645,
-      "threads_read_calls": 78,
-      "llm_requests": 106
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_requests": 81
-    },
     "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
+      "llm_requests": 259,
       "quota_pauses": 466,
       "threads_publish_calls": 26,
       "llm_output_tokens": 79590,
       "threads_read_calls": 100,
-      "llm_requests": 259
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-24": {
+      "llm_requests": 109,
+      "quota_pauses": 0,
+      "threads_publish_calls": 22,
+      "llm_output_tokens": 28335,
+      "threads_read_calls": 78,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 131999
     }
   },
   "llm_cache": {
@@ -2137,12 +2137,24 @@
     "a214d2970a15cfaf93a33fa11bc21a93": {
       "value": "[\n  {\n    \"id\": \"10f4973e8731be23\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 88,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Концепция на стадии обсуждения и планирования.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5d54098cbae21379\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал больше о негативном влиянии шума на природу, чем о позитивных созидательных новостях.\"\n  },\n  {\n    \"id\": \"d73cb6fcd6a177cd\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный технический релиз репозитория для разработчиков.\"\n  },\n  {\n    \"id\": \"20943dd07d57c742\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент с открытым исходным кодом для конфиденциальных заметок.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"66f392f44c18c9e1\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный инструмент для анализа китайского фондового рынка.\"\n  }\n]",
       "cached_at": "2026-12-24T12:01:18+00:00"
+    },
+    "0e519124a575727f1e76022c24d2ca0a": {
+      "value": "[\n  {\n    \"id\": \"be113c6952246584\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость привязана к контексту войны и гуманитарного кризиса в Судане, что не соответствует позитивному профилю медиа.\"\n  },\n  {\n    \"id\": \"10ddaa74254d9d62\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал посвящен угрозам киберпреступности, мошенничеству и торговле людьми, что несет избыточный негативный контекст.\"\n  },\n  {\n    \"id\": \"3b8148c0d533f035\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-24T12:16:08+00:00"
+    },
+    "5a5a17ac3c80f272ca16cdaab85d07bf": {
+      "value": "{\"text\": \"Разработчики внедрили LLM-агента для поддержки B2B-платформы микромобильности в Telegram. Бот автоматически заводит обращения из чатов, собирает логи через MCP-сервер и готовит черновик ответа вместе с вердиктом за пару минут. За первый месяц работы система обработала 52 обращения, сократив время на ручной сбор технического контекста.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T12:16:10+00:00"
+    },
+    "20ec562f9536b21dad4089d82092449e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Разработчики внедрили LLM-агента для поддержки B2B-платформы микромобильности в Telegram. Бот автоматически заводит обращения из чатов, собирает логи через MCP-сервер и готовит черновик ответа вместе с вердиктом за пару минут.\\n\\nЗа первый месяц работы система обработала 52 обращения, значительно сократив время инженеров на ручной сбор технического контекста.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-24T12:16:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 279,
-      "estimated_minutes": 279
+      "runs": 280,
+      "estimated_minutes": 280
     }
   }
 }

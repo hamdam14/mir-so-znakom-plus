@@ -2999,6 +2999,36 @@
       "event_date": "2026-12-24",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "c42350581070e387",
+      "idempotency_key": "c2376970a61ddae7e5f739c4",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nРазработчики внедрили LLM-агента для поддержки B2B-платформы микромобильности в Telegram. Бот автоматически заводит обращения из чатов, собирает логи через MCP-сервер и готовит черновик ответа вместе с вердиктом за пару минут.\n\nЗа первый месяц работы система обработала 52 обращения, значительно сократив время инженеров на ручной сбор технического контекста.\n\nИсточник: https://habr.com/ru/articles/1124672",
+      "source_url": "https://habr.com/ru/articles/1124672/?utm_campaign=1124672&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "3b8148c0d533f035",
+      "title": "Как мы заменили Jira в поддержке на LLM-агента и что из этого вышло за первый месяц",
+      "quality_score": 90.0,
+      "significance_score": 70.1,
+      "interest_score": 81.3,
+      "format_name": "practical_takeaway",
+      "created_at": "2026-12-24T12:16:18+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "7dfd8d6d69b0715a1405e767cc6ee9dd",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-24",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
