@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_cache_hits": 12
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_cache_hits": 274
-    },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
       "quota_pauses": 33,
       "llm_output_tokens": 38160,
       "threads_read_calls": 38,
-      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
       "llm_requests": 151,
-      "llm_cache_hits": 50
+      "llm_input_tokens": 201798
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685
     },
     "2026-12-24": {
-      "llm_input_tokens": 119202,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25295,
-      "threads_read_calls": 73,
       "threads_publish_calls": 20,
-      "llm_requests": 100,
-      "llm_cache_hits": 0
+      "quota_pauses": 0,
+      "llm_output_tokens": 26122,
+      "threads_read_calls": 74,
+      "llm_cache_hits": 0,
+      "llm_requests": 101,
+      "llm_input_tokens": 120855
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275
     }
   },
   "llm_cache": {
@@ -2113,12 +2113,16 @@
     "ec71c4df78197f99736e652b93a46deb": {
       "value": "[\n  {\n    \"id\": \"d255507d3cf1f057\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Потребуется самостоятельная настройка API-ключей или локальных моделей\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-24T11:16:11+00:00"
+    },
+    "93a48289ac0d5b4cacc8fa63af3e4103": {
+      "value": "[\n  {\n    \"id\": \"acb2f8b953006736\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это рекламная или промо-подсказка стороннего сервиса (Raindrop.io), а не масштабное научно-технологическое событие.\"\n  },\n  {\n    \"id\": \"91ac3d04ca5968f2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективная колонка/размышление автора, а не конкретная новость или прорыв в ИИ.\"\n  },\n  {\n    \"id\": \"89e0d4df36e2b6dc\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Просто подборка документальных фильмов о дизайне, не подходит по тематике под науку, технологии и созидание.\"\n  },\n  {\n    \"id\": \"c4ad700c2cd0d783\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 15,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Развлекательный пост про вирусный промпт, нет практической или научной ценности.\"\n  },\n  {\n    \"id\": \"fd73e448820056f7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзорная статья-мнение о работе с ИИ, слишком размытый формат без единого четкого информационного повода.\"\n  },\n  {\n    \"id\": \"fe987241f2d557f4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Байтовая история с Reddit про пьяного пользователя и ИИ, не подходит по формату для качественного медиа.\"\n  },\n  {\n    \"id\": \"fa7e04c0ff2f87f6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 15,\n    \"interest\": 25,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Эмоциональный пост о личных отказах от подписок и проблемах с верификацией (KYC), малоинтересно широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-24T11:31:08+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 276,
-      "estimated_minutes": 276
+      "runs": 277,
+      "estimated_minutes": 277
     }
   }
 }
