@@ -1,40 +1,40 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "threads_publish_calls": 14
-    },
     "2026-12-23": {
       "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
       "llm_output_tokens": 79590,
       "llm_cache_hits": 12,
-      "quota_pauses": 466,
       "llm_requests": 259,
-      "threads_publish_calls": 26
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_publish_calls": 28
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466
     },
     "2026-12-24": {
       "threads_read_calls": 70,
-      "llm_input_tokens": 96939,
-      "llm_output_tokens": 21253,
+      "llm_output_tokens": 22171,
       "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_requests": 83,
-      "threads_publish_calls": 18
+      "llm_requests": 85,
+      "llm_input_tokens": 99854,
+      "threads_publish_calls": 18,
+      "quota_pauses": 0
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -2045,12 +2045,20 @@
     "d4baab6f1374e22bf8acea7ace352708": {
       "value": "[\n  {\n    \"id\": \"ffb7fd087f5d9732\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это мнение/колонка о бизнесе и соцсетях, а не конкретное новостное событие, научное достижение или позитивный факт.\"\n  },\n  {\n    \"id\": \"481dafc705965a35\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"клинический случай или ранняя стадия исследования, требуется больше данных\"\n  }\n]",
       "cached_at": "2026-12-24T10:16:15+00:00"
+    },
+    "df5b2a52092a55cd9dae229b968c11ce": {
+      "value": "[\n  {\n    \"id\": \"1219b660a9a897e5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c81333184fb9a032\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Реклама книги и философские рассуждения общего характера, мало конкретных практических новостей\"\n  },\n  {\n    \"id\": \"4b087814752cfb18\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал больше про тревожность и психологический эффект от технологий, чем про позитивные инновации\"\n  },\n  {\n    \"id\": \"47327f25f16cd21e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рекламный маркетинговый пост-загадка от облачного провайдера, нет ценной продуктовой новости\"\n  },\n  {\n    \"id\": \"10298c74acad8015\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативный/дискуссионный тренд вокруг HR и автоматизации, не подходит под позитивное медиа\"\n  },\n  {\n    \"id\": \"8308e6fbe6d320f2\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a1c7ee35f81f5a5c\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Промо-описание репозитория на GitHub, рекламный характер инструмента\"\n  }\n]",
+      "cached_at": "2026-12-24T10:31:05+00:00"
+    },
+    "0ddead11509484f124a45ed694d99e55": {
+      "value": "{\"text\": \"В Шотландии жители смогли увидеть последнее суперлуние уходящего года, известное как Холодная Луна.\\n\\nНесмотря на облачную погоду, метеорологи-любители поймали редкие кадры яркого астрономического явления в ночном небе.\\n\\nПик видимости пришелся на вечер среды.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 8}, \"reject_reason\": \"Это нейтральное природное явление без конкретного позитивного результата (спасение, медицина, улучшение жизни), не подходит под жесткие критерии рубрики хороших новостей.\"}",
+      "cached_at": "2026-12-24T10:31:06+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 272,
-      "estimated_minutes": 272
+      "runs": 273,
+      "estimated_minutes": 273
     }
   }
 }
