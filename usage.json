@@ -1,49 +1,49 @@
 {
   "daily": {
     "2026-12-23": {
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
       "llm_requests": 259,
-      "threads_read_calls": 100,
       "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_input_tokens": 25330,
-      "llm_requests": 21,
-      "threads_read_calls": 56,
-      "threads_publish_calls": 2,
-      "llm_output_tokens": 4914
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685
     },
     "2026-12-24": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
       "llm_requests": 180,
-      "threads_read_calls": 177,
       "threads_publish_calls": 42,
-      "llm_output_tokens": 52380
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310
     },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
+    "2026-12-25": {
+      "llm_requests": 26,
+      "threads_publish_calls": 4,
+      "threads_read_calls": 60,
+      "llm_output_tokens": 5777,
       "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 32116
     },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
       "llm_requests": 151,
-      "threads_read_calls": 38,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275
     }
   },
   "llm_cache": {
@@ -2526,12 +2526,32 @@
     "b0a62fae3ae19a3250f6169afaa0a93e": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Инженеры из США разработали электромотор без постоянных магнитов и угольных щеток. В нем ток передается на вращающуюся часть по воздуху с помощью беспроводной технологии.\\n\\nПроект создан в Национальной лаборатории Ок-Ридж. Сейчас технология находится на стадии лабораторного прототипа.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-25T04:16:11+00:00"
+    },
+    "621136059da02b78249ce799d8fbe04f": {
+      "value": "[\n  {\n    \"id\": \"befc713ecc2df0d3\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"deeb292f987b2580\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Материал носит спекулятивный и рекламный характер вокруг прогнозов автопроизводителя.\",\n    \"reject_reason\": \"Слишком спекулятивно, реклама/мнение, а не подтвержденный технологический факт.\"\n  }\n]",
+      "cached_at": "2026-12-25T04:46:06+00:00"
+    },
+    "2f0f2333de2b938579b6fd41d5333e82": {
+      "value": "{\"text\": \"Инуитские охотники из канадского Нунавута первыми заметили опасную болезнь у карибу и обратились к экологам.\\n\\nБлагодаря их бдительности ученые смогли вовремя начать мониторинг популяции северных оленей, защитив главный источник питания общины.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T04:46:08+00:00"
+    },
+    "f6a0674faa1af9d4e8eb565daafa9d23": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2023-09-11\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Инуитские охотники из канадского Нунавута первыми заметили болезнь у карибу и обратились к экологам. Благодаря их бдительности ученые начали мониторинг популяции северных оленей для сохранения главного источника питания общины.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T04:46:11+00:00"
+    },
+    "599eb4e1dc750c53c0fb0e7ce54bdb0d": {
+      "value": "{\"title\": \"Экомониторинг на основе традиционных знаний\", \"text\": \"Инуитские охотники в Канаде помогли ученым обнаружить опасную болезнь карибу, заметив изменения в поведении животных раньше экологов.\\n\\nМожно запустить нишевое агентство экологического аудита для северных регионов, нанимая местных проводников и продавая данные экокомпаниям.\\n\\nГлавный риск — сложность верификации полевых данных без научной базы.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T04:46:13+00:00"
+    },
+    "90ac52d6db34d2334002b6eea7b9b28d": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал не проходит по требованиям рубрики business_idea: предложенная идея агентства экоаудита строится на рыночных предположениях и умозаключениях, а не на подтвержденном источником успешном коммерческом проекте с четкой моделью монетизации и готовыми клиентами.\"}",
+      "cached_at": "2026-12-25T04:46:15+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 345,
-      "estimated_minutes": 345
+      "runs": 346,
+      "estimated_minutes": 346
     }
   }
 }

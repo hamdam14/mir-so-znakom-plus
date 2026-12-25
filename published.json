@@ -1396,6 +1396,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "35fed7f63c12647f",
+      "idempotency_key": "35f6ae1ea486f9772787d871",
+      "media_id": "18125271509003848",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhW86gIDRJa",
+      "rubric": "innovations",
+      "title": "No magnets, no brushes: Wireless motor fixes electric cars' biggest flaw",
+      "text": "🚀 Инновации\n\nИнженеры из США разработали электромотор без постоянных магнитов и угольных щеток. В нем ток передается на вращающуюся часть по воздуху с помощью беспроводной технологии.\n\nПроект создан в Национальной лаборатории Ок-Ридж. Сейчас технология находится на стадии лабораторного прототипа.\n\nИсточник: https://newatlas.com/automotive/oak-ridge-borgwarner-magnet-free-motor",
+      "source_url": "https://newatlas.com/automotive/oak-ridge-borgwarner-magnet-free-motor/",
+      "source_name": "New Atlas",
+      "published_at": "2026-12-25T04:46:25+00:00",
+      "published_local_hour": 7,
+      "format_name": "future_shift",
+      "content_hash": "b27d0d975ee5467cab6278e08cb73e22",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1708,6 +1728,12 @@
     "fb81318dfbe4716f149454fe": {
       "media_id": "18113248505255973",
       "published_at": "2026-12-25T04:01:17+00:00",
+      "rubric": "innovations",
+      "dry_run": false
+    },
+    "35f6ae1ea486f9772787d871": {
+      "media_id": "18125271509003848",
+      "published_at": "2026-12-25T04:46:25+00:00",
       "rubric": "innovations",
       "dry_run": false
     }
