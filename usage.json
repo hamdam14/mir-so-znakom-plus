@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129
-    },
-    "2026-12-25": {
-      "llm_requests": 36,
-      "threads_publish_calls": 8,
-      "threads_read_calls": 69,
-      "llm_input_tokens": 43502,
-      "llm_output_tokens": 7222,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0
-    },
     "2026-12-23": {
+      "llm_cache_hits": 12,
       "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
       "llm_input_tokens": 305685,
       "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26
     },
     "2026-12-21": {
+      "llm_cache_hits": 50,
       "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
       "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 0,
+      "llm_requests": 41,
+      "llm_input_tokens": 50306,
+      "llm_output_tokens": 8128,
+      "threads_read_calls": 71,
+      "quota_pauses": 0,
+      "threads_publish_calls": 9
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28
     }
   },
   "llm_cache": {
@@ -2586,12 +2586,32 @@
     "c00bf7b5a1245d839f09d315c51f4e57": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 6}, \"reject_reason\": \"Черновик описывает известную утилиту и предлагает абстрактную бизнес-идею на ее основе без подтвержденного спроса. Сама концепция аудита кодовой базы с помощью бесплатного инструмента не содержит подтвержденной модели монетизации с реальными клиентами, что не соответствует жестким требованиям рубрики business_idea.\"}",
       "cached_at": "2026-12-25T06:17:05+00:00"
+    },
+    "96ff7d0d0eed9bc33eaa8325778964a8": {
+      "value": "[\n  {\n    \"id\": \"352ac921a792a317\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"личный опыт разработчика / практический кейс оптимизации\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"103c5f5313155e43\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком узкоспециализированная техническая новость для IT-специалистов, малоинтересна широкой аудитории\"\n  }\n]",
+      "cached_at": "2026-12-25T06:31:09+00:00"
+    },
+    "ece11c52c18c92fd4e1d5557b70fe7d5": {
+      "value": "{\"text\": \"Разработчик научил компактную языковую модель стабильно работать с MCP-серверами без потери базовых навыков. После серии доработок точность вызовов инструментов выросла с 4 до 25 успешных попыток из 44.\\n\\nМодель запускается даже на телефоне и ноутбуке, сохраняя скорость отклика. Обучение заняло три дня на одной видеокарте RTX 3060.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T06:31:11+00:00"
+    },
+    "61d5de010ae6c44cae83b0b6b3f791c4": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал представляет собой личный опыт и практический кейс разработчика (личный блог на Хабре), а не глобальное новостное событие индустрии. Не подходит под строгие критерии новостной ленты.\"}",
+      "cached_at": "2026-12-25T06:31:17+00:00"
+    },
+    "b6c3c2385da28cb4f1e37cecca292ace": {
+      "value": "{\"title\": \"Тестирование совместимости локальных моделей\", \"text\": \"Разработчики локальных ИИ-моделей часто сталкиваются с тем, что интеграция протоколов вроде MCP приводит к сбоям в работе инструментов.\\n\\nМожно предложить услугу независимого стресс-тестирования пользовательских интеграций для небольших студий, создающих софт на базе компактных языковых моделей. Доход формируется за счет фиксированной оплаты за каждый проведенный аудит совместимости.\\n\\nГлавный риск заключается в быстрой смене стандартов протоколов, из-за чего методологию тестирования придется постоянно обновлять.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T06:31:19+00:00"
+    },
+    "1ca7afac258235fd94d3f6698042d173": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 7, \"interest\": 4, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Первоисточник является личным блогом/статьей разработчика о доработке собственной модели, а не реальным рыночным событием или подтвержденной бизнес-идеей. Идея аудите совместимости сформулирована умозрительно.\"}",
+      "cached_at": "2026-12-25T06:31:21+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 352,
-      "estimated_minutes": 352
+      "runs": 353,
+      "estimated_minutes": 353
     }
   }
 }
