@@ -51161,6 +51161,59 @@
       "published_at": "2026-12-25T04:57:50+00:00",
       "fetched_at": "2026-12-25T05:01:10+00:00",
       "status": "queued"
+    },
+    "66e23b7beead9a85": {
+      "id": "66e23b7beead9a85",
+      "source_id": "habr_ai",
+      "title": "Battle: Muse Glimmer 1.5 vs Qwen4 35B. Basalt 0.11.0 vs llama.cpp vs stort0 на 5060 TI 16GB VRAM 64GB RAM",
+      "canonical_url": "https://habr.com/ru/articles/1124732",
+      "content_hash": "24179cdecb3d1354514950c1a5c63dc7",
+      "simhash": 9576718606283564802,
+      "tokens": [
+        "battle",
+        "muse",
+        "glimmer",
+        "qwen4",
+        "35b",
+        "basalt",
+        "llama",
+        "cpp",
+        "stort0",
+        "5060",
+        "16gb",
+        "vram",
+        "64gb",
+        "ram",
+        "моя",
+        "предыду",
+        "попытка",
+        "сделать",
+        "вменяем",
+        "провали",
+        "полност",
+        "вместо",
+        "трехмер",
+        "сайта",
+        "ничего",
+        "кроме",
+        "лендинг",
+        "редким",
+        "вкрапле",
+        "получил",
+        "отличие",
+        "qwen",
+        "который",
+        "хоть",
+        "сделал",
+        "графику",
+        "уровня",
+        "2007",
+        "года"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T05:00:37+00:00",
+      "fetched_at": "2026-12-25T05:16:03+00:00",
+      "status": "rejected:Слишком узкий технический личный эксперимент автора без широкой новостной ценности"
     }
   },
   "url_index": {
@@ -52596,7 +52649,8 @@
     "https://newatlas.com/automotive/oak-ridge-borgwarner-magnet-free-motor": "664b2f89c0d595cb",
     "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week": "deeb292f987b2580",
     "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change": "befc713ecc2df0d3",
-    "https://github.com/Taocrypt/MicMask": "c9d92b6219125ec7"
+    "https://github.com/Taocrypt/MicMask": "c9d92b6219125ec7",
+    "https://habr.com/ru/articles/1124732": "66e23b7beead9a85"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -54031,6 +54085,7 @@
     "b27d0d975ee5467cab6278e08cb73e22": "664b2f89c0d595cb",
     "b12472cc67fc8a266b9fdfb3c02d011d": "deeb292f987b2580",
     "3dcb3bf36092644304ae4dbc2cfc83b8": "befc713ecc2df0d3",
-    "694a0b97b276a13d386b8deff516e0d9": "c9d92b6219125ec7"
+    "694a0b97b276a13d386b8deff516e0d9": "c9d92b6219125ec7",
+    "24179cdecb3d1354514950c1a5c63dc7": "66e23b7beead9a85"
   }
 }

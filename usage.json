@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-25": {
-      "llm_output_tokens": 6234,
-      "threads_read_calls": 60,
-      "threads_publish_calls": 4,
-      "llm_cache_hits": 0,
-      "llm_requests": 29,
-      "quota_pauses": 0,
-      "llm_input_tokens": 35705
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685
-    },
     "2026-12-24": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
       "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
       "threads_publish_calls": 42,
       "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798
+      "threads_read_calls": 177
     },
     "2026-12-22": {
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
       "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
       "threads_publish_calls": 28,
       "llm_cache_hits": 274,
-      "llm_requests": 81,
+      "threads_read_calls": 85
+    },
+    "2026-12-25": {
+      "llm_requests": 30,
+      "llm_input_tokens": 36475,
       "quota_pauses": 0,
-      "llm_input_tokens": 118275
+      "llm_output_tokens": 6346,
+      "threads_publish_calls": 4,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 60
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
     }
   },
   "llm_cache": {
@@ -2558,12 +2558,16 @@
     "8c70fc85ca72bd23fa2fd2c2a1ae0246": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"На GitHub вышел проект MicMask — нативный инструмент для реальной AI-трансформации голоса на Android. Приложение работает локально на смартфоне через RVC-модели без Root-прав и виртуальных машин.\\n\\nЗадержка обработки составляет около 300 миллисекунд. Проект распространяется бесплатно с открытым исходным кодом под лицензией GPL-3.0.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-25T05:01:27+00:00"
+    },
+    "b981e64d104a9afee608d31d491e9f75": {
+      "value": "[\n  {\n    \"id\": \"66e23b7beead9a85\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкий технический личный эксперимент автора без широкой новостной ценности\"\n  }\n]",
+      "cached_at": "2026-12-25T05:16:05+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 347,
-      "estimated_minutes": 347
+      "runs": 348,
+      "estimated_minutes": 348
     }
   }
 }
