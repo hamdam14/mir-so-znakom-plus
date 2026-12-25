@@ -1416,6 +1416,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "585290443ebc9002",
+      "idempotency_key": "2dee3f80b26bd7935b94d669",
+      "media_id": "18139886933501340",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhXMXbTFjR6",
+      "rubric": "ai_news",
+      "title": "Are AI agents handling your personal finances? Here’s what security experts want you to know",
+      "text": "🤖 Новости ИИ\n\nРазработчики внедряют ИИ-агентов для управления личными финансами. Такие помощники могут переводить деньги на сберегательные счета, заполнять документы и отменять подписки.\n\nДля работы инструменты запрашивают доступ к банковским аккаунтам, поэтому финансовые организации выпускают новые правила безопасности.\n\nИсточник: https://fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know",
+      "source_url": "https://www.fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know",
+      "source_name": "Fast Company",
+      "published_at": "2026-12-25T07:01:27+00:00",
+      "published_local_hour": 10,
+      "format_name": "workflow_change",
+      "content_hash": "c542222fe60637e57a621fda75e0e065",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1735,6 +1755,12 @@
       "media_id": "18125271509003848",
       "published_at": "2026-12-25T04:46:25+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "2dee3f80b26bd7935b94d669": {
+      "media_id": "18139886933501340",
+      "published_at": "2026-12-25T07:01:27+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

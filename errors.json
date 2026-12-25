@@ -1,13 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-22T18:46:33+00:00",
-      "component": "threads_api",
-      "severity": "critical",
-      "message": "Threads API HTTP 400 (code=200): API access blocked.",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-22T19:01:09+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2091,13 @@
       "component": "threads_api",
       "severity": "error",
       "message": "Ошибка публикации ebc207e783a49a2f: Контейнер 18103260467139099 завершился со статусом ERROR: ERROR",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T07:01:08+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 332 раз(а) подряд: HTTP 403",
       "details": {}
     }
   ]
