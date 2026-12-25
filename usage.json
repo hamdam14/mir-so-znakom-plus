@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_requests": 151
-    },
     "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
       "llm_cache_hits": 274,
-      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "llm_requests": 81
+      "quota_pauses": 0
     },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_requests": 180
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_requests": 259
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33
     },
     "2026-12-25": {
-      "threads_read_calls": 116,
-      "llm_output_tokens": 28890,
-      "llm_input_tokens": 175568,
       "llm_cache_hits": 6,
-      "quota_pauses": 0,
+      "llm_output_tokens": 29710,
+      "threads_read_calls": 116,
+      "llm_requests": 138,
+      "llm_input_tokens": 180780,
       "threads_publish_calls": 27,
-      "llm_requests": 134
+      "quota_pauses": 0
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466
     }
   },
   "llm_cache": {
@@ -2978,12 +2978,28 @@
     "5cddc340cbdd740ba0319e328907b94f": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5, \"grammar\": 6}, \"reject_reason\": \"Черновик описывает рыночную гипотезу и риски, а не подтвержденный спрос или устоявшуюся бизнес-модель. По условиям рубрики business_idea, текст обязан содержать подтвержденный спрос, а не спекуляции на базе репозитория с GitHub.\"}",
       "cached_at": "2026-12-25T13:01:43+00:00"
+    },
+    "be13249c593eddaf1e26250a3c789920": {
+      "value": "[\n  {\n    \"id\": \"5610d56ffc7d5ee1\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a3d170f94265d8d5\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Джеймс Уэбб был запущен в декабре 2021 года, прошло около 3 лет, а не 5 (ошибка в источнике или календарный сбой). Новость носит обзорный характер без конкретного нового прорыва.\"\n  },\n  {\n    \"id\": \"cf502ec69d34ccdc\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практический кейс оценки эффективности ИИ в конкретной компании.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T13:16:59+00:00"
+    },
+    "758c1f1f71962fcfa455eff83538d705": {
+      "value": "{\"text\": \"Разработчики опубликовали методику DevCost для оценки реальной окупаемости ИИ в процессах программирования. Подход заменяет десяток разрозненных метрик единым показателем эффективности.\\n\\nФормула помогает рассчитать экономический вклад нейросетей в R&D-задачи и принимать обоснованные решения о бюджетах на подписки.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Мелкий кейс внутренней разработки без массового релиза продукта\"}",
+      "cached_at": "2026-12-25T13:17:01+00:00"
+    },
+    "d7f5bdccd67624177d1761f8b06608aa": {
+      "value": "{\"title\": \"Аудит эффективности ИИ-разработки\", \"text\": \"Российские разработчики софта столкнулись с задачей измерять реальную пользу ИИ-инструментов для R&D, а не полагаться на ощущения.\\n\\nМожно запустить B2B-сервис по интегральному аудиту затрат на ИИ-кодинг для IT-компаний. Доход формируется за счет разовых экспертных отчетов.\\n\\nГлавный риск — компании не захотят раскрывать внутренние метрики продуктивности.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T13:17:10+00:00"
+    },
+    "172986df1c3b1b4e783b0192ef94e88b": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исходный материал представляет собой авторскую колонку (личный опыт CTO), а не объективное новое бизнес-событие или запуск продукта, что противоречит требованиям рубрики.\"}",
+      "cached_at": "2026-12-25T13:17:12+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 379,
-      "estimated_minutes": 379
+      "runs": 380,
+      "estimated_minutes": 380
     }
   }
 }
