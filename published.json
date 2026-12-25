@@ -1476,6 +1476,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "9c4dca7eb1439c38",
+      "idempotency_key": "108f14f510b1424e7d3c8a4f",
+      "media_id": "18074980193792395",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhXmGXPkakh",
+      "rubric": "good_news",
+      "title": "Caring for Ennals Pool: What a Former Cornish Clay Pit Taught Us About Helping Nature Recover",
+      "text": "🌍 Хорошие новости\n\nБывший глиняный карьер в Корнуолле превратили в природный оазис. Экологи удалили инвазивные кустарники, высадили местные деревья и насытили озеро кислородом.\n\nЗаброшенная территория постепенно восстанавливается и снова привлекает редкие виды птиц и растений.\n\nИсточник: https://happyeconews.com/caring-for-ennals-pool-what-a-former-cornish-clay-pit-taught-us-about-helping-nature-recover",
+      "source_url": "https://happyeconews.com/caring-for-ennals-pool-what-a-former-cornish-clay-pit-taught-us-about-helping-nature-recover/",
+      "source_name": "Happy Eco News",
+      "published_at": "2026-12-25T10:46:22+00:00",
+      "published_local_hour": 13,
+      "format_name": "fact_story",
+      "content_hash": "06e2b83db172be36342f3dc81d6e6fa6",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1813,6 +1833,12 @@
       "media_id": "18164412271526876",
       "published_at": "2026-12-25T10:01:24+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "108f14f510b1424e7d3c8a4f": {
+      "media_id": "18074980193792395",
+      "published_at": "2026-12-25T10:46:22+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
