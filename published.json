@@ -1616,6 +1616,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "aaf526fd58819919",
+      "idempotency_key": "e56ed2717f94a48b799500f7",
+      "media_id": "18154099162538272",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhYPS4rFYJD",
+      "rubric": "good_news",
+      "title": "Congo’s endangered gorillas get a ray of hope",
+      "text": "🌍 Хорошие новости\n\nСпасенную браконьерами и прошедшую реабилитацию гориллу Лулингу выпустили в национальный парк Вирунга. Животное успешно адаптировалось в группе редких горилл и родила первого детеныша.\n\nИсточник: https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope",
+      "source_url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+      "source_name": "Mongabay Conservation News",
+      "published_at": "2026-12-25T16:46:14+00:00",
+      "published_local_hour": 19,
+      "format_name": "contrast_progress",
+      "content_hash": "f7545efe3739dca5f3c700fd89c02e5a",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1995,6 +2015,12 @@
       "media_id": "18094466069703679",
       "published_at": "2026-12-25T16:01:24+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "e56ed2717f94a48b799500f7": {
+      "media_id": "18154099162538272",
+      "published_at": "2026-12-25T16:46:14+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }

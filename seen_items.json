@@ -56402,6 +56402,50 @@
       "published_at": "2026-12-25T15:56:46+00:00",
       "fetched_at": "2026-12-25T16:16:08+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "95c7ee6a4fe298f7": {
+      "id": "95c7ee6a4fe298f7",
+      "source_id": "goodnewsnetwork",
+      "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+      "canonical_url": "https://goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria",
+      "content_hash": "65185d3fadb13fc5537381d00d7a3556",
+      "simhash": 18316434248405881128,
+      "tokens": [
+        "buddhis",
+        "kingdom",
+        "becomes",
+        "48th",
+        "nation",
+        "eradica",
+        "malaria",
+        "world",
+        "health",
+        "organiz",
+        "certifi",
+        "himalay",
+        "state",
+        "bhutan",
+        "free",
+        "marking",
+        "culmina",
+        "six",
+        "decades",
+        "constan",
+        "work",
+        "one",
+        "imagine",
+        "country",
+        "highest",
+        "average",
+        "elevati",
+        "earth",
+        "much",
+        "risk"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-25T16:30:16+00:00",
+      "fetched_at": "2026-12-25T16:46:01+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -57965,7 +58009,8 @@
     "https://habr.com/ru/companies/selectel/articles/1125056": "28c9014195fa77fa",
     "https://newatlas.com/tiny-houses/ingenious-interiors-2026-roundup": "6169c223aa88f7c6",
     "https://space.com/space-exploration/on-this-day-in-space-december-25-2026": "cb3d3c71abd5c304",
-    "https://space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger": "bf390c611fc2eae1"
+    "https://space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger": "bf390c611fc2eae1",
+    "https://goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria": "95c7ee6a4fe298f7"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -59528,6 +59573,7 @@
     "c6737928ec9164ae32b63322344ddb95": "28c9014195fa77fa",
     "1173df359a91f7bbd17f616556ebd5f8": "6169c223aa88f7c6",
     "f48cc62a83d592e8878670390a41ffbe": "cb3d3c71abd5c304",
-    "f491d5134d536c05b41de4fe1314baa2": "bf390c611fc2eae1"
+    "f491d5134d536c05b41de4fe1314baa2": "bf390c611fc2eae1",
+    "65185d3fadb13fc5537381d00d7a3556": "95c7ee6a4fe298f7"
   }
 }
