@@ -50893,6 +50893,57 @@
       "published_at": "2026-12-25T01:58:25+00:00",
       "fetched_at": "2026-12-25T02:00:04+00:00",
       "status": "rejected:Это технический релиз или репозиторий на GitHub, а не новостное событие с широким охватом для массовой аудитории."
+    },
+    "272ac93e998126ee": {
+      "id": "272ac93e998126ee",
+      "source_id": "naked_science",
+      "title": "Сок оказался единственным сладким напитком, рост потребления которого связали с общей смертностью",
+      "canonical_url": "https://naked-science.ru/article/medicine/sok-okazalsya-edinstvennym",
+      "content_hash": "f0188c43ebea6092fde2c943873e3c18",
+      "simhash": 9946653483627363280,
+      "tokens": [
+        "сок",
+        "оказалс",
+        "единств",
+        "сладким",
+        "напитко",
+        "рост",
+        "потребл",
+        "которог",
+        "связали",
+        "общей",
+        "смертно",
+        "фруктов",
+        "часто",
+        "восприн",
+        "более",
+        "здорову",
+        "альтерн",
+        "сладкой",
+        "газиров",
+        "однако",
+        "даже",
+        "если",
+        "нем",
+        "нет",
+        "добавле",
+        "сахара",
+        "еще",
+        "означае",
+        "можно",
+        "пить",
+        "огранич",
+        "соках",
+        "остаютс",
+        "природн",
+        "калории",
+        "показал",
+        "норвежс"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-25T03:17:00+00:00",
+      "fetched_at": "2026-12-25T03:31:05+00:00",
+      "status": "rejected:Новость связана со смертностью и рисками для здоровья, что не соответствует позитивной направленности медиа."
     }
   },
   "url_index": {
@@ -52322,7 +52373,8 @@
     "https://spectrum.ieee.org/ieee-150-years-telephone": "62b9a80219efb597",
     "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas": "bb2b1ad26ba9cfc5",
     "https://calif.io/research/airdrop": "7bcbf002eceba976",
-    "https://github.com/open-webui/open-webui": "6aad520eb6e8749b"
+    "https://github.com/open-webui/open-webui": "6aad520eb6e8749b",
+    "https://naked-science.ru/article/medicine/sok-okazalsya-edinstvennym": "272ac93e998126ee"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -53751,6 +53803,7 @@
     "c50e9bc37b68e1526a16250e276bde6f": "62b9a80219efb597",
     "77586350cdc6f91fdcb1b2f2e8fee534": "bb2b1ad26ba9cfc5",
     "e8b54d3e466e3817c4cee4a548792394": "7bcbf002eceba976",
-    "7ccc54626f12b6a2502ed4c4b5a9176a": "6aad520eb6e8749b"
+    "7ccc54626f12b6a2502ed4c4b5a9176a": "6aad520eb6e8749b",
+    "f0188c43ebea6092fde2c943873e3c18": "272ac93e998126ee"
   }
 }
