@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_read_calls": 100
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "threads_read_calls": 177
-    },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
       "llm_requests": 81,
-      "threads_read_calls": 85
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12
     },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
       "llm_requests": 151,
-      "threads_read_calls": 38
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0
     },
     "2026-12-25": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 13931,
+      "llm_requests": 72,
+      "threads_read_calls": 80,
       "threads_publish_calls": 13,
-      "llm_input_tokens": 87062,
-      "llm_requests": 67,
-      "threads_read_calls": 80
+      "llm_output_tokens": 15035,
+      "quota_pauses": 0,
+      "llm_input_tokens": 93773,
+      "llm_cache_hits": 4
     }
   },
   "llm_cache": {
@@ -2710,12 +2710,32 @@
     "3e095853a7b392c14c33839d60e687db": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 7}, \"reject_reason\": \"Исходный материал описывает научное исследование и эксперимент лаборатории MIT Media Lab, а не готовый коммерческий продукт или подтвержденный рыночный спрос. Предложенная бизнес-идея строится на умозаключениях автора черновика, что не соответствует жестким требованиям рубрики business_idea.\"}",
       "cached_at": "2026-12-25T08:01:18+00:00"
+    },
+    "b4b5b95fe70f2d6f959b308b3da7569c": {
+      "value": "[\n  {\n    \"id\": \"edc4d1eb4cdaf44a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личный опыт студента с локальным запуском модели, слишком узкая и субъективная тема.\"\n  },\n  {\n    \"id\": \"37228551bf838f89\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Физический эксперимент наноуровня, практического применения пока не имеет.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dc787710849b09d3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Кликбейтный заголовок, размышленческий материал без конкретного технологического прорыва.\"\n  },\n  {\n    \"id\": \"3c84d7b51e161e48\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T08:16:12+00:00"
+    },
+    "bb059a008d8fc8bd6798921a7c9fb6e3": {
+      "value": "{\"text\": \"Физики собрали крошечную новогоднюю ель высотой всего из 39 атомов углерода на графеновой подложке.\\n\\nКонструкцию вырастили в лабораторных условиях с помощью сканирующего туннельного микроскопа. Практического применения у установки пока нет.\\n\\nШирина объекта составляет менее одного нанометра.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T08:16:14+00:00"
+    },
+    "d889cbfbdde311ae6089184ff6a68845": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Физика\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8, \"grammar\": 9}, \"reject_reason\": \"Событие не имеет практического применения, пользы или серьезного научного прорыва (это чисто фановый лабораторный эксперимент к празднику), что не соответствует высокой ценности материалов медиа.\"}",
+      "cached_at": "2026-12-25T08:16:15+00:00"
+    },
+    "fcd3f4e1e98a19ce194bc5ccdd1c1d4f": {
+      "value": "{\n  \"title\": \"Микроскопические сувениры из графена\",\n  \"text\": \"Физики вырастили рождественскую елку высотой всего в 39 атомов из графена, доказав возможности сверхточных манипуляций с углеродом на квантовом уровне.\\n\\nМожно запустить штучное производство арт-объектов или сувениров в прозрачных капсулах для коллекционеров необычной науки и tech-энтузиастов через прямые продажи.\\n\\nГлавный риск — высокая стоимость оборудования и сложность масштабирования штучного квантового макета.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 8,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 7,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-25T08:16:17+00:00"
+    },
+    "e4fcc086da3dd4e46a6dc2d1e9ceabf5": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 6, \"usefulness\": 3, \"naturalness\": 5, \"grammar\": 8}, \"reject_reason\": \"Недостаточно данных для бизнес-идеи: создание структуры из 39 атомов в лаборатории — это чисто научный эксперимент, а не подтвержденный коммерческий продукт или услуга. Монетизация через продажу квантовых макетов выглядит как спекулятивное предположение автора.\"}",
+      "cached_at": "2026-12-25T08:16:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 359,
-      "estimated_minutes": 359
+      "runs": 360,
+      "estimated_minutes": 360
     }
   }
 }
