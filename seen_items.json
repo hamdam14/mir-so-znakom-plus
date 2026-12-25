@@ -56989,6 +56989,70 @@
       "published_at": "2026-12-25T12:52:34+00:00",
       "fetched_at": "2026-12-25T19:16:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "086b0184a47cc0eb": {
+      "id": "086b0184a47cc0eb",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект wkylin/pro-react-admin: 一个用契约和工程门禁守住边界的 React 企业前端底座：同一份源码支持 Vite/Webpack，业务模块可独立插拔、按版本兼容装配，内置租户权限、审计、真实 API 与组件库。",
+      "canonical_url": "https://github.com/wkylin/pro-react-admin",
+      "content_hash": "66c8de92bdd0348be79060860475bf3f",
+      "simhash": 2614645794710644040,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "wkylin",
+        "pro",
+        "react",
+        "admin",
+        "vite",
+        "webpack",
+        "api",
+        "репозит",
+        "github",
+        "949",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "antd",
+        "design",
+        "antd5",
+        "chatpgt"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T19:45:29+00:00",
+      "fetched_at": "2026-12-25T19:46:04+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "36ffbe714d4d00c3": {
+      "id": "36ffbe714d4d00c3",
+      "source_id": "hacker_news_api",
+      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "canonical_url": "https://freenet.org/about/news/freenet-1-0",
+      "content_hash": "d906af42281d639ea235dcd228c03605",
+      "simhash": 11247371937011208970,
+      "tokens": [
+        "freenet",
+        "decentr",
+        "replace",
+        "world",
+        "wide",
+        "web",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "147",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T18:01:56+00:00",
+      "fetched_at": "2026-12-25T19:46:04+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -58568,7 +58632,9 @@
     "https://docs.inference.coop/": "7b63aff53c443b97",
     "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html": "19d8dce7a008ee94",
     "https://goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch": "e9ce596072f8f499",
-    "https://hol.org/blog/france-antai-amendes-fine-payment-suspended": "1feeb73d22a36d15"
+    "https://hol.org/blog/france-antai-amendes-fine-payment-suspended": "1feeb73d22a36d15",
+    "https://github.com/wkylin/pro-react-admin": "086b0184a47cc0eb",
+    "https://freenet.org/about/news/freenet-1-0": "36ffbe714d4d00c3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60147,6 +60213,8 @@
     "bc8b133916c5ee8c59d34e9220ff0eb3": "7b63aff53c443b97",
     "b2c07e7712a7af861d510785e3e49f2c": "19d8dce7a008ee94",
     "3728efbee8f808d3ee4305acacbc4c4e": "e9ce596072f8f499",
-    "74b918e04762cefa05dc60841f5a2dbe": "1feeb73d22a36d15"
+    "74b918e04762cefa05dc60841f5a2dbe": "1feeb73d22a36d15",
+    "66c8de92bdd0348be79060860475bf3f": "086b0184a47cc0eb",
+    "d906af42281d639ea235dcd228c03605": "36ffbe714d4d00c3"
   }
 }

@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590
-    },
     "2026-12-24": {
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
       "quota_pauses": 129,
       "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380
+      "llm_input_tokens": 233310
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685
     },
     "2026-12-25": {
-      "quota_pauses": 37,
-      "threads_read_calls": 147,
-      "threads_publish_calls": 43,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
       "llm_requests": 180,
-      "llm_output_tokens": 38988
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "quota_pauses": 39,
+      "threads_read_calls": 149,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275
     }
   },
   "llm_cache": {
@@ -3166,8 +3166,8 @@
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 406,
-      "estimated_minutes": 406
+      "runs": 407,
+      "estimated_minutes": 407
     }
   }
 }
