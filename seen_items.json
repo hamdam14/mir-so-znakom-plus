@@ -50830,6 +50830,32 @@
       "published_at": "2026-12-25T01:08:23+00:00",
       "fetched_at": "2026-12-25T01:16:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "7bcbf002eceba976": {
+      "id": "7bcbf002eceba976",
+      "source_id": "hacker_news_api",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "canonical_url": "https://calif.io/research/airdrop",
+      "content_hash": "e8b54d3e466e3817c4cee4a548792394",
+      "simhash": 12116012644432393728,
+      "tokens": [
+        "full",
+        "click",
+        "airdrop",
+        "chain",
+        "tls",
+        "bug",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T21:42:31+00:00",
+      "fetched_at": "2026-12-25T01:31:00+00:00",
+      "status": "rejected:Уязвимости в безопасности и эксплойты не подходят под формат позитивного и практичного медиа 'Мир со знаком плюс'."
     }
   },
   "url_index": {
@@ -52257,7 +52283,8 @@
     "https://fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know": "aae9ee209e5019be",
     "https://github.com/kyegomez/swarms": "ff35c771546bed04",
     "https://spectrum.ieee.org/ieee-150-years-telephone": "62b9a80219efb597",
-    "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas": "bb2b1ad26ba9cfc5"
+    "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas": "bb2b1ad26ba9cfc5",
+    "https://calif.io/research/airdrop": "7bcbf002eceba976"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -53684,6 +53711,7 @@
     "c542222fe60637e57a621fda75e0e065": "aae9ee209e5019be",
     "c49221144cc7fc56896214537f5bf225": "ff35c771546bed04",
     "c50e9bc37b68e1526a16250e276bde6f": "62b9a80219efb597",
-    "77586350cdc6f91fdcb1b2f2e8fee534": "bb2b1ad26ba9cfc5"
+    "77586350cdc6f91fdcb1b2f2e8fee534": "bb2b1ad26ba9cfc5",
+    "e8b54d3e466e3817c4cee4a548792394": "7bcbf002eceba976"
   }
 }

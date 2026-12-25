@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 4027,
-      "quota_pauses": 0,
-      "llm_input_tokens": 19798,
-      "llm_requests": 15,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 0,
-      "threads_read_calls": 52
-    },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
       "llm_input_tokens": 201798,
-      "llm_requests": 151,
       "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14
     },
     "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
       "llm_input_tokens": 233310,
-      "llm_requests": 180,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 20428,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 52,
+      "llm_requests": 16,
+      "quota_pauses": 0,
+      "llm_output_tokens": 4145,
+      "threads_publish_calls": 0
     }
   },
   "llm_cache": {
@@ -2502,12 +2502,16 @@
     "cb4b352d8fd5c8b207834c92224cfea2": {
       "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-25\",\n  \"medical_safe\": true,\n  \"grammar_ok\": false,\n  \"topic_tag\": \"Транспорт\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 8,\n    \"interest\": 6,\n    \"usefulness\": 5,\n    \"naturalness\": 6,\n    \"grammar\": 7\n  },\n  \"reject_reason\": \"Бизнес-идея построена на спекуляциях вокруг обслуживания машин одного бренда с жесткими ограничениями производителя, а не на подтвержденном рыночном спросе. Ценность для рубрики business_idea недостаточна.\"\n}",
       "cached_at": "2026-12-25T01:16:18+00:00"
+    },
+    "25f09b71db7bb7496b85ba62885a20ca": {
+      "value": "[\n  {\n    \"id\": \"7bcbf002eceba976\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Уязвимости в безопасности и эксплойты не подходят под формат позитивного и практичного медиа 'Мир со знаком плюс'.\"\n  }\n]",
+      "cached_at": "2026-12-25T01:31:04+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 332,
-      "estimated_minutes": 332
+      "runs": 333,
+      "estimated_minutes": 333
     }
   }
 }
