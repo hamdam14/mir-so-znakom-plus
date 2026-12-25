@@ -56909,6 +56909,86 @@
       "published_at": "2026-12-25T18:40:01+00:00",
       "fetched_at": "2026-12-25T18:46:03+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "e9ce596072f8f499": {
+      "id": "e9ce596072f8f499",
+      "source_id": "goodnewsnetwork",
+      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+      "canonical_url": "https://goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch",
+      "content_hash": "3728efbee8f808d3ee4305acacbc4c4e",
+      "simhash": 1766259112555403574,
+      "tokens": [
+        "gearhea",
+        "roll",
+        "communi",
+        "toy",
+        "drive",
+        "sleigh",
+        "built",
+        "convert",
+        "ford",
+        "ambulan",
+        "watch",
+        "tech",
+        "company",
+        "recentl",
+        "bought",
+        "beat",
+        "1990",
+        "350",
+        "fashion",
+        "top",
+        "gear",
+        "turned",
+        "santa",
+        "then",
+        "used",
+        "collect",
+        "deliver",
+        "christm",
+        "gifts",
+        "familie",
+        "need",
+        "lease",
+        "end",
+        "helps",
+        "drivers",
+        "make",
+        "big",
+        "decisio"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-25T19:00:31+00:00",
+      "fetched_at": "2026-12-25T19:16:04+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "1feeb73d22a36d15": {
+      "id": "1feeb73d22a36d15",
+      "source_id": "hacker_news_api",
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "canonical_url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "content_hash": "74b918e04762cefa05dc60841f5a2dbe",
+      "simhash": 5220816383633806978,
+      "tokens": [
+        "france",
+        "suspend",
+        "online",
+        "fine",
+        "payment",
+        "anssi",
+        "confirm",
+        "comprom",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "126",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T12:52:34+00:00",
+      "fetched_at": "2026-12-25T19:16:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -58486,7 +58566,9 @@
     "https://habr.com/ru/companies/aenix/articles/1125322": "8ca89b82c008d8f1",
     "https://news.un.org/feed/view/en/story/2026/12/1169074": "b249dd7a62b938ad",
     "https://docs.inference.coop/": "7b63aff53c443b97",
-    "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html": "19d8dce7a008ee94"
+    "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html": "19d8dce7a008ee94",
+    "https://goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch": "e9ce596072f8f499",
+    "https://hol.org/blog/france-antai-amendes-fine-payment-suspended": "1feeb73d22a36d15"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60063,6 +60145,8 @@
     "5e584d3983edc12b24a139f093070c04": "8ca89b82c008d8f1",
     "aae31fe593285a31643db7e5b38186f1": "b249dd7a62b938ad",
     "bc8b133916c5ee8c59d34e9220ff0eb3": "7b63aff53c443b97",
-    "b2c07e7712a7af861d510785e3e49f2c": "19d8dce7a008ee94"
+    "b2c07e7712a7af861d510785e3e49f2c": "19d8dce7a008ee94",
+    "3728efbee8f808d3ee4305acacbc4c4e": "e9ce596072f8f499",
+    "74b918e04762cefa05dc60841f5a2dbe": "1feeb73d22a36d15"
   }
 }
