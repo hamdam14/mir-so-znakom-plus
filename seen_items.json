@@ -54698,6 +54698,45 @@
       "published_at": "2026-12-25T03:05:17+00:00",
       "fetched_at": "2026-12-25T13:46:14+00:00",
       "status": "rejected:Новость о кибербезопасности и бэкдоре в утилите, относится к негативным/тревожным инцидентам."
+    },
+    "365ea7ddb4a1ede1": {
+      "id": "365ea7ddb4a1ede1",
+      "source_id": "electrek_ev",
+      "title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
+      "canonical_url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026",
+      "content_hash": "93c7a4b053d8be1eac6d70665406b5db",
+      "simhash": 15907955432402758590,
+      "tokens": [
+        "wheel",
+        "podcast",
+        "biggest",
+        "electri",
+        "bike",
+        "related",
+        "stories",
+        "2026",
+        "here",
+        "electre",
+        "discuss",
+        "most",
+        "popular",
+        "world",
+        "bikes",
+        "other",
+        "nontrad",
+        "vehicle",
+        "time",
+        "include",
+        "wrap",
+        "year",
+        "such",
+        "laws",
+        "juic"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-25T13:58:51+00:00",
+      "fetched_at": "2026-12-25T14:01:18+00:00",
+      "status": "rejected:Это подкаст-обзор новостей и продуктов за год, а не конкретное прорывное событие или релиз."
     }
   },
   "url_index": {
@@ -56219,7 +56258,8 @@
     "https://habr.com/ru/articles/1125192": "faa34855d0be1dbd",
     "https://twitter.com/ky__zo/status/2136193907243286847": "d8b210a8f7055d40",
     "https://fastcompany.com/91662962/whats-open-and-closed-on-christmas-day-2026-fast-food-retail-stores-walmart-costco-and-more": "98e3a06caaac9d78",
-    "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now": "31ed7268ff6b3eef"
+    "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now": "31ed7268ff6b3eef",
+    "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026": "365ea7ddb4a1ede1"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -57740,6 +57780,7 @@
     "eab851079741640bbb7270b082109b16": "faa34855d0be1dbd",
     "424eae83354ad27c7dda0f87b984519c": "d8b210a8f7055d40",
     "d6042c1290e97e86e636dbe55803ef73": "98e3a06caaac9d78",
-    "7cccf9a482567701b20b9357735faa07": "31ed7268ff6b3eef"
+    "7cccf9a482567701b20b9357735faa07": "31ed7268ff6b3eef",
+    "93c7a4b053d8be1eac6d70665406b5db": "365ea7ddb4a1ede1"
   }
 }
