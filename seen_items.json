@@ -57136,6 +57136,60 @@
       "published_at": "2026-12-25T20:19:56+00:00",
       "fetched_at": "2026-12-25T20:31:06+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "c686a29ff9b2587e": {
+      "id": "c686a29ff9b2587e",
+      "source_id": "habr_ai",
+      "title": "Маршрутизатор, который сам чинит сеть: как я встроил ИИ-агента в свой продукт и написал для него свой харнес",
+      "canonical_url": "https://habr.com/ru/articles/1125370",
+      "content_hash": "be827b0ce47d9e7b2c5b0914fbb3f935",
+      "simhash": 10721478777779602430,
+      "tokens": [
+        "маршрут",
+        "который",
+        "сам",
+        "чинит",
+        "сеть",
+        "встроил",
+        "агента",
+        "свой",
+        "продукт",
+        "написал",
+        "него",
+        "харнес",
+        "сначала",
+        "поржать",
+        "отчёт",
+        "первом",
+        "рабочем",
+        "дне",
+        "126",
+        "обращен",
+        "пять",
+        "языков",
+        "пишешь",
+        "ему",
+        "сайт",
+        "открыва",
+        "через",
+        "раз",
+        "идёт",
+        "разбира",
+        "лезет",
+        "настрой",
+        "читает",
+        "логи",
+        "гоняет",
+        "проверк",
+        "находит",
+        "причину",
+        "потом",
+        "ещё"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T20:38:28+00:00",
+      "fetched_at": "2026-12-25T20:46:04+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -58719,7 +58773,8 @@
     "https://github.com/wkylin/pro-react-admin": "086b0184a47cc0eb",
     "https://freenet.org/about/news/freenet-1-0": "36ffbe714d4d00c3",
     "https://github.com/Vxtzq/CrowdGPT": "28887bdd24dd3326",
-    "https://habr.com/ru/articles/1125366": "31f4dbde97fb6362"
+    "https://habr.com/ru/articles/1125366": "31f4dbde97fb6362",
+    "https://habr.com/ru/articles/1125370": "c686a29ff9b2587e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60302,6 +60357,7 @@
     "66c8de92bdd0348be79060860475bf3f": "086b0184a47cc0eb",
     "d906af42281d639ea235dcd228c03605": "36ffbe714d4d00c3",
     "d2183471609524d5d23b6a933682c056": "28887bdd24dd3326",
-    "aac0cc01264358f617040427eb62a399": "31f4dbde97fb6362"
+    "aac0cc01264358f617040427eb62a399": "31f4dbde97fb6362",
+    "be827b0ce47d9e7b2c5b0914fbb3f935": "c686a29ff9b2587e"
   }
 }
