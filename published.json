@@ -1436,6 +1436,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "1b41f1584eb25357",
+      "idempotency_key": "efa910af4bac7f3308267d92",
+      "media_id": "17981866116180981",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhXRiNkkXzC",
+      "rubric": "good_news",
+      "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+      "text": "🌍 Хорошие новости\n\nБлизнецы Кейс и Купер, родившиеся на 23-й неделе с весом чуть более 700 граммов каждый, наконец воссоединились дома.\n\nМальчики провели в реанимации новорожденных 509 дней после экстренного кесарева сечения в декабре 2024 года. Теперь оба брата впервые встретили Рождество под одной крышей с родителями.\n\nИсточник: https://goodnewsnetwork.org/nicu-twins-first-christmas",
+      "source_url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-25T07:46:35+00:00",
+      "published_local_hour": 10,
+      "format_name": "human_impact",
+      "content_hash": "414b73a4688e18022dcda4769c58c15c",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1761,6 +1781,12 @@
       "media_id": "18139886933501340",
       "published_at": "2026-12-25T07:01:27+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "efa910af4bac7f3308267d92": {
+      "media_id": "17981866116180981",
+      "published_at": "2026-12-25T07:46:35+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
