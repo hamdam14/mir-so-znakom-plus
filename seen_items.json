@@ -57053,6 +57053,46 @@
       "published_at": "2026-12-25T18:01:56+00:00",
       "fetched_at": "2026-12-25T19:46:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "28887bdd24dd3326": {
+      "id": "28887bdd24dd3326",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Vxtzq/CrowdGPT: CrowdGPT is an opensource framework that aims to train AI without any datacenters",
+      "canonical_url": "https://github.com/Vxtzq/CrowdGPT",
+      "content_hash": "d2183471609524d5d23b6a933682c056",
+      "simhash": 4332902541446759692,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "vxtzq",
+        "crowdgp",
+        "opensou",
+        "framewo",
+        "aims",
+        "train",
+        "without",
+        "any",
+        "datacen",
+        "репозит",
+        "github",
+        "694",
+        "звёзд",
+        "язык",
+        "html",
+        "лицензи",
+        "gpl",
+        "описани",
+        "темы",
+        "chatgpt",
+        "collabo",
+        "dataset",
+        "llm"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T20:15:02+00:00",
+      "fetched_at": "2026-12-25T20:16:04+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -58634,7 +58674,8 @@
     "https://goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch": "e9ce596072f8f499",
     "https://hol.org/blog/france-antai-amendes-fine-payment-suspended": "1feeb73d22a36d15",
     "https://github.com/wkylin/pro-react-admin": "086b0184a47cc0eb",
-    "https://freenet.org/about/news/freenet-1-0": "36ffbe714d4d00c3"
+    "https://freenet.org/about/news/freenet-1-0": "36ffbe714d4d00c3",
+    "https://github.com/Vxtzq/CrowdGPT": "28887bdd24dd3326"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60215,6 +60256,7 @@
     "3728efbee8f808d3ee4305acacbc4c4e": "e9ce596072f8f499",
     "74b918e04762cefa05dc60841f5a2dbe": "1feeb73d22a36d15",
     "66c8de92bdd0348be79060860475bf3f": "086b0184a47cc0eb",
-    "d906af42281d639ea235dcd228c03605": "36ffbe714d4d00c3"
+    "d906af42281d639ea235dcd228c03605": "36ffbe714d4d00c3",
+    "d2183471609524d5d23b6a933682c056": "28887bdd24dd3326"
   }
 }
