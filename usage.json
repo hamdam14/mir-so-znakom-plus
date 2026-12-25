@@ -1,40 +1,49 @@
 {
   "daily": {
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "threads_read_calls": 177
+    },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
       "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
+      "llm_requests": 81,
+      "threads_read_calls": 85
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
       "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160
+      "llm_requests": 151,
+      "threads_read_calls": 38
     },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
       "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
       "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590
+      "llm_requests": 259,
+      "threads_read_calls": 100
     },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
+    "2026-12-25": {
       "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380
+      "llm_input_tokens": 4946,
+      "quota_pauses": 0,
+      "threads_publish_calls": 0,
+      "threads_read_calls": 0,
+      "llm_requests": 3,
+      "llm_output_tokens": 1286
     }
   },
   "llm_cache": {
@@ -2433,12 +2442,24 @@
     "849d4be109c1bdbca8bfa405f35b1e70": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"В реку Ханган в Сеуле после тридцатилетнего перерыва вернулись евразийские выдры. За последнее десятилетие экологи зафиксировали рост популяции этих хищников благодаря очищению воды и восстановлению прибрежной экосистемы мегаполиса.\\n\\nСейчас в черте города обитает уже не менее девятнадцати особей.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-24T16:43:29+00:00"
+    },
+    "0ca4ec6ca57b5821865530d229b2f0e2": {
+      "value": "[\n  {\n    \"id\": \"2bfb430231b56953\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактный менеджерский совет без конкретного инфоповода.\"\n  },\n  {\n    \"id\": \"e53afddd34bf077f\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о закрытии сотен ресторанов и банкротстве франшиз — это негатив.\"\n  },\n  {\n    \"id\": \"e0ed402ca5f62584\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 25,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новогодний тест/опрос, не содержащий практических инноваций или позитивных новостей.\"\n  },\n  {\n    \"id\": \"145eb4911d80d106\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика кибератак и уязвимостей систем управления зданиями — это негатив и угрозы.\"\n  },\n  {\n    \"id\": \"aae9ee209e5019be\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Экспертные рекомендации по безопасности при использовании автономных ИИ-агентов.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0c539cb86766d128\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мем и интернет-бессмыслица, не подходит по стандартам качества.\"\n  },\n  {\n    \"id\": \"58d4025802481555\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Промо-рассылка или анонс еженедельного дайджеста.\"\n  },\n  {\n    \"id\": \"ad53c8ece72d25e7\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"fef25b311bdbaa59\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Колонка/мнение без конкретного технологического или позитивного инфоповода.\"\n  }\n]",
+      "cached_at": "2026-12-25T00:01:09+00:00"
+    },
+    "b3172aafed89fb1778c35f9bb334d930": {
+      "value": "{\"text\": \"Разработчики активно внедряют ИИ-агентов для управления личными финансами. Такие помощники могут самостоятельно переводить деньги на сберегательные счета, заполнять документы по вкладам и отменять подписки.\\n\\nДля работы инструменты требуют доступа к банковским аккаунтам, поэтому финансовые организации выпускают отдельные правила безопасности для пользователей.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T00:01:15+00:00"
+    },
+    "cb7c898deef2132d3891fe41ee89a967": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Разработчики внедряют ИИ-агентов для управления личными финансами. Такие помощники могут переводить деньги на сберегательные счета, заполнять документы и отменять подписки.\\n\\nДля работы инструменты запрашивают доступ к банковским аккаунтам, поэтому финансовые организации выпускают новые правила безопасности.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T00:01:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 326,
-      "estimated_minutes": 326
+      "runs": 327,
+      "estimated_minutes": 327
     }
   }
 }
