@@ -51341,6 +51341,85 @@
       "published_at": "2026-12-25T06:20:02+00:00",
       "fetched_at": "2026-12-25T06:31:06+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "3e9acc85486b9958": {
+      "id": "3e9acc85486b9958",
+      "source_id": "hacker_news_api",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "canonical_url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "content_hash": "03679f0e95589a44cfa1a59f432d603b",
+      "simhash": 14768736171425652288,
+      "tokens": [
+        "opus",
+        "silentl",
+        "removed",
+        "full",
+        "protein",
+        "sequenc",
+        "mutatio",
+        "sft",
+        "data",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "140",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T05:34:38+00:00",
+      "fetched_at": "2026-12-25T06:46:03+00:00",
+      "status": "rejected:Слишком узкое техническое обсуждение для широкой аудитории."
+    },
+    "890382c697e704b5": {
+      "id": "890382c697e704b5",
+      "source_id": "habr_ai",
+      "title": "Теневой бан от OpenAI: подмена GPT-6.3 Astra на GPT-5.6 Luna — как проверить свою подписку",
+      "canonical_url": "https://habr.com/ru/articles/1124850",
+      "content_hash": "e9b1e8dc8a5a011d7384c457804d47dd",
+      "simhash": 12460546827632289764,
+      "tokens": [
+        "теневой",
+        "бан",
+        "openai",
+        "подмена",
+        "gpt",
+        "astra",
+        "luna",
+        "провери",
+        "свою",
+        "подписк",
+        "днях",
+        "заметил",
+        "codex",
+        "начал",
+        "отвечат",
+        "заметно",
+        "хуже",
+        "чем",
+        "обычно",
+        "решил",
+        "самым",
+        "простым",
+        "способо",
+        "попроси",
+        "сгенери",
+        "пеликан",
+        "велосип",
+        "получил",
+        "ужасный",
+        "результ",
+        "явно",
+        "уровня",
+        "этом",
+        "json",
+        "ответа",
+        "всё"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T06:32:43+00:00",
+      "fetched_at": "2026-12-25T06:46:04+00:00",
+      "status": "rejected:Содержит недостоверные или вымышленные данные (GPT-6.3 Astra не существует), похоже на слухи/кликбейт."
     }
   },
   "url_index": {
@@ -52780,7 +52859,9 @@
     "https://habr.com/ru/articles/1124732": "66e23b7beead9a85",
     "https://habr.com/ru/articles/1124952": "bb8847eba3ab23ad",
     "https://habr.com/ru/articles/1124956": "103c5f5313155e43",
-    "https://habr.com/ru/articles/1124954": "352ac921a792a317"
+    "https://habr.com/ru/articles/1124954": "352ac921a792a317",
+    "https://twitter.com/wufang40615703/status/2136311263143874671": "3e9acc85486b9958",
+    "https://habr.com/ru/articles/1124850": "890382c697e704b5"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -54219,6 +54300,8 @@
     "24179cdecb3d1354514950c1a5c63dc7": "66e23b7beead9a85",
     "51db2e0262e90be4b40d6a8de1d3d54a": "bb8847eba3ab23ad",
     "9053a34e1ecc0ce7d1148bf9ca857a0a": "103c5f5313155e43",
-    "79936d1f3f79ebcd3c4eaa23f5d7cb9f": "352ac921a792a317"
+    "79936d1f3f79ebcd3c4eaa23f5d7cb9f": "352ac921a792a317",
+    "03679f0e95589a44cfa1a59f432d603b": "3e9acc85486b9958",
+    "e9b1e8dc8a5a011d7384c457804d47dd": "890382c697e704b5"
   }
 }
