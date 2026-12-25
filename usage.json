@@ -1,49 +1,49 @@
 {
   "daily": {
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0
+    },
     "2026-12-23": {
       "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
       "llm_cache_hits": 12,
       "llm_requests": 259,
-      "llm_output_tokens": 79590
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466
     },
     "2026-12-24": {
       "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
       "llm_cache_hits": 0,
       "llm_requests": 180,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-25": {
-      "threads_read_calls": 97,
-      "threads_publish_calls": 19,
-      "quota_pauses": 0,
-      "llm_input_tokens": 137521,
-      "llm_cache_hits": 6,
-      "llm_requests": 105,
-      "llm_output_tokens": 21312
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129
     },
     "2026-12-21": {
       "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
       "llm_requests": 151,
-      "llm_output_tokens": 38160
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33
+    },
+    "2026-12-25": {
+      "threads_read_calls": 97,
+      "llm_cache_hits": 6,
+      "llm_requests": 108,
+      "threads_publish_calls": 19,
+      "llm_output_tokens": 22094,
+      "llm_input_tokens": 141250,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -2862,12 +2862,24 @@
     "10673c9c69d9a01d05312acbc45ab4c9": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 7}, \"reject_reason\": \"Черновик содержит лишь сырые гипотезы и рыночные допущения («Гипотеза: запустить агентство...», «Главный риск — сроки...»), а не подтвержденный продукт, клиента и подтвержденную модель монетизации с реальным спросом, что нарушает требования рубрики business_idea.\"}",
       "cached_at": "2026-12-25T10:16:16+00:00"
+    },
+    "8b635dfde9a7fda671c2ffc0008a27af": {
+      "value": "[\n  {\n    \"id\": \"fb7a3a8dff2ed17b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"826f36918eaf75c4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный кейс корпоративной разработки (информационная безопасность), малоинтересный широкой аудитории Threads.\"\n  },\n  {\n    \"id\": \"c47d6bf44a60e85f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Инцыдент безопасности (негатив), не подходит по формату для позитивного медиа.\"\n  },\n  {\n    \"id\": \"4c1af7b1b6db4c56\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Проект на стадии раннего релиза и научной статьи, требует практической обкатки\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T10:31:04+00:00"
+    },
+    "d17fc013cceccc0d566e21a4e0624d94": {
+      "value": "{\"text\": \"Биологи годами не могли отслеживать миграцию бабочек-монархов из-за хрупкости насекомых: обычные датчики слишком тяжелы для них.\\n\\nИнженеры создали сверхлегкие трекеры, которые передают координаты в мобильное приложение. Сейчас технологию испытывают на бабочках в США, фиксируя перелеты на тысячи километров.\\n\\nВес каждого датчика составляет всего 50 миллиграммов.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T10:31:06+00:00"
+    },
+    "e06c8e7b5a3bc90e184e015272b742f3": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Биология\", \"corrected_text\": \"Энтомологи годами не могли отслеживать миграцию бабочек-монархов из-за хрупкости насекомых: обычные трекеры были слишком тяжелы.\\n\\nИнженеры создали устройства весом всего 50 миллиграммов, передающие координаты прямо в мобильное приложение. Технологию уже испытывают в США, фиксируя перелеты на тысячи километров.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T10:31:08+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 368,
-      "estimated_minutes": 368
+      "runs": 369,
+      "estimated_minutes": 369
     }
   }
 }
