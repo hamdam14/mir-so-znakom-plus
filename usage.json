@@ -1,49 +1,49 @@
 {
   "daily": {
     "2026-12-24": {
-      "llm_input_tokens": 233310,
       "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
       "threads_read_calls": 177,
       "llm_requests": 180,
-      "llm_output_tokens": 52380
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129
     },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
       "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
       "threads_read_calls": 100,
       "llm_requests": 259,
-      "llm_output_tokens": 79590
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
       "threads_read_calls": 38,
       "llm_requests": 151,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 66184,
-      "threads_publish_calls": 11,
-      "llm_cache_hits": 2,
-      "quota_pauses": 0,
-      "threads_read_calls": 77,
-      "llm_requests": 52,
-      "llm_output_tokens": 10869
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
       "threads_read_calls": 85,
       "llm_requests": 81,
-      "llm_output_tokens": 25930
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 11,
+      "threads_read_calls": 77,
+      "llm_requests": 57,
+      "llm_input_tokens": 72760,
+      "llm_output_tokens": 12063,
+      "llm_cache_hits": 2,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -2650,12 +2650,32 @@
     "0daf730816ea00ba61eeb0491a4cab64": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2025-07-03\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 5, \"grammar\": 8}, \"reject_reason\": \"Нарушение требований рубрики business_idea: в источнике описан единичный научный факт появления ламантина и призыв экологов к региональному сотрудничеству, а не подтвержденный рыночный спрос или жизнеспособная бизнес-модель. Идея агентства туров является чистым предположением автора черновика.\"}",
       "cached_at": "2026-12-25T07:16:38+00:00"
+    },
+    "70a16865dda5dd7bef3f75761fe0af75": {
+      "value": "[\n  {\n    \"id\": \"a10d73a521013b21\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"093ee25b1bde74c2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком много социально-экономического негатива и пессимистичных прогнозов\"\n  },\n  {\n    \"id\": \"4de647c076284b28\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Потребуется несколько устройств с Thunderbolt 4.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"18388ef487d8fc78\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"реклама образовательных курсов и подборка вебинаров\"\n  },\n  {\n    \"id\": \"42cd28ffc7d50df7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком узкий технический релиз репозитория для разработчиков, мало интересен широкой аудитории\"\n  }\n]",
+      "cached_at": "2026-12-25T07:31:28+00:00"
+    },
+    "cf0b3f39eaba301de1219524be71d322": {
+      "value": "{\"text\": \"Астрономы научились отличать блуждающие планеты от обычных звездных вспышек с помощью нового метода анализа света.\\n\\nСвободных планет-сирот в Галактике могут быть триллионы, но их гравитационное микролинзирование часто путают со вспышками далеких звезд. Исследователи создали математическую модель для фильтрации таких помех на телескопах.\\n\\nПогрешность нового метода составляет менее трех процентов.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T07:31:30+00:00"
+    },
+    "a251137fe151ad72bbc8a7f46ccef600": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Астрономы создали метод, который позволяет точно отличать блуждающие планеты от звездных вспышек. Раньше такие сигналы микролинзирования часто путали с помехами от далеких звезд.\\n\\nНовая математическая модель фильтрует данные телескопов с погрешностью менее трех процентов. Это поможет точнее оценить число планет-сирот в Галактике.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T07:31:33+00:00"
+    },
+    "f1d0b27fad947879139c80732d1e0e88": {
+      "value": "{\"text\": \"Разработчик представил утилиту agx-mesh, которая объединяет несколько MacBook на Linux для совместного запуска языковых моделей. Устройства соединяются через Thunderbolt 4 и распределяют общую вычислительную нагрузку.\\n\\nДля работы потребуется несколько ноутбуков с разъемами Thunderbolt 4 и настроенная Linux-среда.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T07:31:35+00:00"
+    },
+    "46910e7cd034b822e710f964880efe21": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Разработчик представил утилиту agx-mesh, которая объединяет несколько Mac на Linux для совместного запуска языковых моделей. Устройства соединяются через Thunderbolt 4 и распределяют общую вычислительную нагрузку.\\n\\nДля работы потребуется несколько ноутбуков с поддержкой Thunderbolt 4 и настроенная Linux-среда.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T07:31:38+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 356,
-      "estimated_minutes": 356
+      "runs": 357,
+      "estimated_minutes": 357
     }
   }
 }
