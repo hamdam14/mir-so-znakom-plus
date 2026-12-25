@@ -51121,6 +51121,46 @@
       "published_at": "2026-12-25T04:37:44+00:00",
       "fetched_at": "2026-12-25T04:46:02+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "c9d92b6219125ec7": {
+      "id": "c9d92b6219125ec7",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Taocrypt/MicMask: 安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android",
+      "canonical_url": "https://github.com/Taocrypt/MicMask",
+      "content_hash": "694a0b97b276a13d386b8deff516e0d9",
+      "simhash": 1409089517326156810,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "taocryp",
+        "micmask",
+        "root",
+        "rvc",
+        "300ms",
+        "real",
+        "time",
+        "device",
+        "voice",
+        "changer",
+        "android",
+        "репозит",
+        "github",
+        "970",
+        "звёзд",
+        "язык",
+        "kotlin",
+        "лицензи",
+        "gpl",
+        "описани",
+        "темы",
+        "jetpack",
+        "compose"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T04:57:50+00:00",
+      "fetched_at": "2026-12-25T05:01:10+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -52555,7 +52595,8 @@
     "https://github.com/VinkyDev/vibestart": "499e71386e0e4c04",
     "https://newatlas.com/automotive/oak-ridge-borgwarner-magnet-free-motor": "664b2f89c0d595cb",
     "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week": "deeb292f987b2580",
-    "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change": "befc713ecc2df0d3"
+    "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change": "befc713ecc2df0d3",
+    "https://github.com/Taocrypt/MicMask": "c9d92b6219125ec7"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -53989,6 +54030,7 @@
     "03dc8520ac43d45ccbf6130ba7d5e083": "499e71386e0e4c04",
     "b27d0d975ee5467cab6278e08cb73e22": "664b2f89c0d595cb",
     "b12472cc67fc8a266b9fdfb3c02d011d": "deeb292f987b2580",
-    "3dcb3bf36092644304ae4dbc2cfc83b8": "befc713ecc2df0d3"
+    "3dcb3bf36092644304ae4dbc2cfc83b8": "befc713ecc2df0d3",
+    "694a0b97b276a13d386b8deff516e0d9": "c9d92b6219125ec7"
   }
 }

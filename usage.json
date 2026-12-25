@@ -1,48 +1,48 @@
 {
   "daily": {
+    "2026-12-25": {
+      "llm_output_tokens": 6234,
+      "threads_read_calls": 60,
+      "threads_publish_calls": 4,
+      "llm_cache_hits": 0,
+      "llm_requests": 29,
+      "quota_pauses": 0,
+      "llm_input_tokens": 35705
+    },
     "2026-12-23": {
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
       "llm_output_tokens": 79590,
-      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
       "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "quota_pauses": 466,
       "llm_input_tokens": 305685
     },
     "2026-12-24": {
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
       "llm_output_tokens": 52380,
-      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
       "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "quota_pauses": 129,
       "llm_input_tokens": 233310
     },
-    "2026-12-25": {
-      "llm_requests": 26,
-      "threads_publish_calls": 4,
-      "threads_read_calls": 60,
-      "llm_output_tokens": 5777,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 32116
-    },
     "2026-12-21": {
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
       "llm_output_tokens": 38160,
-      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
       "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "quota_pauses": 33,
       "llm_input_tokens": 201798
     },
     "2026-12-22": {
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
       "llm_output_tokens": 25930,
-      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
       "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "quota_pauses": 0,
       "llm_input_tokens": 118275
     }
   },
@@ -2546,12 +2546,24 @@
     "90ac52d6db34d2334002b6eea7b9b28d": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал не проходит по требованиям рубрики business_idea: предложенная идея агентства экоаудита строится на рыночных предположениях и умозаключениях, а не на подтвержденном источником успешном коммерческом проекте с четкой моделью монетизации и готовыми клиентами.\"}",
       "cached_at": "2026-12-25T04:46:15+00:00"
+    },
+    "b484313875fbad0778fdc4c9a3e6243b": {
+      "value": "[\n  {\n    \"id\": \"c9d92b6219125ec7\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект с открытым исходным кодом, доступен на GitHub\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T05:01:13+00:00"
+    },
+    "426a5e4cc8250e7fa5ce1b72133a2c48": {
+      "value": "{\"text\": \"На GitHub выложили проект MicMask — первый полностью нативный инструмент для реальной AI-трансформации голоса на Android.\\n\\nПриложение работает локально через RVC-модели прямо на смартфоне без Root-прав и виртуальных машин. Задержка составляет около 300 миллисекунд.\\n\\nПроект бесплатный с открытым исходным кодом под лицензией GPL-3.0.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T05:01:23+00:00"
+    },
+    "8c70fc85ca72bd23fa2fd2c2a1ae0246": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"На GitHub вышел проект MicMask — нативный инструмент для реальной AI-трансформации голоса на Android. Приложение работает локально на смартфоне через RVC-модели без Root-прав и виртуальных машин.\\n\\nЗадержка обработки составляет около 300 миллисекунд. Проект распространяется бесплатно с открытым исходным кодом под лицензией GPL-3.0.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T05:01:27+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 346,
-      "estimated_minutes": 346
+      "runs": 347,
+      "estimated_minutes": 347
     }
   }
 }
