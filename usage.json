@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26
-    },
-    "2026-12-25": {
-      "threads_read_calls": 56,
-      "llm_requests": 18,
-      "llm_output_tokens": 4385,
-      "llm_input_tokens": 21794,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "threads_publish_calls": 2
-    },
     "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
       "threads_read_calls": 38,
-      "llm_requests": 151,
       "llm_output_tokens": 38160,
       "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
+      "llm_requests": 151,
       "threads_publish_calls": 14
     },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42
-    },
     "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
       "threads_read_calls": 85,
-      "llm_requests": 81,
       "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
+      "llm_requests": 81,
       "threads_publish_calls": 28
+    },
+    "2026-12-25": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 56,
+      "llm_output_tokens": 4914,
+      "llm_input_tokens": 25330,
+      "llm_requests": 21,
+      "threads_publish_calls": 2
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "threads_publish_calls": 42
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "threads_publish_calls": 26
     }
   },
   "llm_cache": {
@@ -2514,12 +2514,24 @@
     "ccf64c8088327a1115548b182d3da0a7": {
       "value": "[\n  {\n    \"id\": \"272ac93e998126ee\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость связана со смертностью и рисками для здоровья, что не соответствует позитивной направленности медиа.\"\n  }\n]",
       "cached_at": "2026-12-25T03:31:09+00:00"
+    },
+    "1ddbd303f06c0fe77c4cce3358dd8f82": {
+      "value": "[\n  {\n    \"id\": \"664b2f89c0d595cb\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"пока на стадии разработки инженерами ORNL, до массового автопрома ещё нужно дойти\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"499e71386e0e4c04\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"узкоспециализированный репозиторий для разработчиков, не подходит для широкой аудитории\"\n  }\n]",
+      "cached_at": "2026-12-25T04:16:06+00:00"
+    },
+    "21407e2dfa0e7c3627fe7acfd6fb75c6": {
+      "value": "{\"text\": \"Инженеры из США создали электромотор без постоянных магнитов и угольных щеток. Ток передается на вращающуюся часть прямо по воздуху с помощью беспроводной технологии.\\n\\nРазработка находится на стадии лабораторного прототипа, до автозаводов еще далеко.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T04:16:10+00:00"
+    },
+    "b0a62fae3ae19a3250f6169afaa0a93e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Инженеры из США разработали электромотор без постоянных магнитов и угольных щеток. В нем ток передается на вращающуюся часть по воздуху с помощью беспроводной технологии.\\n\\nПроект создан в Национальной лаборатории Ок-Ридж. Сейчас технология находится на стадии лабораторного прототипа.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T04:16:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 343,
-      "estimated_minutes": 343
+      "runs": 344,
+      "estimated_minutes": 344
     }
   }
 }
