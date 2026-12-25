@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
+    "2026-12-25": {
+      "threads_read_calls": 125,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 232646,
+      "llm_requests": 175,
       "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
+      "llm_output_tokens": 37546,
+      "threads_publish_calls": 31
     },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
       "threads_read_calls": 177,
-      "llm_output_tokens": 52380
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14
     },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
       "threads_read_calls": 100,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 221479,
-      "quota_pauses": 0,
-      "llm_requests": 167,
-      "threads_publish_calls": 31,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 125,
-      "llm_output_tokens": 35700
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26
     }
   },
   "llm_cache": {
@@ -3110,12 +3110,44 @@
     "1d61726630b4c60d4dd0462add61396a": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 5, \"grammar\": 8}, \"reject_reason\": \"Бизнес-идея полностью высосана из пальца автора черновика на основе фундаментального научного исследования о квантовых свойствах материалов. В источнике нет никакого подтвержденного спроса на услуги по подготовке образцов для лабораторий, это лишь домысел, нарушающий требования рубрики business_idea.\"}",
       "cached_at": "2026-12-25T14:46:34+00:00"
+    },
+    "a5bd599490e254296735147a42f2b4f2": {
+      "value": "[\n  {\n    \"id\": \"e1bf0c1ea4b6bb1c\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это негативная новость об экологической катастрофе и разливе отходов.\"\n  },\n  {\n    \"id\": \"faf411ce2154b509\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это тяжелая гуманитарная новость о кризисе и родах на дороге, не подходит под формат позитивных новостей.\"\n  },\n  {\n    \"id\": \"9e2d2dc3579ffc95\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"bd8d5d87b7974856\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"57a1d5b85cde04e7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это узкоспециализированная рекламная или методическая статья для B2B-закупок, не представляющая широкого интереса.\"\n  },\n  {\n    \"id\": \"60290fb93d95ac1e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T15:01:13+00:00"
+    },
+    "fa02cfc4e958880dfc7710c81969a40e": {
+      "value": "{\"text\": \"Шимпанзе и гигантские навозные жуки объединили усилия для восстановления тропических лесов в Кот-д'Ивуаре.\\n\\nПриматы съедают фрукты и разносят семена, а редкие жуки закапывают их в почву. Благодаря такому тандему семена успешно прорастают, помогая сохранять экосистему Национального парка Таи.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T15:01:17+00:00"
+    },
+    "9f809009dd4626885d197786bfd2290e": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-25\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"Шимпанзе и гигантские навозные жуки помогают восстанавливать тропические леса в Кот-д'Ивуаре. Приматы разносят семена растений, а редкие туннельные жуки закапывают их в почву.\\n\\nБлагодаря такому природному тандему семена успешно прорастают в национальном парке Таи.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-25T15:01:18+00:00"
+    },
+    "00e8282e1225f6918dd0bb2f9bb45469": {
+      "value": "{\"text\": \"Вертикальные зрачки кошек и других хищников помогают оценивать расстояние до добычи лишь в теории. Масштабное исследование 700 видов млекопитающих опровергло эту гипотезу.\\n\\nБиологи сопоставили форму глаз животных с их образом жизни и стратегией охоты. Выяснилось, что вертикальная щель не дает преимуществ в точности прыжка, а реальная причина ее появления кроется в совершенно иных физиологических особенностях ночного зрения.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T15:01:23+00:00"
+    },
+    "10b46d73f8c62f9a0e14913d55aeee60": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал является научно-популярным исследованием без конкретного прикладного инновационного продукта или решения для рубрики innovations. Это зоологическая новость, а не технология или инновация.\"}",
+      "cached_at": "2026-12-25T15:01:27+00:00"
+    },
+    "cbd17800c4a0d0277c2ad1428e927a3f": {
+      "value": "{\"text\":Уругвай и власти австралийского штата Новый Южный Уэльс объявили о полном прекращении вырубки диких эвкалиптовых лесов к июлю 2030 года.\\n\\nВся лесная промышленность региона будет полностью переведена на выращивание древесины на искусственных плантациях мягких пород деревьев. Это позволит остановить уничтожение экосистем.\\n\\nРешение принято для защиты редких видов животных и прекращения многолетних финансовых убытков местной отрасли.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T15:01:28+00:00"
+    },
+    "e0deacf09353849f745b3139743bb993": {
+      "value": "{\"title\": \"Переход на лесоматериалы плантаций\", \"text\": \"Австралийский Новый Южный Уэльс полностью свернет рубку диких лесов к 2030 году из-за финансовых убытков и экологических рисков.\\n\\nВозможная ниша — консалтинг для мебельных фабрик по переходу на сертифицированную древесину сосновых плантаций с оплатой за аудит цепочки поставок.\\n\\nГлавный риск — дефицит сырья на переходном этапе.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T15:01:30+00:00"
+    },
+    "e8b2e5718230a781788c0fb2bb3aed92": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"Австралийский Новый Южный Уэльс откажется от вырубки диких лесов к 2030 году из-за убытков и перейдет на сосновые плантации.\\n\\nПерспективная ниша — консалтинг для мебельных фабрик по переходу на сертифицированное сырье с оплатой за аудит цепочки поставок.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T15:01:31+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 386,
-      "estimated_minutes": 386
+      "runs": 387,
+      "estimated_minutes": 387
     }
   }
 }
