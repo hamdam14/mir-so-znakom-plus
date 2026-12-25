@@ -56752,6 +56752,54 @@
       "published_at": "2026-12-25T18:00:40+00:00",
       "fetched_at": "2026-12-25T18:01:03+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "8ca89b82c008d8f1": {
+      "id": "8ca89b82c008d8f1",
+      "source_id": "habr_ai",
+      "title": "Кто не умеет зарабатывать на опен сорсе, обязательно проиграет (а может, и нет)",
+      "canonical_url": "https://habr.com/ru/companies/aenix/articles/1125322",
+      "content_hash": "5e584d3983edc12b24a139f093070c04",
+      "simhash": 18149978487969091495,
+      "tokens": [
+        "кто",
+        "умеет",
+        "зарабат",
+        "опен",
+        "сорсе",
+        "обязате",
+        "проигра",
+        "нет",
+        "делать",
+        "прогноз",
+        "удобно",
+        "когда",
+        "наступи",
+        "временн",
+        "точка",
+        "которой",
+        "говориш",
+        "давно",
+        "забудут",
+        "ощибалс",
+        "если",
+        "ошибалс",
+        "просто",
+        "всем",
+        "напомни",
+        "какой",
+        "прозорл",
+        "общем",
+        "решил",
+        "еще",
+        "одним",
+        "заскочи",
+        "глядя",
+        "раз"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T18:17:49+00:00",
+      "fetched_at": "2026-12-25T18:31:03+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -58325,7 +58373,8 @@
     "https://space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration": "37a70dc606244ea4",
     "https://space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026": "130ca0a5abad3f25",
     "https://habr.com/ru/articles/1125298": "297f91d9582880fa",
-    "https://habr.com/ru/articles/1098820": "82921e6eb43f94f5"
+    "https://habr.com/ru/articles/1098820": "82921e6eb43f94f5",
+    "https://habr.com/ru/companies/aenix/articles/1125322": "8ca89b82c008d8f1"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -59898,6 +59947,7 @@
     "95f1b2a4390a0b12f4d7e46d10287cd6": "37a70dc606244ea4",
     "3951c59e17e10cdcd9d44eb99408f3f9": "130ca0a5abad3f25",
     "ba47e690b5de86ecf40f450bcc977af1": "297f91d9582880fa",
-    "d9b28c713cf4aeba6b018e49a8c9ffaa": "82921e6eb43f94f5"
+    "d9b28c713cf4aeba6b018e49a8c9ffaa": "82921e6eb43f94f5",
+    "5e584d3983edc12b24a139f093070c04": "8ca89b82c008d8f1"
   }
 }
