@@ -53730,6 +53730,41 @@
       "published_at": "2026-12-25T11:25:47+00:00",
       "fetched_at": "2026-12-25T11:31:03+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "3a91742fa097a024": {
+      "id": "3a91742fa097a024",
+      "source_id": "simon_willison",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "canonical_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "content_hash": "d146fa127a87372f74031260b9251d29",
+      "simhash": 16301756338922384688,
+      "tokens": [
+        "build",
+        "release",
+        "dataset",
+        "plugins",
+        "advent",
+        "day",
+        "full",
+        "process",
+        "buildin",
+        "shippin",
+        "plugin",
+        "cookiec",
+        "templat",
+        "github",
+        "actions",
+        "little",
+        "bit",
+        "help",
+        "claude",
+        "code",
+        "built"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T11:31:54+00:00",
+      "fetched_at": "2026-12-25T11:46:02+00:00",
+      "status": "rejected:Узкоспециализированный туториал по разработке плагинов, не имеет широкой общественной значимости."
     }
   },
   "url_index": {
@@ -55227,7 +55262,8 @@
     "https://fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies": "5fb5505574ffc51e",
     "https://habr.com/ru/articles/1125116": "3eece1e49e600867",
     "https://github.com/flohoeller/affectui": "6055f690504aa29f",
-    "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal": "019f4f392af3b929"
+    "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal": "019f4f392af3b929",
+    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": "3a91742fa097a024"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -56724,6 +56760,7 @@
     "566514d0bd5f2efd928515239941256c": "5fb5505574ffc51e",
     "ada1724213d1d73152a06520220806da": "3eece1e49e600867",
     "583ba5cd5bafccf7d48c64b8a3b31cd5": "6055f690504aa29f",
-    "562fdb0566d14f1b20011b4e7682a340": "019f4f392af3b929"
+    "562fdb0566d14f1b20011b4e7682a340": "019f4f392af3b929",
+    "d146fa127a87372f74031260b9251d29": "3a91742fa097a024"
   }
 }
