@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-25": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 168563,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 112,
-      "llm_requests": 129,
-      "threads_publish_calls": 25,
-      "llm_output_tokens": 27959
-    },
     "2026-12-21": {
-      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
       "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
+      "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
+      "llm_requests": 151
     },
     "2026-12-22": {
-      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
       "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
+      "quota_pauses": 0,
       "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
+      "llm_requests": 81
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_requests": 180
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_requests": 259
+    },
+    "2026-12-25": {
+      "threads_read_calls": 116,
+      "llm_output_tokens": 28890,
+      "llm_input_tokens": 175568,
+      "llm_cache_hits": 6,
+      "quota_pauses": 0,
+      "threads_publish_calls": 27,
+      "llm_requests": 134
     }
   },
   "llm_cache": {
@@ -2958,12 +2958,32 @@
     "833c7e24cd281bdef74f6955f2243f72": {
       "value": "[\n  {\n    \"id\": \"e14f4c357b548b62\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Военный инцидент и негативные новости не подходят для позитивного медиа.\"\n  },\n  {\n    \"id\": \"bcd54ec8026a58e3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока раннее технологическое предложение, требующее практического внедрения.\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-25T12:46:10+00:00"
+    },
+    "047940e5033e8d74b4ebe16341746c6f": {
+      "value": "[\n  {\n    \"id\": \"e324ef5280370728\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 88,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Требуется наблюдение за пациентами в долгосрочной перспективе.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7844b7e3e45fb0e1\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T13:01:30+00:00"
+    },
+    "0288ec58d71bd36d98f841ad4c020815": {
+      "value": "{\"text\": \"Раньше пациенты с тяжелой серповидноклеточной анемией проводили недели в больницах из-за мучительных приступов боли и закупорки сосудов аномальными кровяными тельцами.\\n\\nТеперь генное редактирование CRISPR помогло избавиться от этих кризов на несколько лет. Ученые скорректировали ДНК пациентов, и организм начал производить нормальный гемоглобин.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T13:01:32+00:00"
+    },
+    "46cc90b1080db31de212332a12d21da5": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Пациенты с тяжелой серповидноклеточной анемией годами страдают от боли и закупорки сосудов аномальными кровяными тельцами. Теперь генное редактирование CRISPR помогло избавиться от этих кризов на несколько лет.\\n\\nУченые скорректировали ДНК пациентов, после чего организм начал производить нормальный гемоглобин и прекратил деформацию клеток.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T13:01:36+00:00"
+    },
+    "fae066acdc89823440ff21387ba5603c": {
+      "value": "{\n  \"title\": \"Интеграция C# методов с Claude\",\n  \"text\": \"Появление инструментов для превращения любых методов C# в готовые тулинг-команды упрощает связку игровых движков с внешними ассистентами.\\n\\nГипотеза: запуск сервисного бюро по быстрой кастомизации плагинов под Unity для студий разработки. Доход через разовую оплату настройки и техподдержку.\\n\\nГлавный риск: высокая зависимость от обновлений самих моделей и платформ.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-25T13:01:38+00:00"
+    },
+    "5cddc340cbdd740ba0319e328907b94f": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5, \"grammar\": 6}, \"reject_reason\": \"Черновик описывает рыночную гипотезу и риски, а не подтвержденный спрос или устоявшуюся бизнес-модель. По условиям рубрики business_idea, текст обязан содержать подтвержденный спрос, а не спекуляции на базе репозитория с GitHub.\"}",
+      "cached_at": "2026-12-25T13:01:43+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 378,
-      "estimated_minutes": 378
+      "runs": 379,
+      "estimated_minutes": 379
     }
   }
 }

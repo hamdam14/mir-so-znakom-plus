@@ -3809,6 +3809,36 @@
       "event_date": "2026-12-25",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "6ed6ffb7e7a88dc4",
+      "idempotency_key": "3ba830143b107c05f0bd4587",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nПациенты с тяжелой серповидноклеточной анемией годами страдают от боли и закупорки сосудов аномальными кровяными тельцами. Теперь генное редактирование CRISPR помогло избавиться от этих кризов на несколько лет.\n\nУченые скорректировали ДНК пациентов, после чего организм начал производить нормальный гемоглобин и прекратил деформацию клеток.\n\nИсточник: https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+      "source_name": "Medical Xpress",
+      "source_item_id": "e324ef5280370728",
+      "title": "CRISPR gene editing delivers years of relief from severe sickle cell crises",
+      "quality_score": 86.7,
+      "significance_score": 82.7,
+      "interest_score": 78.9,
+      "format_name": "contrast_progress",
+      "created_at": "2026-12-25T13:01:36+00:00",
+      "status": "published",
+      "creation_id": "18103343069139099",
+      "published_media_id": "18149400991719380",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhX1nVYkc9r",
+      "published_at": "2026-12-25T13:01:53+00:00",
+      "content_hash": "d416b19e8f88c1690312694c9afb4ce2",
+      "attempts": 1,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Медицина",
+      "event_date": "2026-12-25",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }

@@ -54330,6 +54330,56 @@
       "published_at": "2026-12-25T12:30:24+00:00",
       "fetched_at": "2026-12-25T12:46:03+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "e324ef5280370728": {
+      "id": "e324ef5280370728",
+      "source_id": "medicalxpress",
+      "title": "CRISPR gene editing delivers years of relief from severe sickle cell crises",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+      "content_hash": "d416b19e8f88c1690312694c9afb4ce2",
+      "simhash": 3399558039887224100,
+      "tokens": [
+        "crispr",
+        "gene",
+        "editing",
+        "deliver",
+        "years",
+        "relief",
+        "severe",
+        "sickle",
+        "cell",
+        "crises",
+        "days",
+        "spent",
+        "extreme",
+        "pain",
+        "become",
+        "part",
+        "life",
+        "many",
+        "living",
+        "disease",
+        "genetic",
+        "blood",
+        "disorde",
+        "involve",
+        "abnorma",
+        "form",
+        "hemoglo",
+        "causes",
+        "red",
+        "cells",
+        "deform",
+        "crescen",
+        "shape",
+        "these",
+        "misshap",
+        "which"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-25T13:00:01+00:00",
+      "fetched_at": "2026-12-25T13:01:22+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -55842,7 +55892,8 @@
     "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope": "92916f501d4a52bb",
     "https://habr.com/ru/articles/1120350": "811767bbcff52229",
     "https://yle.fi/a/74-20264001": "e14f4c357b548b62",
-    "https://habr.com/ru/companies/studyai/articles/1125156": "bcd54ec8026a58e3"
+    "https://habr.com/ru/companies/studyai/articles/1125156": "bcd54ec8026a58e3",
+    "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html": "e324ef5280370728"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -57354,6 +57405,7 @@
     "f7545efe3739dca5f3c700fd89c02e5a": "92916f501d4a52bb",
     "569e3f3ae6f7fd8cd82621be24057096": "811767bbcff52229",
     "a2836f10b4e0d873d15613eb413ebb5a": "e14f4c357b548b62",
-    "92fdb3e5af7a31e5d4ae7f7037a35178": "bcd54ec8026a58e3"
+    "92fdb3e5af7a31e5d4ae7f7037a35178": "bcd54ec8026a58e3",
+    "d416b19e8f88c1690312694c9afb4ce2": "e324ef5280370728"
   }
 }
