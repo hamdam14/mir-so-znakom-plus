@@ -57318,6 +57318,80 @@
       "published_at": "2026-12-25T22:24:44+00:00",
       "fetched_at": "2026-12-25T22:46:23+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "8f0d4c48a6ba84f1": {
+      "id": "8f0d4c48a6ba84f1",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект 0xCoach/TaoSheng: 涛声 TaoSheng：24小时人生上下文记录，用一部手机全天收音 → 转写 → 认人 → AI 整理成待办与记忆，夜里的鼾声、梦话也记录。无需硬件、无需账号，数据只在你手机里。",
+      "canonical_url": "https://github.com/0xCoach/TaoSheng",
+      "content_hash": "d0fbf4c62c8186e7fc789318c6e7ef6b",
+      "simhash": 4578669279506233214,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "0xcoach",
+        "taoshen",
+        "репозит",
+        "github",
+        "617",
+        "звёзд",
+        "язык",
+        "kotlin",
+        "лицензи",
+        "noasser",
+        "описани",
+        "темы",
+        "android",
+        "jetpack",
+        "compose",
+        "lifelog"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T23:16:00+00:00",
+      "fetched_at": "2026-12-25T23:16:24+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "c897fb92ec1da87a": {
+      "id": "c897fb92ec1da87a",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект stubbi/openclaw-operator: Kubernetes operator for deploying and managing OpenClaw AI agent instances with production-grade security, observability",
+      "canonical_url": "https://github.com/stubbi/openclaw-operator",
+      "content_hash": "7d62d5a2aa9e5ec81c288262f67aba4b",
+      "simhash": 18404871023825147244,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "stubbi",
+        "opencla",
+        "operato",
+        "kuberne",
+        "deployi",
+        "managin",
+        "agent",
+        "instanc",
+        "product",
+        "grade",
+        "securit",
+        "observa",
+        "репозит",
+        "github",
+        "402",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "apache",
+        "описани",
+        "lifecyc",
+        "managem",
+        "темы",
+        "age"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T23:15:53+00:00",
+      "fetched_at": "2026-12-25T23:16:24+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -58905,7 +58979,9 @@
     "https://habr.com/ru/articles/1125370": "c686a29ff9b2587e",
     "https://github.com/CodeWithCJ/SparkyFitness": "3ffe5cc68e51b56f",
     "https://github.com/goodroot/hyprwhspr": "ac9a53f03c8e639c",
-    "https://habr.com/ru/articles/1125384": "8a3644f5ac59752d"
+    "https://habr.com/ru/articles/1125384": "8a3644f5ac59752d",
+    "https://github.com/0xCoach/TaoSheng": "8f0d4c48a6ba84f1",
+    "https://github.com/stubbi/openclaw-operator": "c897fb92ec1da87a"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60492,6 +60568,8 @@
     "be827b0ce47d9e7b2c5b0914fbb3f935": "c686a29ff9b2587e",
     "ff027a257add63721d2a3759e4d9eb85": "3ffe5cc68e51b56f",
     "f8bdc48b83f4df90bf3d35d535243066": "ac9a53f03c8e639c",
-    "99d3bd24b4d08249f424a89ceceaf871": "8a3644f5ac59752d"
+    "99d3bd24b4d08249f424a89ceceaf871": "8a3644f5ac59752d",
+    "d0fbf4c62c8186e7fc789318c6e7ef6b": "8f0d4c48a6ba84f1",
+    "7d62d5a2aa9e5ec81c288262f67aba4b": "c897fb92ec1da87a"
   }
 }
