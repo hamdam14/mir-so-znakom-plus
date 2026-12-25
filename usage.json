@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_requests": 180
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 30889,
-      "threads_read_calls": 122,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 186421,
-      "threads_publish_calls": 29,
-      "quota_pauses": 0,
-      "llm_requests": 143
-    },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
       "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
       "threads_publish_calls": 28,
       "quota_pauses": 0,
-      "llm_requests": 81
+      "threads_read_calls": 85
     },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_requests": 259
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "threads_read_calls": 177
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 197402,
+      "llm_output_tokens": 32254,
+      "llm_cache_hits": 6,
+      "llm_requests": 150,
+      "threads_publish_calls": 29,
+      "quota_pauses": 0,
+      "threads_read_calls": 122
     },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
       "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
       "threads_publish_calls": 14,
       "quota_pauses": 33,
-      "llm_requests": 151
+      "threads_read_calls": 38
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "threads_read_calls": 100
     }
   },
   "llm_cache": {
@@ -3014,12 +3014,40 @@
     "3d378d0cc3065321fcb572d572f79830": {
       "value": "[\n  {\n    \"id\": \"365ea7ddb4a1ede1\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подкаст-обзор новостей и продуктов за год, а не конкретное прорывное событие или релиз.\"\n  }\n]",
       "cached_at": "2026-12-25T14:01:28+00:00"
+    },
+    "2a4178e8f3440a6630697d1afac4cb96": {
+      "value": "[\n  {\n    \"id\": \"83bfc20bf904d432\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c587bc71bcf6d3f3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0986511f16fffc91\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический релиз репозитория для разработчиков.\"\n  },\n  {\n    \"id\": \"8560de08356b5615\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный инструмент для разработчиков (CLI-агент), мало интересен широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-25T14:16:12+00:00"
+    },
+    "3c0b1ff9b9c5788f1badd3971f699a3d": {
+      "value": "{\"text\": \"Семнадцатилетний американец за десять лет собрал и передал нуждающимся более 20 тысяч теплых вещей.\\n\\nВсе началось с дырки на чужом носке, которую мальчик заметил в семь лет. За это время его проект вырос в масштабную акцию помощи.\\n\\nЗавершающий сбор принес последние партии носков и зимней одежды.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T14:16:16+00:00"
+    },
+    "69c1af94943f218a312a1fe97123c456": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Общество\", \"corrected_text\": \"Семнадцатилетний американец за десять лет собрал и передал нуждающимся более 20 тысяч теплых вещей. Все началось с дырки на чужом носке, которую мальчик заметил еще в семь лет. Завершающий сбор поставил точку в его многолетней благотворительной акции.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T14:16:20+00:00"
+    },
+    "a0e530d5bbc89c8bdaeea1a0ee75b4e7": {
+      "value": "{\"text\": \"Разработчик перенес локальный синтез речи BlueVoice TTS на Android для работы без облачных API.\\n\\nМодель запускается прямо на телефоне, что позволяет озвучивать книги и общаться с голосовыми персонажами оффлайн без подписок.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T14:16:22+00:00"
+    },
+    "08286b40a24cef0c32c39d5d4da78bd5": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Это личная статья-опыт разработчика о переносе приложения, а не новость о релизе или значимом прорыве. Не подходит под строгие критерии свежего события для ИИ-новостей.\"}",
+      "cached_at": "2026-12-25T14:16:27+00:00"
+    },
+    "936faf4c0b4286467a527b8687178065": {
+      "value": "{\"title\": \"Офлайн-озвучка книг для мобильных\", \"text\": \"Разработчики переносят локальный синтез речи прямо на смартфоны, чтобы не зависеть от платных облачных API и подписок при озвучке книг.\\n\\nВозможная ниша — создание мобильного плеера с предустановленными компактными открытыми моделями голосов для пользователей, ценящих приватность и автономность. Доход может строиться на разовой покупке приложения в магазине.\\n\\nГлавный риск — высокая нагрузка на процессор старых смартфонов, требующая жесткой оптимизации моделей перед запуском.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T14:16:33+00:00"
+    },
+    "3de6ab9560a10e52b19b81ec2a09ed92": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Исходный материал является личным опытом разработчика и обзором существующих моделей синтеза речи, а не конкретным новым бизнес-продуктом, рыночным релизом или подтвержденным бизнес-кейсом. По правилам для рубрики business_idea и свежих событий материал отклонен.\"}",
+      "cached_at": "2026-12-25T14:16:36+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 383,
-      "estimated_minutes": 383
+      "runs": 384,
+      "estimated_minutes": 384
     }
   }
 }
