@@ -1,9 +1,9 @@
 {
   "token_updated_at": null,
   "token_expires_at": null,
-  "last_publish_at": "2026-12-25T14:31:37+00:00",
+  "last_publish_at": "2026-12-25T15:16:30+00:00",
   "last_dry_run_publish_at": "2026-12-21T13:05:12+00:00",
-  "last_run_at": "2026-12-25T15:01:32+00:00",
+  "last_run_at": "2026-12-25T15:16:30+00:00",
   "alerts_sent": {},
   "monetization_revenue_count": 0,
   "monetization_revenue_refs": [],
@@ -11,11 +11,13 @@
   "business_idea_titles": [
     "Аудит промптов для корпоративных баз знаний",
     "Услуги верификации математического кода",
-    "Консалтинг по внедрению ИИ-политик"
+    "Консалтинг по внедрению ИИ-политик",
+    "Переход на лесоматериалы плантаций"
   ],
   "recent_formats": {
     "business_idea": [
       "structured_hypothesis",
+      "trend_hypothesis",
       "trend_hypothesis",
       "trend_hypothesis"
     ],

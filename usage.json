@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-25": {
-      "threads_read_calls": 125,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 232646,
-      "llm_requests": 175,
-      "quota_pauses": 0,
-      "llm_output_tokens": 37546,
-      "threads_publish_calls": 31
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42
-    },
     "2026-12-22": {
-      "threads_read_calls": 85,
+      "quota_pauses": 0,
       "llm_cache_hits": 274,
+      "threads_read_calls": 85,
       "llm_input_tokens": 118275,
       "llm_requests": 81,
-      "quota_pauses": 0,
       "llm_output_tokens": 25930,
       "threads_publish_calls": 28
     },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14
+    "2026-12-25": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 129,
+      "llm_input_tokens": 236724,
+      "llm_requests": 178,
+      "llm_output_tokens": 38404,
+      "threads_publish_calls": 33
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
+      "quota_pauses": 466,
       "llm_cache_hits": 12,
+      "threads_read_calls": 100,
       "llm_input_tokens": 305685,
       "llm_requests": 259,
-      "quota_pauses": 466,
       "llm_output_tokens": 79590,
       "threads_publish_calls": 26
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14
     }
   },
   "llm_cache": {
@@ -3142,12 +3142,24 @@
     "e8b2e5718230a781788c0fb2bb3aed92": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"Австралийский Новый Южный Уэльс откажется от вырубки диких лесов к 2030 году из-за убытков и перейдет на сосновые плантации.\\n\\nПерспективная ниша — консалтинг для мебельных фабрик по переходу на сертифицированное сырье с оплатой за аудит цепочки поставок.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-25T15:01:31+00:00"
+    },
+    "06815d640e7962f5e6f51c56f1c11551": {
+      "value": "[\n  {\n    \"id\": \"215571b98ca0fa1a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личный опыт и размышления автора, нет конкретного значимого мирового события или релиза.\"\n  },\n  {\n    \"id\": \"5fde88513ae26df0\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторные опыты на мышах\",\n    \"reject_reason\": \"Тематика нейродегенеративных болезней (ALS) и опыты на мышах не подходят под формат позитивных и практичных новостей.\"\n  },\n  {\n    \"id\": \"5f78755df7cdd285\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Пост-рассуждение об обзоре статей с элементами сатиры, нет конкретного масштабного инфоповода.\"\n  },\n  {\n    \"id\": \"0dc0b11d13981e67\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f2830602c5796b96\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 25,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Заголовок-пустышка без информационного наполнения и деталей.\"\n  }\n]",
+      "cached_at": "2026-12-25T15:16:11+00:00"
+    },
+    "0b019636ad3c53e05279787e819dd660": {
+      "value": "{\"text\": \"Компания Tencent выпустила облегченную модель Hy4.1 flash с открытыми весами. Новая версия увереннее справляется с управлением браузером, заполнением форм и обработкой файлов.\\n\\nСтоимость использования через API осталась прежней на уровне предыдущего релиза.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T15:16:15+00:00"
+    },
+    "e5a2ef3e8330dd327b8c1ce2c2c20b08": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Компания Tencent выпустила облегченную модель Hy4.1 flash с открытыми весами. Новинка увереннее справляется с браузером, формами и файлами по сравнению с ноябрьской версией.\\n\\nСтоимость запросов через API осталась прежней.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T15:16:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 387,
-      "estimated_minutes": 387
+      "runs": 388,
+      "estimated_minutes": 388
     }
   }
 }

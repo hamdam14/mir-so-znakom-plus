@@ -1576,6 +1576,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "1ebabdb211d4d918",
+      "idempotency_key": "4d64793edad729f8ced00359",
+      "media_id": "17947841952097794",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhYFBQJHC9x",
+      "rubric": "business_idea",
+      "title": "Переход на лесоматериалы плантаций",
+      "text": "💡 Бизнес-идея дня\n\nАвстралийский Новый Южный Уэльс откажется от вырубки диких лесов к 2030 году из-за убытков и перейдет на сосновые плантации.\n\nПерспективная ниша — консалтинг для мебельных фабрик по переходу на сертифицированное сырье с оплатой за аудит цепочки поставок.\n\nИсточник: https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align",
+      "source_url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+      "source_name": "Mongabay Conservation News",
+      "published_at": "2026-12-25T15:16:30+00:00",
+      "published_local_hour": 18,
+      "format_name": "trend_hypothesis",
+      "content_hash": "f458ba189f431f087f1f0b8e2fe4c02a",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1943,6 +1963,12 @@
       "media_id": "18134962777857115",
       "published_at": "2026-12-25T14:31:37+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "4d64793edad729f8ced00359": {
+      "media_id": "17947841952097794",
+      "published_at": "2026-12-25T15:16:30+00:00",
+      "rubric": "business_idea",
       "dry_run": false
     }
   }
