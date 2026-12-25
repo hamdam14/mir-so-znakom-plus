@@ -57093,6 +57093,49 @@
       "published_at": "2026-12-25T20:15:02+00:00",
       "fetched_at": "2026-12-25T20:16:04+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "31f4dbde97fb6362": {
+      "id": "31f4dbde97fb6362",
+      "source_id": "habr_ai",
+      "title": "Список MCP серверов для подключения к Claude / ChatGPT",
+      "canonical_url": "https://habr.com/ru/articles/1125366",
+      "content_hash": "aac0cc01264358f617040427eb62a399",
+      "simhash": 5625935059341747415,
+      "tokens": [
+        "список",
+        "mcp",
+        "серверо",
+        "подключ",
+        "claude",
+        "chatgpt",
+        "reddit",
+        "наткнул",
+        "интерес",
+        "пост",
+        "сооснов",
+        "apyhub",
+        "который",
+        "поделил",
+        "подборк",
+        "интегра",
+        "использ",
+        "повседн",
+        "работе",
+        "напомню",
+        "model",
+        "context",
+        "protoco",
+        "протоко",
+        "позволя",
+        "взаимод",
+        "внешним",
+        "сервиса",
+        "получа"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T20:19:56+00:00",
+      "fetched_at": "2026-12-25T20:31:06+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -58675,7 +58718,8 @@
     "https://hol.org/blog/france-antai-amendes-fine-payment-suspended": "1feeb73d22a36d15",
     "https://github.com/wkylin/pro-react-admin": "086b0184a47cc0eb",
     "https://freenet.org/about/news/freenet-1-0": "36ffbe714d4d00c3",
-    "https://github.com/Vxtzq/CrowdGPT": "28887bdd24dd3326"
+    "https://github.com/Vxtzq/CrowdGPT": "28887bdd24dd3326",
+    "https://habr.com/ru/articles/1125366": "31f4dbde97fb6362"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60257,6 +60301,7 @@
     "74b918e04762cefa05dc60841f5a2dbe": "1feeb73d22a36d15",
     "66c8de92bdd0348be79060860475bf3f": "086b0184a47cc0eb",
     "d906af42281d639ea235dcd228c03605": "36ffbe714d4d00c3",
-    "d2183471609524d5d23b6a933682c056": "28887bdd24dd3326"
+    "d2183471609524d5d23b6a933682c056": "28887bdd24dd3326",
+    "aac0cc01264358f617040427eb62a399": "31f4dbde97fb6362"
   }
 }
