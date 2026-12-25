@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28
-    },
-    "2026-12-25": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 129,
-      "llm_input_tokens": 236724,
-      "llm_requests": 178,
-      "llm_output_tokens": 38404,
-      "threads_publish_calls": 33
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50
     },
     "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
       "llm_requests": 180,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
       "llm_output_tokens": 52380,
-      "threads_publish_calls": 42
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0
     },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "threads_read_calls": 129,
+      "quota_pauses": 1,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 33,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -3154,12 +3154,20 @@
     "e5a2ef3e8330dd327b8c1ce2c2c20b08": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Компания Tencent выпустила облегченную модель Hy4.1 flash с открытыми весами. Новинка увереннее справляется с браузером, формами и файлами по сравнению с ноябрьской версией.\\n\\nСтоимость запросов через API осталась прежней.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-25T15:16:19+00:00"
+    },
+    "c792697be312353e3a5513ba3340683b": {
+      "value": "[\n  {\n    \"id\": \"e54b283909133159\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личный блог-пост и субъективный обзор без глубокой аналитики или официального первоисточника.\"\n  },\n  {\n    \"id\": \"fb8db0370919d26f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Бытовая зарисовка, слишком частный случай использования нейросети.\"\n  },\n  {\n    \"id\": \"7363ffef3d1f36f8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Требуется дальнейшее клиническое подтверждение долгосрочных последствий.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f19397e94e8046c4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T15:31:10+00:00"
+    },
+    "fc3c4574eba723de6c2d32c49dfe0c4c": {
+      "value": "{\"text\": \"Спустя год после перенесенного ковида у пациентов зафиксировали снижение уровня маркеров повреждения нервной ткани. \\n\\nВрачи обследовали группы людей и обнаружили, что показатели белков, отвечающих за целостность нейронов, возвращаются к нормальным значениям со временем. \\n\\nНаблюдения охватили период в 12 месяцев.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное научное наблюдение без конкретного практического результата для лечения, требует дальнейших подтверждений.\"}",
+      "cached_at": "2026-12-25T15:31:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 388,
-      "estimated_minutes": 388
+      "runs": 389,
+      "estimated_minutes": 389
     }
   }
 }
