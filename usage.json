@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-25": {
-      "llm_requests": 93,
-      "threads_publish_calls": 17,
-      "llm_output_tokens": 19028,
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "threads_read_calls": 90,
-      "llm_input_tokens": 122593
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798
-    },
     "2026-12-23": {
       "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
       "llm_cache_hits": 12,
       "quota_pauses": 466,
       "threads_read_calls": 100,
-      "llm_input_tokens": 305685
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-25": {
+      "llm_requests": 94,
+      "llm_cache_hits": 6,
+      "quota_pauses": 0,
+      "threads_read_calls": 92,
+      "llm_input_tokens": 123843,
+      "threads_publish_calls": 17,
+      "llm_output_tokens": 19468
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160
     },
     "2026-12-22": {
       "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
       "llm_cache_hits": 274,
       "quota_pauses": 0,
       "threads_read_calls": 85,
-      "llm_input_tokens": 118275
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380
     }
   },
   "llm_cache": {
@@ -2814,12 +2814,16 @@
     "e8f156910017e3ac6956f0ca1958bec0": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исходный материал представляет собой личный эксперимент и авторскую статью на Хабре, а не подтвержденный рыночный запуск готового бизнес-продукта с подтвержденным спросом. Требования рубрики business_idea для данного текста не выполняются в полной мере.\"}",
       "cached_at": "2026-12-25T09:16:18+00:00"
+    },
+    "efba1762eabc10093305d6428d459504": {
+      "value": "[\n  {\n    \"id\": \"a9c3e03f923db913\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Налоги и финансы не подходят по тематике под позитивное и технологическое медиа.\"\n  },\n  {\n    \"id\": \"fb9c70b941cd4f35\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это промо-материал книги и общие советы по принятию решений, нет конкретного практического прорыва или новости.\"\n  },\n  {\n    \"id\": \"9357b9ebd3ea9ce7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная техническая заметка про кэширование токенов для разработчиков, не подходит широкой аудитории Threads.\"\n  },\n  {\n    \"id\": \"c5fa1b6a52f64797\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T09:31:04+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 364,
-      "estimated_minutes": 364
+      "runs": 365,
+      "estimated_minutes": 365
     }
   }
 }
