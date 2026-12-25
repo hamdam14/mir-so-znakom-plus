@@ -1536,6 +1536,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "b55b2fc198679c6a",
+      "idempotency_key": "7be50095f0b389f398b5a661",
+      "media_id": "17997983601094008",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhX6yfQltnq",
+      "rubric": "ai_news",
+      "title": "Open-source проект Taocrypt/MicMask: 安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android",
+      "text": "🤖 Новости ИИ\n\nНа GitHub вышел проект MicMask — нативный инструмент для реальной AI-трансформации голоса на Android. Приложение работает локально на смартфоне через RVC-модели без Root-прав и виртуальных машин.\n\nЗадержка обработки составляет около 300 миллисекунд. Проект распространяется бесплатно с открытым исходным кодом под лицензией GPL-3.0.\n\nИсточник: https://github.com/Taocrypt/MicMask",
+      "source_url": "https://github.com/Taocrypt/MicMask",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-25T13:47:06+00:00",
+      "published_local_hour": 16,
+      "format_name": "workflow_change",
+      "content_hash": "694a0b97b276a13d386b8deff516e0d9",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1891,6 +1911,12 @@
       "media_id": "18149400991719380",
       "published_at": "2026-12-25T13:01:53+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "7be50095f0b389f398b5a661": {
+      "media_id": "17997983601094008",
+      "published_at": "2026-12-25T13:47:06+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
