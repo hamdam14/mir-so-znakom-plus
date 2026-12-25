@@ -50713,6 +50713,48 @@
       "published_at": "2026-12-24T18:00:01+00:00",
       "fetched_at": "2026-12-25T00:01:06+00:00",
       "status": "queued"
+    },
+    "ff35c771546bed04": {
+      "id": "ff35c771546bed04",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект kyegomez/swarms: The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
+      "canonical_url": "https://github.com/kyegomez/swarms",
+      "content_hash": "c49221144cc7fc56896214537f5bf225",
+      "simhash": 3903649399464292713,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "kyegome",
+        "swarms",
+        "enterpr",
+        "grade",
+        "multi",
+        "agent",
+        "orchest",
+        "framewo",
+        "website",
+        "https",
+        "репозит",
+        "github",
+        "7485",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "agentic",
+        "workflo",
+        "agents",
+        "artific",
+        "intelli"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T00:30:31+00:00",
+      "fetched_at": "2026-12-25T00:31:06+00:00",
+      "status": "rejected:Это технический релиз или обновление репозитория на GitHub, слишком узкий для широкой аудитории."
     }
   },
   "url_index": {
@@ -52137,7 +52179,8 @@
     "https://fastcompany.com/91659952/6-ai-terms-to-know-in-2027": "58d4025802481555",
     "https://entrepreneur.com/building-a-business/i-was-shark-tanks-youngest-judge-the-pitches-everyone-loved-were-the-ones-i-refused": "fef25b311bdbaa59",
     "https://fastcompany.com/91663648/six-figure-jobs-without-college-degree-highest-paying-trade-in-demand": "ad53c8ece72d25e7",
-    "https://fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know": "aae9ee209e5019be"
+    "https://fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know": "aae9ee209e5019be",
+    "https://github.com/kyegomez/swarms": "ff35c771546bed04"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -53561,6 +53604,7 @@
     "c9dc553754ab17940dd8b61d0bb4d4eb": "58d4025802481555",
     "0c2ae0317182d8b9c8fc7d25d733622f": "fef25b311bdbaa59",
     "e453969160d65dc2cdff31d98c36504f": "ad53c8ece72d25e7",
-    "c542222fe60637e57a621fda75e0e065": "aae9ee209e5019be"
+    "c542222fe60637e57a621fda75e0e065": "aae9ee209e5019be",
+    "c49221144cc7fc56896214537f5bf225": "ff35c771546bed04"
   }
 }
