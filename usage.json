@@ -1,49 +1,49 @@
 {
   "daily": {
     "2026-12-25": {
-      "llm_output_tokens": 16964,
+      "llm_output_tokens": 17680,
       "threads_publish_calls": 15,
-      "llm_requests": 81,
+      "threads_read_calls": 87,
+      "quota_pauses": 0,
+      "llm_requests": 86,
       "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "llm_input_tokens": 106329,
-      "threads_read_calls": 85
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100
+      "llm_input_tokens": 112236
     },
     "2026-12-21": {
       "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
       "llm_requests": 151,
       "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38
+      "llm_input_tokens": 201798
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685
     },
     "2026-12-24": {
       "llm_output_tokens": 52380,
       "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
       "llm_requests": 180,
       "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177
+      "llm_input_tokens": 233310
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275
     }
   },
   "llm_cache": {
@@ -2766,12 +2766,32 @@
     "71ae0f56473d72cde32ee8587a92cfea": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Агент «Действуй!» от «Яндекса» научился собирать персональные подкасты под запросы пользователей. Система готовит текстовые материалы к заданному времени, после чего «Станция» озвучивает их голосом Алисы в рамках утреннего шоу.\\n\\nНовая функция уже доступна владельцам умных колонок бренда.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-25T08:46:16+00:00"
+    },
+    "3c15437e44c70e44c8d31ccbcd50a8ba": {
+      "value": "[\n  {\n    \"id\": \"6ccfff3fe3de469e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T08:57:25+00:00"
+    },
+    "9d2eb7aa3b062183b6fd49b1ceabe168": {
+      "value": "{\"text\": \"В ChatGPT и Codex появилась функция генерации реалистичных звуков для видео, игр и анимации.\\n\\nИнструмент позволяет создавать аудиоэффекты прямо по текстовому описанию задачи, ускоряя подготовку мультимедийного контента.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T08:57:27+00:00"
+    },
+    "9b38805450c97ab35e819f6272d3eb08": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8, \"grammar\": 9}, \"reject_reason\": \"ChatGPT не принадлежит компании, которая запускает Codex в таком контексте, а Product Hunt является агрегатором концептов и запусков сомнительной достоверности для OpenAI. Фактическая интеграция звука в ChatGPT не анонсировалась официально OpenAI на указанную дату.\"}",
+      "cached_at": "2026-12-25T08:57:29+00:00"
+    },
+    "a222a8dd772b4c190beb0cdd85af4d70": {
+      "value": "{\"title\": \"Генерация звука для разработчиков игр\", \"text\": \"Платформы вроде ChatGPT научились создавать реалистичные звуковые эффекты для видео и анимации по текстовому запросу.\\n\\nИнди-разработчики игр и видеокреаторы нуждаются в быстрой озвучке. Можно запустить микроагентство по пакетной генерации и саунд-дизайну для инди-студий с оплатой за проект.\\n\\nГлавный риск заключается в том, что разработчики могут напрямую использовать базовые инструменты без посредников.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T08:57:31+00:00"
+    },
+    "8b8a4c53eaa957432f537a2c7fe23096": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-24\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 5, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5, \"grammar\": 6}, \"reject_reason\": \"Черновик описывает не подтвержденный рыночный спрос и бизнес-модель, а абстрактное предположение на основе релиза функции генерации звука в ИИ. Отсутствует конкретный запущенный продукт или доказанная бизнес-модель.\"}",
+      "cached_at": "2026-12-25T08:57:33+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 362,
-      "estimated_minutes": 362
+      "runs": 363,
+      "estimated_minutes": 363
     }
   }
 }

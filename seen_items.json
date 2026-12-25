@@ -52748,6 +52748,30 @@
       "published_at": "2026-12-25T08:31:33+00:00",
       "fetched_at": "2026-12-25T08:46:04+00:00",
       "status": "queued"
+    },
+    "6ccfff3fe3de469e": {
+      "id": "6ccfff3fe3de469e",
+      "source_id": "product_hunt",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "canonical_url": "https://producthunt.com/products/openai-o3-mini",
+      "content_hash": "fabf7ccacf51532edf08dfeda9461925",
+      "simhash": 14681816912674689501,
+      "tokens": [
+        "sound",
+        "generat",
+        "chatgpt",
+        "codex",
+        "realist",
+        "games",
+        "videos",
+        "animati",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-24T10:32:34+00:00",
+      "fetched_at": "2026-12-25T08:57:23+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -54221,7 +54245,8 @@
     "https://habr.com/ru/articles/1124986": "7b3dc93d773dbc62",
     "https://producthunt.com/products/vercel": "1628dccacb5d1d6f",
     "https://github.com/kLOsk/adloop": "470a31da0dbc717c",
-    "https://habr.com/ru/articles/1124996": "6789b64ad22cd1e1"
+    "https://habr.com/ru/articles/1124996": "6789b64ad22cd1e1",
+    "https://producthunt.com/products/openai-o3-mini": "6ccfff3fe3de469e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -55694,6 +55719,7 @@
     "cd9098e0020e9ede4d2d57ad10c16d3d": "7b3dc93d773dbc62",
     "27d3b7fa8eacb63bbc722638777d5706": "1628dccacb5d1d6f",
     "8f5874a296f30aadaf94907ed468a8c1": "470a31da0dbc717c",
-    "373dedb2b1d1e0873f5fd77054c1a7e7": "6789b64ad22cd1e1"
+    "373dedb2b1d1e0873f5fd77054c1a7e7": "6789b64ad22cd1e1",
+    "fabf7ccacf51532edf08dfeda9461925": "6ccfff3fe3de469e"
   }
 }
