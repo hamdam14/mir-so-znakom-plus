@@ -3539,6 +3539,36 @@
       "event_date": "2026-12-25",
       "editorial_score": 9.33,
       "editorial_notes": ""
+    },
+    {
+      "id": "e4fa94f13ad734be",
+      "idempotency_key": "d7c90563d46709f0efdbc731",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nКоманда Яндекс выпустила агента «Телефон» в приложении Alice AI, который совершает реальные звонки по поручению пользователя, например в отели или сервисы.\n\nРазработчики переработали голосовой движок для поддержки естественных пауз, перебиваний и быстрой реакции при обзвоне реальных организаций.\n\nИсточник: https://habr.com/ru/companies/yandex/articles/1123600",
+      "source_url": "https://habr.com/ru/companies/yandex/articles/1123600/?utm_campaign=1123600&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "2e507cbcf9d68f49",
+      "title": "Как мы учили Алису звонить по телефону: распознавание, перебивания и борьба за скорость ответа",
+      "quality_score": 88.3,
+      "significance_score": 66.6,
+      "interest_score": 79.2,
+      "format_name": "release_brief",
+      "created_at": "2026-12-25T07:16:24+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "96c6e8ae13688fecb411e7712e5d5daa",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-25",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
