@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81
-    },
-    "2026-12-25": {
-      "quota_pauses": 0,
-      "threads_read_calls": 80,
-      "llm_output_tokens": 12904,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 13,
-      "llm_input_tokens": 79595,
-      "llm_requests": 62
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "threads_read_calls": 100
     },
     "2026-12-24": {
       "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
       "threads_publish_calls": 42,
       "llm_input_tokens": 233310,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "threads_read_calls": 177
     },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "threads_read_calls": 85
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "threads_read_calls": 38
+    },
+    "2026-12-25": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 13931,
+      "threads_publish_calls": 13,
+      "llm_input_tokens": 87062,
+      "llm_requests": 67,
+      "threads_read_calls": 80
     }
   },
   "llm_cache": {
@@ -2690,12 +2690,32 @@
     "23969d46e7a515cd432b31c22608111c": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 5, \"grammar\": 8}, \"reject_reason\": \"Не подтвержден реальный рыночный спрос: предложение производить реплики костяных досок для неандертальцев опирается на чисто умозрительные предположения без валидации аудитории.\"}",
       "cached_at": "2026-12-25T07:46:26+00:00"
+    },
+    "47c2c4fb69acd19fa7083fd51edc0254": {
+      "value": "[\n  {\n    \"id\": \"652a3a96b9b689e9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f7b11c285199f960\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1f300563f721d317\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это технический релиз/карточка репозитория на GitHub без полноценной новостной истории для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-25T08:01:06+00:00"
+    },
+    "82b783e86118885256f6b05751725efe": {
+      "value": "{\"text\": \"В MIT Media Lab создали систему Future You. Она генерирует цифрового двойника пользователя на 30 лет старше — с вашим лицом, голосом и биографией, которую достроила языковая модель.\\n\\nПроект помогает сократить психологическую дистанцию с будущим собой через диалог в переписке или голосом. Технологию протестировали на 92 участниках.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T08:01:08+00:00"
+    },
+    "fd7ac55920270d5754e56fab7b868ac4": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-03-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"В MIT Media Lab представили систему Future You. Она генерирует цифрового двойника пользователя на 30 лет старше — с вашим лицом, голосом и достроенной языковой моделью биографией.\\n\\nПроект помогает сократить психологическую дистанцию с будущим собой через диалог в переписке или голосом. Технологию протестировали на 92 участниках.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T08:01:09+00:00"
+    },
+    "914d616a21d7dc6068e01d37f162699e": {
+      "value": "{\"title\": \"Сервис создания цифровых аватаров\", \"text\": \"Психологические эксперименты показывают, что живой диалог с состаренной цифровой копией себя помогает людям осознаннее подходить к долгосрочным финансовым и жизненным решениям.\\n\\nВозможная ниша — запуск сервиса персонализированных аудиоаватаров для карьерных и финансовых консультантов. Клиенты платят фиксированную стоимость за генерацию интерактивного прогноза собственной биографии на десятки лет вперед.\\n\\nГлавный риск проекта заключается в сложности удержания интереса пользователей после первой сессии, поэтому гипотезу стоит тестировать через ручную сборку сценариев с минимальной автоматизацией.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T08:01:15+00:00"
+    },
+    "3e095853a7b392c14c33839d60e687db": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 7}, \"reject_reason\": \"Исходный материал описывает научное исследование и эксперимент лаборатории MIT Media Lab, а не готовый коммерческий продукт или подтвержденный рыночный спрос. Предложенная бизнес-идея строится на умозаключениях автора черновика, что не соответствует жестким требованиям рубрики business_idea.\"}",
+      "cached_at": "2026-12-25T08:01:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 358,
-      "estimated_minutes": 358
+      "runs": 359,
+      "estimated_minutes": 359
     }
   }
 }
