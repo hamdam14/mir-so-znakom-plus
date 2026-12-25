@@ -2,48 +2,48 @@
   "daily": {
     "2026-12-23": {
       "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
       "llm_cache_hits": 12,
       "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-25": {
-      "llm_requests": 94,
-      "llm_cache_hits": 6,
-      "quota_pauses": 0,
-      "threads_read_calls": 92,
-      "llm_input_tokens": 123843,
-      "threads_publish_calls": 17,
-      "llm_output_tokens": 19468
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
+      "llm_input_tokens": 305685
     },
     "2026-12-24": {
       "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
       "llm_cache_hits": 0,
       "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380
+      "llm_input_tokens": 233310
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-25": {
+      "llm_requests": 97,
+      "llm_output_tokens": 19931,
+      "threads_publish_calls": 17,
+      "threads_read_calls": 94,
+      "llm_cache_hits": 6,
+      "quota_pauses": 0,
+      "llm_input_tokens": 127675
     }
   },
   "llm_cache": {
@@ -2818,12 +2818,24 @@
     "efba1762eabc10093305d6428d459504": {
       "value": "[\n  {\n    \"id\": \"a9c3e03f923db913\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Налоги и финансы не подходят по тематике под позитивное и технологическое медиа.\"\n  },\n  {\n    \"id\": \"fb9c70b941cd4f35\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это промо-материал книги и общие советы по принятию решений, нет конкретного практического прорыва или новости.\"\n  },\n  {\n    \"id\": \"9357b9ebd3ea9ce7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная техническая заметка про кэширование токенов для разработчиков, не подходит широкой аудитории Threads.\"\n  },\n  {\n    \"id\": \"c5fa1b6a52f64797\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-25T09:31:04+00:00"
+    },
+    "d5261e818ac93bbc57c574f5b74ac79b": {
+      "value": "[\n  {\n    \"id\": \"f046954f6d83b3a8\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект, требует настройки и тестирования разработчиками.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T09:46:13+00:00"
+    },
+    "c72bca8c74c67fbf86d3d6e8158934bf": {
+      "value": "{\"title\": \"Оптимизация памяти для ИИ-агентов\", \"text\": \"Появление систем саморазвивающейся памяти для нейросетей сокращает расход токенов на треть, создавая техническую основу для снижения затрат на сложные цифровые продукты.\\n\\nМожно предложить малый бизнес-сервис по аудиту и настройке гибридного хранения контекста для компаний, использующих кастомных агентов. Доход формируется за счет разовой настройки инфраструктуры и ежемесячного технадзора.\\n\\nГлавный риск — высокая скорость обновления библиотек, поэтому проверять гипотезу стоит на ограниченной группе существующих корпоративных клиентов.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T09:46:17+00:00"
+    },
+    "464c783763a1ab3d2cf64771b11c7e56": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Материал не проходит по требованиям рубрики business_idea: предложенная идея является общим рыночным предположением, а не подтвержденным клиентским спросом.\"}",
+      "cached_at": "2026-12-25T09:46:21+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 365,
-      "estimated_minutes": 365
+      "runs": 366,
+      "estimated_minutes": 366
     }
   }
 }
