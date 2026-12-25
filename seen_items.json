@@ -54252,6 +54252,84 @@
       "published_at": "2026-12-25T12:17:00+00:00",
       "fetched_at": "2026-12-25T12:31:10+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "e14f4c357b548b62": {
+      "id": "e14f4c357b548b62",
+      "source_id": "hacker_news_api",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "canonical_url": "https://yle.fi/a/74-20264001",
+      "content_hash": "a2836f10b4e0d873d15613eb413ebb5a",
+      "simhash": 2930107553654568362,
+      "tokens": [
+        "object",
+        "shot",
+        "down",
+        "finland",
+        "highly",
+        "likely",
+        "russian",
+        "cruise",
+        "missile",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "137",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T11:44:04+00:00",
+      "fetched_at": "2026-12-25T12:46:03+00:00",
+      "status": "rejected:Военный инцидент и негативные новости не подходят для позитивного медиа."
+    },
+    "bcd54ec8026a58e3": {
+      "id": "bcd54ec8026a58e3",
+      "source_id": "habr_ai",
+      "title": "Гудбай видяха: Нейросеть лишили её главного двигателя, но она продолжила работать",
+      "canonical_url": "https://habr.com/ru/companies/studyai/articles/1125156",
+      "content_hash": "92fdb3e5af7a31e5d4ae7f7037a35178",
+      "simhash": 12314648438337943875,
+      "tokens": [
+        "гудбай",
+        "видяха",
+        "нейросе",
+        "лишили",
+        "главног",
+        "двигате",
+        "продолж",
+        "работат",
+        "если",
+        "искать",
+        "причину",
+        "чудовищ",
+        "аппетит",
+        "бямов",
+        "улики",
+        "почти",
+        "всегда",
+        "приведу",
+        "одной",
+        "операци",
+        "названи",
+        "умножен",
+        "матриц",
+        "расточи",
+        "алгорит",
+        "можно",
+        "заменит",
+        "другим",
+        "котором",
+        "понадоб",
+        "мощной",
+        "дорогое",
+        "железо",
+        "читать",
+        "далее"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T12:30:24+00:00",
+      "fetched_at": "2026-12-25T12:46:03+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -55762,7 +55840,9 @@
     "https://habr.com/ru/companies/abp2b/articles/1125148": "edd7d019d124a251",
     "https://nplus1.ru/news/2026/12/25/semaglutide-cerebrospinal-fluid": "0af5edbf4ee16108",
     "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope": "92916f501d4a52bb",
-    "https://habr.com/ru/articles/1120350": "811767bbcff52229"
+    "https://habr.com/ru/articles/1120350": "811767bbcff52229",
+    "https://yle.fi/a/74-20264001": "e14f4c357b548b62",
+    "https://habr.com/ru/companies/studyai/articles/1125156": "bcd54ec8026a58e3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -57272,6 +57352,8 @@
     "f61c287335ebe3df83e6cb1907ab3344": "edd7d019d124a251",
     "8d9e6c08b64760aa8542a46591bb2a8c": "0af5edbf4ee16108",
     "f7545efe3739dca5f3c700fd89c02e5a": "92916f501d4a52bb",
-    "569e3f3ae6f7fd8cd82621be24057096": "811767bbcff52229"
+    "569e3f3ae6f7fd8cd82621be24057096": "811767bbcff52229",
+    "a2836f10b4e0d873d15613eb413ebb5a": "e14f4c357b548b62",
+    "92fdb3e5af7a31e5d4ae7f7037a35178": "bcd54ec8026a58e3"
   }
 }

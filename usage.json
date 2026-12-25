@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-25": {
-      "llm_requests": 128,
-      "quota_pauses": 0,
-      "threads_read_calls": 110,
-      "threads_publish_calls": 25,
-      "llm_input_tokens": 167788,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 27738
-    },
     "2026-12-23": {
-      "llm_requests": 259,
       "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
       "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
       "llm_output_tokens": 79590
     },
     "2026-12-24": {
-      "llm_requests": 180,
       "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
       "llm_input_tokens": 233310,
       "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
       "llm_output_tokens": 52380
     },
+    "2026-12-25": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 168563,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 112,
+      "llm_requests": 129,
+      "threads_publish_calls": 25,
+      "llm_output_tokens": 27959
+    },
     "2026-12-21": {
-      "llm_requests": 151,
       "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
       "llm_output_tokens": 38160
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930
     }
   },
   "llm_cache": {
@@ -2954,12 +2954,16 @@
     "4a7effdd0b4475982ba5b364825b7775": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Первоисточник является переводом технической статьи-исследования, а не запуском конкретного готового продукта или подтвержденным бизнес-кейсом. Предложенная бизнес-идея базируется на абстрактном обсуждении проблемы токенизации.\"}",
       "cached_at": "2026-12-25T12:31:30+00:00"
+    },
+    "833c7e24cd281bdef74f6955f2243f72": {
+      "value": "[\n  {\n    \"id\": \"e14f4c357b548b62\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Военный инцидент и негативные новости не подходят для позитивного медиа.\"\n  },\n  {\n    \"id\": \"bcd54ec8026a58e3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока раннее технологическое предложение, требующее практического внедрения.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T12:46:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 377,
-      "estimated_minutes": 377
+      "runs": 378,
+      "estimated_minutes": 378
     }
   }
 }
