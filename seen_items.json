@@ -57190,6 +57190,46 @@
       "published_at": "2026-12-25T20:38:28+00:00",
       "fetched_at": "2026-12-25T20:46:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "3ffe5cc68e51b56f": {
+      "id": "3ffe5cc68e51b56f",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект CodeWithCJ/SparkyFitness: SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
+      "canonical_url": "https://github.com/CodeWithCJ/SparkyFitness",
+      "content_hash": "ff027a257add63721d2a3759e4d9eb85",
+      "simhash": 8361761962526070092,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "codewit",
+        "sparkyf",
+        "built",
+        "familie",
+        "powered",
+        "track",
+        "food",
+        "fitness",
+        "water",
+        "health",
+        "togethe",
+        "репозит",
+        "github",
+        "7598",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "noasser",
+        "описани",
+        "темы",
+        "artific",
+        "intelli"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T21:35:04+00:00",
+      "fetched_at": "2026-12-25T21:36:32+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -58774,7 +58814,8 @@
     "https://freenet.org/about/news/freenet-1-0": "36ffbe714d4d00c3",
     "https://github.com/Vxtzq/CrowdGPT": "28887bdd24dd3326",
     "https://habr.com/ru/articles/1125366": "31f4dbde97fb6362",
-    "https://habr.com/ru/articles/1125370": "c686a29ff9b2587e"
+    "https://habr.com/ru/articles/1125370": "c686a29ff9b2587e",
+    "https://github.com/CodeWithCJ/SparkyFitness": "3ffe5cc68e51b56f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60358,6 +60399,7 @@
     "d906af42281d639ea235dcd228c03605": "36ffbe714d4d00c3",
     "d2183471609524d5d23b6a933682c056": "28887bdd24dd3326",
     "aac0cc01264358f617040427eb62a399": "31f4dbde97fb6362",
-    "be827b0ce47d9e7b2c5b0914fbb3f935": "c686a29ff9b2587e"
+    "be827b0ce47d9e7b2c5b0914fbb3f935": "c686a29ff9b2587e",
+    "ff027a257add63721d2a3759e4d9eb85": "3ffe5cc68e51b56f"
   }
 }
