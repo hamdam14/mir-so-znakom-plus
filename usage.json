@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_publish_calls": 26
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "threads_publish_calls": 42
-    },
     "2026-12-21": {
-      "threads_read_calls": 38,
       "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
       "quota_pauses": 33,
       "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_publish_calls": 14
+      "llm_requests": 151
     },
     "2026-12-22": {
-      "threads_read_calls": 85,
       "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
       "quota_pauses": 0,
       "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "threads_publish_calls": 28
+      "llm_requests": 81
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_requests": 259
     },
     "2026-12-25": {
+      "llm_output_tokens": 4268,
+      "threads_publish_calls": 0,
+      "llm_input_tokens": 21116,
       "threads_read_calls": 52,
-      "llm_output_tokens": 4145,
       "quota_pauses": 0,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 20428,
-      "llm_requests": 16,
-      "threads_publish_calls": 0
+      "llm_requests": 17
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -2506,12 +2506,16 @@
     "25f09b71db7bb7496b85ba62885a20ca": {
       "value": "[\n  {\n    \"id\": \"7bcbf002eceba976\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Уязвимости в безопасности и эксплойты не подходят под формат позитивного и практичного медиа 'Мир со знаком плюс'.\"\n  }\n]",
       "cached_at": "2026-12-25T01:31:04+00:00"
+    },
+    "d229f18e2538b33f4142d0bd835becb9": {
+      "value": "[\n  {\n    \"id\": \"6aad520eb6e8749b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это технический релиз или репозиторий на GitHub, а не новостное событие с широким охватом для массовой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-25T02:00:06+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 334,
-      "estimated_minutes": 334
+      "runs": 335,
+      "estimated_minutes": 335
     }
   }
 }

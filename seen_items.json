@@ -50856,6 +50856,43 @@
       "published_at": "2026-12-24T21:42:31+00:00",
       "fetched_at": "2026-12-25T01:31:00+00:00",
       "status": "rejected:Уязвимости в безопасности и эксплойты не подходят под формат позитивного и практичного медиа 'Мир со знаком плюс'."
+    },
+    "6aad520eb6e8749b": {
+      "id": "6aad520eb6e8749b",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект open-webui/open-webui: User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "canonical_url": "https://github.com/open-webui/open-webui",
+      "content_hash": "7ccc54626f12b6a2502ed4c4b5a9176a",
+      "simhash": 12451207100877399885,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "webui",
+        "user",
+        "friendl",
+        "interfa",
+        "support",
+        "ollama",
+        "openai",
+        "api",
+        "репозит",
+        "github",
+        "161988",
+        "звёзд",
+        "язык",
+        "svelte",
+        "лицензи",
+        "noasser",
+        "описани",
+        "темы",
+        "llm",
+        "llms"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T01:58:25+00:00",
+      "fetched_at": "2026-12-25T02:00:04+00:00",
+      "status": "rejected:Это технический релиз или репозиторий на GitHub, а не новостное событие с широким охватом для массовой аудитории."
     }
   },
   "url_index": {
@@ -52284,7 +52321,8 @@
     "https://github.com/kyegomez/swarms": "ff35c771546bed04",
     "https://spectrum.ieee.org/ieee-150-years-telephone": "62b9a80219efb597",
     "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas": "bb2b1ad26ba9cfc5",
-    "https://calif.io/research/airdrop": "7bcbf002eceba976"
+    "https://calif.io/research/airdrop": "7bcbf002eceba976",
+    "https://github.com/open-webui/open-webui": "6aad520eb6e8749b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -53712,6 +53750,7 @@
     "c49221144cc7fc56896214537f5bf225": "ff35c771546bed04",
     "c50e9bc37b68e1526a16250e276bde6f": "62b9a80219efb597",
     "77586350cdc6f91fdcb1b2f2e8fee534": "bb2b1ad26ba9cfc5",
-    "e8b54d3e466e3817c4cee4a548792394": "7bcbf002eceba976"
+    "e8b54d3e466e3817c4cee4a548792394": "7bcbf002eceba976",
+    "7ccc54626f12b6a2502ed4c4b5a9176a": "6aad520eb6e8749b"
   }
 }
