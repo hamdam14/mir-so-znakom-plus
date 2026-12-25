@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33
-    },
     "2026-12-24": {
+      "quota_pauses": 129,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
       "llm_output_tokens": 52380,
-      "quota_pauses": 129
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42
     },
     "2026-12-22": {
+      "quota_pauses": 0,
       "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
       "llm_output_tokens": 25930,
-      "quota_pauses": 0
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26
     },
     "2026-12-25": {
+      "quota_pauses": 0,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 0,
-      "llm_input_tokens": 9360,
-      "llm_requests": 7,
+      "llm_output_tokens": 3140,
       "threads_read_calls": 52,
-      "llm_output_tokens": 1851,
-      "quota_pauses": 0
+      "llm_requests": 10,
+      "llm_input_tokens": 13253,
+      "threads_publish_calls": 0
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14
     }
   },
   "llm_cache": {
@@ -2470,12 +2470,24 @@
     "57de11605a35eeb3e28a40befd3ad000": {
       "value": "[\n  {\n    \"id\": \"ff35c771546bed04\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это технический релиз или обновление репозитория на GitHub, слишком узкий для широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-25T00:31:11+00:00"
+    },
+    "373ea7ffa4d8d1869f2ce3f21f20be53": {
+      "value": "[\n  {\n    \"id\": \"066af368a937d0fd\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструмент для разработчиков с открытым исходным кодом\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T01:02:05+00:00"
+    },
+    "446f310d1bfadcc3d67bb0ea9eee958a": {
+      "value": "{\"title\": \"Альтернатива тяжелым клиентским приложениям\", \"text\": \"Разработчики массово отказываются от тяжелых десктопных клиентов на Electron в пользу легких нативных решений.\\n\\nМожно предложить локальному малому бизнесу аудит и замену громоздкого софта на быстрые утилиты. Модель дохода — разовая оплата за миграцию и настройку.\\n\\nГлавный риск — высокая конкуренция с готовыми бесплатными инструментами.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T01:02:07+00:00"
+    },
+    "8399eb7a8fac033a442c0bdfdf1b8095": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"\\u0427\\u0435\\u0440\\u043d\\u043e\\u0432\\u0438\\u043a \\u043f\\u0440\\u0435\\u0434\\u0441\\u0442\\u0430\\u0432\\u043b\\u044f\\u0435\\u0442 \\u0441\\u043e\\u0431\\u043e\\u0439 \\u043e\\u0431\\u0449\\u0435\\u0435 \\u0440\\u044b\\u043d\\u043e\\u0447\\u043d\\u043e\\u0435 \\u0440\\u0430\\u0441\\u0441\\u0443\\u0436\\u0434\\u0435\\u043d\\u0438\\u0435 \\u043e \\u0442\\u0435\\u043d\\u0434\\u0435\\u043d\\u0446\\u0438\\u044f\\u0445, \\u0430 \\u043d\\u0435 \\u043a\\u043e\\u043d\\u043a\\u0440\\u0435\\u0442\\u043d\\u0443\\u044e \\u0431\\u0438\\u0437\\u043d\\u0435\\u0441-\\u0438\\u0434\\u0435\\u044e \\u0441 \\u043f\\u043e\\u0434\\u0442\\u0432\\u0435\\u0440\\u0436\\u0434\\u0451\\u043d\\u043d\\u044b\\u043c \\u0441\\u043f\\u0440\\u043e\\u0441\\u043e\\u043c. \\u0418\\u0441\\u0442\\u043e\\u0447\\u043d\\u0438\\u043a \\u043b\\u0438\\u0448\\u044c \\u0441\\u043e\\u043e\\u0431\\u0449\\u0430\\u0435\\u0442 \\u043e \\u0440\\u0435\\u043b\\u0438\\u0437\\u0435 \\u043a\\u043e\\u043d\\u043a\\u0440\\u0435\\u0442\\u043d\\u043e\\u0433\\u043e \\u043f\\u0440\\u043e\\u0435\\u043a\\u0442\\u0430 GoNavi.\"}",
+      "cached_at": "2026-12-25T01:02:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 330,
-      "estimated_minutes": 330
+      "runs": 331,
+      "estimated_minutes": 331
     }
   }
 }
