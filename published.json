@@ -1376,6 +1376,26 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-25T00:02:42+00:00"
+    },
+    {
+      "id": "0dc9c33151e7089b",
+      "idempotency_key": "fb81318dfbe4716f149454fe",
+      "media_id": "18113248505255973",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhW3wAVllrr",
+      "rubric": "innovations",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "text": "🚀 Инновации\n\nТелескоп Hubble зафиксировал, как мощное магнитное поле звезды сдирает газовую оболочку с планеты и закручивает её в воронку.\n\nГаз течет к светилу прямо по силовым линиям магнитно-гравитационного моста.\n\nИсточник: https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "source_name": "NASA News Releases",
+      "published_at": "2026-12-25T04:01:17+00:00",
+      "published_local_hour": 7,
+      "format_name": "how_it_works",
+      "content_hash": "c8e0bd7a4af3364a4f39063824a80e25",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1683,6 +1703,12 @@
       "media_id": "18177224641460831",
       "published_at": "2026-12-24T19:31:22+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "fb81318dfbe4716f149454fe": {
+      "media_id": "18113248505255973",
+      "published_at": "2026-12-25T04:01:17+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
