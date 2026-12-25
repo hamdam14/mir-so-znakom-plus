@@ -1656,6 +1656,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "6ba9168350f16eda",
+      "idempotency_key": "a98986ef4a4cc85e4bbb2d3b",
+      "media_id": "18086266961559082",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhYZma8GlZo",
+      "rubric": "ai_news",
+      "title": "First-order logic offers a new way to evaluate open-ended AI responses",
+      "text": "🤖 Новости ИИ\n\nДля оценки ответов языковых моделей создан бенчмарк FOLBench на базе классической формальной логики. Инструмент переводит смыслы в логические утверждения, заменяя сравнение слов и субъективную оценку другими нейросетями.\n\nМетод пока представлен в виде препринта на arXiv и находится на стадии научных исследований.\n\nИсточник: https://techxplore.com/news/2026-12-logic-ai-responses.html",
+      "source_url": "https://techxplore.com/news/2026-12-logic-ai-responses.html",
+      "source_name": "Phys.org — Technology",
+      "published_at": "2026-12-25T18:16:20+00:00",
+      "published_local_hour": 21,
+      "format_name": "practical_takeaway",
+      "content_hash": "523b5ae8cbcadae34f41b123749ea24a",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2047,6 +2067,12 @@
       "media_id": "18065298689593818",
       "published_at": "2026-12-25T17:31:17+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "a98986ef4a4cc85e4bbb2d3b": {
+      "media_id": "18086266961559082",
+      "published_at": "2026-12-25T18:16:20+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
