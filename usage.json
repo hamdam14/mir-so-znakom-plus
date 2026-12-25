@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50
-    },
-    "2026-12-25": {
-      "threads_read_calls": 67,
-      "llm_output_tokens": 6760,
-      "quota_pauses": 0,
-      "llm_input_tokens": 39704,
-      "llm_requests": 33,
-      "threads_publish_calls": 6,
-      "llm_cache_hits": 0
-    },
     "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
       "llm_requests": 81,
       "threads_publish_calls": 28,
-      "llm_cache_hits": 274
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0
     },
     "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
       "llm_requests": 180,
       "threads_publish_calls": 42,
-      "llm_cache_hits": 0
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129
+    },
+    "2026-12-25": {
+      "llm_requests": 36,
+      "threads_publish_calls": 8,
+      "threads_read_calls": 69,
+      "llm_input_tokens": 43502,
+      "llm_output_tokens": 7222,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -2574,12 +2574,24 @@
     "674fe6eef54190a5459c1f7a818b3cdc": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел стабильный Swift SDK 1.0 для протокола MCP. Библиотека позволяет подключать AI-ассистентов к функциям и данным мобильных приложений на iOS и macOS.\\n\\nИнструмент упрощает интеграцию моделей с экосистемой Apple без сложных обходных путей. Релиз уже доступен для скачивания.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-25T05:46:11+00:00"
+    },
+    "44688e23eb120737bab67b79024526b3": {
+      "value": "[\n  {\n    \"id\": \"3b70a51ba893f67c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T06:17:02+00:00"
+    },
+    "f609f67280c5e61e7d631638f9a8c213": {
+      "value": "{\"title\": \"Визуализация кодовой базы для аудита\", \"text\": \"Популярный open-source инструмент gitdiagram автоматически превращает любой репозиторий GitHub в интерактивную архитектурную схему и видеообзор.\\n\\nНа базе подобных утилит можно запустить сервис технического аудита для стартапов и инвесторов, генерирующий понятные карты кода для оценки чужих проектов. Доход складывается из разовых платежей за детальные отчеты.\\n\\nГлавный риск заключается в том, что разработчики могут самостоятельно запускать бесплатные аналоги.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T06:17:03+00:00"
+    },
+    "c00bf7b5a1245d839f09d315c51f4e57": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 6}, \"reject_reason\": \"Черновик описывает известную утилиту и предлагает абстрактную бизнес-идею на ее основе без подтвержденного спроса. Сама концепция аудита кодовой базы с помощью бесплатного инструмента не содержит подтвержденной модели монетизации с реальными клиентами, что не соответствует жестким требованиям рубрики business_idea.\"}",
+      "cached_at": "2026-12-25T06:17:05+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 351,
-      "estimated_minutes": 351
+      "runs": 352,
+      "estimated_minutes": 352
     }
   }
 }
