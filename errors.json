@@ -1,27 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-23T01:01:10+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник who_news (World Health Organization (WHO)) недоступен 5 раз(а) подряд: HTTP 500",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-23T01:16:02+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 114 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-23T01:31:00+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 115 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-23T01:46:02+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2077,27 @@
       "component": "threads_api",
       "severity": "error",
       "message": "Ошибка публикации f15116e12dd7fd1d: Threads API HTTP 400 (code=-1): Fatal",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T12:31:10+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 354 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T12:31:13+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник nature_news (Nature Journal) недоступен 8 раз(а) подряд: HTTP 503",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T12:31:31+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации f15116e12dd7fd1d: Контейнер 18103327259139099 завершился со статусом ERROR: ERROR",
       "details": {}
     }
   ]

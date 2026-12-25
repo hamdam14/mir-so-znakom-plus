@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 159410,
-      "llm_output_tokens": 26441,
-      "quota_pauses": 0,
-      "threads_read_calls": 108,
-      "threads_publish_calls": 25,
-      "llm_requests": 122
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_requests": 259
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_requests": 180
-    },
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
+      "llm_requests": 81,
       "quota_pauses": 0,
       "threads_read_calls": 85,
       "threads_publish_calls": 28,
-      "llm_requests": 81
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-25": {
+      "llm_requests": 128,
+      "quota_pauses": 0,
+      "threads_read_calls": 110,
+      "threads_publish_calls": 25,
+      "llm_input_tokens": 167788,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 27738
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380
     },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
+      "llm_requests": 151,
       "quota_pauses": 33,
       "threads_read_calls": 38,
       "threads_publish_calls": 14,
-      "llm_requests": 151
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160
     }
   },
   "llm_cache": {
@@ -2930,12 +2930,36 @@
     "e52bd9083e4df0bdf9a393a5350aa2f3": {
       "value": "[\n  {\n    \"id\": \"182a3ccd63466d92\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 88,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"технология на стадии лабораторных экспериментов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"489ca718b0b29019\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0ecd477af1d4c19a\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка итоговых материалов издания, а не конкретная новость или открытие.\"\n  },\n  {\n    \"id\": \"fe663be5a0c14813\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная техническая карточка репозитория для широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-25T12:16:08+00:00"
+    },
+    "e0d3b4ad9f5aef8109c3aeb0bcf7523d": {
+      "value": "[\n  {\n    \"id\": \"92916f501d4a52bb\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"811767bbcff52229\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Узкоспециализированная техническая статья для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b8ea2b2c7670c3fd\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Промо-релиз коммерческого ПО\"\n  },\n  {\n    \"id\": \"edd7d019d124a251\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рекламно-информационная статья / блог-пост компании\"\n  },\n  {\n    \"id\": \"0af5edbf4ee16108\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Требуются дальнейшие клинические исследования\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T12:31:16+00:00"
+    },
+    "170694b18c33bd4d14af6e702fbd096a": {
+      "value": "{\"text\": \"Раньше крошечную гориллу Лулингу оторвали от семьи и продали браконьерам. После реабилитации ее выпустили в дикую природу национального парка Вирунга.\\n\\nТеперьпасселенная в группу редких горилл Лулингу успешно адаптировалась и родила первого детеныша.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T12:31:21+00:00"
+    },
+    "7be1a5b9d530310f5b36ddf33a11d149": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Спасенную браконьерами и прошедшую реабилитацию гориллу Лулингу выпустили в национальный парк Вирунга. Животное успешно адаптировалось в группе редких горилл и родила первого детеныша.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T12:31:25+00:00"
+    },
+    "6958157504cbc91cde086f7630c7b6c0": {
+      "value": "{\"text\": \"Вышел классификатор autofit2, который находит ложные корреляции в языковых моделях и проверяет, на какие слова алгоритм опирается при классификации.\\n\\nИнструмент измеряет уровень внимания к словам после дообучения и сравнивает его с базовой версией. Главная сложность — корректно определить границы слов в 50 разных языках.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 6, \"credibility\": 9, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Узкоспециализированная техническая статья для разработчиков\"}",
+      "cached_at": "2026-12-25T12:31:26+00:00"
+    },
+    "8031f6d726e69a70ab8ea7eef5e07e4a": {
+      "value": "{\"title\": \"Аудит токенизации мультиязычных текстов\", \"text\": \"Исследования показывают проблему токенизации в 50 языках: границы слов размываются, ломая работу текстовых классификаторов.\\n\\nМожно предложить микросервис для разработчиков и локальных студий, проводящий аудит корректности разбиения текстов на токены. Монетизация через разовую плату за проверку датасета.\\n\\nГлавный риск — высокая техническая сложность реализации для редких языковых пар.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T12:31:29+00:00"
+    },
+    "4a7effdd0b4475982ba5b364825b7775": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Первоисточник является переводом технической статьи-исследования, а не запуском конкретного готового продукта или подтвержденным бизнес-кейсом. Предложенная бизнес-идея базируется на абстрактном обсуждении проблемы токенизации.\"}",
+      "cached_at": "2026-12-25T12:31:30+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 376,
-      "estimated_minutes": 376
+      "runs": 377,
+      "estimated_minutes": 377
     }
   }
 }
