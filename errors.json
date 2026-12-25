@@ -1,20 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-22T19:31:09+00:00",
-      "component": "threads_api",
-      "severity": "critical",
-      "message": "Threads API HTTP 400 (code=200): API access blocked.",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-22T19:46:26+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 92 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-22T19:46:30+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2084,20 @@
       "component": "collector",
       "severity": "warning",
       "message": "Источник robot_report (The Robot Report) недоступен 337 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T08:31:05+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 338 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T08:31:33+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации 10e4c87978aafe3d: Threads API HTTP 400 (code=-1): Fatal",
       "details": {}
     }
   ]

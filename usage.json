@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274
-    },
     "2026-12-23": {
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
       "llm_output_tokens": 79590,
-      "quota_pauses": 466,
+      "llm_cache_hits": 12,
       "llm_input_tokens": 305685,
-      "llm_cache_hits": 12
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "quota_pauses": 466
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "quota_pauses": 0
     },
     "2026-12-21": {
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
       "llm_output_tokens": 38160,
-      "quota_pauses": 33,
+      "llm_cache_hits": 50,
       "llm_input_tokens": 201798,
-      "llm_cache_hits": 50
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "quota_pauses": 33
     },
     "2026-12-25": {
-      "llm_requests": 72,
-      "threads_read_calls": 80,
-      "threads_publish_calls": 13,
-      "llm_output_tokens": 15035,
-      "quota_pauses": 0,
-      "llm_input_tokens": 93773,
-      "llm_cache_hits": 4
+      "llm_output_tokens": 16320,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 102716,
+      "threads_publish_calls": 15,
+      "threads_read_calls": 83,
+      "llm_requests": 78,
+      "quota_pauses": 0
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "quota_pauses": 129
     }
   },
   "llm_cache": {
@@ -2730,12 +2730,36 @@
     "e4fcc086da3dd4e46a6dc2d1e9ceabf5": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 6, \"usefulness\": 3, \"naturalness\": 5, \"grammar\": 8}, \"reject_reason\": \"Недостаточно данных для бизнес-идеи: создание структуры из 39 атомов в лаборатории — это чисто научный эксперимент, а не подтвержденный коммерческий продукт или услуга. Монетизация через продажу квантовых макетов выглядит как спекулятивное предположение автора.\"}",
       "cached_at": "2026-12-25T08:16:19+00:00"
+    },
+    "6e52b73beca5fda854284dac9b561fe8": {
+      "value": "[\n  {\n    \"id\": \"7b3dc93d773dbc62\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"299cf7fde256335c\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкотехническая новость для программистов (Ruby 4.1), не подходит для широкой аудитории.\"\n  },\n  {\n    \"id\": \"c5fa1b6a52f64797\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9c25c304e25fbc43\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычный релиз репозитория с небольшим числом звезд, слишком узко для массовой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-25T08:31:11+00:00"
+    },
+    "43f35338e67450d6c5e882e9738096db": {
+      "value": "{\"text\": \"Китайские компании внедряют ИИ-системы автоматизации проектирования, сокращающие подготовку дизайн-проекта с трех дней до суток. Решение опирается на оцифрованные базы данных типовых планировок.\\n\\nИнструмент позволяет удерживать интерес клиента за счет мгновенной кастомизации под запросы рынка.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Это аналитическая статья-репортаж о рынке, а не релиз конкретной ИИ-модели, инструмента или open-source проекта.\"}",
+      "cached_at": "2026-12-25T08:31:13+00:00"
+    },
+    "b26666da0239fbb6ae6b48f55ae0f61b": {
+      "value": "{\"title\": \"Сервис быстрых дизайн-проектов интерьера\", \"text\": \"Китайские компании внедряют алгоритмы автоматического проектирования интерьеров, сокращая подготовку макета с трех дней до суток. Это позволяет удерживать внимание импульсивных покупателей.\\n\\nГипотеза: запустить локальное бюро быстрой визуализации ремонта для дизайн-студий и застройщиков, предлагая фиксацию концепции за 24 часа по фиксированной предоплате.\\n\\nГлавный риск заключается в точности смет, которые могут расходиться с реальностью из-за дефицита стандартизации стройматериалов.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T08:31:15+00:00"
+    },
+    "76049aeb1e05610bd4549c9740156fce": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исходный материал представляет собой аналитическую статью/очерк о трендах на китайском рынке, а не конкретное событие (релиз продукта, запуск стартапа). Кроме того, бизнес-идея в черновике во многом опирается на общие рассуждения из статьи, а не на подтвержденный рыночный спрос.\"}",
+      "cached_at": "2026-12-25T08:31:17+00:00"
+    },
+    "95a216b1cc63bd903616dd4481f09986": {
+      "value": "{\"title\": \"Сервис настройки персональной памяти ИИ\", \"text\": \"На фоне выхода бенчмарков систем долгосрочной памяти для нейросетей растет запрос на кастомизацию хранения контекста для локальных студий.\\n\\nМожно предложить малому бизнесу услугу по настройке таких модулей под ключ, получая оплату за разовый монтаж и техподдержку.\\n\\nГлавный риск заключается в частых обновлениях самих открытых библиотек.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T08:31:25+00:00"
+    },
+    "d496f0e895017200b1f026476c7cd8a4": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5, \"grammar\": 6}, \"reject_reason\": \"Черновик описывает слишком общую рыночную тенденцию и спекулятивную бизнес-идею на основе абстрактного репозитория, а не подтвержденный рыночный спрос или готовую бизнес-модель.\"}",
+      "cached_at": "2026-12-25T08:31:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 360,
-      "estimated_minutes": 360
+      "runs": 361,
+      "estimated_minutes": 361
     }
   }
 }
