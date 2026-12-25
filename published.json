@@ -1596,6 +1596,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "987c28209b74fcb7",
+      "idempotency_key": "159903e8e9ebd1d00a4f4015",
+      "media_id": "18094466069703679",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhYKKdYEd7D",
+      "rubric": "ai_news",
+      "title": "ImpactBench: попытка измерить, как ИИ ведет себя по отношению к человеку",
+      "text": "🤖 Новости ИИ\n\nИсследователи из MIT представили мультибенчмарк ImpactBench, оценивающий влияние нейросетей на людей по 809 параметрам.\n\nСистема анализирует психологическую, физическую и социальную безопасность взаимодействия модели с пользователем.\n\nИсточник: https://habr.com/ru/companies/ru_mts/articles/1107364",
+      "source_url": "https://habr.com/ru/companies/ru_mts/articles/1107364/?utm_campaign=1107364&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "published_at": "2026-12-25T16:01:24+00:00",
+      "published_local_hour": 19,
+      "format_name": "practical_takeaway",
+      "content_hash": "18f3d11e0a9c0606d172bd41bf939e07",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1969,6 +1989,12 @@
       "media_id": "17947841952097794",
       "published_at": "2026-12-25T15:16:30+00:00",
       "rubric": "business_idea",
+      "dry_run": false
+    },
+    "159903e8e9ebd1d00a4f4015": {
+      "media_id": "18094466069703679",
+      "published_at": "2026-12-25T16:01:24+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
