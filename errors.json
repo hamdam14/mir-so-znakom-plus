@@ -1,20 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-22T17:49:50+00:00",
-      "component": "threads_api",
-      "severity": "critical",
-      "message": "Threads API HTTP 400 (code=200): API access blocked.",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-22T18:01:06+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 85 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-22T18:01:07+00:00",
       "component": "threads_api",
       "severity": "critical",
@@ -2095,6 +2081,20 @@
     },
     {
       "timestamp": "2026-12-25T05:46:12+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации af46d115245cbdd5: Контейнер 18103253771139099 завершился со статусом ERROR: ERROR",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T06:01:12+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 328 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T06:01:13+00:00",
       "component": "threads_api",
       "severity": "error",
       "message": "Ошибка публикации af46d115245cbdd5: Контейнер 18103253771139099 завершился со статусом ERROR: ERROR",
