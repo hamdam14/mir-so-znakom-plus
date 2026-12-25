@@ -1556,6 +1556,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "b95aac865012a3c9",
+      "idempotency_key": "77b56f8b473055603ce6b7c2",
+      "media_id": "18134962777857115",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhX_4_DkTir",
+      "rubric": "innovations",
+      "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+      "text": "🚀 Инновации\n\nАстрономы подтвердили существование двух исключительно ярких и пыльных галактик в первый миллиард лет жизни Вселенной. Объекты AzTECC63 и S2COS-84 формируют новые звезды со скоростью от 1000 до 2300 масс Солнца в год.\n\nРезультаты исследования опубликованы на сервере препринтов arXiv.\n\nИсточник: https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+      "source_url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+      "source_name": "Phys.org — Space",
+      "published_at": "2026-12-25T14:31:37+00:00",
+      "published_local_hour": 17,
+      "format_name": "problem_solution",
+      "content_hash": "55c48fac29cedc78ecce7b05ea0f8b3b",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1917,6 +1937,12 @@
       "media_id": "17997983601094008",
       "published_at": "2026-12-25T13:47:06+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "77b56f8b473055603ce6b7c2": {
+      "media_id": "18134962777857115",
+      "published_at": "2026-12-25T14:31:37+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

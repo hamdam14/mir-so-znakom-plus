@@ -1,49 +1,49 @@
 {
   "daily": {
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
       "quota_pauses": 0,
-      "threads_read_calls": 85
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "threads_read_calls": 177
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81
     },
     "2026-12-25": {
-      "llm_input_tokens": 197402,
-      "llm_output_tokens": 32254,
-      "llm_cache_hits": 6,
-      "llm_requests": 150,
-      "threads_publish_calls": 29,
       "quota_pauses": 0,
-      "threads_read_calls": 122
+      "threads_read_calls": 125,
+      "threads_publish_calls": 31,
+      "llm_input_tokens": 210406,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 34042,
+      "llm_requests": 159
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
       "quota_pauses": 33,
-      "threads_read_calls": 38
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151
     },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
       "quota_pauses": 466,
-      "threads_read_calls": 100
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259
     }
   },
   "llm_cache": {
@@ -3042,12 +3042,48 @@
     "3de6ab9560a10e52b19b81ec2a09ed92": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Исходный материал является личным опытом разработчика и обзором существующих моделей синтеза речи, а не конкретным новым бизнес-продуктом, рыночным релизом или подтвержденным бизнес-кейсом. По правилам для рубрики business_idea и свежих событий материал отклонен.\"}",
       "cached_at": "2026-12-25T14:16:36+00:00"
+    },
+    "911e7be044e04142411a6f46d078e3cb": {
+      "value": "[\n  {\n    \"id\": \"63094ae72716df41\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Основано на препринте, требует дальнейшего рецензирования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9855e2a56d9ff57c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"52e5be2d4fa1eb89\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Просьба посмотреть ролик и поставить лайк, блогерский контент\"\n  },\n  {\n    \"id\": \"a32789a937125f46\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0f1e31ec14a16afe\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Простая подборка ссылок (awesome list), нет конкретного прорывного события или продукта\"\n  }\n]",
+      "cached_at": "2026-12-25T14:31:07+00:00"
+    },
+    "4d7b5b120f2fb5e7d7113981e55438a8": {
+      "value": "{\"text\": \"Сервис GigaDoc от Сбера научился оценивать показатели здоровья по короткому видео лица пользователя. Технология базируется на дистанционной фотоплетизмографии и считывает пульсовую волну через обычную камеру смартфона или компьютера за несколько секунд.\\n\\nРазработчики опубликовали технические детали метода, нюансы сбора и проверки датасетов, а также требования к регистрации подобных медицинских программных продуктов.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T14:31:09+00:00"
+    },
+    "050713a8952e2c3cf4395d0e08087ca0": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8, \"grammar\": 9}, \"reject_reason\": \"Материал является обзорной статьей/описанием уже существующей технологии и процесса разработки, а не конкретным свежим событием (релизом, запуском или измеримым результатом). Согласно правилам, обзоры и статьи на Хабре без конкретного нового события отклоняются.\"}",
+      "cached_at": "2026-12-25T14:31:11+00:00"
+    },
+    "3a21602e207e38abc806b08452a68678": {
+      "value": "{\"text\": \"Астрономы обнаружили две древнейшие галактики, которые рождают звезды с бешеной скоростью — в тысячи раз быстрее нашей. Они существовали уже в первый миллиард лет жизни Вселенной.\\n\\nПыль скрывала объекты от телескопов, пока их свет не зафиксировали на препринте в ноябре.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T14:31:16+00:00"
+    },
+    "b1ca52cc72dd80db9f91eba86fa178cd": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Астрономы подтвердили существование двух исключительно ярких и пыльных галактик в первый миллиард лет жизни Вселенной. Объекты AzTECC63 и S2COS-84 формируют новые звезды со скоростью от 1000 до 2300 масс Солнца в год.\\n\\nРезультаты исследования опубликованы на сервере препринтов arXiv.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T14:31:20+00:00"
+    },
+    "aa428d00b925cccb0dbfdc31686766e3": {
+      "value": "{\"text\": \"Исследователи из MIT представили мультибенчмарк ImpactBench, оценивающий влияние нейросетей на людей по 809 параметрам.\\n\\nСистема анализирует три ключевые области: психологическую, физическую и социальную безопасность взаимодействия с пользователем.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T14:31:22+00:00"
+    },
+    "700d429cebe90e4eb4f0ca70bd2c7aad": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Исследователи из MIT представили мультибенчмарк ImpactBench, оценивающий влияние нейросетей на людей по 809 параметрам.\\n\\nСистема анализирует психологическую, физическую и социальную безопасность взаимодействия модели с пользователем.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T14:31:24+00:00"
+    },
+    "3c3267380ed1107a4b9a2f598c69f837": {
+      "value": "{\"title\": \"Анализ здоровья по видео лица\", \"text\": \"Российские разработчики представили медицинский сервис GigaDoc, оценивающий пульс и параметры здоровья по короткому видео лица на основе метода rPPG.\\n\\nГипотеза: запустить независимый B2B-сервис удаленного экспресс-скрининга утомляемости сотрудников перед сменой. Доход от подписки для транспортных и логистических компаний.\\n\\nГлавный риск: строгие требования к регистрации медицинского ПО.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T14:31:29+00:00"
+    },
+    "13c7c275166fc59baf1eb3153ff714fd": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 9, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Текст представляет собой набор тезисов (гипотеза, доход, риск) вместо полноценного связного поста для читателей медиа. Рубрика business_idea требует описания реального подтвержденного продукта и бизнес-модели, а здесь подача выглядит как сырая записка продакт-менеджера.\"}",
+      "cached_at": "2026-12-25T14:31:30+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 384,
-      "estimated_minutes": 384
+      "runs": 385,
+      "estimated_minutes": 385
     }
   }
 }
