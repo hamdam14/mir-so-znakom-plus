@@ -1,49 +1,49 @@
 {
   "daily": {
     "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
+      "threads_read_calls": 177,
       "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
       "threads_publish_calls": 42,
       "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_requests": 111,
-      "llm_input_tokens": 144906,
-      "threads_publish_calls": 21,
-      "quota_pauses": 0,
-      "llm_output_tokens": 22578,
-      "threads_read_calls": 101
+      "llm_requests": 180
     },
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
+      "threads_read_calls": 85,
       "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
       "threads_publish_calls": 28,
       "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85
+      "llm_requests": 81
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_requests": 259
+    },
+    "2026-12-25": {
+      "threads_read_calls": 101,
+      "llm_input_tokens": 149506,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 23391,
+      "threads_publish_calls": 21,
+      "quota_pauses": 0,
+      "llm_requests": 114
     },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
+      "threads_read_calls": 38,
       "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
       "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38
+      "llm_requests": 151
     }
   },
   "llm_cache": {
@@ -2886,12 +2886,24 @@
     "a1eb08636dbf74627f855e1c261e917e": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исходные данные содержат лишь репозиторий на GitHub с описанием инструмента, но нет подтвержденного рыночного спроса или реального кейса внедрения, что превращает идею в спекуляцию на основе рыночных предположений.\"}",
       "cached_at": "2026-12-25T11:01:12+00:00"
+    },
+    "e5c74159cd0e2c27e6f8b509f50b0d7b": {
+      "value": "[\n  {\n    \"id\": \"71d09f73e230c252\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 45,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0d8e103df674ace6\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7c2644b34b05cf44\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Дискуссионный материал с уклоном в проблему списывания, мало практической пользы и позитива\"\n  },\n  {\n    \"id\": \"bc5475103ae7698b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная личная история настройки железа, не подходит для широкой аудитории\"\n  }\n]",
+      "cached_at": "2026-12-25T11:16:13+00:00"
+    },
+    "307a265f2ca730cc1aadd9194165ea5a": {
+      "value": "{\"text\": \"Вышел AQVEN — открытый TypeScript-фреймворк для сборки сложных AI-пайплайнов и автоматизации через кодинг-агентов.\\n\\nОбычные агенты часто путают входы и выходы на сложных задачах вроде обработки договоров или триажа саппорта. Новый фреймворк включает локальный визуальный стенд и живучий рантайм, чтобы исключить хаос при создании пайплайнов.\\n\\nИнструмент доступен в формате open-source для разработчиков.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T11:16:14+00:00"
+    },
+    "3fb17ed34f25c1632ee1a897ee5adde4": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел открытый TypeScript-фреймворк AQVEN для сборки сложных AI-пайплайнов и автоматизации через кодинг-агентов. Обычные агенты часто путают входы и выходы при обработке договоров или триаже саппорта.\\n\\nНовый инструмент объединяет локальный визуальный стенд и живучий рантайм, помогая разработчикам создавать предсказуемые рабочие процессы без хаоса и ручных доработок.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T11:16:17+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 371,
-      "estimated_minutes": 371
+      "runs": 372,
+      "estimated_minutes": 372
     }
   }
 }

@@ -3749,6 +3749,36 @@
       "event_date": "2026-12-25",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "f15116e12dd7fd1d",
+      "idempotency_key": "28b2f93e4b2310a72a79710a",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nВышел открытый TypeScript-фреймворк AQVEN для сборки сложных AI-пайплайнов и автоматизации через кодинг-агентов. Обычные агенты часто путают входы и выходы при обработке договоров или триаже саппорта.\n\nНовый инструмент объединяет локальный визуальный стенд и живучий рантайм, помогая разработчикам создавать предсказуемые рабочие процессы без хаоса и ручных доработок.\n\nИсточник: https://habr.com/ru/articles/1125102",
+      "source_url": "https://habr.com/ru/articles/1125102/?utm_campaign=1125102&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "0d8e103df674ace6",
+      "title": "Claude легко перекладывает JSON'ы, но плывёт на LLM-автоматизации: как AQVEN учит агента собирать AI workflow пачками",
+      "quality_score": 90.0,
+      "significance_score": 68.0,
+      "interest_score": 74.3,
+      "format_name": "practical_takeaway",
+      "created_at": "2026-12-25T11:16:17+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "ca1f3a3dd907906d5926e02bfd5800f4",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-25",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
