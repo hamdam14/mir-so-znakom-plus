@@ -1676,6 +1676,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "ccf3dca2d45712aa",
+      "idempotency_key": "b9b906debbadb67f866d3a5a",
+      "media_id": "18146307586624381",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhYev0Zif49",
+      "rubric": "innovations",
+      "title": "На Тамани 2500 лет назад похоронили мужчину с протезом",
+      "text": "🚀 Инновации\n\nНа Таманском полуострове археологи исследовали захоронение мужчины, который жил две с половиной тысячи лет назад и пользовался протезом стопы.\n\nУникальную конструкцию из медного листа толщиной около одного миллиметра прикрепили к голени с помощью ремней. Находка описана в журнале «Нижневолжский археологический вестник».\n\nИсточник: https://nplus1.ru/news/2026/12/24/ancient-prosthesis-from-taman",
+      "source_url": "https://nplus1.ru/news/2026/12/24/ancient-prosthesis-from-taman",
+      "source_name": "N+1 (Наука и технологии)",
+      "published_at": "2026-12-25T19:01:19+00:00",
+      "published_local_hour": 22,
+      "format_name": "how_it_works",
+      "content_hash": "0f82ed44e9a90bbd9677ca84cdf89e99",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2073,6 +2093,12 @@
       "media_id": "18086266961559082",
       "published_at": "2026-12-25T18:16:20+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "b9b906debbadb67f866d3a5a": {
+      "media_id": "18146307586624381",
+      "published_at": "2026-12-25T19:01:19+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
