@@ -51214,6 +51214,43 @@
       "published_at": "2026-12-25T05:00:37+00:00",
       "fetched_at": "2026-12-25T05:16:03+00:00",
       "status": "rejected:Слишком узкий технический личный эксперимент автора без широкой новостной ценности"
+    },
+    "bb8847eba3ab23ad": {
+      "id": "bb8847eba3ab23ad",
+      "source_id": "habr_ai",
+      "title": "Состоялся релиз Swift SDK 1.0 для MCP",
+      "canonical_url": "https://habr.com/ru/articles/1124952",
+      "content_hash": "51db2e0262e90be4b40d6a8de1d3d54a",
+      "simhash": 15537640606753323164,
+      "tokens": [
+        "состоял",
+        "релиз",
+        "swift",
+        "sdk",
+        "mcp",
+        "apple",
+        "сообщес",
+        "разрабо",
+        "предста",
+        "стабиль",
+        "версию",
+        "готовая",
+        "библиот",
+        "помощью",
+        "которой",
+        "можно",
+        "подключ",
+        "ассисте",
+        "функция",
+        "данным",
+        "приложе",
+        "читать",
+        "далее"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T05:41:19+00:00",
+      "fetched_at": "2026-12-25T05:46:06+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -52650,7 +52687,8 @@
     "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week": "deeb292f987b2580",
     "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change": "befc713ecc2df0d3",
     "https://github.com/Taocrypt/MicMask": "c9d92b6219125ec7",
-    "https://habr.com/ru/articles/1124732": "66e23b7beead9a85"
+    "https://habr.com/ru/articles/1124732": "66e23b7beead9a85",
+    "https://habr.com/ru/articles/1124952": "bb8847eba3ab23ad"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -54086,6 +54124,7 @@
     "b12472cc67fc8a266b9fdfb3c02d011d": "deeb292f987b2580",
     "3dcb3bf36092644304ae4dbc2cfc83b8": "befc713ecc2df0d3",
     "694a0b97b276a13d386b8deff516e0d9": "c9d92b6219125ec7",
-    "24179cdecb3d1354514950c1a5c63dc7": "66e23b7beead9a85"
+    "24179cdecb3d1354514950c1a5c63dc7": "66e23b7beead9a85",
+    "51db2e0262e90be4b40d6a8de1d3d54a": "bb8847eba3ab23ad"
   }
 }

@@ -1,49 +1,49 @@
 {
   "daily": {
     "2026-12-24": {
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
       "llm_cache_hits": 0,
       "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "threads_read_calls": 177
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "threads_read_calls": 100
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 6,
-      "quota_pauses": 0,
-      "llm_input_tokens": 36475,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 6346,
-      "llm_requests": 30,
-      "threads_read_calls": 63
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "threads_read_calls": 38
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42
     },
     "2026-12-22": {
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
       "llm_cache_hits": 274,
       "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "threads_read_calls": 85
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26
+    },
+    "2026-12-25": {
+      "llm_requests": 33,
+      "threads_read_calls": 65,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 6760,
+      "llm_input_tokens": 39704,
+      "quota_pauses": 0,
+      "threads_publish_calls": 6
     }
   },
   "llm_cache": {
@@ -2562,12 +2562,24 @@
     "b981e64d104a9afee608d31d491e9f75": {
       "value": "[\n  {\n    \"id\": \"66e23b7beead9a85\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкий технический личный эксперимент автора без широкой новостной ценности\"\n  }\n]",
       "cached_at": "2026-12-25T05:16:05+00:00"
+    },
+    "ba49cd241b9973c7988dc6d65944525b": {
+      "value": "[\n  {\n    \"id\": \"bb8847eba3ab23ad\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T05:46:07+00:00"
+    },
+    "bd9d732c8ceca6ec37a2c5b2a6e4454a": {
+      "value": "{\"text\": \"Вышел стабильный Swift SDK 1.0 для протокола MCP. Новая библиотека позволяет напрямую подключать AI-ассистентов к функциям и локальным данным мобильных приложений на iOS и macOS.\\n\\nИнструмент упрощает интеграцию моделей с нативной экосистемой Apple без сложных обходных путей. Релиз уже доступен для разработчиков.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T05:46:10+00:00"
+    },
+    "674fe6eef54190a5459c1f7a818b3cdc": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел стабильный Swift SDK 1.0 для протокола MCP. Библиотека позволяет подключать AI-ассистентов к функциям и данным мобильных приложений на iOS и macOS.\\n\\nИнструмент упрощает интеграцию моделей с экосистемой Apple без сложных обходных путей. Релиз уже доступен для скачивания.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T05:46:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 349,
-      "estimated_minutes": 349
+      "runs": 350,
+      "estimated_minutes": 350
     }
   }
 }
