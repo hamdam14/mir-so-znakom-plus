@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_requests": 180
-    },
     "2026-12-22": {
+      "llm_output_tokens": 25930,
       "threads_read_calls": 85,
       "llm_input_tokens": 118275,
+      "llm_requests": 81,
       "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
       "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_requests": 81
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_requests": 259
-    },
-    "2026-12-25": {
-      "threads_read_calls": 101,
-      "llm_input_tokens": 149506,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 23391,
-      "threads_publish_calls": 21,
-      "quota_pauses": 0,
-      "llm_requests": 114
+      "quota_pauses": 0
     },
     "2026-12-21": {
+      "llm_output_tokens": 38160,
       "threads_read_calls": 38,
       "llm_input_tokens": 201798,
+      "llm_requests": 151,
       "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_requests": 151
+      "quota_pauses": 33
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 25533,
+      "threads_read_calls": 105,
+      "llm_input_tokens": 156587,
+      "llm_requests": 119,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 23,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466
     }
   },
   "llm_cache": {
@@ -2898,12 +2898,32 @@
     "3fb17ed34f25c1632ee1a897ee5adde4": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел открытый TypeScript-фреймворк AQVEN для сборки сложных AI-пайплайнов и автоматизации через кодинг-агентов. Обычные агенты часто путают входы и выходы при обработке договоров или триаже саппорта.\\n\\nНовый инструмент объединяет локальный визуальный стенд и живучий рантайм, помогая разработчикам создавать предсказуемые рабочие процессы без хаоса и ручных доработок.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-25T11:16:17+00:00"
+    },
+    "0cd4d3f191c84aa6bacd6b0c99a1f46d": {
+      "value": "[\n  {\n    \"id\": \"5fb5505574ffc51e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал представляет собой ретроспективную подборку с акцентом на курьезные ошибки и факапы (oopsies), что не соответствует позитивному формату медиа.\"\n  },\n  {\n    \"id\": \"019f4f392af3b929\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3eece1e49e600867\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Легковесная новогодняя околотематическая статья-рассуждение без конкретного практического или научного события.\"\n  },\n  {\n    \"id\": \"6055f690504aa29f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический релиз библиотеки компонентов для разработчиков, не подходит для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-25T11:31:09+00:00"
+    },
+    "0173a2b8ddfd2237b033b1f27e6b912d": {
+      "value": "{\"text\": \"Раньше популяция тигров в Непале сокращалась из-за браконьерства и потери среды обитания, вызывая тревогу экологов.\\n\\nТеперь в дикой природе страны насчитывается около 429 тигров. Рост числа хищников зафиксирован благодаря успешной многолетней работе заповедников.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T11:31:11+00:00"
+    },
+    "3fbab8b78982a776c4054586c83c6213": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-07-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"\\u042d\\u043a\\u043e\\u043b\\u043e\\u0433\\u0438\\u044f\", \"corrected_text\": \"\\u0412 \\u041d\\u0435\\u043f\\u0430\\u043b\\u0435 \\u043e\\u0444\\u0438\\u0446\\u0438\\u0430\\u043b\\u044c\\u043d\\u043e \\u043e\\u0431\\u044a\\u044f\\u0432\\u0438\\u043b\\u0438 \\u043e \\u0440\\u043e\\u0441\\u0442\\u0435 \\u043f\\u043e\\u043f\\u0443\\u043b\\u044f\\u0446\\u0438\\u0438 \\u0434\\u0438\\u043a\\u0438\\u0445 \\u0442\\u0438\\u0433\\u0440\\u043e\\u0432. \\u0422\\u0435\\u043f\\u0435\\u0440\\u044c \\u043d\\u0430 \\u0442\\u0435\\u0440\\u0440\\u0438\\u0442\\u043e\\u0440\\u0438\\u0438 \\u0441\\u0442\\u0440\\u0430\\u043d\\u044b \\u043d\\u0430\\u0441\\u0447\\u0438\\u0442\\u044b\\u0432\\u0430\\u0435\\u0442\\u0441\\u044f \\u043e\\u043a\\u043e\\u043b\\u043e 429 \\u0445\\u0438\\u0449\\u043d\\u0438\\u043a\\u043e\\u0432.\\n\\n\\u0410\\u043a\\u0442\\u0438\\u0432\\u043d\\u0430\\u044f \\u043c\\u043d\\u043e\\u0433\\u043e\\u043b\\u0435\\u0442\\u043d\\u044f\\u044f \\u0440\\u0430\\u0431\\u043e\\u0442\\u0430 \\u0437\\u0430\\u043f\\u043e\\u0432\\u0435\\u0434\\u043d\\u0438\\u043a\\u043e\\u0432 \\u043f\\u043e\\u043c\\u043e\\u0433\\u043b\\u0430 \\u0432\\u043e\\u0441\\u0441\\u0442\\u0430\\u043d\\u043e\\u0432\\u0438\\u0442\\u044c \\u0447\\u0438\\u0441\\u043b\\u0435\\u043d\\u043d\\u043e\\u0441\\u0442\\u044c \\u0432\\u0438\\u0434\\u0430 \\u0432 \\u0435\\u0441\\u0442\\u0435\\u0441\\u0442\\u0432\\u0",
+      "cached_at": "2026-12-25T11:31:15+00:00"
+    },
+    "9093d28528ce0917e8836083f7511ce4": {
+      "value": "{\"title\": \"Экотуризм с редкими животными\", \"text\": \"В Непале популяция диких тигров достигла 429 особей, что привлекает внимание экологов и туристов со всего мира, ищущих подлинный контакт с дикой природой.\\n\\nМожно запустить узкоспециализированное агентство для фотографов-натуралистов, организующее этичные туры с биологами. Доход идет от сервисного сбора за организацию экспедиций.\\n\\nГлавный риск — строгие регуляторные ограничения на охраняемых территориях.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T11:31:16+00:00"
+    },
+    "f1710913e41a539fb9d19ac423ee0f63": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-07-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Недостаточно подтвержденного рыночного спроса для полноценной бизнес-идеи: организация туров для фотографов основывается лишь на факте роста популяции тигров, а не на реальной подтвержденной бизнес-модели.\"}",
+      "cached_at": "2026-12-25T11:31:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 372,
-      "estimated_minutes": 372
+      "runs": 373,
+      "estimated_minutes": 373
     }
   }
 }
