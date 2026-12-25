@@ -1456,6 +1456,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "aedf7fe3ecfbcb11",
+      "idempotency_key": "ef2d74ee56407f4bb7272ab5",
+      "media_id": "18164412271526876",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhXg82mkUi9",
+      "rubric": "ai_news",
+      "title": "Команду языковых агентов научили находить и проверять квантовые алгоритмы",
+      "text": "🤖 Новости ИИ\n\nИсследователи объединили языковые агенты в команду, которая умеет самостоятельно находить и проверять новые квантовые алгоритмы.\n\nСистема распределяет задачи между модулями: одни генерируют гипотезы и код, а другие тестируют их корректность и отсеивают ошибки. Разработка уже помогает физикам сокращать время на рутинный перебор вариантов.\n\nИсточник: https://nplus1.ru/news/2026/12/25/quantum-programs-ai",
+      "source_url": "https://nplus1.ru/news/2026/12/25/quantum-programs-ai",
+      "source_name": "N+1 (Наука и технологии)",
+      "published_at": "2026-12-25T10:01:24+00:00",
+      "published_local_hour": 13,
+      "format_name": "release_brief",
+      "content_hash": "3e85056236185e891e789c2b0e392934",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -1787,6 +1807,12 @@
       "media_id": "17981866116180981",
       "published_at": "2026-12-25T07:46:35+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "ef2d74ee56407f4bb7272ab5": {
+      "media_id": "18164412271526876",
+      "published_at": "2026-12-25T10:01:24+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

@@ -3689,6 +3689,36 @@
       "event_date": "2026-12-25",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "aedf7fe3ecfbcb11",
+      "idempotency_key": "ef2d74ee56407f4bb7272ab5",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nИсследователи объединили языковые агенты в команду, которая умеет самостоятельно находить и проверять новые квантовые алгоритмы.\n\nСистема распределяет задачи между модулями: одни генерируют гипотезы и код, а другие тестируют их корректность и отсеивают ошибки. Разработка уже помогает физикам сокращать время на рутинный перебор вариантов.\n\nИсточник: https://nplus1.ru/news/2026/12/25/quantum-programs-ai",
+      "source_url": "https://nplus1.ru/news/2026/12/25/quantum-programs-ai",
+      "source_name": "N+1 (Наука и технологии)",
+      "source_item_id": "62e42a4de926d2af",
+      "title": "Команду языковых агентов научили находить и проверять квантовые алгоритмы",
+      "quality_score": 88.3,
+      "significance_score": 74.7,
+      "interest_score": 79.8,
+      "format_name": "release_brief",
+      "created_at": "2026-12-25T10:01:09+00:00",
+      "status": "published",
+      "creation_id": "18103300577139099",
+      "published_media_id": "18164412271526876",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhXg82mkUi9",
+      "published_at": "2026-12-25T10:01:24+00:00",
+      "content_hash": "3e85056236185e891e789c2b0e392934",
+      "attempts": 1,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-25",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

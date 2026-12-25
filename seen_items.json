@@ -53077,6 +53077,28 @@
       "published_at": "2026-12-25T09:16:39+00:00",
       "fetched_at": "2026-12-25T09:31:01+00:00",
       "status": "rejected:Слишком узкоспециализированная техническая заметка про кэширование токенов для разработчиков, не подходит широкой аудитории Threads."
+    },
+    "62e42a4de926d2af": {
+      "id": "62e42a4de926d2af",
+      "source_id": "nplus1",
+      "title": "Команду языковых агентов научили находить и проверять квантовые алгоритмы",
+      "canonical_url": "https://nplus1.ru/news/2026/12/25/quantum-programs-ai",
+      "content_hash": "3e85056236185e891e789c2b0e392934",
+      "simhash": 13864345833734209832,
+      "tokens": [
+        "команду",
+        "языковы",
+        "агентов",
+        "научили",
+        "находит",
+        "проверя",
+        "квантов",
+        "алгорит"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-25T09:44:00+00:00",
+      "fetched_at": "2026-12-25T10:01:02+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -54558,7 +54580,8 @@
     "https://habr.com/ru/companies/bcs_company/articles/1124936": "f6dc2c329111b13a",
     "https://habr.com/ru/articles/1125020": "a9c3e03f923db913",
     "https://fastcompany.com/91662766/5-tips-make-better-decisions-economist": "fb9c70b941cd4f35",
-    "https://habr.com/ru/articles/1125016": "9357b9ebd3ea9ce7"
+    "https://habr.com/ru/articles/1125016": "9357b9ebd3ea9ce7",
+    "https://nplus1.ru/news/2026/12/25/quantum-programs-ai": "62e42a4de926d2af"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -56039,6 +56062,7 @@
     "1dd960859ff49d540504693fc6017911": "f6dc2c329111b13a",
     "ad4f1fa212ed4442c97fb5c84ac4d08b": "a9c3e03f923db913",
     "f71407b803a0caf77064c444137ea773": "fb9c70b941cd4f35",
-    "e6f3b1cc5570979dbfa7199bba0cfdee": "9357b9ebd3ea9ce7"
+    "e6f3b1cc5570979dbfa7199bba0cfdee": "9357b9ebd3ea9ce7",
+    "3e85056236185e891e789c2b0e392934": "62e42a4de926d2af"
   }
 }
