@@ -1,49 +1,49 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129
     },
     "2026-12-21": {
       "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
       "quota_pauses": 33
     },
     "2026-12-25": {
       "llm_cache_hits": 6,
-      "llm_output_tokens": 29710,
-      "threads_read_calls": 116,
-      "llm_requests": 138,
-      "llm_input_tokens": 180780,
       "threads_publish_calls": 27,
+      "llm_input_tokens": 184615,
+      "llm_requests": 141,
+      "threads_read_calls": 116,
+      "llm_output_tokens": 30285,
       "quota_pauses": 0
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129
     },
     "2026-12-23": {
       "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
       "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
       "quota_pauses": 466
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -2994,12 +2994,24 @@
     "172986df1c3b1b4e783b0192ef94e88b": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исходный материал представляет собой авторскую колонку (личный опыт CTO), а не объективное новое бизнес-событие или запуск продукта, что противоречит требованиям рубрики.\"}",
       "cached_at": "2026-12-25T13:17:12+00:00"
+    },
+    "1a281feb4b983e29de2c2534e3c2c226": {
+      "value": "[\n  {\n    \"id\": \"13ebaefc402a3490\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"негативная новость о штормах и отключениях света\"\n  },\n  {\n    \"id\": \"6dfde59f4382b0fc\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-25T13:31:13+00:00"
+    },
+    "b1d19acbf79f2d3e536ef4464382e4d4": {
+      "value": "{\"title\": \"Интеграция локальных баз документов\", \"text\": \"Популярность открытых платформ для работы с корпоративной документацией показывает, что компании ищут безопасные инструменты поиска по внутренним базам без передачи данных в облака.\\n\\nМожно запустить локальное внедрение таких систем для средних агентств и юридических бюро, зарабатывая на разовой настройке и ежемесячном техническом сопровождении.\\n\\nГлавный риск заключается в высоких требованиях клиентов к безопасности конфиденциальных файлов, поэтому потребуется детальный аудит локальной инфраструктуры перед стартом.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T13:31:18+00:00"
+    },
+    "11ee2650eeaeaf0419d7ae6c1a4ce27b": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\":гПроект DocsGPT набрал более 18 тысяч звезд на GitHub как универсальная платформа для поиска по документам и создания локальных ИИ-агентов.\\n\\nНа базе подобных открытых решений можно оказывать услуги средним компаниям и юрфирмам по внедрению безопасного корпоративного поиска с монетизацией через настройку и ежемесячную поддержку.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-25T13:31:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 380,
-      "estimated_minutes": 380
+      "runs": 381,
+      "estimated_minutes": 381
     }
   }
 }

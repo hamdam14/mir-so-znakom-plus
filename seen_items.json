@@ -54515,6 +54515,39 @@
       "published_at": "2026-12-25T13:11:44+00:00",
       "fetched_at": "2026-12-25T13:16:17+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "13ebaefc402a3490": {
+      "id": "13ebaefc402a3490",
+      "source_id": "bbc_science_env",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "canonical_url": "https://bbc.co.uk/news/articles/ck055pjm7gyno?at_campaign=rss&at_medium=RSS",
+      "content_hash": "7f3f26abbf4b27d89b4ba21aa2df339d",
+      "simhash": 8369769734048427183,
+      "tokens": [
+        "storms",
+        "leave",
+        "200",
+        "000",
+        "without",
+        "power",
+        "travel",
+        "disrupt",
+        "christm",
+        "day",
+        "239",
+        "custome",
+        "lost",
+        "mainly",
+        "east",
+        "coast",
+        "hundred",
+        "flights",
+        "cancell"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-25T13:26:26+00:00",
+      "fetched_at": "2026-12-25T13:31:09+00:00",
+      "status": "rejected:негативная новость о штормах и отключениях света"
     }
   },
   "url_index": {
@@ -56031,7 +56064,8 @@
     "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html": "e324ef5280370728",
     "https://space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers": "a3d170f94265d8d5",
     "https://goodnewsnetwork.org/christmas-miracle-81-year-old-retire": "5610d56ffc7d5ee1",
-    "https://habr.com/ru/articles/1125176": "cf502ec69d34ccdc"
+    "https://habr.com/ru/articles/1125176": "cf502ec69d34ccdc",
+    "https://bbc.co.uk/news/articles/ck055pjm7gyno?at_campaign=rss&at_medium=RSS": "13ebaefc402a3490"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -57547,6 +57581,7 @@
     "d416b19e8f88c1690312694c9afb4ce2": "e324ef5280370728",
     "1adb33992e04ca0fc199abf5a3a22628": "a3d170f94265d8d5",
     "31b7888b03ecca5cd6dd26834e873037": "5610d56ffc7d5ee1",
-    "c67e99a3c31bd3fde7c5a4080081fafa": "cf502ec69d34ccdc"
+    "c67e99a3c31bd3fde7c5a4080081fafa": "cf502ec69d34ccdc",
+    "7f3f26abbf4b27d89b4ba21aa2df339d": "13ebaefc402a3490"
   }
 }
