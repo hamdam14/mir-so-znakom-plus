@@ -56446,6 +56446,92 @@
       "published_at": "2026-12-25T16:30:16+00:00",
       "fetched_at": "2026-12-25T16:46:01+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "2d0ae1a33c6e4b4b": {
+      "id": "2d0ae1a33c6e4b4b",
+      "source_id": "habr_ai",
+      "title": "Как date-fns попала в ФНС: собираю каталог MCP-серверов для российских сервисов",
+      "canonical_url": "https://habr.com/ru/articles/1125306",
+      "content_hash": "6dc5bb6d6706550d49c4b11a3d61511c",
+      "simhash": 7444872481807095808,
+      "tokens": [
+        "date",
+        "fns",
+        "попала",
+        "фнс",
+        "собираю",
+        "каталог",
+        "mcp",
+        "серверо",
+        "российс",
+        "сервисо",
+        "декабря",
+        "моём",
+        "разделе",
+        "лежал",
+        "сервер",
+        "докумен",
+        "библиот",
+        "работы",
+        "датами",
+        "javascr",
+        "налогам",
+        "отношен",
+        "имеет",
+        "буквы",
+        "названи",
+        "есть",
+        "сборщик",
+        "этого",
+        "хватило",
+        "изначал",
+        "задумыв",
+        "просто"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T16:49:25+00:00",
+      "fetched_at": "2026-12-25T17:01:18+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "8f233d7f23c6b83d": {
+      "id": "8f233d7f23c6b83d",
+      "source_id": "nplus1",
+      "title": "Ни холодно, ни жарко",
+      "canonical_url": "https://nplus1.ru/blog/2026/12/25/hot-cold-gold",
+      "content_hash": "3cc5231f49d3fc1e2ba8106860327d1c",
+      "simhash": 132856189745693840,
+      "tokens": [
+        "холодно",
+        "жарко"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-25T16:50:00+00:00",
+      "fetched_at": "2026-12-25T17:01:17+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "4734dbc30bfb6762": {
+      "id": "4734dbc30bfb6762",
+      "source_id": "hacker_news_api",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "canonical_url": "https://crypto.news/coinbase-confirms-corporate-funds-theft",
+      "content_hash": "42f3a9fa1166353ffe3a6bf73ab3f561",
+      "simhash": 15854004421764617864,
+      "tokens": [
+        "coinbas",
+        "hack",
+        "80m",
+        "stolen",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "127",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T14:24:43+00:00",
+      "fetched_at": "2026-12-25T17:01:18+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -58010,7 +58096,10 @@
     "https://newatlas.com/tiny-houses/ingenious-interiors-2026-roundup": "6169c223aa88f7c6",
     "https://space.com/space-exploration/on-this-day-in-space-december-25-2026": "cb3d3c71abd5c304",
     "https://space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger": "bf390c611fc2eae1",
-    "https://goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria": "95c7ee6a4fe298f7"
+    "https://goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria": "95c7ee6a4fe298f7",
+    "https://habr.com/ru/articles/1125306": "2d0ae1a33c6e4b4b",
+    "https://nplus1.ru/blog/2026/12/25/hot-cold-gold": "8f233d7f23c6b83d",
+    "https://crypto.news/coinbase-confirms-corporate-funds-theft": "4734dbc30bfb6762"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -59574,6 +59663,9 @@
     "1173df359a91f7bbd17f616556ebd5f8": "6169c223aa88f7c6",
     "f48cc62a83d592e8878670390a41ffbe": "cb3d3c71abd5c304",
     "f491d5134d536c05b41de4fe1314baa2": "bf390c611fc2eae1",
-    "65185d3fadb13fc5537381d00d7a3556": "95c7ee6a4fe298f7"
+    "65185d3fadb13fc5537381d00d7a3556": "95c7ee6a4fe298f7",
+    "6dc5bb6d6706550d49c4b11a3d61511c": "2d0ae1a33c6e4b4b",
+    "3cc5231f49d3fc1e2ba8106860327d1c": "8f233d7f23c6b83d",
+    "42f3a9fa1166353ffe3a6bf73ab3f561": "4734dbc30bfb6762"
   }
 }
