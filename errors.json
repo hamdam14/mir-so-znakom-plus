@@ -1,20 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-25T06:17:08+00:00",
-      "component": "threads_api",
-      "severity": "error",
-      "message": "Ошибка публикации ebc207e783a49a2f: Threads API HTTP 400 (code=24): The requested resource does not exist",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-25T06:31:06+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 330 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-25T06:31:24+00:00",
       "component": "threads_api",
       "severity": "error",
@@ -2098,6 +2084,20 @@
       "component": "collector",
       "severity": "warning",
       "message": "Источник nature_news (Nature Journal) недоступен 6 раз(а) подряд: HTTP 503",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-26T19:31:08+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 7 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-26T19:31:10+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник nature_news (Nature Journal) недоступен 7 раз(а) подряд: HTTP 503",
       "details": {}
     }
   ]
