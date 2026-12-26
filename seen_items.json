@@ -58226,6 +58226,58 @@
       "published_at": "2026-12-26T07:11:47+00:00",
       "fetched_at": "2026-12-26T07:16:13+00:00",
       "status": "queued"
+    },
+    "2ec9752abf95dcf0": {
+      "id": "2ec9752abf95dcf0",
+      "source_id": "naked_science",
+      "title": "Астрономы обнаружили вторую по близости к Земле черную дыру",
+      "canonical_url": "https://naked-science.ru/article/astronomy/gaia-bh44",
+      "content_hash": "75941fb4f74d1e31bfb73bf40dd68a2d",
+      "simhash": 9298278901498428237,
+      "tokens": [
+        "астроно",
+        "обнаруж",
+        "вторую",
+        "близост",
+        "земле",
+        "черную",
+        "дыру",
+        "расстоя",
+        "около",
+        "545",
+        "световы",
+        "лет",
+        "земли",
+        "нашли",
+        "которая",
+        "девять",
+        "раз",
+        "массивн",
+        "солнца",
+        "выдало",
+        "движени",
+        "тусклог",
+        "белого",
+        "карлика",
+        "среди",
+        "известн",
+        "черных",
+        "дыр",
+        "ближе",
+        "нам",
+        "находит",
+        "только",
+        "одна",
+        "нее",
+        "тоже",
+        "есть",
+        "такой",
+        "спутник"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-26T07:37:40+00:00",
+      "fetched_at": "2026-12-26T07:46:22+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -59839,7 +59891,8 @@
     "https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era": "b8ed17c0001d4706",
     "https://simonwillison.net/2026/Dec/26/sholto-douglas": "33366aa4f65998f4",
     "https://habr.com/ru/articles/1124934": "38cdeb6ea26b9c6f",
-    "https://naked-science.ru/article/paleontology/v-indii-odnogo-iz-samyh": "0ef01c78d9edc1a1"
+    "https://naked-science.ru/article/paleontology/v-indii-odnogo-iz-samyh": "0ef01c78d9edc1a1",
+    "https://naked-science.ru/article/astronomy/gaia-bh44": "2ec9752abf95dcf0"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -61452,6 +61505,7 @@
     "1b833de122ece13bfd3c5d5c35241b9d": "b8ed17c0001d4706",
     "55421e4f53461c67f4d98f21452238f9": "33366aa4f65998f4",
     "aa4a4d540425250b6db346b57d904f0d": "38cdeb6ea26b9c6f",
-    "b90acf1d8f1eb506518be32eb73ade21": "0ef01c78d9edc1a1"
+    "b90acf1d8f1eb506518be32eb73ade21": "0ef01c78d9edc1a1",
+    "75941fb4f74d1e31bfb73bf40dd68a2d": "2ec9752abf95dcf0"
   }
 }
