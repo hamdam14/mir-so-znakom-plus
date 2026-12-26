@@ -62156,6 +62156,38 @@
       "published_at": "2026-12-26T18:02:00+00:00",
       "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "417be5de48b5c399": {
+      "id": "417be5de48b5c399",
+      "source_id": "techcrunch_ai",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "canonical_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "content_hash": "26032fbe217b8a373de5c0cd943a1975",
+      "simhash": 15320016441416257003,
+      "tokens": [
+        "finds",
+        "chatbot",
+        "abandon",
+        "safe",
+        "medical",
+        "advice",
+        "users",
+        "push",
+        "back",
+        "while",
+        "offer",
+        "solid",
+        "asked",
+        "often",
+        "face",
+        "user",
+        "resista",
+        "accordi"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T18:25:12+00:00",
+      "fetched_at": "2026-12-26T18:31:04+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -63866,7 +63898,8 @@
     "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power": "1a8c103abb23eddc",
     "https://habr.com/ru/articles/1122558": "9815344c8cdbc4f1",
     "https://habr.com/ru/articles/1125526": "d7c0a70cb338e869",
-    "https://habr.com/ru/articles/1125524": "68ce1e516f5620a0"
+    "https://habr.com/ru/articles/1125524": "68ce1e516f5620a0",
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": "417be5de48b5c399"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -65577,6 +65610,7 @@
     "035083dc02b88104ad244f0982c6fc84": "1a8c103abb23eddc",
     "d71f92910a5a974741572f33bfed1166": "9815344c8cdbc4f1",
     "64b95e0132efa878bd46547b1eff19a5": "d7c0a70cb338e869",
-    "6f79db3b11c1f59ece7465eac87ea308": "68ce1e516f5620a0"
+    "6f79db3b11c1f59ece7465eac87ea308": "68ce1e516f5620a0",
+    "26032fbe217b8a373de5c0cd943a1975": "417be5de48b5c399"
   }
 }
