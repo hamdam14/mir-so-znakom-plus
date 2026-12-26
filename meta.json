@@ -1,9 +1,9 @@
 {
   "token_updated_at": null,
   "token_expires_at": null,
-  "last_publish_at": "2026-12-26T09:01:28+00:00",
+  "last_publish_at": "2026-12-26T09:46:30+00:00",
   "last_dry_run_publish_at": "2026-12-21T13:05:12+00:00",
-  "last_run_at": "2026-12-26T09:31:17+00:00",
+  "last_run_at": "2026-12-26T09:46:30+00:00",
   "alerts_sent": {},
   "monetization_revenue_count": 0,
   "monetization_revenue_refs": [],
@@ -49,7 +49,6 @@
     ],
     "innovations": [
       "future_shift",
-      "future_shift",
       "how_it_works",
       "how_it_works",
       "future_shift",
@@ -57,7 +56,8 @@
       "problem_solution",
       "how_it_works",
       "problem_solution",
-      "future_shift"
+      "future_shift",
+      "how_it_works"
     ]
   },
   "last_maintenance_date": "2026-12-26",

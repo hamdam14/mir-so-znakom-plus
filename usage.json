@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
     },
     "2026-12-26": {
       "quota_pauses": 0,
-      "llm_requests": 57,
+      "threads_publish_calls": 16,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 35,
-      "llm_input_tokens": 64868,
-      "llm_output_tokens": 10053
+      "llm_requests": 60,
+      "llm_input_tokens": 68827,
+      "threads_read_calls": 39,
+      "llm_output_tokens": 10686
     },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988
     },
     "2026-12-24": {
       "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
       "threads_publish_calls": 42,
-      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
       "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
       "llm_output_tokens": 52380
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160
     }
   },
   "llm_cache": {
@@ -3399,12 +3399,24 @@
     "57e0aff418ace333cba8b076953fc6b8": {
       "value": "[\n  {\n    \"id\": \"adc760a59e6c4fca\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это узкоспециализированный инструмент для разработчиков (воркфлоу для Alfred), а не прорывное событие или новость для широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-26T09:31:17+00:00"
+    },
+    "2b1a9a3c2dc8c2de6c17e67ac2293661": {
+      "value": "[\n  {\n    \"id\": \"2ecc5db815d3370c\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1341690ebe25a153\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективный опыт использования без четкого полезного продукта или масштабного события\"\n  },\n  {\n    \"id\": \"45bab85080030588\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект развивается как открытое ПО\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T09:46:13+00:00"
+    },
+    "8edafee067b25a1fe792df622277d1fe": {
+      "value": "{\"text\": \"Потеря друга тяжело переносится не только людьми, но и собаками. Ученые выяснили, что питомцы намного легче справляются с разлукой, если в доме остается еще одно привычное животное или близкий человек.\\n\\nПсихологическое состояние четвероногих стабилизировалось быстрее, а стресс от потери снижался, когда рядом кто-то был.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T09:46:15+00:00"
+    },
+    "30e1e60b7787d44d6c2ebca41a04dd0a": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Животные\", \"corrected_text\": \"Потеря друга тяжело переносится не только людьми, но и собаками. Ученые выяснили, что питомцы легче справляются с разлукой, если в доме остается еще одно привычное животное или близкий человек.\\n\\nВ таких условиях их психологическое состояние стабилизировалось быстрее, а стресс от расставания заметно снижался благодаря присутствию других членов семьи.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T09:46:20+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 463,
-      "estimated_minutes": 463
+      "runs": 464,
+      "estimated_minutes": 464
     }
   }
 }

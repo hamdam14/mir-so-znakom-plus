@@ -1928,6 +1928,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "31d52d9abb676f65",
+      "idempotency_key": "0f6c55d2871e52b7bf880af4",
+      "media_id": "18055798877827269",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhaEDTIlUVk",
+      "rubric": "innovations",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "text": "🚀 Инновации\n\nИнженеры впервые повернули на 180 градусов купол строящегося в Чили телескопа ELT диаметром почти 85 метров. Огромная стальная конструкция весом в тысячи тонн защищает зеркало от ветра.\n\nСейчас завершается монтаж панелей оболочки, а первые тестовые наблюдения намечены на конец десятилетия.\n\nИсточник: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "source_url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "source_name": "Hacker News (Official Firebase API)",
+      "published_at": "2026-12-26T09:46:30+00:00",
+      "published_local_hour": 12,
+      "format_name": "how_it_works",
+      "content_hash": "6abea05534d7386f140e72e2cdcff690",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2367,6 +2387,12 @@
       "media_id": "17937074883161302",
       "published_at": "2026-12-26T09:01:28+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "0f6c55d2871e52b7bf880af4": {
+      "media_id": "18055798877827269",
+      "published_at": "2026-12-26T09:46:30+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
