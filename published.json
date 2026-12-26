@@ -1848,6 +1848,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "46c823fe1a597b9e",
+      "idempotency_key": "f7a3265d62c0f8f194605730",
+      "media_id": "17911811883656017",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhZqSWHjrqT",
+      "rubric": "good_news",
+      "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+      "text": "🌍 Хорошие новости\n\nСемнадцатилетний американец за десять лет собрал и передал нуждающимся более 20 тысяч теплых вещей. Все началось с дырки на чужом носке, которую мальчик заметил еще в семь лет. Завершающий сбор поставил точку в его многолетней благотворительной акции.\n\nИсточник: https://goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items",
+      "source_url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-26T06:01:22+00:00",
+      "published_local_hour": 9,
+      "format_name": "human_impact",
+      "content_hash": "f482c07a10c0f05031381837db3796ee",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2263,6 +2283,12 @@
       "media_id": "18032103491937334",
       "published_at": "2026-12-26T05:16:20+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "f7a3265d62c0f8f194605730": {
+      "media_id": "17911811883656017",
+      "published_at": "2026-12-26T06:01:22+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
