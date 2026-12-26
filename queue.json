@@ -4619,6 +4619,36 @@
       "event_date": "2026-12-26",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "518077500cf54ae4",
+      "idempotency_key": "e38db6be3115cfc9dcca42e0",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nВышел open-source проект ClawSweeper на TypeScript. Утилита еженедельно сканирует задачи и pull request-и в репозиториях, после чего аргументированно предлагает, какие тикеты можно закрыть.\n\nПроект уже набрал две тысячи звезд на GitHub и доступен для самостоятельной установки.\n\nИсточник: https://github.com/openclaw/clawsweeper",
+      "source_url": "https://github.com/openclaw/clawsweeper",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "source_item_id": "fc9d62ec64be581a",
+      "title": "Open-source проект openclaw/clawsweeper: ClawSweeper scans all issues and PRs and suggest what we can close, and why. It runs every PR / Issue once a week.",
+      "quality_score": 88.3,
+      "significance_score": 59.3,
+      "interest_score": 69.8,
+      "format_name": "workflow_change",
+      "created_at": "2026-12-26T20:31:17+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "b385c09d69a7e86a0805aa64041ca6f2",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-26",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
