@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160
+    "2026-12-26": {
+      "threads_read_calls": 39,
+      "quota_pauses": 0,
+      "llm_requests": 64,
+      "llm_input_tokens": 74518,
+      "llm_output_tokens": 11827,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 16
     },
     "2026-12-22": {
       "threads_read_calls": 85,
+      "quota_pauses": 0,
       "llm_requests": 81,
       "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
       "llm_cache_hits": 274,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988
+      "threads_publish_calls": 28
     },
     "2026-12-24": {
       "threads_read_calls": 177,
+      "quota_pauses": 129,
       "llm_requests": 180,
       "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 52380
+      "threads_publish_calls": 42
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14
     },
     "2026-12-23": {
       "threads_read_calls": 100,
+      "quota_pauses": 466,
       "llm_requests": 259,
       "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
       "llm_cache_hits": 12,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-26": {
-      "threads_read_calls": 39,
-      "llm_requests": 61,
-      "llm_input_tokens": 69497,
-      "threads_publish_calls": 16,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 10809
+      "threads_publish_calls": 26
     }
   },
   "llm_cache": {
@@ -3415,12 +3415,24 @@
     "d3a8f9c204b8b202e143fa3759b6bb98": {
       "value": "[\n  {\n    \"id\": \"0b68a6d95a19730b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обход модерации магазинов приложений и маскировка не соответствуют стандартам качества и позитивной повестки медиа.\"\n  }\n]",
       "cached_at": "2026-12-26T10:01:09+00:00"
+    },
+    "91da1b6ec50806bb96f3eced06a44abc": {
+      "value": "[\n  {\n    \"id\": \"66c839047f13f228\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это потребительская подборка приложений и игр под конкретную праздничную тему, малозначимо для технологического медиа\"\n  },\n  {\n    \"id\": \"a90f8f5c160df705\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7ce87e8242026365\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Психологическая колонка/мнение о выгорании на работе, не новость науки или технологий\"\n  },\n  {\n    \"id\": \"c0e468ede398fc98\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полноценный open-source проект для локального нарезческого видеомонтажа на базе ИИ\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5231def84148c0ab\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Чисто технический фреймворк для разработчиков на Go (микросервисы), слишком узкая тема\"\n  },\n  {\n    \"id\": \"0df1d2472d701ba4\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Локальное приложение для агрегации вакансий и карьерного анализа\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T10:16:11+00:00"
+    },
+    "43a79682066d48c02005f7ccad1e7c64": {
+      "value": "{\"text\": \"На GitHub вышел hotclip — бесплатный open-source инструмент для локального видеомонтажа. Программа превращает длинные записи и подкасты в вертикальные ролики.\\n\\nИИ анализирует аудио, ищет яркие цитаты, накладывает субтитры и переводит формат из горизонтального в вертикальный без отправки файлов на сервера. Проект доступен под лицензией AGPL-3.0 для Windows, macOS и Linux.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T10:16:13+00:00"
+    },
+    "c1d0927f5126fe0978373373b61e06c7": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"На GitHub вышел hotclip — бесплатный open-source инструмент для локального видеомонтажа. Программа превращает длинные записи и подкасты в вертикальные ролики.\\n\\nИИ анализирует аудио, ищет яркие цитаты, накладывает субтитры и меняет формат без отправки файлов на внешние сервера. Проект доступен для Windows, macOS и Linux.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T10:16:15+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 465,
-      "estimated_minutes": 465
+      "runs": 466,
+      "estimated_minutes": 466
     }
   }
 }
