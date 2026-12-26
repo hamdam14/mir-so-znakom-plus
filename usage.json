@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_input_tokens": 113804,
-      "llm_requests": 99,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 66,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 19170
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
-    },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
       "threads_read_calls": 177,
+      "llm_cache_hits": 0,
       "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
       "threads_publish_calls": 42,
-      "llm_output_tokens": 52380
+      "llm_requests": 180
+    },
+    "2026-12-26": {
+      "threads_read_calls": 66,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_input_tokens": 114607,
+      "llm_output_tokens": 19371,
+      "threads_publish_calls": 28,
+      "llm_requests": 100
     },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
       "threads_read_calls": 100,
+      "llm_cache_hits": 12,
       "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
       "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988
+      "llm_requests": 259
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
       "threads_read_calls": 38,
+      "llm_cache_hits": 50,
       "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
+      "llm_requests": 151
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_requests": 180
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -3567,12 +3567,16 @@
     "1561f3f4df402ca2ba95012229ccbe47": {
       "value": "{\"text\": \"Иногда готовые сервисы для расшифровки созвонов не закрывают все задачи команды. Разработчики собрали собственный инструмент «Стенограф», который не просто переводит аудио в текст, но и связывает итоги встреч с рабочей перепиской по проекту.\\n\\nВ основе лежат модули распознавания речи и языковые модели для суммаризации. Программа ищет нужные договоренности по всей базе записей и выдает короткую выжимку с ключевыми решениями без лишней воды.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Лонгрид об опыте разработки внутреннего инструмента, а не релиз открытой модели или утилиты.\"}",
       "cached_at": "2026-12-26T15:31:16+00:00"
+    },
+    "4af472f35853044578679d8b9a60655b": {
+      "value": "[\n  {\n    \"id\": \"07144ff0957edc8d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"032ba9b5642a8366\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие советы и планирование без конкретного практического или технологического события\"\n  }\n]",
+      "cached_at": "2026-12-26T15:46:09+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 487,
-      "estimated_minutes": 487
+      "runs": 488,
+      "estimated_minutes": 488
     }
   }
 }

@@ -60771,6 +60771,81 @@
       "published_at": "2026-12-26T15:22:31+00:00",
       "fetched_at": "2026-12-26T15:31:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "032ba9b5642a8366": {
+      "id": "032ba9b5642a8366",
+      "source_id": "entrepreneur",
+      "title": "6 Ways to Start the New Year With a Blank Slate",
+      "canonical_url": "https://entrepreneur.com/living/6-ways-to-start-the-new-year-with-a-blank-slate/398880",
+      "content_hash": "5167417d7d7738a13ab96bf6e2fda379",
+      "simhash": 10101409401052188546,
+      "tokens": [
+        "ways",
+        "start",
+        "year",
+        "blank",
+        "slate",
+        "advice",
+        "help",
+        "2027",
+        "right",
+        "foot"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-26T14:00:00+00:00",
+      "fetched_at": "2026-12-26T15:46:06+00:00",
+      "status": "rejected:Общие советы и планирование без конкретного практического или технологического события"
+    },
+    "07144ff0957edc8d": {
+      "id": "07144ff0957edc8d",
+      "source_id": "habr_ai",
+      "title": "Как проверить схему бизнес-процесса после ИИ. Почему 100 % покрытия мало",
+      "canonical_url": "https://habr.com/ru/articles/1123058",
+      "content_hash": "13175710c645593117f144c53f8a27e4",
+      "simhash": 10739062237075540412,
+      "tokens": [
+        "провери",
+        "схему",
+        "бизнес",
+        "процесс",
+        "после",
+        "почему",
+        "100",
+        "покрыти",
+        "мало",
+        "поменял",
+        "местами",
+        "два",
+        "действи",
+        "схеме",
+        "теперь",
+        "бухгалт",
+        "сначала",
+        "отправл",
+        "отчёт",
+        "только",
+        "потом",
+        "сверял",
+        "ндс",
+        "система",
+        "показал",
+        "исходно",
+        "текста",
+        "предупр",
+        "было",
+        "проверк",
+        "эту",
+        "написал",
+        "сам",
+        "лет",
+        "десять",
+        "описыва",
+        "проц"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T15:40:53+00:00",
+      "fetched_at": "2026-12-26T15:46:06+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -62446,7 +62521,9 @@
     "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00": "72aa7e05e9437173",
     "https://habr.com/ru/articles/1124914": "44e9435ac376bd32",
     "https://habr.com/ru/companies/bothub/articles/1125400": "e892aa221f18a89c",
-    "https://habr.com/ru/companies/amiga_ru/articles/1125494": "b9b8db76743b1091"
+    "https://habr.com/ru/companies/amiga_ru/articles/1125494": "b9b8db76743b1091",
+    "https://entrepreneur.com/living/6-ways-to-start-the-new-year-with-a-blank-slate/398880": "032ba9b5642a8366",
+    "https://habr.com/ru/articles/1123058": "07144ff0957edc8d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -64121,6 +64198,8 @@
     "577a110e6652f5edf64a43c647bbda52": "72aa7e05e9437173",
     "cd776c3194bc8a1622b3b0f233543471": "44e9435ac376bd32",
     "6ebecba171584eb109a5eaafc75ae34e": "e892aa221f18a89c",
-    "945b2337c6275d5d80b5c973b6c29d85": "b9b8db76743b1091"
+    "945b2337c6275d5d80b5c973b6c29d85": "b9b8db76743b1091",
+    "5167417d7d7738a13ab96bf6e2fda379": "032ba9b5642a8366",
+    "13175710c645593117f144c53f8a27e4": "07144ff0957edc8d"
   }
 }
