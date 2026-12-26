@@ -1988,6 +1988,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "7dd138f168e1c7da",
+      "idempotency_key": "b20b54b49b00a15a191032bf",
+      "media_id": "18053372252828055",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhaTexwlmBz",
+      "rubric": "innovations",
+      "title": "Астрономы обнаружили вторую по близости к Земле черную дыру",
+      "text": "🚀 Инновации\n\nАстрономы открыли черную дыру в девять раз массивнее Солнца всего в 545 световых годах от Земли. Это второй по близости к нам подобный объект.\n\nНевидимую черную дыру выдал тусклый белый карлик. Гравитация компаньона заставляет звезду двигаться по заметной траектории, которую зафиксировали ученые.\n\nИсточник: https://naked-science.ru/article/astronomy/gaia-bh44",
+      "source_url": "https://naked-science.ru/article/astronomy/gaia-bh44",
+      "source_name": "Naked Science",
+      "published_at": "2026-12-26T12:01:28+00:00",
+      "published_local_hour": 15,
+      "format_name": "how_it_works",
+      "content_hash": "75941fb4f74d1e31bfb73bf40dd68a2d",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2445,6 +2465,12 @@
       "media_id": "17998249413112854",
       "published_at": "2026-12-26T11:16:28+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "b20b54b49b00a15a191032bf": {
+      "media_id": "18053372252828055",
+      "published_at": "2026-12-26T12:01:28+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

@@ -59604,6 +59604,59 @@
       "published_at": "2026-12-26T11:43:47+00:00",
       "fetched_at": "2026-12-26T11:46:06+00:00",
       "status": "queued"
+    },
+    "b290a1c27b60f844": {
+      "id": "b290a1c27b60f844",
+      "source_id": "habr_ai",
+      "title": "Китайские LLM с открытыми весами: почему бизнесу важна не только цена токена",
+      "canonical_url": "https://habr.com/ru/companies/bothub/articles/1125450",
+      "content_hash": "65131c45364f04408c7dc642eadf0d17",
+      "simhash": 612422890925819301,
+      "tokens": [
+        "китайск",
+        "llm",
+        "открыты",
+        "весами",
+        "почему",
+        "бизнесу",
+        "важна",
+        "только",
+        "цена",
+        "токена",
+        "компани",
+        "встроил",
+        "внутрен",
+        "процесс",
+        "пилот",
+        "сработа",
+        "нагрузк",
+        "возросл",
+        "теперь",
+        "рой",
+        "агентов",
+        "делает",
+        "десятки",
+        "запросо",
+        "вместо",
+        "одного",
+        "кожаног",
+        "мешка",
+        "вместе",
+        "пользой",
+        "возника",
+        "две",
+        "проблем",
+        "растущи",
+        "счёт",
+        "api",
+        "зависим",
+        "поставщ",
+        "который"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T11:53:24+00:00",
+      "fetched_at": "2026-12-26T12:01:02+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -61250,7 +61303,8 @@
     "https://fastcompany.com/91662577/housing-market-2027-markets-where-home-prices-are-falling": "19a983762600cdc0",
     "https://naked-science.ru/article/cosmonautics/plesetsk-20": "9da21fd9f52920ec",
     "https://naked-science.ru/article/biology/hellbender-nest": "a186b9d581e19c3a",
-    "https://github.com/Javis603/token-monitor": "1dc59ea4752bdb50"
+    "https://github.com/Javis603/token-monitor": "1dc59ea4752bdb50",
+    "https://habr.com/ru/companies/bothub/articles/1125450": "b290a1c27b60f844"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -62896,6 +62950,7 @@
     "47b0f077828902a62fd0d7ce1f233ad5": "19a983762600cdc0",
     "3f99a57efd450cdd80a54b97aab4fe3d": "9da21fd9f52920ec",
     "b2b9f4881184a83107ad99a05e2bd821": "a186b9d581e19c3a",
-    "0c7c8b4b03b8ecc5e58eebd71ef3bad1": "1dc59ea4752bdb50"
+    "0c7c8b4b03b8ecc5e58eebd71ef3bad1": "1dc59ea4752bdb50",
+    "65131c45364f04408c7dc642eadf0d17": "b290a1c27b60f844"
   }
 }

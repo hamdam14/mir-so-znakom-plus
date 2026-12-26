@@ -1,58 +1,58 @@
 {
   "daily": {
     "2026-12-25": {
-      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
       "llm_requests": 180,
       "quota_pauses": 56,
-      "threads_publish_calls": 45,
       "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 84271,
-      "llm_requests": 73,
-      "quota_pauses": 0,
-      "threads_publish_calls": 20,
-      "llm_output_tokens": 13574,
-      "threads_read_calls": 46,
-      "llm_cache_hits": 0
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285
     },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
       "llm_requests": 259,
       "quota_pauses": 466,
-      "threads_publish_calls": 26,
       "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
       "llm_requests": 151,
       "quota_pauses": 33,
-      "threads_publish_calls": 14,
       "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 22,
+      "llm_requests": 76,
+      "quota_pauses": 0,
+      "llm_output_tokens": 13972,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 87794,
+      "threads_read_calls": 50
     }
   },
   "llm_cache": {
@@ -3463,12 +3463,24 @@
     "29c0f1bc4a5f36cef2a56f996e93426e": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышло десктопное приложение Token Monitor с открытым исходным кодом. Оно отслеживает расходы токенов, лимиты и сессии более чем в 59 инструментах для кодинга, включая Claude Code и Cursor.\\n\\nДанные синхронизируются между устройствами по принципу local-first. Проект опубликован на GitHub.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-26T11:46:17+00:00"
+    },
+    "e7dc06236b87abc6b43f9277098fa12b": {
+      "value": "[\n  {\n    \"id\": \"b290a1c27b60f844\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T12:01:05+00:00"
+    },
+    "cc43a3fe54302b27e74de806eb169790": {
+      "value": "{\"text\": \"Китайские языковые модели с открытыми весами набирают популярность в бизнесе на фоне роста расходов на API и рисков зависимости от провайдеров. Переход на такие решения позволяет компаниям самостоятельно контролировать инфраструктуру при масштабном запуске ИИ-агентов.\\n\\nПодобные модели помогают снизить издержки на обработку сотен автоматических запросов внутри рабочих процессов.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T12:01:08+00:00"
+    },
+    "3f0a259b384177a858f0be6250d76ec0": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал является аналитической статьей/обзором с рассуждениями о рынке и трендах, а не конкретным свежим событием или релизом. Рубрика требует точечного события с измеримым результатом.\"}",
+      "cached_at": "2026-12-26T12:01:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 472,
-      "estimated_minutes": 472
+      "runs": 473,
+      "estimated_minutes": 473
     }
   }
 }
