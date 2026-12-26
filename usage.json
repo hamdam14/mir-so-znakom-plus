@@ -1,58 +1,58 @@
 {
   "daily": {
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
       "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
       "quota_pauses": 33,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_requests": 151
     },
     "2026-12-26": {
-      "threads_publish_calls": 24,
+      "llm_input_tokens": 96930,
+      "llm_output_tokens": 15946,
       "llm_cache_hits": 0,
-      "threads_read_calls": 55,
-      "llm_input_tokens": 93571,
       "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_output_tokens": 15181
+      "threads_read_calls": 55,
+      "threads_publish_calls": 24,
+      "llm_requests": 84
     },
     "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
       "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
       "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_requests": 259
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_requests": 180
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_requests": 180
     },
     "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
       "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
       "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -3495,12 +3495,24 @@
     "fe3e72fa85f09a1b605c556309ba6a21": {
       "value": "[\n  {\n    \"id\": \"376edd457c66cfa3\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкое и незначительное научное исследование восприятия запахов.\"\n  },\n  {\n    \"id\": \"fbaa079b7db3c39d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная техническая статья для разработчиков алгоритмического трейдинга, малоинтересная широкой аудитории.\"\n  },\n  {\n    \"id\": \"fde92330e0b77db4\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный разбор особенностей обучения нейросетей.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"62671aa47b2ffd7a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкотехнический кейс по настройке RAG и эмбеддингов, ориентированный на узкий круг инженеров.\"\n  }\n]",
       "cached_at": "2026-12-26T12:46:09+00:00"
+    },
+    "39d4ca72f4e03db3fffc569cbaa4c8b6": {
+      "value": "[\n  {\n    \"id\": \"28f762f484bee741\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"на основе наблюдательного исследования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0162a978b7a7457b\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7d9ea5960c809aca\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"формат дайджеста новостей из разных источников, не фокусно на одной истории\"\n  },\n  {\n    \"id\": \"d7c69000a96a034a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком узкий технический релиз библиотеки для разработчиков\"\n  }\n]",
+      "cached_at": "2026-12-26T13:01:12+00:00"
+    },
+    "1879ba0567ef9ce4c2cd7bffadd16136": {
+      "value": "{\"text\": \"Раньше врачи рассматривали проблемы со сном у детей как изолированный случай. Теперь исследование подтвердило прямую связь: длительность отдыха родителей напрямую влияет на режим их детей.\\n\\nУченые проанализировали семейные данные и выявили закономерность: если родители спят достаточно, риск нарушений сна у ребенка снижается. Это позволяет врачам предлагать комплексную поддержку всей семье сразу.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 5, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Новость носит наблюдательный характер, не предлагает конкретного решения или изменения качества жизни, а лишь констатирует корреляцию. Низкая значимость для рубрики 'Хорошие новости'.\"}",
+      "cached_at": "2026-12-26T13:01:30+00:00"
+    },
+    "06bd55dd0420e6c52a3bf8c18825eae1": {
+      "value": "{\"text\": \"Раньше считалось, что в жару пчелы охлаждают улей только слаженными усилиями всей семьи. Если часть сборщиц воды выходила из строя, колония рисковала перегреться.\\n\\nТеперь ученые выяснили: здоровые пчелы мгновенно берут на себя работу заболевших собратьев и усиливают вентиляцию. Температурный режим в гнезде восстанавливается всего за полчаса.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Слабая новость без масштабного практического применения для людей, нет измеримого социального результата.\"}",
+      "cached_at": "2026-12-26T13:01:34+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 476,
-      "estimated_minutes": 476
+      "runs": 477,
+      "estimated_minutes": 477
     }
   }
 }
