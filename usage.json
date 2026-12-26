@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "threads_read_calls": 177
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "threads_read_calls": 285
-    },
     "2026-12-22": {
-      "llm_cache_hits": 274,
       "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
       "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
       "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
       "threads_read_calls": 85
     },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_read_calls": 38
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "threads_read_calls": 177
     },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_read_calls": 100
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "threads_read_calls": 38
     },
     "2026-12-26": {
       "llm_cache_hits": 0,
-      "threads_publish_calls": 30,
       "llm_output_tokens": 25032,
-      "quota_pauses": 0,
-      "llm_input_tokens": 147576,
       "llm_requests": 127,
-      "threads_read_calls": 70
+      "quota_pauses": 27,
+      "threads_read_calls": 70,
+      "threads_publish_calls": 30,
+      "llm_input_tokens": 147576
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "threads_read_calls": 285
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "threads_read_calls": 100
     }
   },
   "llm_cache": {
@@ -3679,6 +3679,62 @@
     "bfc34978585fde0e45821d307bc1524b": {
       "value": "{\"text\": \"Раньше арктический лед считали безживенной пустыней, которая не способна поддерживать сложную биомассу в долгую полярную ночь.\\n\\nУченые выяснили, что толща льда скрывает масштабную экосистему из мелких морских животных. Оказалось, лед работает как надежное укрытие и зимний питомник для десятков видов организмов.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Это чисто научное открытие об экосистеме, здесь нет конкретного измеримого положительного результата для человечества или природы (никто ничего не спас и не восстановил, просто уточнили данные). Низкая оценка relevance/usefulness.\"}",
       "cached_at": "2026-12-26T18:01:19+00:00"
+    },
+    "d68b283f85b2fc5d07016e299fa5fb2e": {
+      "value": "[\n  {\n    \"id\": \"afaaf6f84cf71fa3\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал фокусируется на проблемах и рисках кибербезопасности, а не на позитивных технологических изменениях.\"\n  },\n  {\n    \"id\": \"62b9a80219efb597\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Историческая справка к юбилею, не является актуальной новостью или технологическим прорывом.\"\n  },\n  {\n    \"id\": \"95c7ee6a4fe298f7\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 90,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3118e09b56212c25\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"83bfc20bf904d432\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8437914cf6b11dbb\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость содержит призывы к регулированию и дискуссию о рисках, что не укладывается в концепцию позитивного медиа.\"\n  },\n  {\n    \"id\": \"ee8c1896afeba5b5\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока лабораторное или инженерное усовершенствование без массового внедрения.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"90f3f0ee8ffc64a1\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 92,\n    \"interest\": 90,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Метод на стадии разработки и клинических испытаний ИИ-модели.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"28f762f484bee741\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7ac31e51f8d68bec\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал посвящен гуманитарной помощи и чрезвычайным ситуациям, что противоречит позитивной повестке.\"\n  }\n]",
+      "cached_at": "2026-12-26T18:18:55+00:00"
+    },
+    "566a66fc19879ff77829df2f4ec8a528": {
+      "value": "{\"text\": \"Анализ кишечных бактерий по обычному образцу стула научился находить рак толстой кишки с точностью 90%. Машинное обучение фиксирует скрытые изменения микробиома, которые пропускают стандартные методы.\\n\\nТехнология пока находится на стадии ранних клинических испытаний и требует проверки на больших группах пациентов.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:19:00+00:00"
+    },
+    "67946bca9eb5ffb2cbaedb2162d9e2ea": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-26\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Медицина\",\n  \"corrected_text\": \"Анализ кишечных бактерий по обычному образцу стула научился находить рак толстой кишки с точностью 90%. Машинное обучение фиксирует скрытые изменения микробиома, которые пропускают стандартные методы.\\n\\nТехнология пока находится на стадии ранних клинических испытаний и требует проверки на больших группах пациентов.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 9,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-26T18:19:01+00:00"
+    },
+    "d19640304814905ab7a51a3a13b756b9": {
+      "value": "{\"text\": \"В единственной католической церкви Газы Святого Семейства сотни людей собрались на рождественскую службу, несмотря на тяжелейшие условия.\\n\\nВерующие молились о наступлении мира и о том, чтобы дети наконец получили возможность жить в безопасности.\\n\\nПраздник объединил общину в стремлении к долгожданному миру.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Событие носит гуманитарный и эмоциональный характер, но в нем нет измеримого положительного результата, прорыва или решения проблемы, требуемого для рубрики хороших новостей.\"}",
+      "cached_at": "2026-12-26T18:19:03+00:00"
+    },
+    "e311ccbeb43886ed99f5830aaf4a7a12": {
+      "value": "{\"text\": \"Стандарт Model Context Protocol превратился в единую инфраструктуру для подключения внешних данных к нейросетям. За два года число официальных серверов выросло почти до ста тысяч, а протокол перешел под управление Linux Foundation.\\n\\nТеперь любые LLM-приложения используют единые правила для интеграции с сервисами. Спецификация развивается через открытые предложения, а изменения проходят обязательное годовое окно поддержки старых версий.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:19:10+00:00"
+    },
+    "a5cf7a037e997fe256504103ff43309a": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Первоисточник является обзорной статьей-лонгридом на Хабре, а не новостным релизом о конкретном свежем событии. По правилам аудита, авторские статьи, обзоры и разборы не подходят для публикации.\"}",
+      "cached_at": "2026-12-26T18:19:14+00:00"
+    },
+    "5af0bc7668fe7d598b35937bb816007c": {
+      "value": "{\"text\": \"Телескоп «Джеймс Уэбб» заметил в ранней Вселенной группу из пяти галактик на этапе слияния, которую астрономы прозвали «Базаром». Это скопление формируется всего через 1,7 миллиарда лет после Большого взрыва.\\n\\nУченые зафиксировали систему с активной черной дырой на стадии препринта — открытие еще требует проверки спектральными данными.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:19:15+00:00"
+    },
+    "05aa5cbda9a1f3ef44fb7f7754687ce4": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-08\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Телескоп «Джеймс Уэбб» обнаружил в ранней Вселенной группу из пяти галактик на этапе слияния, получившую прозвище «Базар». Система формируется всего через 1,7 миллиарда лет после Большого взрыва и включает массивную центральную галактику.\\n\\nАстрономы зафиксировали в этом скоплении активную черную дыру. Работа опубликована на сервере препринтов в декабре и ожидает дальнейшей спектральной проверки.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:19:18+00:00"
+    },
+    "f7d0d97ec9d1085e8677740678366ce6": {
+      "value": "{\"text\": \"Компания Lease End превратила старый фургон скорой помощи 1990 года в настоящий новогодний транспорт.\\n\\nИнженеры переоборонили машину в сани Санты, чтобы собирать и доставлять праздничные подарки для нуждающихся семей.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:19:22+00:00"
+    },
+    "09f8c30a4cdd2596cdc5791360b79477": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Общество\", \"corrected_text\": \"Компания Lease End переоборудовала старый фургон скорой помощи 1990 года в необычные сани Санты.\\n\\nИнженеры превратили машину в праздничный транспорт, чтобы собирать и доставлять подарки для нуждающихся семей.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:19:26+00:00"
+    },
+    "fcdc101bd8913145d652e8c72fbd2ca9": {
+      "value": "{\"text\": \"Разработчики обсуждают неожиданные сбои при работе модели Opus 5.6 на сторонних платформах. При проверке старых проектов через альтернативных провайдеров код и логика навыков часто выдают ошибки.\\n\\nПроблема затрагивает кастомные интеграции. Перед запуском в продакшен стоит протестировать запросы напрямую.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Мелкое техническое обсуждение без конкретного релиза или полезного инструмента для широкой аудитории.\"}",
+      "cached_at": "2026-12-26T18:19:30+00:00"
+    },
+    "2ef1d79ef339ab74abe82499bf9665a5": {
+      "value": "{\"text\": \"Астрономы подтвердили существование двух галактик в ранней Вселенной, где звезды рождаются в тысячи раз быстрее, чем в нашем Млечном Пути.\\n\\nОбъекты AzTECC63 и S2COS-84 скрыты за плотными облаками космической пыли. Сейчас ученые изучают их характеристики по препринту исследования, опубликованному в конце ноября.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:19:31+00:00"
+    },
+    "84f2c24d7622e9fabe3dc1956b1623e0": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Астрономы подтвердили существование двух галактик в ранней Вселенной, где звезды рождаются в тысячи раз быстрее, чем в нашем Млечном Пути.\\n\\nОбъекты AzTECC63 и S2COS-84 скрыты за плотными облаками космической пыли и формируют новые светила со скоростью более тысячи масс Солнца в год.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:19:33+00:00"
+    },
+    "0659bdce20d8ef817884e3a87a0418a7": {
+      "value": "{\"text\": \"Школьник из Кентукки по прозвищу «Носочный парень» собрал более 20 тысяч зимних вещей за десять лет.\\n\\nДесять лет назад он заметил дырку на носке у прохожего и решил помогать нуждающимся. За это время его акция выросла в масштабный сбор теплой одежды для местных жителей.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:19:38+00:00"
     }
   },
   "gh_runs": {

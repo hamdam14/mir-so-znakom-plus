@@ -48208,8 +48208,9 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-24T18:20:03+00:00",
-      "fetched_at": "2026-12-24T18:31:03+00:00",
-      "status": "rejected_by_quality_gate"
+      "fetched_at": "2026-12-26T18:18:36+00:00",
+      "status": "rejected_dead_url",
+      "reason": "HTTP 429"
     },
     "c068bc0682a8d27e": {
       "id": "c068bc0682a8d27e",
@@ -49318,8 +49319,8 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-24T20:20:01+00:00",
-      "fetched_at": "2026-12-24T20:31:02+00:00",
-      "status": "rejected_by_quality_gate"
+      "fetched_at": "2026-12-26T18:18:36+00:00",
+      "status": "rejected:Новость содержит призывы к регулированию и дискуссию о рисках, что не укладывается в концепцию позитивного медиа."
     },
     "cd793360c532d858": {
       "id": "cd793360c532d858",
@@ -49362,7 +49363,7 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-24T20:20:05+00:00",
-      "fetched_at": "2026-12-24T20:31:02+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
       "status": "rejected_by_quality_gate"
     },
     "b8cc02647240de70": {
@@ -49970,7 +49971,7 @@
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-24T22:58:15+00:00",
-      "fetched_at": "2026-12-24T23:01:07+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected_by_quality_gate"
     },
     "a18be103df7e424d": {
@@ -50791,8 +50792,8 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-24T19:00:03+00:00",
-      "fetched_at": "2026-12-25T01:16:07+00:00",
-      "status": "rejected:историческая годовщина, а не свежая новость о технологиях"
+      "fetched_at": "2026-12-26T18:18:36+00:00",
+      "status": "rejected:Историческая справка к юбилею, не является актуальной новостью или технологическим прорывом."
     },
     "bb2b1ad26ba9cfc5": {
       "id": "bb2b1ad26ba9cfc5",
@@ -53763,8 +53764,8 @@
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-25T11:31:54+00:00",
-      "fetched_at": "2026-12-25T11:46:02+00:00",
-      "status": "rejected:Узкоспециализированный туториал по разработке плагинов, не имеет широкой общественной значимости."
+      "fetched_at": "2026-12-26T18:18:38+00:00",
+      "status": "rejected_by_quality_gate"
     },
     "d95dd2aeb187f9aa": {
       "id": "d95dd2aeb187f9aa",
@@ -54378,8 +54379,8 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-25T13:00:01+00:00",
-      "fetched_at": "2026-12-25T13:01:22+00:00",
-      "status": "queued"
+      "fetched_at": "2026-12-26T18:18:36+00:00",
+      "status": "rejected_by_quality_gate"
     },
     "a3d170f94265d8d5": {
       "id": "a3d170f94265d8d5",
@@ -54464,7 +54465,7 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-25T13:00:43+00:00",
-      "fetched_at": "2026-12-25T13:16:16+00:00",
+      "fetched_at": "2026-12-26T18:18:35+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
     },
     "cf502ec69d34ccdc": {
@@ -54866,8 +54867,8 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-25T14:00:48+00:00",
-      "fetched_at": "2026-12-25T14:16:05+00:00",
-      "status": "queued"
+      "fetched_at": "2026-12-26T18:18:35+00:00",
+      "status": "rejected_by_quality_gate"
     },
     "c587bc71bcf6d3f3": {
       "id": "c587bc71bcf6d3f3",
@@ -55082,7 +55083,7 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-25T14:30:01+00:00",
-      "fetched_at": "2026-12-25T14:30:59+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
       "status": "queued"
     },
     "a32789a937125f46": {
@@ -55653,8 +55654,8 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-25T15:10:01+00:00",
-      "fetched_at": "2026-12-25T15:16:04+00:00",
-      "status": "rejected:Тематика нейродегенеративных болезней (ALS) и опыты на мышах не подходят под формат позитивных и практичных новостей."
+      "fetched_at": "2026-12-26T18:18:36+00:00",
+      "status": "rejected_by_quality_gate"
     },
     "5f78755df7cdd285": {
       "id": "5f78755df7cdd285",
@@ -55985,7 +55986,7 @@
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-25T15:45:33+00:00",
-      "fetched_at": "2026-12-25T15:46:26+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected_by_quality_gate"
     },
     "0ee91d83ff2d8a5e": {
@@ -56333,7 +56334,7 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-25T16:03:00+00:00",
-      "fetched_at": "2026-12-25T16:16:07+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
       "status": "rejected_by_quality_gate"
     },
     "cb3d3c71abd5c304": {
@@ -56444,7 +56445,7 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-25T16:30:16+00:00",
-      "fetched_at": "2026-12-25T16:46:01+00:00",
+      "fetched_at": "2026-12-26T18:18:35+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
     },
     "2d0ae1a33c6e4b4b": {
@@ -56506,7 +56507,7 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-25T16:50:00+00:00",
-      "fetched_at": "2026-12-25T17:01:17+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
       "status": "rejected_by_quality_gate"
     },
     "4734dbc30bfb6762": {
@@ -56592,7 +56593,7 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-25T17:01:00+00:00",
-      "fetched_at": "2026-12-25T17:16:03+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
       "status": "rejected_by_quality_gate"
     },
     "37a70dc606244ea4": {
@@ -56838,7 +56839,7 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-25T12:00:00+00:00",
-      "fetched_at": "2026-12-25T18:46:05+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected_by_quality_gate"
     },
     "7b63aff53c443b97": {
@@ -56907,7 +56908,7 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-25T18:40:01+00:00",
-      "fetched_at": "2026-12-25T18:46:03+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
       "status": "rejected_by_quality_gate"
     },
     "e9ce596072f8f499": {
@@ -56959,8 +56960,8 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-25T19:00:31+00:00",
-      "fetched_at": "2026-12-25T19:16:04+00:00",
-      "status": "rejected_by_quality_gate"
+      "fetched_at": "2026-12-26T18:18:35+00:00",
+      "status": "queued"
     },
     "1feeb73d22a36d15": {
       "id": "1feeb73d22a36d15",
@@ -57555,7 +57556,7 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-26T00:03:00+00:00",
-      "fetched_at": "2026-12-26T00:16:03+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
     },
     "76718a1739b8826f": {
@@ -57996,8 +57997,8 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-26T04:03:00+00:00",
-      "fetched_at": "2026-12-26T04:16:05+00:00",
-      "status": "rejected:Узкоспециализированный дорогой товар с уклоном в военную тематику и безопасность от нападений, не соответствует позитивной повестке медиа."
+      "fetched_at": "2026-12-26T18:18:36+00:00",
+      "status": "rejected_by_quality_gate"
     },
     "d5faed055c175e64": {
       "id": "d5faed055c175e64",
@@ -58027,8 +58028,8 @@
       ],
       "rubric_hint": "business_idea",
       "published_at": "2026-12-26T03:00:00+00:00",
-      "fetched_at": "2026-12-26T04:16:07+00:00",
-      "status": "rejected:Это рекламная или инструктивная статья (how-to) маркетингового характера, а не новость о реальном технологическом достижении."
+      "fetched_at": "2026-12-26T18:18:38+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
     },
     "cb54a4232e5e14b3": {
       "id": "cb54a4232e5e14b3",
@@ -58131,7 +58132,7 @@
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-26T05:10:47+00:00",
-      "fetched_at": "2026-12-26T05:31:16+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected_by_quality_gate"
     },
     "38cdeb6ea26b9c6f": {
@@ -59704,8 +59705,8 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-26T12:03:00+00:00",
-      "fetched_at": "2026-12-26T12:15:59+00:00",
-      "status": "queued"
+      "fetched_at": "2026-12-26T18:18:36+00:00",
+      "status": "rejected_by_quality_gate"
     },
     "814d2a9d4eb2bb0b": {
       "id": "814d2a9d4eb2bb0b",
@@ -60041,7 +60042,7 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-26T13:00:04+00:00",
-      "fetched_at": "2026-12-26T13:01:06+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
       "status": "rejected_by_quality_gate"
     },
     "0162a978b7a7457b": {
@@ -60501,7 +60502,7 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-26T14:51:38+00:00",
-      "fetched_at": "2026-12-26T14:52:26+00:00",
+      "fetched_at": "2026-12-26T18:18:35+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
     },
     "5acc3ec0ef962b69": {
@@ -60793,8 +60794,8 @@
       ],
       "rubric_hint": "business_idea",
       "published_at": "2026-12-26T14:00:00+00:00",
-      "fetched_at": "2026-12-26T15:46:06+00:00",
-      "status": "rejected:Общие советы и планирование без конкретного практического или технологического события"
+      "fetched_at": "2026-12-26T18:18:38+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
     },
     "07144ff0957edc8d": {
       "id": "07144ff0957edc8d",
@@ -60844,7 +60845,7 @@
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-26T15:40:53+00:00",
-      "fetched_at": "2026-12-26T15:46:06+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
     },
     "7a1e877a64dfb647": {
@@ -61000,7 +61001,7 @@
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-26T15:50:41+00:00",
-      "fetched_at": "2026-12-26T16:16:09+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected_by_quality_gate"
     },
     "b878e01ebcae8e01": {
@@ -61045,7 +61046,7 @@
       ],
       "rubric_hint": "innovations",
       "published_at": "2026-12-26T16:03:00+00:00",
-      "fetched_at": "2026-12-26T16:16:07+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
       "status": "rejected_by_quality_gate"
     },
     "c2d3f1257061c78b": {
@@ -61223,8 +61224,8 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-26T16:18:55+00:00",
-      "fetched_at": "2026-12-26T16:31:05+00:00",
-      "status": "rejected:uncorroborated_sensitive_claim"
+      "fetched_at": "2026-12-26T18:18:35+00:00",
+      "status": "rejected:below_threshold(q=65.0,s=54.8,i=77.4)"
     },
     "aff82703c2ce3bb1": {
       "id": "aff82703c2ce3bb1",
@@ -61256,29 +61257,29 @@
     "6bf1f529271b991e": {
       "id": "6bf1f529271b991e",
       "source_id": "hacker_news_api",
-      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
       "canonical_url": "https://reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-      "content_hash": "b99715257e7956cd78390dcbdd8af4c5",
-      "simhash": 10285506654487764232,
+      "content_hash": "8f9d3495d1fba93bde6972142f277b24",
+      "simhash": 10281741720448671114,
       "tokens": [
         "opus",
         "check",
         "project",
         "skills",
-        "another",
+        "differe",
         "provide",
-        "immedia",
         "обсужде",
         "hacker",
         "рейтинг",
-        "120",
+        "278",
         "коммент",
+        "100",
         "заголов"
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-26T15:33:02+00:00",
-      "fetched_at": "2026-12-26T16:46:05+00:00",
-      "status": "rejected:Обсуждение на форуме, потенциальный слух или кликбейт без подтвержденного факта."
+      "fetched_at": "2026-12-26T18:18:38+00:00",
+      "status": "rejected_by_quality_gate"
     },
     "8fabee37ea9b5018": {
       "id": "8fabee37ea9b5018",
@@ -61369,7 +61370,7 @@
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-26T16:42:56+00:00",
-      "fetched_at": "2026-12-26T17:01:05+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected_by_quality_gate"
     },
     "7ac31e51f8d68bec": {
@@ -61404,8 +61405,8 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-26T12:00:00+00:00",
-      "fetched_at": "2026-12-26T17:16:09+00:00",
-      "status": "rejected:Материал сфокусирован на чрезвычайных гуманитарных операциях и бедствиях, что не совсем подходит под формат позитивного медиа о науке и технологиях."
+      "fetched_at": "2026-12-26T18:18:38+00:00",
+      "status": "rejected:Материал посвящен гуманитарной помощи и чрезвычайным ситуациям, что противоречит позитивной повестке."
     },
     "66cbc48f11bf3050": {
       "id": "66cbc48f11bf3050",
@@ -61453,7 +61454,7 @@
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-26T17:12:37+00:00",
-      "fetched_at": "2026-12-26T17:16:09+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected_by_quality_gate"
     },
     "ebd2dfa54b1c59cd": {
@@ -61505,7 +61506,7 @@
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "canonical_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "content_hash": "00c8ab243f990bd9b2992aad9362a0e4",
-      "simhash": 18030039517291894696,
+      "simhash": 8661848192063653032,
       "tokens": [
         "frontie",
         "arrives",
@@ -61519,13 +61520,14 @@
         "обсужде",
         "hacker",
         "рейтинг",
-        "149",
+        "239",
         "коммент",
+        "100",
         "заголов"
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-26T16:19:19+00:00",
-      "fetched_at": "2026-12-26T17:31:05+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected_by_quality_gate"
     },
     "14db18845755fd6a": {
@@ -61641,8 +61643,8 @@
       ],
       "rubric_hint": "ai_news",
       "published_at": "2026-12-26T17:31:29+00:00",
-      "fetched_at": "2026-12-26T17:46:02+00:00",
-      "status": "rejected:Слишком узкоспециализированный кейс по SEO одного конкретного сайта, малоинтересный широкой аудитории."
+      "fetched_at": "2026-12-26T18:18:38+00:00",
+      "status": "rejected_by_quality_gate"
     },
     "d6d29716e58cbab5": {
       "id": "d6d29716e58cbab5",
@@ -61764,7 +61766,7 @@
       ],
       "rubric_hint": "good_news",
       "published_at": "2026-12-26T13:54:53+00:00",
-      "fetched_at": "2026-12-26T18:01:03+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
       "status": "queued"
     },
     "8b74975751d20728": {
@@ -61810,6 +61812,349 @@
       "rubric_hint": "good_news",
       "published_at": "2026-12-26T06:29:17+00:00",
       "fetched_at": "2026-12-26T18:01:03+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "5e8208ab00a7b88d": {
+      "id": "5e8208ab00a7b88d",
+      "source_id": "nasa_news",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "canonical_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet",
+      "content_hash": "52e085e4dd6313a921363a8c26996847",
+      "simhash": 1371449673615815337,
+      "tokens": [
+        "apod",
+        "2026",
+        "decembe",
+        "starry",
+        "night",
+        "jean",
+        "fran",
+        "ois",
+        "millet",
+        "science",
+        "today",
+        "archive",
+        "submiss",
+        "search",
+        "calenda",
+        "rss",
+        "educati",
+        "discuss",
+        "astrono",
+        "picture",
+        "day",
+        "discove",
+        "cosmos",
+        "each",
+        "differe",
+        "image",
+        "photogr",
+        "fascina",
+        "univers",
+        "feature"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-26T05:05:00+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
+      "status": "rejected:clickbait_or_offtopic"
+    },
+    "f7b055a58f05bd2d": {
+      "id": "f7b055a58f05bd2d",
+      "source_id": "goodnewsnetwork",
+      "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+      "canonical_url": "https://goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026",
+      "content_hash": "8d54c28bd1f43c7319c7f5a63e7e291c",
+      "simhash": 13557281331402850440,
+      "tokens": [
+        "2027",
+        "weekly",
+        "horosco",
+        "free",
+        "astrolo",
+        "rob",
+        "brezsny",
+        "partner",
+        "whose",
+        "latest",
+        "book",
+        "enlight",
+        "rebels",
+        "celebra",
+        "wild",
+        "sacred",
+        "earthly",
+        "selves",
+        "provide",
+        "his",
+        "wisdom",
+        "thinkin",
+        "motivat",
+        "mood",
+        "syndica",
+        "column",
+        "appeari"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-26T11:00:00+00:00",
+      "fetched_at": "2026-12-26T18:18:35+00:00",
+      "status": "rejected:clickbait_or_offtopic"
+    },
+    "afd37cf2e260d89a": {
+      "id": "afd37cf2e260d89a",
+      "source_id": "goodnewsnetwork",
+      "title": "Good News in History, December 26",
+      "canonical_url": "https://goodnewsnetwork.org/events061226",
+      "content_hash": "11fb0faaaeee61c4b1866a67686da4e9",
+      "simhash": 6055026505673908391,
+      "tokens": [
+        "good",
+        "history",
+        "decembe",
+        "years",
+        "ago",
+        "today",
+        "inaugur",
+        "dakar",
+        "rally",
+        "raid",
+        "staged",
+        "course",
+        "stretch",
+        "paris",
+        "france",
+        "senegal",
+        "182",
+        "vehicle",
+        "took",
+        "start",
+        "survivi",
+        "000",
+        "kilomet",
+        "200",
+        "trip",
+        "while"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-26T08:00:00+00:00",
+      "fetched_at": "2026-12-26T18:18:35+00:00",
+      "status": "rejected:clickbait_or_offtopic"
+    },
+    "afaaf6f84cf71fa3": {
+      "id": "afaaf6f84cf71fa3",
+      "source_id": "techxplore",
+      "title": "The internet depends on unpaid work, and it's a gift to hackers—how to solve the problem",
+      "canonical_url": "https://techxplore.com/news/2026-12-internet-unpaid-gift-hackers-problem.html",
+      "content_hash": "314f3913e4318b06a1a5b12a7f251718",
+      "simhash": 11884344345476429833,
+      "tokens": [
+        "interne",
+        "depends",
+        "unpaid",
+        "work",
+        "gift",
+        "hackers",
+        "solve",
+        "problem",
+        "part",
+        "develop",
+        "maintai",
+        "open",
+        "source",
+        "softwar",
+        "meaning",
+        "code",
+        "free",
+        "anyone",
+        "use",
+        "modify",
+        "share",
+        "carries",
+        "risks",
+        "digital",
+        "infrast",
+        "rely"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-24T21:00:01+00:00",
+      "fetched_at": "2026-12-26T18:18:36+00:00",
+      "status": "rejected:Материал фокусируется на проблемах и рисках кибербезопасности, а не на позитивных технологических изменениях."
+    },
+    "4b63386e0e3badbd": {
+      "id": "4b63386e0e3badbd",
+      "source_id": "simon_willison",
+      "title": "datasette-sparklines 0.1",
+      "canonical_url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "content_hash": "7caf8a4ff7148819fdcaa872465c871b",
+      "simhash": 10384114869564977465,
+      "tokens": [
+        "dataset",
+        "sparkli",
+        "release",
+        "plugin",
+        "built",
+        "while",
+        "recordi",
+        "video",
+        "tags"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T08:57:27+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "1a8c103abb23eddc": {
+      "id": "1a8c103abb23eddc",
+      "source_id": "electrek_ev",
+      "title": "The world’s largest offshore wind farm just generated its first power",
+      "canonical_url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power",
+      "content_hash": "035083dc02b88104ad244f0982c6fc84",
+      "simhash": 15230066941491647938,
+      "tokens": [
+        "world",
+        "largest",
+        "offshor",
+        "wind",
+        "farm",
+        "generat",
+        "power",
+        "hornsea",
+        "which",
+        "single",
+        "sending",
+        "clean",
+        "electri",
+        "grid"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-26T15:00:00+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "9815344c8cdbc4f1": {
+      "id": "9815344c8cdbc4f1",
+      "source_id": "habr_ai",
+      "title": "Как изобрели современный ИИ",
+      "canonical_url": "https://habr.com/ru/articles/1122558",
+      "content_hash": "d71f92910a5a974741572f33bfed1166",
+      "simhash": 7358055945757296232,
+      "tokens": [
+        "изобрел",
+        "совреме",
+        "многие",
+        "научные",
+        "открыти",
+        "произош",
+        "счастли",
+        "случайн",
+        "разгово",
+        "коридор",
+        "привел",
+        "создани",
+        "архитек",
+        "обработ",
+        "языка",
+        "известн",
+        "просто",
+        "трансфо",
+        "восемь",
+        "человек",
+        "которые",
+        "итоге",
+        "приняли",
+        "участие",
+        "описали"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T18:10:18+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "d7c0a70cb338e869": {
+      "id": "d7c0a70cb338e869",
+      "source_id": "habr_ai",
+      "title": "Клод втихую стирает данные биологических проектов",
+      "canonical_url": "https://habr.com/ru/articles/1125526",
+      "content_hash": "64b95e0132efa878bd46547b1eff19a5",
+      "simhash": 18340565051902241843,
+      "tokens": [
+        "клод",
+        "втихую",
+        "стирает",
+        "данные",
+        "биологи",
+        "проекто",
+        "среди",
+        "ученых",
+        "сейчас",
+        "пинает",
+        "только",
+        "ленивый",
+        "чем",
+        "типа",
+        "воровст",
+        "данных",
+        "своих",
+        "предска",
+        "моей",
+        "точки",
+        "зрения",
+        "совсем",
+        "справед",
+        "правиль",
+        "основны",
+        "претенз",
+        "огранич",
+        "работу",
+        "данными"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T18:03:17+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "68ce1e516f5620a0": {
+      "id": "68ce1e516f5620a0",
+      "source_id": "habr_ai",
+      "title": "[Перевод] Продуктовая чуйка: как решить, что стоит выкатывать",
+      "canonical_url": "https://habr.com/ru/articles/1125524",
+      "content_hash": "6f79db3b11c1f59ece7465eac87ea308",
+      "simhash": 11982749155936436175,
+      "tokens": [
+        "перевод",
+        "продукт",
+        "чуйка",
+        "решить",
+        "стоит",
+        "выкатыв",
+        "статье",
+        "предста",
+        "разбор",
+        "разгово",
+        "двух",
+        "продакт",
+        "менедже",
+        "google",
+        "которые",
+        "делают",
+        "фичу",
+        "если",
+        "прототи",
+        "отлично",
+        "показал",
+        "себя",
+        "демо",
+        "предлаг",
+        "приорит",
+        "трём",
+        "критери",
+        "какую",
+        "задачу",
+        "хочет",
+        "выполни"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T18:02:00+00:00",
+      "fetched_at": "2026-12-26T18:18:38+00:00",
       "status": "rejected_by_quality_gate"
     }
   },
@@ -63202,7 +63547,7 @@
     "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html": "8437914cf6b11dbb",
     "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html": "cd793360c532d858",
     "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records": "b8cc02647240de70",
-    "https://techxplore.com/news/2026-12-internet-unpaid-gift-hackers-problem.html": "7a1811d7a1368895",
+    "https://techxplore.com/news/2026-12-internet-unpaid-gift-hackers-problem.html": "afaaf6f84cf71fa3",
     "https://bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS": "5ce605f2103c6567",
     "https://bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS": "640c3f21bb3fca6d",
     "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains": "dc761df6e4154597",
@@ -63513,7 +63858,15 @@
     "https://github.com/arcships/dim": "d6d29716e58cbab5",
     "https://github.com/runpod-workers/worker-comfyui": "33aa45eefce40fea",
     "https://sciencedaily.com/releases/2026/12/261220230524.htm": "90f3f0ee8ffc64a1",
-    "https://sciencedaily.com/releases/2026/12/261216074043.htm": "8b74975751d20728"
+    "https://sciencedaily.com/releases/2026/12/261216074043.htm": "8b74975751d20728",
+    "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet": "5e8208ab00a7b88d",
+    "https://goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026": "f7b055a58f05bd2d",
+    "https://goodnewsnetwork.org/events061226": "afd37cf2e260d89a",
+    "https://simonwillison.net/2026/Dec/25/datasette-sparklines": "4b63386e0e3badbd",
+    "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power": "1a8c103abb23eddc",
+    "https://habr.com/ru/articles/1122558": "9815344c8cdbc4f1",
+    "https://habr.com/ru/articles/1125526": "d7c0a70cb338e869",
+    "https://habr.com/ru/articles/1125524": "68ce1e516f5620a0"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -64904,7 +65257,7 @@
     "2b498b2d12984f3fbef603b92f2491a7": "8437914cf6b11dbb",
     "959bd1989663b458838992b4a368fc8c": "cd793360c532d858",
     "b32b1d4719509335a1074de576563f96": "b8cc02647240de70",
-    "314f3913e4318b06a1a5b12a7f251718": "7a1811d7a1368895",
+    "314f3913e4318b06a1a5b12a7f251718": "afaaf6f84cf71fa3",
     "c1e99da79cff2e31fa9c60b00471bc2c": "5ce605f2103c6567",
     "180ceccfee91ade2330e11b714fe698d": "640c3f21bb3fca6d",
     "542d8a750fcac7bc6995aaedda442e06": "dc761df6e4154597",
@@ -65215,6 +65568,15 @@
     "3b0463159ef4d925256d7c6933b6da53": "d6d29716e58cbab5",
     "854935ad7979a397188dbcb06a8beac8": "33aa45eefce40fea",
     "b17ed94c0314be31c1fd65fd91512404": "90f3f0ee8ffc64a1",
-    "f0ece185451b2218ec4a2839948f61f1": "8b74975751d20728"
+    "f0ece185451b2218ec4a2839948f61f1": "8b74975751d20728",
+    "52e085e4dd6313a921363a8c26996847": "5e8208ab00a7b88d",
+    "8d54c28bd1f43c7319c7f5a63e7e291c": "f7b055a58f05bd2d",
+    "11fb0faaaeee61c4b1866a67686da4e9": "afd37cf2e260d89a",
+    "8f9d3495d1fba93bde6972142f277b24": "6bf1f529271b991e",
+    "7caf8a4ff7148819fdcaa872465c871b": "4b63386e0e3badbd",
+    "035083dc02b88104ad244f0982c6fc84": "1a8c103abb23eddc",
+    "d71f92910a5a974741572f33bfed1166": "9815344c8cdbc4f1",
+    "64b95e0132efa878bd46547b1eff19a5": "d7c0a70cb338e869",
+    "6f79db3b11c1f59ece7465eac87ea308": "68ce1e516f5620a0"
   }
 }

@@ -2068,6 +2068,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "5edd457a38760c47",
+      "idempotency_key": "65710bbe5f51d4223ba141d9",
+      "media_id": "18165170164510716",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dha-0EXmSdL",
+      "rubric": "innovations",
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "text": "🚀 Инновации\n\nАнализ кишечных бактерий по обычному образцу стула научился находить рак толстой кишки с точностью 90%. Машинное обучение фиксирует скрытые изменения микробиома, которые пропускают стандартные методы.\n\nТехнология пока находится на стадии ранних клинических испытаний и требует проверки на больших группах пациентов.\n\nИсточник: https://sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source_name": "ScienceDaily — Health & Medicine",
+      "published_at": "2026-12-26T18:19:59+00:00",
+      "published_local_hour": 21,
+      "format_name": "how_it_works",
+      "content_hash": "b17ed94c0314be31c1fd65fd91512404",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2546,9 +2566,9 @@
       "dry_run": false
     },
     "65710bbe5f51d4223ba141d9": {
-      "media_id": "18040615691908776",
-      "published_at": "2026-12-26T18:01:28+00:00",
-      "rubric": "good_news",
+      "media_id": "18165170164510716",
+      "published_at": "2026-12-26T18:19:59+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
