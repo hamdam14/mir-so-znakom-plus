@@ -58828,6 +58828,49 @@
       "published_at": "2026-12-26T08:55:10+00:00",
       "fetched_at": "2026-12-26T09:16:03+00:00",
       "status": "rejected:Это экспертная колонка/рассуждение о методологии разработки, а не конкретная новость или прорыв."
+    },
+    "adc760a59e6c4fca": {
+      "id": "adc760a59e6c4fca",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект yohasebe/openai-chat-api-workflow: 🎩 An Alfred 5 Workflow for using OpenAI Chat API to interact with GPT models 🤖💬 It also allows image generation/editing/",
+      "canonical_url": "https://github.com/yohasebe/openai-chat-api-workflow",
+      "content_hash": "ed2dabd83fda711763fb4f6f3031aa7f",
+      "simhash": 3371176532886053741,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "yohaseb",
+        "openai",
+        "chat",
+        "api",
+        "workflo",
+        "alfred",
+        "interac",
+        "gpt",
+        "models",
+        "also",
+        "allows",
+        "image",
+        "generat",
+        "editing",
+        "репозит",
+        "github",
+        "319",
+        "звёзд",
+        "язык",
+        "ruby",
+        "лицензи",
+        "mit",
+        "описани",
+        "underst",
+        "speech",
+        "text"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T09:28:24+00:00",
+      "fetched_at": "2026-12-26T09:31:14+00:00",
+      "status": "rejected:Это узкоспециализированный инструмент для разработчиков (воркфлоу для Alfred), а не прорывное событие или новость для широкой аудитории."
     }
   },
   "url_index": {
@@ -60456,7 +60499,8 @@
     "https://github.com/sansan0/TrendRadar": "fa204d225fd8f593",
     "https://habr.com/ru/companies/onlinepatent/articles/1125420": "e855cfee074620a1",
     "https://habr.com/ru/articles/1125212": "da9e0953d8f14473",
-    "https://habr.com/ru/articles/1125418": "7d4b76c38d845a79"
+    "https://habr.com/ru/articles/1125418": "7d4b76c38d845a79",
+    "https://github.com/yohasebe/openai-chat-api-workflow": "adc760a59e6c4fca"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -62084,6 +62128,7 @@
     "c92bfaeae046ad98abaea87b5fcb13eb": "fa204d225fd8f593",
     "6691137e171562719b510ef38e23819a": "e855cfee074620a1",
     "80809317b85b2d91ec3d82ff29a0827c": "da9e0953d8f14473",
-    "f5760d9bed476c331ca946341fff4310": "7d4b76c38d845a79"
+    "f5760d9bed476c331ca946341fff4310": "7d4b76c38d845a79",
+    "ed2dabd83fda711763fb4f6f3031aa7f": "adc760a59e6c4fca"
   }
 }
