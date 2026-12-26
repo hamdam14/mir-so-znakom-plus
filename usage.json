@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
+    "2026-12-26": {
       "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274
+      "threads_read_calls": 8,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 2,
+      "llm_requests": 31,
+      "llm_input_tokens": 35134,
+      "llm_output_tokens": 5313
     },
     "2026-12-23": {
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
       "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
       "llm_input_tokens": 305685,
-      "llm_cache_hits": 12
+      "llm_output_tokens": 79590
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930
     },
     "2026-12-25": {
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
       "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
       "llm_input_tokens": 238960,
-      "llm_cache_hits": 6
+      "llm_output_tokens": 38988
     },
     "2026-12-24": {
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
       "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
       "llm_input_tokens": 233310,
-      "llm_cache_hits": 0
-    },
-    "2026-12-26": {
-      "llm_requests": 28,
-      "threads_publish_calls": 2,
-      "llm_output_tokens": 4924,
-      "threads_read_calls": 8,
-      "quota_pauses": 0,
-      "llm_input_tokens": 31773,
-      "llm_cache_hits": 0
+      "llm_output_tokens": 52380
     }
   },
   "llm_cache": {
@@ -3283,12 +3283,24 @@
     "8119b2301a34fc309598745529bf5f4b": {
       "value": "[\n  {\n    \"id\": \"7d0af49d52a79b6e\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный дорогой товар с уклоном в военную тематику и безопасность от нападений, не соответствует позитивной повестке медиа.\"\n  },\n  {\n    \"id\": \"d5faed055c175e64\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это рекламная или инструктивная статья (how-to) маркетингового характера, а не новость о реальном технологическом достижении.\"\n  }\n]",
       "cached_at": "2026-12-26T04:16:52+00:00"
+    },
+    "15170c400d2e1b1935f264c08e08604b": {
+      "value": "[\n  {\n    \"id\": \"cb54a4232e5e14b3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока это ранний Open-Source проект на GitHub.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T04:46:07+00:00"
+    },
+    "fe38184249eccb1b9c1c52b8c0eac38e": {
+      "value": "{\"text\": \"На GitHub появился открытый проект Dory — рабочее пространство, где люди и ИИ-агенты вместе анализируют данные. Инструмент связывает пользователей с базами данных для совместной работы над запросами.\\n\\nПроект написан на TypeScript и распространяется по лицензии Apache-2.0.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T04:46:10+00:00"
+    },
+    "2f86e6cbb6b9f6c0356c95c4bb080cae": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Появление раннего репозитория с небольшим числом звезд на GitHub не является значимым новостным событием для широкой аудитории. Это описание существующего проекта без релиза, крупных обновлений или измеримых результатов.\"}",
+      "cached_at": "2026-12-26T04:46:12+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 443,
-      "estimated_minutes": 443
+      "runs": 444,
+      "estimated_minutes": 444
     }
   }
 }

@@ -58029,6 +58029,44 @@
       "published_at": "2026-12-26T03:00:00+00:00",
       "fetched_at": "2026-12-26T04:16:07+00:00",
       "status": "rejected:Это рекламная или инструктивная статья (how-to) маркетингового характера, а не новость о реальном технологическом достижении."
+    },
+    "cb54a4232e5e14b3": {
+      "id": "cb54a4232e5e14b3",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект dorylab/dory: Dory is a data workspace where people and AI agents work together.",
+      "canonical_url": "https://github.com/dorylab/dory",
+      "content_hash": "70ad7997116a8199a86cc1e51d7e9858",
+      "simhash": 12000754110232675146,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "dorylab",
+        "dory",
+        "data",
+        "workspa",
+        "people",
+        "agents",
+        "work",
+        "togethe",
+        "репозит",
+        "github",
+        "398",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "clickho",
+        "studio",
+        "databas"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T04:44:53+00:00",
+      "fetched_at": "2026-12-26T04:46:04+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -59637,7 +59675,8 @@
     "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": "0781734cefe3fa62",
     "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch": "bbd641b677527942",
     "https://newatlas.com/automotive/alpine-armoring-condort-pickup-truck": "7d0af49d52a79b6e",
-    "https://entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-10-person-growth-team-for-your-one-person-business-manager-included-2": "d5faed055c175e64"
+    "https://entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-10-person-growth-team-for-your-one-person-business-manager-included-2": "d5faed055c175e64",
+    "https://github.com/dorylab/dory": "cb54a4232e5e14b3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -61245,6 +61284,7 @@
     "4b5242f73ed062a23553facfd5786349": "0781734cefe3fa62",
     "ba584eafbb68e06cca2ee207544a3a75": "bbd641b677527942",
     "d8fbb285b7ec6f855b32ba40a508af28": "7d0af49d52a79b6e",
-    "51d8ddd262af0e38bd821f2aa222a000": "d5faed055c175e64"
+    "51d8ddd262af0e38bd821f2aa222a000": "d5faed055c175e64",
+    "70ad7997116a8199a86cc1e51d7e9858": "cb54a4232e5e14b3"
   }
 }
