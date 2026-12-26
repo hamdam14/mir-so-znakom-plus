@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275
     },
     "2026-12-21": {
       "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
       "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
       "llm_cache_hits": 50,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
+      "llm_input_tokens": 201798
     },
     "2026-12-26": {
       "quota_pauses": 0,
-      "llm_input_tokens": 92319,
-      "llm_requests": 80,
-      "threads_read_calls": 50,
+      "threads_read_calls": 53,
+      "llm_output_tokens": 15181,
+      "llm_requests": 81,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 22,
-      "llm_output_tokens": 14734
+      "threads_publish_calls": 24,
+      "llm_input_tokens": 93571
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960
     },
     "2026-12-24": {
       "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
       "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
       "llm_cache_hits": 0,
       "threads_publish_calls": 42,
-      "llm_output_tokens": 52380
+      "llm_input_tokens": 233310
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685
     }
   },
   "llm_cache": {
@@ -3491,12 +3491,16 @@
     "8e341ead7d304e546772a6eee6a19f63": {
       "value": "[\n  {\n    \"id\": \"40ca561f776ef16e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект на GitHub для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"814d2a9d4eb2bb0b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 65,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Библиотека находится в активной разработке\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-26T12:31:12+00:00"
+    },
+    "fe3e72fa85f09a1b605c556309ba6a21": {
+      "value": "[\n  {\n    \"id\": \"376edd457c66cfa3\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкое и незначительное научное исследование восприятия запахов.\"\n  },\n  {\n    \"id\": \"fbaa079b7db3c39d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная техническая статья для разработчиков алгоритмического трейдинга, малоинтересная широкой аудитории.\"\n  },\n  {\n    \"id\": \"fde92330e0b77db4\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный разбор особенностей обучения нейросетей.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"62671aa47b2ffd7a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкотехнический кейс по настройке RAG и эмбеддингов, ориентированный на узкий круг инженеров.\"\n  }\n]",
+      "cached_at": "2026-12-26T12:46:09+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 475,
-      "estimated_minutes": 475
+      "runs": 476,
+      "estimated_minutes": 476
     }
   }
 }
