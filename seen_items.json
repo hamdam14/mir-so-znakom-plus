@@ -58278,6 +58278,48 @@
       "published_at": "2026-12-26T07:37:40+00:00",
       "fetched_at": "2026-12-26T07:46:22+00:00",
       "status": "queued"
+    },
+    "16379e5380aee476": {
+      "id": "16379e5380aee476",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект AnubhavChaturvedi-GitHub/jarvis-ai-assistant: Talk to your Windows PC: a Python voice assistant that opens apps and websites, presses keys, sets alarms and answers ou",
+      "canonical_url": "https://github.com/AnubhavChaturvedi-GitHub/jarvis-ai-assistant",
+      "content_hash": "dbf6299654d8625aa08dc80d7676e46e",
+      "simhash": 2661015947209922424,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "anubhav",
+        "github",
+        "jarvis",
+        "assista",
+        "talk",
+        "windows",
+        "python",
+        "voice",
+        "opens",
+        "apps",
+        "website",
+        "presses",
+        "keys",
+        "sets",
+        "alarms",
+        "answers",
+        "репозит",
+        "415",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "gpl",
+        "описани",
+        "loud",
+        "2024"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T07:56:57+00:00",
+      "fetched_at": "2026-12-26T07:59:11+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -59892,7 +59934,8 @@
     "https://simonwillison.net/2026/Dec/26/sholto-douglas": "33366aa4f65998f4",
     "https://habr.com/ru/articles/1124934": "38cdeb6ea26b9c6f",
     "https://naked-science.ru/article/paleontology/v-indii-odnogo-iz-samyh": "0ef01c78d9edc1a1",
-    "https://naked-science.ru/article/astronomy/gaia-bh44": "2ec9752abf95dcf0"
+    "https://naked-science.ru/article/astronomy/gaia-bh44": "2ec9752abf95dcf0",
+    "https://github.com/AnubhavChaturvedi-GitHub/jarvis-ai-assistant": "16379e5380aee476"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -61506,6 +61549,7 @@
     "55421e4f53461c67f4d98f21452238f9": "33366aa4f65998f4",
     "aa4a4d540425250b6db346b57d904f0d": "38cdeb6ea26b9c6f",
     "b90acf1d8f1eb506518be32eb73ade21": "0ef01c78d9edc1a1",
-    "75941fb4f74d1e31bfb73bf40dd68a2d": "2ec9752abf95dcf0"
+    "75941fb4f74d1e31bfb73bf40dd68a2d": "2ec9752abf95dcf0",
+    "dbf6299654d8625aa08dc80d7676e46e": "16379e5380aee476"
   }
 }
