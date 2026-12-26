@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_input_tokens": 130936,
-      "llm_output_tokens": 22187,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_requests": 113,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 66
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
-    },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
       "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38
+      "llm_requests": 151
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 22627,
+      "llm_input_tokens": 134963,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 66,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 116
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 81
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_requests": 259
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_requests": 180
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -3623,12 +3623,24 @@
     "876450a1f2642c50d416c34358a4d9d1": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Проект на GitHub без измеримого релиза, прорыва или официального обновления продукта представляет собой лишь набор репозиториев со звездочками, что не дотягивает до уровня значимой новости для широкой аудитории.\"}",
       "cached_at": "2026-12-26T16:46:16+00:00"
+    },
+    "c1531d9b13a8d3ee2a0187c103a16c82": {
+      "value": "[\n  {\n    \"id\": \"769d1876bb3c2b00\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T17:01:12+00:00"
+    },
+    "d8606805b48e9bfd36bb64ef74156e30": {
+      "value": "{\"text\": \"Протокол Model Context Protocol, созданный для подключения внешних инструментов к языковым моделям, перешел под управление Linux Foundation. Стандарт получил публичный процесс обновлений и гарантию поддержки устаревших функций в течение года.\\n\\nЗа два года число доступных серверов в официальном реестре выросло до 98 тысяч, а ежемесячные загрузки официальных SDK достигли 700 миллионов. Спецификация развивается силами индустрии как единая база для работы ИИ-агентов с данными.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T17:01:13+00:00"
+    },
+    "9cb6b9793a42d84e93afc52a56e5a107": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2025-12-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Протокол Model Context Protocol перешел под управление Linux Foundation и получил публичный процесс обновлений с гарантией поддержки устаревших функций.\\n\\nЗа два года число доступных серверов выросло до 98 тысяч, а ежемесячные загрузки официальных SDK достигли 700 миллионов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T17:01:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 492,
-      "estimated_minutes": 492
+      "runs": 493,
+      "estimated_minutes": 493
     }
   }
 }

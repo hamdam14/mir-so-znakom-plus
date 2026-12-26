@@ -61321,6 +61321,56 @@
       "published_at": "2026-12-26T16:44:26+00:00",
       "fetched_at": "2026-12-26T16:46:06+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "769d1876bb3c2b00": {
+      "id": "769d1876bb3c2b00",
+      "source_id": "habr_ai",
+      "title": "Все, что вы хотели знать о MCP",
+      "canonical_url": "https://habr.com/ru/companies/bothub/articles/1125506",
+      "content_hash": "607d51b1286f53b56d953582afdd2bbd",
+      "simhash": 5769302471778259358,
+      "tokens": [
+        "хотели",
+        "знать",
+        "mcp",
+        "года",
+        "два",
+        "назад",
+        "подключ",
+        "внешний",
+        "инструм",
+        "llm",
+        "означал",
+        "скучную",
+        "работу",
+        "ибо",
+        "там",
+        "свой",
+        "формат",
+        "каждый",
+        "сервис",
+        "свои",
+        "костыли",
+        "обёртки",
+        "вот",
+        "ноябре",
+        "2024",
+        "anthrop",
+        "открыла",
+        "model",
+        "context",
+        "protoco",
+        "попытку",
+        "сделать",
+        "один",
+        "стандар",
+        "всё",
+        "любое"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T16:42:56+00:00",
+      "fetched_at": "2026-12-26T17:01:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -63011,7 +63061,8 @@
     "https://goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion": "3118e09b56212c25",
     "https://asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips": "aff82703c2ce3bb1",
     "https://reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your": "6bf1f529271b991e",
-    "https://github.com/gmidave/ai-motion-studio": "8fabee37ea9b5018"
+    "https://github.com/gmidave/ai-motion-studio": "8fabee37ea9b5018",
+    "https://habr.com/ru/companies/bothub/articles/1125506": "769d1876bb3c2b00"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -64701,6 +64752,7 @@
     "e1e334562f78745fdfef2160e718917b": "3118e09b56212c25",
     "adf209ab17f81431f363592311fd2aad": "aff82703c2ce3bb1",
     "b99715257e7956cd78390dcbdd8af4c5": "6bf1f529271b991e",
-    "2a98b0400987dc32f20447cb5bdc948d": "8fabee37ea9b5018"
+    "2a98b0400987dc32f20447cb5bdc948d": "8fabee37ea9b5018",
+    "607d51b1286f53b56d953582afdd2bbd": "769d1876bb3c2b00"
   }
 }
