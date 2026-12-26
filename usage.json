@@ -1,58 +1,58 @@
 {
   "daily": {
     "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
       "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_requests": 180
-    },
-    "2026-12-26": {
-      "threads_read_calls": 66,
       "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_input_tokens": 114607,
-      "llm_output_tokens": 19371,
-      "threads_publish_calls": 28,
-      "llm_requests": 100
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_requests": 259
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380
     },
     "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
       "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
       "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
-      "llm_requests": 151
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_requests": 180
+      "llm_output_tokens": 38160
     },
     "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
       "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
       "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
       "threads_publish_calls": 28,
-      "llm_requests": 81
+      "llm_output_tokens": 25930
+    },
+    "2026-12-26": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_requests": 103,
+      "threads_read_calls": 66,
+      "llm_input_tokens": 118116,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 19899
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988
     }
   },
   "llm_cache": {
@@ -3571,12 +3571,24 @@
     "4af472f35853044578679d8b9a60655b": {
       "value": "[\n  {\n    \"id\": \"07144ff0957edc8d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"032ba9b5642a8366\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие советы и планирование без конкретного практического или технологического события\"\n  }\n]",
       "cached_at": "2026-12-26T15:46:09+00:00"
+    },
+    "2ab7ba71861c07e8aa8f29bd31d35f9f": {
+      "value": "[\n  {\n    \"id\": \"7a1e877a64dfb647\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это рекламная подборка/список стартапов, а не конкретная новость о прорыве или событии.\"\n  },\n  {\n    \"id\": \"d7da4a47b62b38c8\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T16:01:28+00:00"
+    },
+    "47d930a3d0761d1b04df832c9ab710f6": {
+      "value": "{\"text\": \"Популярный open-source проект Fabric получил масштабное обновление модульной системы для работы с ИИ прямо из командной строки.\\n\\nИнструмент объединяет коллекцию проверенных промптов для решения рутинных задач — от анализа текстов до выгрузки данных.\\n\\nПроект доступен бесплатно на GitHub по лицензии MIT.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T16:01:32+00:00"
+    },
+    "9063208bd4386123be577352c1fb46d4": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-26\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 5,\n    \"credibility\": 6,\n    \"interest\": 6,\n    \"usefulness\": 7,\n    \"naturalness\": 7,\n    \"grammar\": 8\n  },\n  \"reject_reason\": \"В источнике нет информации о конкретном свежем обновлении или релизе — описывается общая концепция давно существующего репозитория без указания даты релиза и деталей апдейта.\"\n}",
+      "cached_at": "2026-12-26T16:01:37+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 488,
-      "estimated_minutes": 488
+      "runs": 489,
+      "estimated_minutes": 489
     }
   }
 }

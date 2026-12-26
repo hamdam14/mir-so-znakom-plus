@@ -60846,6 +60846,87 @@
       "published_at": "2026-12-26T15:40:53+00:00",
       "fetched_at": "2026-12-26T15:46:06+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "7a1e877a64dfb647": {
+      "id": "7a1e877a64dfb647",
+      "source_id": "tc_startups",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "canonical_url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+      "content_hash": "7e0b16a873c11c0059519e1a847f11d8",
+      "simhash": 5032438675566692591,
+      "tokens": [
+        "top",
+        "automot",
+        "transpo",
+        "space",
+        "defense",
+        "tech",
+        "startup",
+        "disrupt",
+        "battlef",
+        "every",
+        "year",
+        "techcru",
+        "pitch",
+        "contest",
+        "draws",
+        "thousan",
+        "applica",
+        "here",
+        "full",
+        "list",
+        "auto",
+        "200",
+        "selecte",
+        "along",
+        "note",
+        "makes",
+        "special"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-26T16:00:00+00:00",
+      "fetched_at": "2026-12-26T16:01:06+00:00",
+      "status": "rejected:Это рекламная подборка/список стартапов, а не конкретная новость о прорыве или событии."
+    },
+    "d7da4a47b62b38c8": {
+      "id": "d7da4a47b62b38c8",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект danielmiessler/Fabric: Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific pro",
+      "canonical_url": "https://github.com/danielmiessler/Fabric",
+      "content_hash": "ff111a06a1b612de24a4a7a8797624db",
+      "simhash": 2597614458169345288,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "danielm",
+        "fabric",
+        "framewo",
+        "augment",
+        "humans",
+        "provide",
+        "modular",
+        "system",
+        "solving",
+        "specifi",
+        "pro",
+        "репозит",
+        "github",
+        "45026",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "mit",
+        "описани",
+        "problem",
+        "crowdso",
+        "set",
+        "prompts"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T15:59:16+00:00",
+      "fetched_at": "2026-12-26T16:01:06+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -62523,7 +62604,9 @@
     "https://habr.com/ru/companies/bothub/articles/1125400": "e892aa221f18a89c",
     "https://habr.com/ru/companies/amiga_ru/articles/1125494": "b9b8db76743b1091",
     "https://entrepreneur.com/living/6-ways-to-start-the-new-year-with-a-blank-slate/398880": "032ba9b5642a8366",
-    "https://habr.com/ru/articles/1123058": "07144ff0957edc8d"
+    "https://habr.com/ru/articles/1123058": "07144ff0957edc8d",
+    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield": "7a1e877a64dfb647",
+    "https://github.com/danielmiessler/Fabric": "d7da4a47b62b38c8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -64200,6 +64283,8 @@
     "6ebecba171584eb109a5eaafc75ae34e": "e892aa221f18a89c",
     "945b2337c6275d5d80b5c973b6c29d85": "b9b8db76743b1091",
     "5167417d7d7738a13ab96bf6e2fda379": "032ba9b5642a8366",
-    "13175710c645593117f144c53f8a27e4": "07144ff0957edc8d"
+    "13175710c645593117f144c53f8a27e4": "07144ff0957edc8d",
+    "7e0b16a873c11c0059519e1a847f11d8": "7a1e877a64dfb647",
+    "ff111a06a1b612de24a4a7a8797624db": "d7da4a47b62b38c8"
   }
 }
