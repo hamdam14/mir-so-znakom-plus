@@ -62783,6 +62783,77 @@
       "published_at": "2026-12-26T20:55:49+00:00",
       "fetched_at": "2026-12-26T21:01:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "a0e3f2217b465152": {
+      "id": "a0e3f2217b465152",
+      "source_id": "hacker_news_api",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "canonical_url": "https://roughlyhere.com/",
+      "content_hash": "eee005f2b4165dee574148ec9f69f1d5",
+      "simhash": 5197783803921232906,
+      "tokens": [
+        "roughly",
+        "here",
+        "finds",
+        "network",
+        "delay",
+        "alone",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T20:55:43+00:00",
+      "fetched_at": "2026-12-26T21:16:02+00:00",
+      "status": "rejected:Обсуждение уязвимости или метода геолокации по задержке сети без четкого позитивного прикладного характера, потенциально сомнительно с точки зрения безопасности."
+    },
+    "805d818b481a42a3": {
+      "id": "805d818b481a42a3",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект r14dd/patent: A prior-art search for your code ideas — has this dev tool already been shipped?",
+      "canonical_url": "https://github.com/r14dd/patent",
+      "content_hash": "ef79c50211a7dc9fc0458db0e6e94cd2",
+      "simhash": 12433198218025957320,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "r14dd",
+        "patent",
+        "prior",
+        "art",
+        "search",
+        "code",
+        "ideas",
+        "dev",
+        "tool",
+        "already",
+        "been",
+        "shipped",
+        "репозит",
+        "github",
+        "572",
+        "звёзд",
+        "язык",
+        "rust",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "cli",
+        "command",
+        "line",
+        "develop",
+        "tools",
+        "embeddi"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T21:14:47+00:00",
+      "fetched_at": "2026-12-26T21:16:02+00:00",
+      "status": "queued_business_idea"
     }
   },
   "url_index": {
@@ -64508,7 +64579,9 @@
     "https://github.com/qixing-jk/all-api-hub": "b57f0a87dbfbfc0c",
     "https://medicalxpress.com/news/2026-12-ebola-death-toll-dr-congo.html": "77354d566bfc3191",
     "https://habr.com/ru/articles/1125546": "da2344e34c9a1b7f",
-    "https://habr.com/ru/articles/1125552": "04d0bda86dd822b2"
+    "https://habr.com/ru/articles/1125552": "04d0bda86dd822b2",
+    "https://roughlyhere.com/": "a0e3f2217b465152",
+    "https://github.com/r14dd/patent": "805d818b481a42a3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66234,6 +66307,8 @@
     "e6f1d62abb0dd705121b84e672d4652c": "b57f0a87dbfbfc0c",
     "5aa84ba6b840978ddaf3d256d5c0e789": "77354d566bfc3191",
     "24c0e81b30898da7bee1ec6a9c5b2572": "da2344e34c9a1b7f",
-    "416400f868287daf4a8c6086ed79cfb7": "04d0bda86dd822b2"
+    "416400f868287daf4a8c6086ed79cfb7": "04d0bda86dd822b2",
+    "eee005f2b4165dee574148ec9f69f1d5": "a0e3f2217b465152",
+    "ef79c50211a7dc9fc0458db0e6e94cd2": "805d818b481a42a3"
   }
 }

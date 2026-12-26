@@ -4649,6 +4649,36 @@
       "event_date": "2026-12-26",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "c0f0f3591bcfa02f",
+      "idempotency_key": "4503e53c62461bb5cfd40e11",
+      "rubric": "business_idea",
+      "text": "💡 Бизнес-идея дня\n\nРазработчики часто тратят время на создание уже существующих утилит. Запустите сервис проверки кода на уникальность по базам open-source и патентов на базе инструмента r14dd/patent.\n\nМодель монетизации включает разовая оплату за аудит репозитория или ежемесячную подписку для проверки новых релизов.\n\nИсточник: https://github.com/r14dd/patent",
+      "source_url": "https://github.com/r14dd/patent",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "source_item_id": "805d818b481a42a3",
+      "title": "Поиск уникальности софта до релиза",
+      "quality_score": 86.7,
+      "significance_score": 85.0,
+      "interest_score": 86.7,
+      "format_name": "trend_hypothesis",
+      "created_at": "2026-12-26T21:16:17+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "06f2e556f7e19b4227eabc886bc2f12a",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-26",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }

@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_input_tokens": 180263,
-      "threads_read_calls": 156,
-      "llm_requests": 154,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 29489,
-      "threads_publish_calls": 32
-    },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
       "threads_read_calls": 177,
-      "llm_requests": 180,
-      "quota_pauses": 129,
       "llm_cache_hits": 0,
       "llm_output_tokens": 52380,
-      "threads_publish_calls": 42
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_requests": 180
     },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28
+    "2026-12-26": {
+      "threads_read_calls": 156,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 30624,
+      "quota_pauses": 27,
+      "llm_input_tokens": 187387,
+      "threads_publish_calls": 32,
+      "llm_requests": 159
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
       "threads_read_calls": 285,
-      "llm_requests": 180,
-      "quota_pauses": 56,
       "llm_cache_hits": 6,
       "llm_output_tokens": 38988,
-      "threads_publish_calls": 45
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_requests": 180
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_requests": 259
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_requests": 81
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_requests": 151
     }
   },
   "llm_cache": {
@@ -3843,12 +3843,32 @@
     "f12dbeb98c2e8c947864d3a67a7bfd26": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик описывает слишком абстрактное предположение о рынке («формируется спрос», «можно запустить агентство»), вместо конкретной бизнес-модели подтвержденного спроса на основе репозитория инструментов для обратной разработки.\"}",
       "cached_at": "2026-12-26T21:01:22+00:00"
+    },
+    "bbb8801fbf6e8eb936587d10670fd6aa": {
+      "value": "[\n  {\n    \"id\": \"a0e3f2217b465152\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обсуждение уязвимости или метода геолокации по задержке сети без четкого позитивного прикладного характера, потенциально сомнительно с точки зрения безопасности.\"\n  },\n  {\n    \"id\": \"805d818b481a42a3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный CLI-инструмент на стадии открытого репозитория\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ca402c1c3f6d5a48\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект с открытым исходным кодом\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T21:16:07+00:00"
+    },
+    "4cd7b1f8659cd4c9713aed347f807370": {
+      "value": "{\n  \"title\": \"Локальные ассистенты для приватных данных\",\n  \"text\": \"Появление открытых платформ для локальных автономных ассистентов вроде OwnPilot показывает запрос на конфиденциальность. Обычный софт часто сливает данные в облака.\\n\\nРешением может стать нишевое агентство по настройке приватных ассистентов для юристов и врачей с оплатой за внедрение и разовую настройку.\\n\\nГлавный риск — сложность техподдержки у пользователей без навыков.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-26T21:16:09+00:00"
+    },
+    "2ff735e2b71212609cab89ae3d68875c": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-26\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 5,\n    \"credibility\": 6,\n    \"interest\": 5,\n    \"usefulness\": 6,\n    \"naturalness\": 6,\n    \"grammar\": 8\n  },\n  \"reject_source\": \"Рыночные предположения выдаются за подтвержденный спрос, нет конкретного подтвержденного продукта с монетизацией, а лишь общее рассуждение на основе GitHub-репозитория с 443 звездами.\"\n}",
+      "cached_at": "2026-12-26T21:16:11+00:00"
+    },
+    "06c8ddeebfa3e5b73dd9e9909e5fbc86": {
+      "value": "{\"title\": \"Поиск уникальности софта до релиза\", \"text\": \"Разработчики соревнуются в скорости, но рискуют потратить недели на создание уже существующих на рынке утилит.\\n\\nЗапустите микросервис патентного и код-поиска для независимых инди-разработчиков и студий. Модель монетизации проста: разовая оплата за глубокий аудит репозитория или подписка для контроля новых коммитов.\\n\\nГлавный риск — высокая зависимость точности от открытых баз данных, поэтому проверку спроса стоит начать с ручных экспресс-отчетов.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T21:16:13+00:00"
+    },
+    "e8de512608bd547cd52d1bfa24c4d40e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Разработчики часто тратят время на создание уже существующих утилит. Запустите сервис проверки кода на уникальность по базам open-source и патентов на базе инструмента r14dd/patent.\\n\\nМодель монетизации включает разовая оплату за аудит репозитория или ежемесячную подписку для проверки новых релизов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T21:16:17+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 509,
-      "estimated_minutes": 509
+      "runs": 510,
+      "estimated_minutes": 510
     }
   }
 }
