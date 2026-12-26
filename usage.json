@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380
-    },
     "2026-12-21": {
       "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
       "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-26": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_requests": 103,
-      "threads_read_calls": 66,
-      "llm_input_tokens": 118116,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 19899
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50
     },
     "2026-12-23": {
       "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
       "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
       "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12
+    },
+    "2026-12-26": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 126072,
+      "llm_requests": 109,
+      "llm_output_tokens": 21117,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 66,
+      "llm_cache_hits": 0
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0
     },
     "2026-12-25": {
       "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
       "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
       "threads_publish_calls": 45,
-      "llm_output_tokens": 38988
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6
     }
   },
   "llm_cache": {
@@ -3583,12 +3583,36 @@
     "9063208bd4386123be577352c1fb46d4": {
       "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-26\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 5,\n    \"credibility\": 6,\n    \"interest\": 6,\n    \"usefulness\": 7,\n    \"naturalness\": 7,\n    \"grammar\": 8\n  },\n  \"reject_reason\": \"В источнике нет информации о конкретном свежем обновлении или релизе — описывается общая концепция давно существующего репозитория без указания даты релиза и деталей апдейта.\"\n}",
       "cached_at": "2026-12-26T16:01:37+00:00"
+    },
+    "4a9cc48bd6073d87584d5f917da31a19": {
+      "value": "[\n  {\n    \"id\": \"b878e01ebcae8e01\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0d22880b25050a8d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4ccfee64bd056bd7\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2d3f1257061c78b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект с открытым исходным кодом, требует самостоятельной установки.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T16:16:19+00:00"
+    },
+    "4e8c9f3a027f735463f04b28330cef4d": {
+      "value": "{\"text\": \"ИИ-агенты меняют ритм разработки: теперь несколько ассистентов могут параллельно переписывать разные части монолита. Но за скорость приходится платить сложностью код-ревью — проверять нужно не только отдельные правки, но и их совместное влияние на архитектуру.\\n\\nИнструменты автоматического анализа и MCP-серверы помогают удерживать контроль над кодом, когда логика старых модулей уже потеряна.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T16:16:23+00:00"
+    },
+    "0e51b95c92095000401576a3d907066b": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-26\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 4,\n    \"credibility\": 7,\n    \"interest\": 6,\n    \"usefulness\": 5,\n    \"naturalness\": 7,\n    \"grammar\": 9\n  },\n  \"reject_reason\": \"Материал является аналитической статьей / мнением автора о разработке (Hardening и рефакторинг с помощью ИИ), а не конкретным свежим событием (релизом, запуском или измеримым результатом). Согласно правилам, авторские колонки и рассуждения не подлежат публикации.\"\n}",
+      "cached_at": "2026-12-26T16:16:29+00:00"
+    },
+    "e3a1bd42b6788f7421831c7c6911dfad": {
+      "value": "{\"text\": \"Итоги года часто сводятся к обзорам гаджетов, но в архитектуре тоже есть прорывы. В 2026 году тренд на компактное жилье вышел на новый уровень автономности.\\n\\nИнженеры представили десятку лучших мини-домов года. Они не зависят от центральных сетей, умеют сами собирать дождевую воду и полностью обеспечивают себя солнечной энергией.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Это подборка старых обзоров за год без конкретного единого события или измеримого позитивного результата (просто дайджест архитектурных концептов).\"}",
+      "cached_at": "2026-12-26T16:16:39+00:00"
+    },
+    "fd8f6cb8e0a3f2e6a532d4a46985197e": {
+      "value": "{\"text\": \"Вышел open-source проект unity-cli-loop, который позволяет искусственному интеллекту управлять редактором Unity и запускать режим Play Mode через командную строку.\\n\\nИнструмент связывает языковые модели с движком для автоматизации рутинных задач разработки и тестирования. Код опубликован на GitHub по лицензии MIT для самостоятельной установки.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T16:16:42+00:00"
+    },
+    "6ce7b2c43ed1a0b9b270660a7108f02e": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 8, \"grammar\": 9}, \"reject_reason\": \"Проект имеет слишком узкую аудиторию для широкого медиа (интересен только разработчикам на Unity, использующим CLI и ИИ-агентов), слабая ценность для массового читателя.\"}",
+      "cached_at": "2026-12-26T16:16:46+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 489,
-      "estimated_minutes": 489
+      "runs": 490,
+      "estimated_minutes": 490
     }
   }
 }
