@@ -396,6 +396,155 @@
         "business_idea": 1
       },
       "note": "Разница между рубриками статистически незначительна — квоты сохранены"
+    },
+    {
+      "timestamp": "2026-12-26T20:17:02+00:00",
+      "summary": {
+        "generated_at": "2026-12-26T20:17:02+00:00",
+        "lookback_days": 7,
+        "rubrics": {
+          "business_idea": {
+            "posts": 5,
+            "views": 96,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0,
+            "shares": 0,
+            "total_engagement": 4.8,
+            "avg_engagement": 0.96
+          },
+          "good_news": {
+            "posts": 26,
+            "views": 69,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0,
+            "shares": 0,
+            "total_engagement": 3.4499999999999997,
+            "avg_engagement": 0.13
+          },
+          "ai_news": {
+            "posts": 25,
+            "views": 202,
+            "likes": 0,
+            "replies": 1,
+            "reposts": 0,
+            "quotes": 0,
+            "shares": 0,
+            "total_engagement": 13.1,
+            "avg_engagement": 0.52
+          },
+          "innovations": {
+            "posts": 26,
+            "views": 59,
+            "likes": 0,
+            "replies": 2,
+            "reposts": 0,
+            "quotes": 0,
+            "shares": 0,
+            "total_engagement": 8.95,
+            "avg_engagement": 0.34
+          }
+        },
+        "hours": {
+          "16:00": {
+            "posts": 6,
+            "total_engagement": 4.300000000000001,
+            "avg_engagement": 0.72
+          },
+          "18:00": {
+            "posts": 5,
+            "total_engagement": 4.75,
+            "avg_engagement": 0.95
+          },
+          "19:00": {
+            "posts": 5,
+            "total_engagement": 0.95,
+            "avg_engagement": 0.19
+          },
+          "20:00": {
+            "posts": 5,
+            "total_engagement": 0.30000000000000004,
+            "avg_engagement": 0.06
+          },
+          "21:00": {
+            "posts": 7,
+            "total_engagement": 1.7,
+            "avg_engagement": 0.24
+          },
+          "22:00": {
+            "posts": 6,
+            "total_engagement": 4.1,
+            "avg_engagement": 0.68
+          },
+          "07:00": {
+            "posts": 7,
+            "total_engagement": 2.45,
+            "avg_engagement": 0.35
+          },
+          "08:00": {
+            "posts": 3,
+            "total_engagement": 0.4,
+            "avg_engagement": 0.13
+          },
+          "09:00": {
+            "posts": 4,
+            "total_engagement": 1.05,
+            "avg_engagement": 0.26
+          },
+          "10:00": {
+            "posts": 5,
+            "total_engagement": 0.95,
+            "avg_engagement": 0.19
+          },
+          "11:00": {
+            "posts": 3,
+            "total_engagement": 1.65,
+            "avg_engagement": 0.55
+          },
+          "12:00": {
+            "posts": 4,
+            "total_engagement": 4.9,
+            "avg_engagement": 1.23
+          },
+          "13:00": {
+            "posts": 8,
+            "total_engagement": 1.3,
+            "avg_engagement": 0.16
+          },
+          "14:00": {
+            "posts": 5,
+            "total_engagement": 0.85,
+            "avg_engagement": 0.17
+          },
+          "15:00": {
+            "posts": 4,
+            "total_engagement": 0.30000000000000004,
+            "avg_engagement": 0.08
+          },
+          "17:00": {
+            "posts": 5,
+            "total_engagement": 0.35,
+            "avg_engagement": 0.07
+          }
+        },
+        "follower_delta": 2
+      },
+      "previous_quotas": {
+        "good_news": 7,
+        "innovations": 5,
+        "ai_news": 7,
+        "business_idea": 1
+      },
+      "new_quotas": {
+        "good_news": 7,
+        "innovations": 5,
+        "ai_news": 7,
+        "business_idea": 1
+      },
+      "note": "Разница между рубриками статистически незначительна — квоты сохранены"
     }
   ],
   "rubric_quotas": {
@@ -404,7 +553,7 @@
     "ai_news": 7,
     "business_idea": 1
   },
-  "last_weekly_adaptation": "2026-12-25T20:17:09+00:00",
+  "last_weekly_adaptation": "2026-12-26T20:17:02+00:00",
   "follower_history": [
     {
       "timestamp": "2026-12-21T20:16:31+00:00",
@@ -432,6 +581,10 @@
     },
     {
       "timestamp": "2026-12-25T23:51:29+00:00",
+      "followers_count": 2
+    },
+    {
+      "timestamp": "2026-12-26T20:17:02+00:00",
       "followers_count": 2
     }
   ]
