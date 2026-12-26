@@ -1,20 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-23T17:46:08+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 182 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-23T18:01:07+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 183 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-23T18:16:07+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2084,20 @@
       "component": "collector",
       "severity": "warning",
       "message": "Источник nature_news (Nature Journal) недоступен 55 раз(а) подряд: HTTP 503",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-26T00:16:05+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 402 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-26T00:16:07+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник nature_news (Nature Journal) недоступен 56 раз(а) подряд: HTTP 503",
       "details": {}
     }
   ]

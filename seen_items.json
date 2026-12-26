@@ -57511,6 +57511,52 @@
       "published_at": "2026-12-25T23:59:31+00:00",
       "fetched_at": "2026-12-26T00:01:08+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "9a61d1399a732d1a": {
+      "id": "9a61d1399a732d1a",
+      "source_id": "new_atlas",
+      "title": "Pill to treat radioactive poisoning passes first human trial",
+      "canonical_url": "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial",
+      "content_hash": "90218add4f134943dd110a6ff17a8f04",
+      "simhash": 2206783746089771049,
+      "tokens": [
+        "pill",
+        "treat",
+        "radioac",
+        "poisoni",
+        "passes",
+        "human",
+        "trial",
+        "septemb",
+        "1987",
+        "piece",
+        "discard",
+        "medical",
+        "equipme",
+        "brazili",
+        "city",
+        "goi",
+        "nia",
+        "dismant",
+        "resulti",
+        "100",
+        "000",
+        "people",
+        "being",
+        "screene",
+        "contami",
+        "continu",
+        "reading",
+        "categor",
+        "cancer",
+        "illness",
+        "conditi",
+        "body"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-26T00:03:00+00:00",
+      "fetched_at": "2026-12-26T00:16:03+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -59104,7 +59150,8 @@
     "https://twitter.com/_sholtodouglas/status/2136543791209455758": "4429a720b0546d32",
     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": "e39f0ab68677088d",
     "https://typesafe.ai/blog/jev-1-16": "1575af44d4379388",
-    "https://github.com/open-pencil/open-pencil": "cdddd2d200fcb8e7"
+    "https://github.com/open-pencil/open-pencil": "cdddd2d200fcb8e7",
+    "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial": "9a61d1399a732d1a"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60697,6 +60744,7 @@
     "f14950f7a9d2b04905ffdf9252465b59": "4429a720b0546d32",
     "9b55e36e7b166fa1bd457c66e48e64cf": "e39f0ab68677088d",
     "c3fcecdce45b3656d3d3a9076dc2831c": "1575af44d4379388",
-    "91539986c1216796ed69e18912f4e21d": "cdddd2d200fcb8e7"
+    "91539986c1216796ed69e18912f4e21d": "cdddd2d200fcb8e7",
+    "90218add4f134943dd110a6ff17a8f04": "9a61d1399a732d1a"
   }
 }
