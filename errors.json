@@ -1,27 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-24T20:31:04+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 290 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-24T20:46:05+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 291 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-24T21:01:03+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 292 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-24T21:16:00+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2095,6 +2074,27 @@
     },
     {
       "timestamp": "2026-12-26T13:46:08+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации e6676f55e44ca496: Контейнер 18103562201139099 завершился со статусом ERROR: ERROR",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-26T14:01:08+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 458 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-26T14:01:10+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник nature_news (Nature Journal) недоступен 112 раз(а) подряд: HTTP 503",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-26T14:01:11+00:00",
       "component": "threads_api",
       "severity": "error",
       "message": "Ошибка публикации e6676f55e44ca496: Контейнер 18103562201139099 завершился со статусом ERROR: ERROR",
