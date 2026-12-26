@@ -57889,6 +57889,71 @@
       "published_at": "2026-12-26T03:45:51+00:00",
       "fetched_at": "2026-12-26T03:46:00+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "0781734cefe3fa62": {
+      "id": "0781734cefe3fa62",
+      "source_id": "hacker_news_api",
+      "title": "Evil Attractor States in LLMs",
+      "canonical_url": "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "content_hash": "4b5242f73ed062a23553facfd5786349",
+      "simhash": 5894810507040522,
+      "tokens": [
+        "evil",
+        "attract",
+        "states",
+        "llms",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T23:17:07+00:00",
+      "fetched_at": "2026-12-26T04:01:04+00:00",
+      "status": "rejected:Слишком абстрактное обсуждение концепта на форуме без конкретного прикладного релиза или факта."
+    },
+    "bbd641b677527942": {
+      "id": "bbd641b677527942",
+      "source_id": "cleantechnica",
+      "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
+      "canonical_url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch",
+      "content_hash": "ba584eafbb68e06cca2ee207544a3a75",
+      "simhash": 15154456351545781421,
+      "tokens": [
+        "japan",
+        "china",
+        "automot",
+        "venture",
+        "sets",
+        "kei",
+        "car",
+        "2027",
+        "launch",
+        "launche",
+        "christm",
+        "day",
+        "chery",
+        "backed",
+        "emt",
+        "prepare",
+        "dedicat",
+        "electri",
+        "targets",
+        "gasolin",
+        "pricing",
+        "specifi",
+        "chosen",
+        "automob",
+        "tease",
+        "japanes",
+        "market"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-26T03:46:00+00:00",
+      "fetched_at": "2026-12-26T04:01:03+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -59493,7 +59558,9 @@
     "https://github.com/aannoo/hcom": "9cfece64f69b2976",
     "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight": "8be3bfbb23a3fd7f",
     "https://thelibre.news/a-proposal-for-a-new-kde-styling-system": "3b1f0a557c6700cf",
-    "https://habr.com/ru/articles/1125398": "5a7e7981756b655b"
+    "https://habr.com/ru/articles/1125398": "5a7e7981756b655b",
+    "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": "0781734cefe3fa62",
+    "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch": "bbd641b677527942"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -61097,6 +61164,8 @@
     "52f02039ea0fdb0b99e242f782851997": "9cfece64f69b2976",
     "ece1c8b670bb3d0ae140a3adea1401d0": "8be3bfbb23a3fd7f",
     "e54c02bacf74a9e48baf82a8dd9d2adb": "3b1f0a557c6700cf",
-    "b1e2adfc5a28cd4ac5b6b790d8c2e5a7": "5a7e7981756b655b"
+    "b1e2adfc5a28cd4ac5b6b790d8c2e5a7": "5a7e7981756b655b",
+    "4b5242f73ed062a23553facfd5786349": "0781734cefe3fa62",
+    "ba584eafbb68e06cca2ee207544a3a75": "bbd641b677527942"
   }
 }
