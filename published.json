@@ -1948,6 +1948,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "7a957e325228ba90",
+      "idempotency_key": "c7ab15c10ae752ee3c015de2",
+      "media_id": "17973009306218155",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhaJLQaFfhn",
+      "rubric": "good_news",
+      "title": "Собаки быстрее оправлялись от утраты, если рядом оставался кто-то из близких",
+      "text": "🌍 Хорошие новости\n\nПотеря друга тяжело переносится не только людьми, но и собаками. Ученые выяснили, что питомцы легче справляются с разлукой, если в доме остается еще одно привычное животное или близкий человек.\n\nВ таких условиях их психологическое состояние стабилизировалось быстрее, а стресс от расставания заметно снижался благодаря присутствию других членов семьи.\n\nИсточник: https://naked-science.ru/article/biology/dog-companions",
+      "source_url": "https://naked-science.ru/article/biology/dog-companions",
+      "source_name": "Naked Science",
+      "published_at": "2026-12-26T10:31:22+00:00",
+      "published_local_hour": 13,
+      "format_name": "fact_story",
+      "content_hash": "b8bf818353a4aae2a17f712e557b6399",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2393,6 +2413,12 @@
       "media_id": "18055798877827269",
       "published_at": "2026-12-26T09:46:30+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "c7ab15c10ae752ee3c015de2": {
+      "media_id": "17973009306218155",
+      "published_at": "2026-12-26T10:31:22+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
