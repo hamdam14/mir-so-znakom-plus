@@ -57557,6 +57557,34 @@
       "published_at": "2026-12-26T00:03:00+00:00",
       "fetched_at": "2026-12-26T00:16:03+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "76718a1739b8826f": {
+      "id": "76718a1739b8826f",
+      "source_id": "hacker_news_api",
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "canonical_url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "content_hash": "f292a0152c2d9f66a523222cff52dbc2",
+      "simhash": 577265090207325706,
+      "tokens": [
+        "ladybir",
+        "2026",
+        "alpha",
+        "passwor",
+        "manager",
+        "improve",
+        "among",
+        "others",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T14:05:26+00:00",
+      "fetched_at": "2026-12-26T00:31:55+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -59151,7 +59179,8 @@
     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": "e39f0ab68677088d",
     "https://typesafe.ai/blog/jev-1-16": "1575af44d4379388",
     "https://github.com/open-pencil/open-pencil": "cdddd2d200fcb8e7",
-    "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial": "9a61d1399a732d1a"
+    "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial": "9a61d1399a732d1a",
+    "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0": "76718a1739b8826f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60745,6 +60774,7 @@
     "9b55e36e7b166fa1bd457c66e48e64cf": "e39f0ab68677088d",
     "c3fcecdce45b3656d3d3a9076dc2831c": "1575af44d4379388",
     "91539986c1216796ed69e18912f4e21d": "cdddd2d200fcb8e7",
-    "90218add4f134943dd110a6ff17a8f04": "9a61d1399a732d1a"
+    "90218add4f134943dd110a6ff17a8f04": "9a61d1399a732d1a",
+    "f292a0152c2d9f66a523222cff52dbc2": "76718a1739b8826f"
   }
 }
