@@ -62948,6 +62948,34 @@
       "published_at": "2026-12-26T21:29:30+00:00",
       "fetched_at": "2026-12-26T21:31:08+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "85b0711a473f9467": {
+      "id": "85b0711a473f9467",
+      "source_id": "hacker_news_api",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "canonical_url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece",
+      "content_hash": "1cb0c070fbb426fd89f5c5ee160742ac",
+      "simhash": 5197173628070048897,
+      "tokens": [
+        "pebble",
+        "mosaic",
+        "found",
+        "school",
+        "aristot",
+        "taught",
+        "alexand",
+        "great",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T06:07:48+00:00",
+      "fetched_at": "2026-12-26T22:16:06+00:00",
+      "status": "rejected:Археологическая находка, не относится к технологиям или позитивным практическим новостям нашего профиля."
     }
   },
   "url_index": {
@@ -64677,7 +64705,8 @@
     "https://roughlyhere.com/": "a0e3f2217b465152",
     "https://github.com/r14dd/patent": "805d818b481a42a3",
     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": "1ac07dace14f211e",
-    "https://habr.com/ru/articles/1125556": "7c4980b4d0db376b"
+    "https://habr.com/ru/articles/1125556": "7c4980b4d0db376b",
+    "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece": "85b0711a473f9467"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66407,6 +66436,7 @@
     "eee005f2b4165dee574148ec9f69f1d5": "a0e3f2217b465152",
     "ef79c50211a7dc9fc0458db0e6e94cd2": "805d818b481a42a3",
     "27e3d72d2bc8ff990bd3496874d42aa4": "1ac07dace14f211e",
-    "6cc9248c16e6d7eceb8c1bcdfb58fb21": "7c4980b4d0db376b"
+    "6cc9248c16e6d7eceb8c1bcdfb58fb21": "7c4980b4d0db376b",
+    "1cb0c070fbb426fd89f5c5ee160742ac": "85b0711a473f9467"
   }
 }

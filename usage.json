@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45
-    },
     "2026-12-26": {
-      "llm_input_tokens": 193208,
+      "llm_requests": 165,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 31472,
-      "llm_requests": 164,
       "threads_read_calls": 156,
       "quota_pauses": 27,
-      "threads_publish_calls": 32
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28
+      "llm_input_tokens": 194022,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 31681
     },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
       "llm_requests": 180,
+      "llm_cache_hits": 0,
       "threads_read_calls": 177,
       "quota_pauses": 129,
-      "threads_publish_calls": 42
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160
     }
   },
   "llm_cache": {
@@ -3883,12 +3883,16 @@
     "ec51333fb29edc8e47f2e12ce85c82c7": {
       "value": "[\n  {\n    \"id\": \"c9bc4cebe5931218\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструмент для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f355bedb9a6b2e11\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Open-source проект для видеомонтажа с помощью ИИ\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-26T22:01:06+00:00"
+    },
+    "4853cdf57c79f5943cfd807fe23b8bdb": {
+      "value": "[\n  {\n    \"id\": \"85b0711a473f9467\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Археологическая находка, не относится к технологиям или позитивным практическим новостям нашего профиля.\"\n  },\n  {\n    \"id\": \"43b573c30aa22114\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T22:16:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 513,
-      "estimated_minutes": 513
+      "runs": 514,
+      "estimated_minutes": 514
     }
   }
 }
