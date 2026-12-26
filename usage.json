@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26
-    },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
       "llm_requests": 151,
       "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14
+      "threads_read_calls": 38
     },
-    "2026-12-26": {
-      "llm_output_tokens": 16963,
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
       "quota_pauses": 0,
-      "llm_requests": 90,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 104240,
-      "threads_read_calls": 62,
-      "threads_publish_calls": 26
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177
     },
     "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
       "llm_requests": 180,
       "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
       "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45
+      "threads_read_calls": 285
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100
+    },
+    "2026-12-26": {
+      "llm_requests": 91,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 17327,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 105206,
+      "threads_read_calls": 66
     }
   },
   "llm_cache": {
@@ -3531,12 +3531,16 @@
     "f5bd56b63f165678a603b925c49e9248": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-26\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"Исследователи протестировали 15 языковых моделей на задачах протоколирования рабочих встреч. Выяснилось, что результаты топовых систем заметно отличаются от попытки к попытке на одном и том же материале.\\n\\nРазделение говорящих по ролям повышает точность фиксации договоренностей, однако полностью избежать пропусков важной информации пока не удается ни одной из проверенных моделей.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 9\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2026-12-26T13:31:28+00:00"
+    },
+    "dc6a34ac0695b9b65f87d4aeadac5054": {
+      "value": "[\n  {\n    \"id\": \"2eb91cef96c596d7\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный проект для разработчиков и гиков (Home Assistant), мало интересен широкой аудитории Threads\"\n  },\n  {\n    \"id\": \"38647e9c224c7ac3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая техническая статья про ценообразование LLM и кэширование токенов, формат не подходит для массового позитивного медиа\"\n  },\n  {\n    \"id\": \"863fed6fe9020766\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Сугубо технический опенсорс-репозиторий для разработчиков, нет законченного продукта или новости для широкого читателя\"\n  }\n]",
+      "cached_at": "2026-12-26T14:16:15+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 481,
-      "estimated_minutes": 481
+      "runs": 482,
+      "estimated_minutes": 482
     }
   }
 }

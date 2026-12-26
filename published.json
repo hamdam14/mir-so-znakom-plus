@@ -2028,6 +2028,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "f5205f40a407459d",
+      "idempotency_key": "bb057bd9a1bd312235fba897",
+      "media_id": "18125885572965728",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhai8OpnDja",
+      "rubric": "innovations",
+      "title": "Giant solar rock makes twice its energy needs to power thousands of homes",
+      "text": "🚀 Инновации\n\nВ Тайване завершили строительство офиса энергетической компании Taipower, фасад которого полностью покрыт солнечными панелями. 2 270 фотоэлементов вырабатывают один миллион киловатт-часов в год — это вдвое больше, чем потребляет сам центр.\n\nИзлишки электричества здание отправляет напрямую в городскую сеть, фактически превращаясь в действующую мини-электростанцию.\n\nИсточник: https://newatlas.com/architecture/mvrdv-sun-rock-taipower-complete",
+      "source_url": "https://newatlas.com/architecture/mvrdv-sun-rock-taipower-complete/",
+      "source_name": "New Atlas",
+      "published_at": "2026-12-26T14:16:26+00:00",
+      "published_local_hour": 17,
+      "format_name": "future_shift",
+      "content_hash": "3b1e5796919ae0128f36796d6b7d0226",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2497,6 +2517,12 @@
       "media_id": "18382033414241402",
       "published_at": "2026-12-26T12:46:17+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "bb057bd9a1bd312235fba897": {
+      "media_id": "18125885572965728",
+      "published_at": "2026-12-26T14:16:26+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
