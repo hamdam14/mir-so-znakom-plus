@@ -4349,6 +4349,36 @@
       "event_date": "2026-12-26",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "f5205f40a407459d",
+      "idempotency_key": "bb057bd9a1bd312235fba897",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nВ Тайване завершили строительство офиса энергетической компании Taipower, фасад которого полностью покрыт солнечными панелями. 2 270 фотоэлементов вырабатывают один миллион киловатт-часов в год — это вдвое больше, чем потребляет сам центр.\n\nИзлишки электричества здание отправляет напрямую в городскую сеть, фактически превращаясь в действующую мини-электростанцию.\n\nИсточник: https://newatlas.com/architecture/mvrdv-sun-rock-taipower-complete",
+      "source_url": "https://newatlas.com/architecture/mvrdv-sun-rock-taipower-complete/",
+      "source_name": "New Atlas",
+      "source_item_id": "908d7ea97ed756cd",
+      "title": "Giant solar rock makes twice its energy needs to power thousands of homes",
+      "quality_score": 91.7,
+      "significance_score": 71.2,
+      "interest_score": 78.4,
+      "format_name": "future_shift",
+      "created_at": "2026-12-26T12:16:08+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "3b1e5796919ae0128f36796d6b7d0226",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Энергетика",
+      "event_date": "2026-12-26",
+      "editorial_score": 9.17,
+      "editorial_notes": ""
     }
   ]
 }
