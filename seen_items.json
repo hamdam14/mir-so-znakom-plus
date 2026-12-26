@@ -57635,6 +57635,33 @@
       "published_at": "2026-12-25T09:12:35+00:00",
       "fetched_at": "2026-12-26T01:16:25+00:00",
       "status": "rejected:слишком нишевая техническая тема (комплектующие для разъемов), малоинтересна широкой аудитории"
+    },
+    "8f783212da218f24": {
+      "id": "8f783212da218f24",
+      "source_id": "hacker_news_api",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "canonical_url": "https://washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss",
+      "content_hash": "d3357f19cb176f56e3192fb1047e0c60",
+      "simhash": 11108042649128302248,
+      "tokens": [
+        "astrona",
+        "conduct",
+        "christm",
+        "eve",
+        "spacewa",
+        "repair",
+        "iss",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T18:32:19+00:00",
+      "fetched_at": "2026-12-26T01:31:03+00:00",
+      "status": "rejected:Не подходит под тематику инноваций, ИИ или позитивных научно-технических новостей (обычная космическая рутина/ремонт МКС)"
     }
   },
   "url_index": {
@@ -59232,7 +59259,8 @@
     "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial": "9a61d1399a732d1a",
     "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0": "76718a1739b8826f",
     "https://austinhenley.com/blog/challengingprojects.html": "5f93a645d808e77c",
-    "https://github.com/1c3d1v3r/C-Portify": "78fff6c5f2547ab0"
+    "https://github.com/1c3d1v3r/C-Portify": "78fff6c5f2547ab0",
+    "https://washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss": "8f783212da218f24"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60829,6 +60857,7 @@
     "90218add4f134943dd110a6ff17a8f04": "9a61d1399a732d1a",
     "f292a0152c2d9f66a523222cff52dbc2": "76718a1739b8826f",
     "c8699697827d931e780cc7afc30e0a99": "5f93a645d808e77c",
-    "e67e5da33173baf5267a000219031642": "78fff6c5f2547ab0"
+    "e67e5da33173baf5267a000219031642": "78fff6c5f2547ab0",
+    "d3357f19cb176f56e3192fb1047e0c60": "8f783212da218f24"
   }
 }
