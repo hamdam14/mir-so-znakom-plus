@@ -58963,6 +58963,46 @@
       "published_at": "2026-12-26T09:37:37+00:00",
       "fetched_at": "2026-12-26T09:46:10+00:00",
       "status": "queued"
+    },
+    "0b68a6d95a19730b": {
+      "id": "0b68a6d95a19730b",
+      "source_id": "habr_business",
+      "title": "Приложение «VK Видео» скрытно появилось в AppStore под названием WatchFlow",
+      "canonical_url": "https://habr.com/ru/articles/1125428",
+      "content_hash": "d4c4b53246bad0d2bf7b2d80ae5db1cf",
+      "simhash": 1553764724528516168,
+      "tokens": [
+        "приложе",
+        "видео",
+        "скрытно",
+        "появило",
+        "appstor",
+        "названи",
+        "watchfl",
+        "вернули",
+        "помощью",
+        "замаски",
+        "опции",
+        "называе",
+        "скрыто",
+        "общего",
+        "поиска",
+        "чтобы",
+        "найти",
+        "пользов",
+        "apple",
+        "необход",
+        "ввести",
+        "поиске",
+        "социаль",
+        "сети",
+        "выбрать",
+        "там"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-26T09:47:08+00:00",
+      "fetched_at": "2026-12-26T10:01:06+00:00",
+      "status": "rejected:Обход модерации магазинов приложений и маскировка не соответствуют стандартам качества и позитивной повестки медиа."
     }
   },
   "url_index": {
@@ -60594,7 +60634,8 @@
     "https://habr.com/ru/articles/1125418": "7d4b76c38d845a79",
     "https://github.com/yohasebe/openai-chat-api-workflow": "adc760a59e6c4fca",
     "https://habr.com/ru/articles/1125426": "1341690ebe25a153",
-    "https://naked-science.ru/article/biology/dog-companions": "2ecc5db815d3370c"
+    "https://naked-science.ru/article/biology/dog-companions": "2ecc5db815d3370c",
+    "https://habr.com/ru/articles/1125428": "0b68a6d95a19730b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -62225,6 +62266,7 @@
     "f5760d9bed476c331ca946341fff4310": "7d4b76c38d845a79",
     "ed2dabd83fda711763fb4f6f3031aa7f": "adc760a59e6c4fca",
     "e247e2c5bc275d0464fa50c0624fc61f": "1341690ebe25a153",
-    "b8bf818353a4aae2a17f712e557b6399": "2ecc5db815d3370c"
+    "b8bf818353a4aae2a17f712e557b6399": "2ecc5db815d3370c",
+    "d4c4b53246bad0d2bf7b2d80ae5db1cf": "0b68a6d95a19730b"
   }
 }
