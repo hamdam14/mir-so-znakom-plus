@@ -1,0 +1,58 @@
+{
+  "posts": [
+    {
+      "id": "916b2894e7775e8c",
+      "idempotency_key": "a951b7db597608fabefdfc6d",
+      "media_id": "dry_916b2894e7775e8c",
+      "permalink": "https://www.threads.net/t/dry_916b2894e7775e8c",
+      "rubric": "business_idea",
+      "title": "Автопроверка карточек товаров на ошибки перед публикацией",
+      "text": "Бизнес-идея дня (гипотеза): валидатор карточек для продавцов на маркетплейсах.\nПроблема: опечатки, пустые поля и несоответствие требованиям режут показы.\nАудитория: начинающие селлеры и небольшие магазины.\nMVP: веб-форма загрузки CSV/таблицы + чек-лист правил и ИИ-подсказки по тексту.\nМонетизация: разовая оплата за пакет проверок или помесячный доступ.\nСложность: низкая — не нужен сложный бэкенд, важно проверить спрос у 10–15 продавцов.",
+      "source_url": null,
+      "source_name": "Редакция «Мир со знаком плюс»",
+      "published_at": "2026-12-21T12:13:38+00:00",
+      "published_local_hour": 15,
+      "format_name": "structured_hypothesis",
+      "content_hash": "c981814a628c247e0d52c1c977350f73",
+      "dry_run": true,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
+    },
+    {
+      "id": "e1725fb877132e18",
+      "idempotency_key": "e9b566934a445698124a6f7b",
+      "media_id": "dry_e1725fb877132e18",
+      "permalink": "https://www.threads.net/t/dry_e1725fb877132e18",
+      "rubric": "ai_news",
+      "title": "Open-source проект unslothai/unsloth: Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "text": "Популярный open-source инструмент Unsloth получил обновление с поддержкой локального обучения и запуска моделей вроде DeepSeek-V4.1, Qwen4 и FLUX. Он оптимизирует дообучение языковых и диффузионных моделей, существенно снижая требования к видеопамяти. Это отличный выбор для разработчиков и исследователей, которым нужно кастомизировать ИИ-модели прямо на своём железе без аренды дорогих облачных серверов.",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-21T13:05:12+00:00",
+      "published_local_hour": 16,
+      "format_name": "practical_takeaway",
+      "content_hash": "f6e596a2fff14b5901b2f757d5615eda",
+      "dry_run": true,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
+    }
+  ],
+  "idempotency_keys": {
+    "a951b7db597608fabefdfc6d": {
+      "media_id": "dry_916b2894e7775e8c",
+      "published_at": "2026-12-21T12:13:38+00:00",
+      "rubric": "business_idea",
+      "dry_run": true
+    },
+    "e9b566934a445698124a6f7b": {
+      "media_id": "dry_e1725fb877132e18",
+      "published_at": "2026-12-21T13:05:12+00:00",
+      "rubric": "ai_news",
+      "dry_run": true
+    }
+  }
+}

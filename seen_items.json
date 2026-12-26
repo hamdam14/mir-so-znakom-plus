@@ -57477,6 +57477,40 @@
       "published_at": "2026-12-25T19:15:02+00:00",
       "fetched_at": "2026-12-25T23:46:13+00:00",
       "status": "rejected:title_too_short"
+    },
+    "cdddd2d200fcb8e7": {
+      "id": "cdddd2d200fcb8e7",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект open-pencil/open-pencil: AI-native design editor. Open-source Figma alternative.",
+      "canonical_url": "https://github.com/open-pencil/open-pencil",
+      "content_hash": "91539986c1216796ed69e18912f4e21d",
+      "simhash": 4381645405098492744,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "pencil",
+        "native",
+        "design",
+        "editor",
+        "figma",
+        "alterna",
+        "репозит",
+        "github",
+        "11093",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "collabo"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T23:59:31+00:00",
+      "fetched_at": "2026-12-26T00:01:08+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -59069,7 +59103,8 @@
     "https://github.com/stubbi/openclaw-operator": "c897fb92ec1da87a",
     "https://twitter.com/_sholtodouglas/status/2136543791209455758": "4429a720b0546d32",
     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": "e39f0ab68677088d",
-    "https://typesafe.ai/blog/jev-1-16": "1575af44d4379388"
+    "https://typesafe.ai/blog/jev-1-16": "1575af44d4379388",
+    "https://github.com/open-pencil/open-pencil": "cdddd2d200fcb8e7"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60661,6 +60696,7 @@
     "7d62d5a2aa9e5ec81c288262f67aba4b": "c897fb92ec1da87a",
     "f14950f7a9d2b04905ffdf9252465b59": "4429a720b0546d32",
     "9b55e36e7b166fa1bd457c66e48e64cf": "e39f0ab68677088d",
-    "c3fcecdce45b3656d3d3a9076dc2831c": "1575af44d4379388"
+    "c3fcecdce45b3656d3d3a9076dc2831c": "1575af44d4379388",
+    "91539986c1216796ed69e18912f4e21d": "cdddd2d200fcb8e7"
   }
 }
