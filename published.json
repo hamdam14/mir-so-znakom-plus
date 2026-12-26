@@ -1968,6 +1968,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "c3f7ee1c93fa5c11",
+      "idempotency_key": "1fa4640f030e11bd9aaaa2f1",
+      "media_id": "17998249413112854",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhaOWGTILoN",
+      "rubric": "ai_news",
+      "title": "Open-source проект xixihhhh/hotclip: 免费开源的 AI 剪辑 / 直播切片工具:长视频、直播回放、播客一键切成爆款竖屏短视频,直发抖音/快手/B站/小红书/视频号——AI 找高光金句、弹幕热度进爆点判断、自动加字幕、横屏转竖屏,本地运行无水印不上传 | Free open-so",
+      "text": "🤖 Новости ИИ\n\nНа GitHub вышел hotclip — бесплатный open-source инструмент для локального видеомонтажа. Программа превращает длинные записи и подкасты в вертикальные ролики.\n\nИИ анализирует аудио, ищет яркие цитаты, накладывает субтитры и меняет формат без отправки файлов на внешние сервера. Проект доступен для Windows, macOS и Linux.\n\nИсточник: https://github.com/xixihhhh/hotclip",
+      "source_url": "https://github.com/xixihhhh/hotclip",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-26T11:16:28+00:00",
+      "published_local_hour": 14,
+      "format_name": "practical_takeaway",
+      "content_hash": "b7a664813acacc82a033ba389709e1b1",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2419,6 +2439,12 @@
       "media_id": "17973009306218155",
       "published_at": "2026-12-26T10:31:22+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "1fa4640f030e11bd9aaaa2f1": {
+      "media_id": "17998249413112854",
+      "published_at": "2026-12-26T11:16:28+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

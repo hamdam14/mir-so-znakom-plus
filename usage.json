@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177
-    },
     "2026-12-25": {
-      "llm_requests": 180,
       "llm_cache_hits": 6,
+      "llm_requests": 180,
       "llm_output_tokens": 38988,
-      "quota_pauses": 56,
       "llm_input_tokens": 238960,
       "threads_publish_calls": 45,
-      "threads_read_calls": 285
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85
+      "threads_read_calls": 285,
+      "quota_pauses": 56
     },
     "2026-12-21": {
-      "llm_requests": 151,
       "llm_cache_hits": 50,
+      "llm_requests": 151,
       "llm_output_tokens": 38160,
-      "quota_pauses": 33,
       "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "threads_read_calls": 38
+      "threads_read_calls": 38,
+      "quota_pauses": 33
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "quota_pauses": 0
     },
     "2026-12-23": {
-      "llm_requests": 259,
       "llm_cache_hits": 12,
+      "llm_requests": 259,
       "llm_output_tokens": 79590,
-      "quota_pauses": 466,
       "llm_input_tokens": 305685,
       "threads_publish_calls": 26,
-      "threads_read_calls": 100
+      "threads_read_calls": 100,
+      "quota_pauses": 466
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "quota_pauses": 129
     },
     "2026-12-26": {
-      "llm_requests": 66,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 12351,
-      "quota_pauses": 0,
-      "llm_input_tokens": 76730,
-      "threads_publish_calls": 18,
-      "threads_read_calls": 42
+      "llm_requests": 69,
+      "llm_output_tokens": 12835,
+      "llm_input_tokens": 79736,
+      "threads_publish_calls": 20,
+      "threads_read_calls": 46,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -3435,12 +3435,24 @@
     "4a71deb13267023fda19efe99075ce6f": {
       "value": "{\"text\": \"Раньше археологи считали ритуалы древних скотоводов Нубийской пустыни примитивными, но недавняя находка изменила это мнение.\\n\\nВ Судане раскопали древние захоронения трех коров, две из которых были беременными. Животных аккуратно уложили вокруг выложенного камнями круга возрастом несколько тысяч лет.\\n\\nУченые датировали находку периодом около 4000 лет назад.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 5, \"usefulness\": 3, \"naturalness\": 8}, \"reject_reason\": \"Археологическая находка древних захоронений скота не несет прямого позитивного результата для качества жизни, спасения природы или медицины, поэтому не подходит под строгие критерии рубрики хороших новостей.\"}",
       "cached_at": "2026-12-26T10:46:44+00:00"
+    },
+    "22357c812d9005931a93db985ccc3a05": {
+      "value": "[\n  {\n    \"id\": \"5ce953034c213355\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"bdaa321d364023b8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T11:16:11+00:00"
+    },
+    "5a72957a9f990b67e26f7c1c849a814b": {
+      "value": "{\"text\": \"Раньше красивый парад планет можно было пропустить из-за пасмурной погоды или отсутствия точного времени.\\n\\nСегодня ночью Луна, Юпитер и Марс выстроятся в яркую линию, которую будет отлично видно без телескопа.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 7}, \"reject_reason\": \"Событие носит познавательный или развлекательный характер без конкретного измеримого позитивного результата для общества (нет спасения, лечения или улучшения качества жизни), поэтому не проходит жесткий фильтр рубрики.\"}",
+      "cached_at": "2026-12-26T11:16:16+00:00"
+    },
+    "73b97098d34ef9086264f692985aaab1": {
+      "value": "{\"text\": \"Анализ работы языковых моделей показывает, что при генерации приложений они часто заимствуют фрагменты чужого кода из открытых источников.\\n\\nПроверка через прямые запросы к нейросетям показывает наличие множества заимствований и неоригинальных блоков в итоговых проектах.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Мелкая техническая статья-рассуждение без конкретного нового релиза инструментов.\"}",
+      "cached_at": "2026-12-26T11:16:17+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 469,
-      "estimated_minutes": 469
+      "runs": 470,
+      "estimated_minutes": 470
     }
   }
 }
