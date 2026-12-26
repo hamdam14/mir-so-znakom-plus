@@ -57611,6 +57611,30 @@
       "published_at": "2026-12-25T18:26:27+00:00",
       "fetched_at": "2026-12-26T01:01:11+00:00",
       "status": "rejected:Устаревшая подборка проектов от 2019 года, не является актуальной новостью."
+    },
+    "78fff6c5f2547ab0": {
+      "id": "78fff6c5f2547ab0",
+      "source_id": "hacker_news_api",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "canonical_url": "https://github.com/1c3d1v3r/C-Portify",
+      "content_hash": "e67e5da33173baf5267a000219031642",
+      "simhash": 1918837376802117122,
+      "tokens": [
+        "portify",
+        "usb",
+        "convers",
+        "kit",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "125",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T09:12:35+00:00",
+      "fetched_at": "2026-12-26T01:16:25+00:00",
+      "status": "rejected:слишком нишевая техническая тема (комплектующие для разъемов), малоинтересна широкой аудитории"
     }
   },
   "url_index": {
@@ -59207,7 +59231,8 @@
     "https://github.com/open-pencil/open-pencil": "cdddd2d200fcb8e7",
     "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial": "9a61d1399a732d1a",
     "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0": "76718a1739b8826f",
-    "https://austinhenley.com/blog/challengingprojects.html": "5f93a645d808e77c"
+    "https://austinhenley.com/blog/challengingprojects.html": "5f93a645d808e77c",
+    "https://github.com/1c3d1v3r/C-Portify": "78fff6c5f2547ab0"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60803,6 +60828,7 @@
     "91539986c1216796ed69e18912f4e21d": "cdddd2d200fcb8e7",
     "90218add4f134943dd110a6ff17a8f04": "9a61d1399a732d1a",
     "f292a0152c2d9f66a523222cff52dbc2": "76718a1739b8826f",
-    "c8699697827d931e780cc7afc30e0a99": "5f93a645d808e77c"
+    "c8699697827d931e780cc7afc30e0a99": "5f93a645d808e77c",
+    "e67e5da33173baf5267a000219031642": "78fff6c5f2547ab0"
   }
 }
