@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-26": {
-      "quota_pauses": 0,
-      "llm_requests": 31,
-      "llm_output_tokens": 5313,
-      "threads_publish_calls": 4,
-      "threads_read_calls": 12,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 35134
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285
     },
     "2026-12-24": {
-      "quota_pauses": 129,
       "llm_requests": 180,
-      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
       "threads_publish_calls": 42,
-      "threads_read_calls": 177,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 233310
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177
     },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-22": {
+    "2026-12-26": {
+      "llm_requests": 34,
+      "llm_input_tokens": 38743,
+      "threads_publish_calls": 4,
+      "llm_cache_hits": 0,
       "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275
+      "llm_output_tokens": 5859,
+      "threads_read_calls": 12
     },
     "2026-12-21": {
-      "quota_pauses": 33,
       "llm_requests": 151,
-      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "threads_read_calls": 38,
       "llm_cache_hits": 50,
-      "llm_input_tokens": 201798
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85
     }
   },
   "llm_cache": {
@@ -3295,12 +3295,24 @@
     "2f86e6cbb6b9f6c0356c95c4bb080cae": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Появление раннего репозитория с небольшим числом звезд на GitHub не является значимым новостным событием для широкой аудитории. Это описание существующего проекта без релиза, крупных обновлений или измеримых результатов.\"}",
       "cached_at": "2026-12-26T04:46:12+00:00"
+    },
+    "ffac73dc59e310e62be95620b701c945": {
+      "value": "[\n  {\n    \"id\": \"33366aa4f65998f4\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b8ed17c0001d4706\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактный заголовок и обсуждение без конкретного практического события или ценности для читателя\"\n  }\n]",
+      "cached_at": "2026-12-26T05:31:22+00:00"
+    },
+    "f8454b0e713476ea21c8f37a13e7d2fd": {
+      "value": "{\"text\": \"Исследователи из Anthropic отмечают, что новая модель Claude 5.6 страдает от избыточной осторожности. На практике алгоритм слишком буквально следует правилам безопасности и удаляет нужные данные, например белковые последовательности.\\n\\nЧтобы модель работала эффективно, приходится регулярно очищать её внутренние инструкции и проверять на избыточные ограничения.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T05:31:24+00:00"
+    },
+    "26668b6cbca40de5647d1708fea26aee": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Материал основан на частном мнении сотрудника компании (твит/заметка в блоге), а не на официальном релизе или подтвержденном запуске коммерческого продукта. Модель Claude 5.6 не выпускалась официально на момент публикации (дата в источнике помечена будущим временем или является тестовым упоминанием), из-за чего пост не проходит порог достоверности и актуальности для новостной рубрики.\"}",
+      "cached_at": "2026-12-26T05:31:28+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 446,
-      "estimated_minutes": 446
+      "runs": 447,
+      "estimated_minutes": 447
     }
   }
 }

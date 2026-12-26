@@ -58067,6 +58067,72 @@
       "published_at": "2026-12-26T04:44:53+00:00",
       "fetched_at": "2026-12-26T04:46:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "b8ed17c0001d4706": {
+      "id": "b8ed17c0001d4706",
+      "source_id": "hacker_news_api",
+      "title": "End of an Era",
+      "canonical_url": "https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "content_hash": "1b833de122ece13bfd3c5d5c35241b9d",
+      "simhash": 2177092770888996651,
+      "tokens": [
+        "end",
+        "era",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "170",
+        "коммент",
+        "176",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T21:29:57+00:00",
+      "fetched_at": "2026-12-26T05:31:16+00:00",
+      "status": "rejected:Слишком абстрактный заголовок и обсуждение без конкретного практического события или ценности для читателя"
+    },
+    "33366aa4f65998f4": {
+      "id": "33366aa4f65998f4",
+      "source_id": "simon_willison",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "canonical_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "content_hash": "55421e4f53461c67f4d98f21452238f9",
+      "simhash": 6130071699716979720,
+      "tokens": [
+        "quoting",
+        "sholto",
+        "douglas",
+        "anthrop",
+        "spiky",
+        "smartes",
+        "model",
+        "availab",
+        "also",
+        "too",
+        "paranoi",
+        "rules",
+        "laws",
+        "guardra",
+        "obsessi",
+        "single",
+        "greates",
+        "thing",
+        "holding",
+        "back",
+        "interna",
+        "product",
+        "see",
+        "pic",
+        "making",
+        "progres",
+        "haven",
+        "fixed",
+        "iss"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "fetched_at": "2026-12-26T05:31:16+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -59676,7 +59742,9 @@
     "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch": "bbd641b677527942",
     "https://newatlas.com/automotive/alpine-armoring-condort-pickup-truck": "7d0af49d52a79b6e",
     "https://entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-10-person-growth-team-for-your-one-person-business-manager-included-2": "d5faed055c175e64",
-    "https://github.com/dorylab/dory": "cb54a4232e5e14b3"
+    "https://github.com/dorylab/dory": "cb54a4232e5e14b3",
+    "https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era": "b8ed17c0001d4706",
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas": "33366aa4f65998f4"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -61285,6 +61353,8 @@
     "ba584eafbb68e06cca2ee207544a3a75": "bbd641b677527942",
     "d8fbb285b7ec6f855b32ba40a508af28": "7d0af49d52a79b6e",
     "51d8ddd262af0e38bd821f2aa222a000": "d5faed055c175e64",
-    "70ad7997116a8199a86cc1e51d7e9858": "cb54a4232e5e14b3"
+    "70ad7997116a8199a86cc1e51d7e9858": "cb54a4232e5e14b3",
+    "1b833de122ece13bfd3c5d5c35241b9d": "b8ed17c0001d4706",
+    "55421e4f53461c67f4d98f21452238f9": "33366aa4f65998f4"
   }
 }
