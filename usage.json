@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_requests": 180
-    },
-    "2026-12-26": {
-      "threads_read_calls": 156,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 30624,
-      "quota_pauses": 27,
-      "llm_input_tokens": 187387,
-      "threads_publish_calls": 32,
-      "llm_requests": 159
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_requests": 180
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_requests": 259
-    },
     "2026-12-22": {
+      "llm_requests": 81,
       "threads_read_calls": 85,
-      "llm_cache_hits": 274,
       "llm_output_tokens": 25930,
-      "quota_pauses": 0,
       "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "llm_requests": 81
+      "quota_pauses": 0,
+      "llm_cache_hits": 274
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6
+    },
+    "2026-12-26": {
+      "llm_requests": 162,
+      "threads_read_calls": 156,
+      "llm_output_tokens": 31159,
+      "llm_input_tokens": 191575,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0
     },
     "2026-12-21": {
+      "llm_requests": 151,
       "threads_read_calls": 38,
-      "llm_cache_hits": 50,
       "llm_output_tokens": 38160,
-      "quota_pauses": 33,
       "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
-      "llm_requests": 151
+      "quota_pauses": 33,
+      "llm_cache_hits": 50
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12
     }
   },
   "llm_cache": {
@@ -3863,12 +3863,24 @@
     "e8de512608bd547cd52d1bfa24c4d40e": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Разработчики часто тратят время на создание уже существующих утилит. Запустите сервис проверки кода на уникальность по базам open-source и патентов на базе инструмента r14dd/patent.\\n\\nМодель монетизации включает разовая оплату за аудит репозитория или ежемесячную подписку для проверки новых релизов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-26T21:16:17+00:00"
+    },
+    "1450f80471c7ee35d5d49ee91305ec48": {
+      "value": "[\n  {\n    \"id\": \"1ac07dace14f211e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о хакерских атаках и киберпреступности не соответствует позитивной направленности медиа.\"\n  },\n  {\n    \"id\": \"7c4980b4d0db376b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T21:31:12+00:00"
+    },
+    "f6a23cd27af757a1c609717af0986a17": {
+      "value": "{\"text\": \"Разработчик создал Telegram-бота для подбора серверов по B2B-остаткам дистрибьюторов. ИИ перестал заниматься арифметикой и выбором складских строк.\\n\\nНейросеть теперь только сопоставляет запрос со смыслом товаров, а точные остатки и расчеты выполняются стандартным кодом. Это убрало ошибки в спецификациях.\\n\\nПроект написан на FastAPI и PostgreSQL.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T21:31:14+00:00"
+    },
+    "9b867c3f2af242e325978a41f63a4aec": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал является личным опытом (кейсом/статьей на Хабре) разработчика, описывающим его внутренний проект, а не глобальным новостным событием (релизом продукта, официальным обновлением сервиса). Не подходит под формат коротких новостей.\"}",
+      "cached_at": "2026-12-26T21:31:16+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 510,
-      "estimated_minutes": 510
+      "runs": 511,
+      "estimated_minutes": 511
     }
   }
 }
