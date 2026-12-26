@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 157189,
-      "llm_cache_hits": 0,
-      "llm_requests": 136,
-      "quota_pauses": 27,
-      "llm_output_tokens": 26343,
-      "threads_read_calls": 73
-    },
     "2026-12-23": {
-      "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
       "llm_requests": 259,
-      "quota_pauses": 466,
+      "llm_cache_hits": 12,
       "llm_output_tokens": 79590,
-      "threads_read_calls": 100
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85
+      "quota_pauses": 466
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
       "llm_requests": 151,
-      "quota_pauses": 33,
+      "llm_cache_hits": 50,
       "llm_output_tokens": 38160,
-      "threads_read_calls": 38
+      "quota_pauses": 33
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 160415,
+      "threads_read_calls": 73,
+      "threads_publish_calls": 32,
+      "llm_requests": 139,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 26741,
+      "quota_pauses": 27
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129
     }
   },
   "llm_cache": {
@@ -3771,12 +3771,24 @@
     "2c137d669073c163d8b7f47df6a133a0": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"В Калифорнии 25 новых мощных ветрогенераторов на хребте Горганза заменили 161 устаревшую турбину. Современные агрегаты занимают меньше земли, но вырабатывают больше энергии за счет увеличенной высоты лопастей и высокого КПД.\\n\\nПроект уже полностью завершен и стабильно работает в реальной энергосистеме штата.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-26T19:31:15+00:00"
+    },
+    "ce66eb92bf174d25fea6d8f39871a83b": {
+      "value": "[\n  {\n    \"id\": \"d464933a3375fdd0\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Успешно пройдены первые клинические испытания на людях, требуются дальнейшие проверки\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T20:02:03+00:00"
+    },
+    "22869c24877a9738d104e3e5a19aa0f1": {
+      "value": "{\"text\": \"Инженеры успешно испытали первую таблетку для выведения радиоактивных металлов из организма на людях. Препарат безопасен в малых дозах, но до аптек еще далеко — впереди масштабные фазы клинических проверок.\\n\\nПервые тесты охватили 24 добровольца.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T20:02:05+00:00"
+    },
+    "58e40a4c479bb8a83e46f54110f15214": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Успешно прошли первые клинические испытания таблетки для выведения радиоактивных металлов из организма.\\n\\nПрепарат хорошо переносится добровольцами в ходе тестов на людях, однако впереди масштабные проверки безопасности.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T20:02:07+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 504,
-      "estimated_minutes": 504
+      "runs": 505,
+      "estimated_minutes": 505
     }
   }
 }

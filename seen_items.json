@@ -62358,6 +62358,35 @@
       "published_at": "2026-12-26T19:20:01+00:00",
       "fetched_at": "2026-12-26T19:31:06+00:00",
       "status": "queued"
+    },
+    "d464933a3375fdd0": {
+      "id": "d464933a3375fdd0",
+      "source_id": "hacker_news_api",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "canonical_url": "https://michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "content_hash": "4512ef5c1d99e60dda9f04672db64677",
+      "simhash": 5341322985371126566,
+      "tokens": [
+        "pill",
+        "designe",
+        "remove",
+        "radioac",
+        "metals",
+        "well",
+        "tolerat",
+        "human",
+        "trial",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T00:31:37+00:00",
+      "fetched_at": "2026-12-26T20:01:23+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -64073,7 +64102,8 @@
     "https://tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives": "4b71ffba2f111d81",
     "https://habr.com/ru/articles/1124916": "736da7b0f4d486bc",
     "https://habr.com/ru/articles/1125534": "cf2ef460d670e15c",
-    "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy": "475b717dab6690a0"
+    "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy": "475b717dab6690a0",
+    "https://michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial": "d464933a3375fdd0"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -65789,6 +65819,7 @@
     "7d374469876ed472e4eaf405df00b8d2": "4b71ffba2f111d81",
     "eb1db4a56974b361ae545a6ecc3334ec": "736da7b0f4d486bc",
     "4b6ef81c7ff028356314e8d6ea012113": "cf2ef460d670e15c",
-    "becb48c667fad8a215749770f37202d2": "475b717dab6690a0"
+    "becb48c667fad8a215749770f37202d2": "475b717dab6690a0",
+    "4512ef5c1d99e60dda9f04672db64677": "d464933a3375fdd0"
   }
 }
