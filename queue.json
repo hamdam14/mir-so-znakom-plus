@@ -4319,6 +4319,36 @@
       "event_date": "2026-12-26",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "5fb28049718cbdc8",
+      "idempotency_key": "2bfc5bb404227b8db88499da",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nВышло десктопное приложение Token Monitor с открытым исходным кодом. Оно отслеживает расходы токенов, лимиты и сессии более чем в 59 инструментах для кодинга, включая Claude Code и Cursor.\n\nДанные синхронизируются между устройствами по принципу local-first. Проект опубликован на GitHub.\n\nИсточник: https://github.com/Javis603/token-monitor",
+      "source_url": "https://github.com/Javis603/token-monitor",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "source_item_id": "1dc59ea4752bdb50",
+      "title": "Open-source проект Javis603/token-monitor: Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tool",
+      "quality_score": 88.3,
+      "significance_score": 64.2,
+      "interest_score": 76.8,
+      "format_name": "release_brief",
+      "created_at": "2026-12-26T11:46:17+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "0c7c8b4b03b8ecc5e58eebd71ef3bad1",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-26",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

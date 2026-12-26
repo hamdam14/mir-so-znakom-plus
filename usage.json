@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_output_tokens": 13048,
-      "llm_cache_hits": 0,
-      "llm_requests": 70,
-      "llm_input_tokens": 80612,
-      "quota_pauses": 0,
-      "threads_read_calls": 46,
-      "threads_publish_calls": 20
-    },
     "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
       "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
       "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 84271,
+      "llm_requests": 73,
+      "quota_pauses": 0,
+      "threads_publish_calls": 20,
+      "llm_output_tokens": 13574,
+      "threads_read_calls": 46,
+      "llm_cache_hits": 0
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
       "llm_input_tokens": 118275,
+      "llm_requests": 81,
       "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
       "threads_read_calls": 85,
-      "threads_publish_calls": 28
+      "llm_cache_hits": 274
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
       "llm_input_tokens": 305685,
+      "llm_requests": 259,
       "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
       "threads_read_calls": 100,
-      "threads_publish_calls": 26
+      "llm_cache_hits": 12
     },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
       "llm_input_tokens": 201798,
+      "llm_requests": 151,
       "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
       "threads_read_calls": 38,
-      "threads_publish_calls": 14
+      "llm_cache_hits": 50
     }
   },
   "llm_cache": {
@@ -3451,12 +3451,24 @@
     "201a5f5f03e4be5fa92684b5fd48daac": {
       "value": "[\n  {\n    \"id\": \"9da21fd9f52920ec\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"19a983762600cdc0\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальная аналитика цен на жилье в США, не соответствует тематике позитивных и научно-технологических новостей для широкой аудитории\"\n  }\n]",
       "cached_at": "2026-12-26T11:31:11+00:00"
+    },
+    "2ab7f9dc5db9104b1a0e46153466a018": {
+      "value": "[\n  {\n    \"id\": \"a186b9d581e19c3a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика поедания потомства саламандрами не соответствует позитивному профилю медиа.\"\n  },\n  {\n    \"id\": \"1dc59ea4752bdb50\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T11:46:13+00:00"
+    },
+    "7ba1d1de2393111bde213b4ad74506e6": {
+      "value": "{\"text\": \"Вышло локальное десктопное приложение Token Monitor с лицензией MIT. Оно отслеживает расходы токенов, лимиты и сессии более чем в 59 инструментах для кодинга, включая Claude Code и Cursor.\\n\\nДанные синхронизируются между устройствами по принципу local-first. Проект доступен на GitHub.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T11:46:15+00:00"
+    },
+    "29c0f1bc4a5f36cef2a56f996e93426e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышло десктопное приложение Token Monitor с открытым исходным кодом. Оно отслеживает расходы токенов, лимиты и сессии более чем в 59 инструментах для кодинга, включая Claude Code и Cursor.\\n\\nДанные синхронизируются между устройствами по принципу local-first. Проект опубликован на GitHub.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T11:46:17+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 471,
-      "estimated_minutes": 471
+      "runs": 472,
+      "estimated_minutes": 472
     }
   }
 }
