@@ -1,58 +1,58 @@
 {
   "daily": {
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14
+    },
     "2026-12-23": {
-      "llm_requests": 259,
       "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
       "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
       "threads_publish_calls": 26
     },
     "2026-12-24": {
-      "llm_requests": 180,
       "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
       "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
       "threads_publish_calls": 42
     },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14
-    },
-    "2026-12-26": {
-      "llm_requests": 122,
-      "llm_output_tokens": 23819,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_input_tokens": 141518,
-      "threads_read_calls": 66,
-      "threads_publish_calls": 28
-    },
     "2026-12-22": {
-      "llm_requests": 81,
       "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
       "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
       "threads_publish_calls": 28
     },
     "2026-12-25": {
-      "llm_requests": 180,
       "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
       "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
       "threads_publish_calls": 45
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 24181,
+      "threads_read_calls": 66,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_requests": 123,
+      "llm_input_tokens": 142560,
+      "threads_publish_calls": 28
     }
   },
   "llm_cache": {
@@ -3659,12 +3659,16 @@
     "e7e2ce2bcb59912b3653256c5eab60c7": {
       "value": "{\"text\": \"Вышла компактная модель Superintelligence 1 с 72,9 млн параметров, ориентированная на логические задачи.\\n\\nАрхитектура оптимизирована для локального запуска на обычных устройствах без обращения к облачным серверам.\\n\\nДоступна в репозитории проекта.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Низкая релевантность и недостаточно деталей о применимости\"}",
       "cached_at": "2026-12-26T17:31:19+00:00"
+    },
+    "0619a1a9bc18fac3ad49d08abe8bc071": {
+      "value": "[\n  {\n    \"id\": \"cc2c332b1020f011\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал содержит политические споры и негативный контекст, что не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"fe52ca111a3c769e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный кейс по SEO одного конкретного сайта, малоинтересный широкой аудитории.\"\n  },\n  {\n    \"id\": \"d6d29716e58cbab5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока ранний опенсорс-прототип.\",\n    \"reject_reason\": \"Техническая запись об открытии репозитория без масштабного прикладного прорыва для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-26T17:46:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 495,
-      "estimated_minutes": 495
+      "runs": 496,
+      "estimated_minutes": 496
     }
   }
 }
