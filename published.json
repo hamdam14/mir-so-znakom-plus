@@ -2048,6 +2048,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "df45ffad76cb561a",
+      "idempotency_key": "65710bbe5f51d4223ba141d9",
+      "media_id": "18040615691908776",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dha8skolqBz",
+      "rubric": "good_news",
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "text": "🌍 Хорошие новости\n\nРаньше проверка на рак кишечника ассоциировалась с неприятной колоноскопией, из-за которой многие откладывали визит к врачу.\n\nТеперь ученые обучили нейросеть находить скрытые признаки опухоли по обычному анализу кала. Новый метод на ранней стадии выявляет 90 процентов случаев по составу кишечных бактерий.\n\nИсточник: https://sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source_name": "ScienceDaily — Health & Medicine",
+      "published_at": "2026-12-26T18:01:28+00:00",
+      "published_local_hour": 21,
+      "format_name": "contrast_progress",
+      "content_hash": "b17ed94c0314be31c1fd65fd91512404",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2523,6 +2543,12 @@
       "media_id": "18125885572965728",
       "published_at": "2026-12-26T14:16:26+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "65710bbe5f51d4223ba141d9": {
+      "media_id": "18040615691908776",
+      "published_at": "2026-12-26T18:01:28+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }

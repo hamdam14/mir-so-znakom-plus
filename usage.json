@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26
-    },
     "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
       "llm_cache_hits": 0,
-      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
       "llm_input_tokens": 233310,
-      "threads_publish_calls": 42
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28
+      "llm_requests": 180,
+      "threads_read_calls": 177
     },
     "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
       "llm_cache_hits": 6,
-      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
       "llm_input_tokens": 238960,
-      "threads_publish_calls": 45
+      "llm_requests": 180,
+      "threads_read_calls": 285
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "threads_read_calls": 85
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "threads_read_calls": 38
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "threads_read_calls": 100
     },
     "2026-12-26": {
-      "llm_output_tokens": 24181,
-      "threads_read_calls": 66,
-      "quota_pauses": 0,
       "llm_cache_hits": 0,
-      "llm_requests": 123,
-      "llm_input_tokens": 142560,
-      "threads_publish_calls": 28
+      "threads_publish_calls": 30,
+      "llm_output_tokens": 25032,
+      "quota_pauses": 0,
+      "llm_input_tokens": 147576,
+      "llm_requests": 127,
+      "threads_read_calls": 70
     }
   },
   "llm_cache": {
@@ -3663,12 +3663,28 @@
     "0619a1a9bc18fac3ad49d08abe8bc071": {
       "value": "[\n  {\n    \"id\": \"cc2c332b1020f011\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал содержит политические споры и негативный контекст, что не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"fe52ca111a3c769e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный кейс по SEO одного конкретного сайта, малоинтересный широкой аудитории.\"\n  },\n  {\n    \"id\": \"d6d29716e58cbab5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока ранний опенсорс-прототип.\",\n    \"reject_reason\": \"Техническая запись об открытии репозитория без масштабного прикладного прорыва для широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-26T17:46:13+00:00"
+    },
+    "0e210988ebb71ace01fc446db5bea9f0": {
+      "value": "[\n  {\n    \"id\": \"90f3f0ee8ffc64a1\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"метод пока исследуется, требуется клиническое внедрение\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8b74975751d20728\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"33aa45eefce40fea\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"технический репозиторий для разработчиков, слишком узкий интерес для широкой аудитории\"\n  }\n]",
+      "cached_at": "2026-12-26T18:01:13+00:00"
+    },
+    "e850dc0917082c6806cd292e01dcb5c0": {
+      "value": "{\"text\": \"Раньше проверка на рак кишечника ассоциировалась только с неприятной колоноскопией, из-за которой многие откладывали визит к врачу.\\n\\nТеперь ученые обучили нейросеть находить скрытые признаки опухоли по обычному анализу кала. Метод уже выявляет 90 процентов случаев на ранней стадии по составу кишечных бактерий.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:01:14+00:00"
+    },
+    "92c78ee256afb2c6909fd1547f0c1350": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Раньше проверка на рак кишечника ассоциировалась с неприятной колоноскопией, из-за которой многие откладывали визит к врачу.\\n\\nТеперь ученые обучили нейросеть находить скрытые признаки опухоли по обычному анализу кала. Новый метод на ранней стадии выявляет 90 процентов случаев по составу кишечных бактерий.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T18:01:16+00:00"
+    },
+    "bfc34978585fde0e45821d307bc1524b": {
+      "value": "{\"text\": \"Раньше арктический лед считали безживенной пустыней, которая не способна поддерживать сложную биомассу в долгую полярную ночь.\\n\\nУченые выяснили, что толща льда скрывает масштабную экосистему из мелких морских животных. Оказалось, лед работает как надежное укрытие и зимний питомник для десятков видов организмов.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Это чисто научное открытие об экосистеме, здесь нет конкретного измеримого положительного результата для человечества или природы (никто ничего не спас и не восстановил, просто уточнили данные). Низкая оценка relevance/usefulness.\"}",
+      "cached_at": "2026-12-26T18:01:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 496,
-      "estimated_minutes": 496
+      "runs": 497,
+      "estimated_minutes": 497
     }
   }
 }

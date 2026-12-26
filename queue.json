@@ -4409,6 +4409,36 @@
       "event_date": "2026-12-26",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "df45ffad76cb561a",
+      "idempotency_key": "65710bbe5f51d4223ba141d9",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nРаньше проверка на рак кишечника ассоциировалась с неприятной колоноскопией, из-за которой многие откладывали визит к врачу.\n\nТеперь ученые обучили нейросеть находить скрытые признаки опухоли по обычному анализу кала. Новый метод на ранней стадии выявляет 90 процентов случаев по составу кишечных бактерий.\n\nИсточник: https://sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "source_name": "ScienceDaily — Health & Medicine",
+      "source_item_id": "90f3f0ee8ffc64a1",
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "quality_score": 93.3,
+      "significance_score": 80.6,
+      "interest_score": 85.4,
+      "format_name": "contrast_progress",
+      "created_at": "2026-12-26T18:01:16+00:00",
+      "status": "published",
+      "creation_id": "18103612136139099",
+      "published_media_id": "18040615691908776",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dha8skolqBz",
+      "published_at": "2026-12-26T18:01:28+00:00",
+      "content_hash": "b17ed94c0314be31c1fd65fd91512404",
+      "attempts": 1,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Медицина",
+      "event_date": "2026-12-26",
+      "editorial_score": 9.33,
+      "editorial_notes": ""
     }
   ]
 }
