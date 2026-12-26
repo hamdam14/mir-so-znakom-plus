@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-26": {
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 17667,
-      "llm_input_tokens": 106727,
-      "quota_pauses": 0,
-      "threads_read_calls": 66,
-      "llm_cache_hits": 0,
-      "llm_requests": 93
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798
     },
     "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
       "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
       "llm_cache_hits": 6,
-      "llm_requests": 180
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960
     },
     "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
       "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
       "llm_cache_hits": 274,
-      "llm_requests": 81
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_requests": 180
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275
     },
     "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
       "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
       "llm_cache_hits": 12,
-      "llm_requests": 259
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685
     },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_requests": 151
+    "2026-12-26": {
+      "threads_read_calls": 66,
+      "llm_output_tokens": 17782,
+      "llm_requests": 94,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 107404
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310
     }
   },
   "llm_cache": {
@@ -3543,12 +3543,16 @@
     "c5cea0d59f29cfd61fe68d393dbcf362": {
       "value": "[\n  {\n    \"id\": \"f1671ea6174eb1f5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Технический релиз/обновление открытого репозитория для узких специалистов, малоинтересно широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-26T14:46:09+00:00"
+    },
+    "b16cac5480103b107cbe64d540ad8b84": {
+      "value": "[\n  {\n    \"id\": \"0701224a9d9b0671\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"требуется консультация врача, результаты основаны на обзоре предыдущих данных\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T14:52:31+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 484,
-      "estimated_minutes": 484
+      "runs": 485,
+      "estimated_minutes": 485
     }
   }
 }

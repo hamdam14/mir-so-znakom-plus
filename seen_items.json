@@ -60464,6 +60464,45 @@
       "published_at": "2026-12-26T14:45:43+00:00",
       "fetched_at": "2026-12-26T14:46:05+00:00",
       "status": "rejected:Технический релиз/обновление открытого репозитория для узких специалистов, малоинтересно широкой аудитории."
+    },
+    "0701224a9d9b0671": {
+      "id": "0701224a9d9b0671",
+      "source_id": "goodnewsnetwork",
+      "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
+      "canonical_url": "https://goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says",
+      "content_hash": "354cc6ef025d87ecc6ea5fe0a67d203f",
+      "simhash": 17621223951926228159,
+      "tokens": [
+        "eating",
+        "hard",
+        "cheeses",
+        "good",
+        "heart",
+        "moderat",
+        "amounts",
+        "cheese",
+        "bad",
+        "accordi",
+        "researc",
+        "contrar",
+        "analysi",
+        "shows",
+        "part",
+        "healthy",
+        "diet",
+        "some",
+        "people",
+        "avoid",
+        "high",
+        "calorie",
+        "contain",
+        "saturat",
+        "fats"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-26T14:51:38+00:00",
+      "fetched_at": "2026-12-26T14:52:26+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -62130,7 +62169,8 @@
     "https://github.com/rlaope/oh-my-hermes": "863fed6fe9020766",
     "https://habr.com/ru/articles/1124482": "975c75c5dbcb5455",
     "https://habr.com/ru/articles/1125484": "0aeeed82603c981c",
-    "https://github.com/smartloli/EFAK": "f1671ea6174eb1f5"
+    "https://github.com/smartloli/EFAK": "f1671ea6174eb1f5",
+    "https://goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says": "0701224a9d9b0671"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -63796,6 +63836,7 @@
     "7f64c8b4d753154c05beb339ed830b39": "863fed6fe9020766",
     "2f363b661e7f00511a8eb402ba2c8fbf": "975c75c5dbcb5455",
     "66cd356e5d97ab519901d0efffeef133": "0aeeed82603c981c",
-    "180566740110243a6e4c545fa2852461": "f1671ea6174eb1f5"
+    "180566740110243a6e4c545fa2852461": "f1671ea6174eb1f5",
+    "354cc6ef025d87ecc6ea5fe0a67d203f": "0701224a9d9b0671"
   }
 }
