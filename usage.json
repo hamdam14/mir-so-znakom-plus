@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26
-    },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
       "quota_pauses": 33,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
       "llm_cache_hits": 50,
-      "threads_publish_calls": 14
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
     },
     "2026-12-26": {
-      "llm_input_tokens": 12702,
-      "threads_read_calls": 0,
       "quota_pauses": 0,
-      "llm_requests": 12,
-      "llm_output_tokens": 1808,
+      "threads_read_calls": 0,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 0
+      "threads_publish_calls": 0,
+      "llm_output_tokens": 2885,
+      "llm_input_tokens": 19711,
+      "llm_requests": 17
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -3219,12 +3219,32 @@
     "edc7dbe8cb0970198f7f3c9e74fafda1": {
       "value": "[\n  {\n    \"id\": \"8f783212da218f24\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Не подходит под тематику инноваций, ИИ или позитивных научно-технических новостей (обычная космическая рутина/ремонт МКС)\"\n  }\n]",
       "cached_at": "2026-12-26T01:31:07+00:00"
+    },
+    "4d34cedae57d76b7f26d178e5fe5b107": {
+      "value": "[\n  {\n    \"id\": \"f9b27f0afd379fb7\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычный релиз почтового клиента без уникального научного или социального прорыва, не подходит по профилю.\"\n  },\n  {\n    \"id\": \"c5304e749e2e665e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9cfece64f69b2976\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент для разработчиков и энтузиастов ИИ\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T02:16:10+00:00"
+    },
+    "f1b52c826d87aefd65427cfd2ca090ed": {
+      "value": "{\"text\": \"Вышел Genoffice — бесплатный open-source офис с открытым кодом под лицензией Apache-2.0. Он включает редакторы документов, таблиц, презентаций и PDF с встроенным ИИ-агентом.\\n\\nИнструмент позволяет редакторам кода вроде Cursor или Claude Code создавать и менять реальные файлы .docx, .xlsx и .pptx локально. Нужен собственный ключ API, доступна версия под macOS, Windows и Linux.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T02:16:15+00:00"
+    },
+    "6832e0f437ed6baf1cc256eb34d1f20f": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел Genoffice — бесплатный open-source офис под лицензией Apache-2.0. Он включает редакторы документов, таблиц, презентаций и PDF со встроенным ИИ-агентом.\\n\\nИнструмент позволяет редакторам кода вроде Cursor или Claude Code создавать и менять реальные файлы .docx, .xlsx и .pptx локально. Нужен собственный ключ API, доступны версии для macOS, Windows и Linux.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T02:16:18+00:00"
+    },
+    "ec520bbda943948b544f158c52e58054": {
+      "value": "{\n  \"title\": \"Инфраструктура для терминальных агентов\",\n  \"text\": \"Разработчики активно тестируют утилиты для связи автономных агентов между терминалами, такие как проект hcom на Rust. Это меняет подход к управлению сложными техническими процессами.\\n\\nМожно предложить услугу по настройке и безопасному мониторингу межтерминальных сетей для студий автоматизации. Доход идет от разового внедрения и техподдержки.\\n\\nГлавный риск — сложность отладки сбоев в многоагентных цепочках.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-26T02:16:21+00:00"
+    },
+    "ae21c58104a08fe2679fb74c312d9cc9": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Появился инструмент hcom на Rust для обмена сообщениями и запуска автономных ИИ-агентов между терминалами.\\n\\nБизнес-идея: агентства могут оказывать услуги по настройке таких межтерминальных сетей для студий разработки. Монетизация идет за счет разового внедрения систем и дальнейшей технической поддержки.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T02:16:23+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 433,
-      "estimated_minutes": 433
+      "runs": 434,
+      "estimated_minutes": 434
     }
   }
 }
