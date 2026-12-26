@@ -4139,6 +4139,36 @@
       "event_date": "2026-12-25",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "a361b457c71c13ef",
+      "idempotency_key": "bc66b1721218de273e63f8b0",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nВ Индии нашли останки древнего парнокопытного возрастом 48 миллионов лет, которое весило всего несколько сотен граммов. Ученые изучили зубы миниатюрного зверя и выяснили, что он был ближе к европейским и американским видам, чем к азиатским.\n\nСейчас палеонтологи продолжают анализ находок, чтобы точнее восстановить маршруты миграции этих животных по древним континентам.\n\nИсточник: https://naked-science.ru/article/paleontology/v-indii-odnogo-iz-samyh",
+      "source_url": "https://naked-science.ru/article/paleontology/v-indii-odnogo-iz-samyh",
+      "source_name": "Naked Science",
+      "source_item_id": "0ef01c78d9edc1a1",
+      "title": "В Индии нашли окаменелости одного из самых маленьких парнокопытных в истории",
+      "quality_score": 88.3,
+      "significance_score": 63.1,
+      "interest_score": 70.8,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-26T07:16:20+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "b90acf1d8f1eb506518be32eb73ade21",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Наука",
+      "event_date": "2026-12-26",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

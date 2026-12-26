@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "quota_pauses": 466
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 38743,
-      "threads_read_calls": 20,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 5859,
-      "threads_publish_calls": 8,
-      "llm_requests": 34,
-      "quota_pauses": 0
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "quota_pauses": 0
-    },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
       "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
       "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "quota_pauses": 56
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "quota_pauses": 129
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
       "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
       "llm_requests": 151,
-      "quota_pauses": 33
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 6469,
+      "llm_cache_hits": 0,
+      "llm_requests": 37,
+      "threads_read_calls": 20,
+      "threads_publish_calls": 8,
+      "quota_pauses": 0,
+      "llm_input_tokens": 42360
     }
   },
   "llm_cache": {
@@ -3307,12 +3307,24 @@
     "26668b6cbca40de5647d1708fea26aee": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Материал основан на частном мнении сотрудника компании (твит/заметка в блоге), а не на официальном релизе или подтвержденном запуске коммерческого продукта. Модель Claude 5.6 не выпускалась официально на момент публикации (дата в источнике помечена будущим временем или является тестовым упоминанием), из-за чего пост не проходит порог достоверности и актуальности для новостной рубрики.\"}",
       "cached_at": "2026-12-26T05:31:28+00:00"
+    },
+    "a986d1d1b67e0cb52d06b7ff97e9b2e0": {
+      "value": "[\n  {\n    \"id\": \"0ef01c78d9edc1a1\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"38cdeb6ea26b9c6f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективная колонка/мнение, а не новость о реальном технологическом достижении.\"\n  }\n]",
+      "cached_at": "2026-12-26T07:16:14+00:00"
+    },
+    "709697a2fc23cb99324ec20e7135ed11": {
+      "value": "{\"text\": \"В Индии нашли останки древнего парнокопытного возрастом 48 миллионов лет, которое весило всего несколько сотен граммов.\\n\\nУченые изучили зубы миниатюрного зверя и выяснили, что он удивительным образом был ближе к европейским и американским видам, чем к азиатским.\\n\\nСейчас палеонтологи продолжают анализ находок, чтобы восстановить точные маршруты миграции этих животных по древним континентам.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"useful\": 5, \"naturalness\": 9}, \"reject_reason\": \"Тема относится к палеонтологии, а не к инновациям, инженерии или медицине из рубрики.\"}",
+      "cached_at": "2026-12-26T07:16:18+00:00"
+    },
+    "59ef9abd4a930cabf71f9d445b1e1e0c": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"В Индии нашли останки древнего парнокопытного возрастом 48 миллионов лет, которое весило всего несколько сотен граммов. Ученые изучили зубы миниатюрного зверя и выяснили, что он был ближе к европейским и американским видам, чем к азиатским.\\n\\nСейчас палеонтологи продолжают анализ находок, чтобы точнее восстановить маршруты миграции этих животных по древним континентам.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T07:16:20+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 453,
-      "estimated_minutes": 453
+      "runs": 454,
+      "estimated_minutes": 454
     }
   }
 }
