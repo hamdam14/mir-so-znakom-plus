@@ -1,58 +1,58 @@
 {
   "daily": {
     "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_requests": 148,
-      "quota_pauses": 27,
-      "llm_output_tokens": 28319,
+      "llm_input_tokens": 180263,
       "threads_read_calls": 156,
-      "llm_input_tokens": 171436,
-      "llm_cache_hits": 0
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6
+      "llm_requests": 154,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 29489,
+      "threads_publish_calls": 32
     },
     "2026-12-24": {
-      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
       "llm_requests": 180,
       "quota_pauses": 129,
+      "llm_cache_hits": 0,
       "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0
+      "threads_publish_calls": 42
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45
     }
   },
   "llm_cache": {
@@ -3819,12 +3819,36 @@
     "5eab6acade0220de44e3dfa1851cdb7d": {
       "value": "[\n  {\n    \"id\": \"b57f0a87dbfbfc0c\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это технический инструмент для разработчиков (панель управления API-аккаунтами), не представляющий интереса для широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-26T20:46:09+00:00"
+    },
+    "0009e899d2c409566af0b48d0da862ac": {
+      "value": "[\n  {\n    \"id\": \"04d0bda86dd822b2\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"da2344e34c9a1b7f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Техническая статья для узких специалистов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3db9265428fb8760\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T21:01:12+00:00"
+    },
+    "848ee9ae191eb5e75efdc827e797974f": {
+      "value": "{\"text\": \"ИИ-агенты вызывают много споров среди разработчиков, но исторически технологии вроде компиляторов не уничтожали программирование, а лишь поднимали порог абстракции. Новые инструменты берут на себя рутину написания кода, но проектирование систем и архитектуры по-прежнему требуют участия инженера.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Статья является мнением автора (колонка/эссе) на Хабре, а не новостью о релизе конкретной модели или инструмента.\"}",
+      "cached_at": "2026-12-26T21:01:14+00:00"
+    },
+    "b4ddd74307765af8bc270361ff8a5656": {
+      "value": "{\"title\": \"Верификация архитектуры кода агентов\", \"text\": \"Автономные агенты генерируют огромные массивы кода, увеличивая технический долг команд разработки. Возникает ниша независимого аудита и рефакторинга архитектуры для компаний, внедряющих ИИ-инструменты.\\n\\nПродукт: сервисный пакет по проверке кода, написанного агентами. Клиенты: IT-отделы среднего бизнеса. Доход от разовых контрактов на аудит.\\n\\nГлавный риск — высокая скорость изменения инструментов разработки, требующая постоянного обновления экспертизы инженеров.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T21:01:16+00:00"
+    },
+    "d007be1919091186bb2ea71065c5ecb5": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 6, \"interest\": 5, \"usefulness\": 6, \"naturalness\": 5, \"grammar\": 8}, \"reject_reason\": \"Исходный материал является авторской колонкой-рассуждением на Хабре о судьбе профессии программиста, а не подтвержденным рыночным запуском или бизнес-кейсом. Идея аудита кода ИИ основана на умозаключении, а не на реальном прецеденте.\"}",
+      "cached_at": "2026-12-26T21:01:18+00:00"
+    },
+    "2ff77dd333d0952c7a21783897223664": {
+      "value": "{\"title\": \"Инструменты для обратного проектирования ПО\", \"text\": \"На фоне роста популярности открытых расширений для анализа бинарного кода через протоколы Model Context Protocol формируется спрос на специализированные плагины для инженеров по безопасности.\\n\\nМожно запустить узкоспециализированное агентство по настройке и кастомизации таких сред для IT-компаний. Доход идет от разовой интеграции сложных инструментов аудита кода и последующей техподдержки.\\n\\nГлавный риск заключается в дефиците квалифицированных инженеров с глубоким знанием реверс-инжиниринга.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T21:01:20+00:00"
+    },
+    "f12dbeb98c2e8c947864d3a67a7bfd26": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик описывает слишком абстрактное предположение о рынке («формируется спрос», «можно запустить агентство»), вместо конкретной бизнес-модели подтвержденного спроса на основе репозитория инструментов для обратной разработки.\"}",
+      "cached_at": "2026-12-26T21:01:22+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 508,
-      "estimated_minutes": 508
+      "runs": 509,
+      "estimated_minutes": 509
     }
   }
 }
