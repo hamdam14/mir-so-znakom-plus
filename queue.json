@@ -4589,6 +4589,36 @@
       "event_date": "2026-12-26",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "c5f1ef2884193153",
+      "idempotency_key": "237db777fc864b98f362c273",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nВ Университете Висконсина расширили программу бесплатного обучения для студентов из семей с доходом до 100 тысяч долларов в год.\n\nС момента запуска в 2018 году эта инициатива уже полностью покрыла расходы на учебу для 8462 учащихся штата.\n\nИсточник: https://goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free",
+      "source_url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+      "source_name": "Good News Network",
+      "source_item_id": "29b69a2aa9685825",
+      "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+      "quality_score": 88.3,
+      "significance_score": 77.0,
+      "interest_score": 83.6,
+      "format_name": "human_impact",
+      "created_at": "2026-12-26T20:16:15+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "4b3c568f9f862623deda31793f998e31",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Образование",
+      "event_date": "2026-12-26",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
