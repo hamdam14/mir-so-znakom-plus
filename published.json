@@ -1868,6 +1868,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "9b038b03cde993eb",
+      "idempotency_key": "61efb4a336c7525a1c37b8c9",
+      "media_id": "18135085345880529",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhZvbnpFrY_",
+      "rubric": "innovations",
+      "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
+      "text": "🚀 Инновации\n\nСовместное предприятие EMT при поддержке автоконцерна Chery анонсировало выпуск компактного электромобиля формата кей-кар для рынка Японии.\n\nПроект нацелен на конкуренцию с бензиновыми машинами в ценовом сегменте. Старт продаж намечен на весну 2027 года.\n\nИсточник: https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch",
+      "source_url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
+      "source_name": "CleanTechnica",
+      "published_at": "2026-12-26T06:46:19+00:00",
+      "published_local_hour": 9,
+      "format_name": "future_shift",
+      "content_hash": "ba584eafbb68e06cca2ee207544a3a75",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2289,6 +2309,12 @@
       "media_id": "17911811883656017",
       "published_at": "2026-12-26T06:01:22+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "61efb4a336c7525a1c37b8c9": {
+      "media_id": "18135085345880529",
+      "published_at": "2026-12-26T06:46:19+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
