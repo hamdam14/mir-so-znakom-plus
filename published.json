@@ -1908,6 +1908,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "e08a9a5ac5e94e85",
+      "idempotency_key": "7346af9642b85a449380a123",
+      "media_id": "17937074883161302",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhZ-5b1FRds",
+      "rubric": "ai_news",
+      "title": "Open-source проект sansan0/TrendRadar: ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，",
+      "text": "🤖 Новости ИИ\n\nНа GitHub вышел проект TrendRadar с открытым исходным кодом. Это инструмент для мониторинга трендов и анализа общественного мнения, который собирает данные из RSS, с веб-страниц и платформ через MCP-архитектуру.\n\nСистема фильтрует информацию по ключевым словам с помощью ИИ, переводит материалы и готовит краткие сводки. Готовые отчеты отправляются в Telegram, Slack, на почту и в мессенджеры.\n\nИсточник: https://github.com/sansan0/TrendRadar",
+      "source_url": "https://github.com/sansan0/TrendRadar",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-26T09:01:28+00:00",
+      "published_local_hour": 12,
+      "format_name": "workflow_change",
+      "content_hash": "c92bfaeae046ad98abaea87b5fcb13eb",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2341,6 +2361,12 @@
       "media_id": "18099626339690879",
       "published_at": "2026-12-26T08:16:34+00:00",
       "rubric": "business_idea",
+      "dry_run": false
+    },
+    "7346af9642b85a449380a123": {
+      "media_id": "17937074883161302",
+      "published_at": "2026-12-26T09:01:28+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

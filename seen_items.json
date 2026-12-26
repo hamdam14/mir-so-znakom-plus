@@ -58637,6 +58637,48 @@
       "published_at": "2026-12-26T08:37:32+00:00",
       "fetched_at": "2026-12-26T08:46:04+00:00",
       "status": "rejected_topic_saturation"
+    },
+    "fa204d225fd8f593": {
+      "id": "fa204d225fd8f593",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект sansan0/TrendRadar: ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，",
+      "canonical_url": "https://github.com/sansan0/TrendRadar",
+      "content_hash": "c92bfaeae046ad98abaea87b5fcb13eb",
+      "simhash": 2650676182184707852,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "sansan0",
+        "trendra",
+        "driven",
+        "public",
+        "opinion",
+        "trend",
+        "monitor",
+        "multi",
+        "platfor",
+        "aggrega",
+        "rss",
+        "web",
+        "search",
+        "mcp",
+        "smart",
+        "alerts",
+        "репозит",
+        "github",
+        "64808",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "gpl",
+        "описани"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T08:59:48+00:00",
+      "fetched_at": "2026-12-26T09:01:04+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -60261,7 +60303,8 @@
     "https://habr.com/ru/companies/sibur_official/articles/1124018": "33eeae0c5120a0f5",
     "https://habr.com/ru/articles/1125412": "5f7de879ee15ec45",
     "https://producthunt.com/products/stitch-by-google": "7389d899eff44ca8",
-    "https://naked-science.ru/article/cosmonautics/lanyue-flight": "a8df1f6e9f008469"
+    "https://naked-science.ru/article/cosmonautics/lanyue-flight": "a8df1f6e9f008469",
+    "https://github.com/sansan0/TrendRadar": "fa204d225fd8f593"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -61885,6 +61928,7 @@
     "f19f71e674518546f00e8cbfe0a51730": "33eeae0c5120a0f5",
     "c9f52d31cc4f12d15e8678d7da00851d": "5f7de879ee15ec45",
     "41882e83387694c211abfb543bfbfcc0": "7389d899eff44ca8",
-    "3ed384fe8892b116fa2408e2e26ba08c": "a8df1f6e9f008469"
+    "3ed384fe8892b116fa2408e2e26ba08c": "a8df1f6e9f008469",
+    "c92bfaeae046ad98abaea87b5fcb13eb": "fa204d225fd8f593"
   }
 }

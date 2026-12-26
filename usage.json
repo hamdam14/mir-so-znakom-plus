@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285
-    },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
       "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
       "llm_output_tokens": 25930,
-      "threads_read_calls": 85
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0
     },
     "2026-12-26": {
-      "quota_pauses": 0,
+      "threads_publish_calls": 14,
+      "llm_requests": 55,
       "llm_cache_hits": 0,
-      "llm_requests": 52,
-      "threads_publish_calls": 12,
-      "llm_input_tokens": 59179,
-      "llm_output_tokens": 9084,
-      "threads_read_calls": 31
+      "llm_output_tokens": 9581,
+      "threads_read_calls": 35,
+      "llm_input_tokens": 62977,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -3379,12 +3379,24 @@
     "c21f95319e68bcfb15cac005a7c11b3f": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Китай перенес на 2027 год беспилотную испытательную посадку лунного корабля «Ланьюэ-1». Инженеры проверят связку из посадочного модуля и взлетной ступени.\\n\\nАппарат должен опуститься на поверхность Луны, а затем стартовать обратно на орбиту для стыковки. Прототип готовят к тестам на год раньше изначального графика.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-26T08:46:12+00:00"
+    },
+    "d39381977b450ffc68d47a3f005182d4": {
+      "value": "[\n  {\n    \"id\": \"fa204d225fd8f593\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T09:01:12+00:00"
+    },
+    "36ec6adebd4407a9d73a6e3fb4257d88": {
+      "value": "{\"text\": \"На GitHub вышел проект TrendRadar с открытым исходным кодом. Это инструмент для мониторинга трендов и анализа общественного мнения, который собирает данные из RSS, с веб-страниц и платформ через MCP-архитектуру.\\n\\nСистема фильтрует информацию по ключевым словам с помощью ИИ, переводит материалы и готовит краткие аналитические сводки. Оповещения можно настроить в Telegram, Slack, почту и мессенджеры.\\n\\nПроект доступен под лицензией GPL-3.0, поддерживает запуск через Docker и локальное хранение данных.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T09:01:17+00:00"
+    },
+    "e0a5768d8e67f145613eca8285deb0d7": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"На GitHub вышел проект TrendRadar с открытым исходным кодом. Это инструмент для мониторинга трендов и анализа общественного мнения, который собирает данные из RSS, с веб-страниц и платформ через MCP-архитектуру.\\n\\nСистема фильтрует информацию по ключевым словам с помощью ИИ, переводит материалы и готовит краткие сводки. Готовые отчеты отправляются в Telegram, Slack, на почту и в мессенджеры.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T09:01:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 460,
-      "estimated_minutes": 460
+      "runs": 461,
+      "estimated_minutes": 461
     }
   }
 }
