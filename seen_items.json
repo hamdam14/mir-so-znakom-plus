@@ -60422,6 +60422,48 @@
       "published_at": "2026-12-26T14:22:04+00:00",
       "fetched_at": "2026-12-26T14:31:09+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "f1671ea6174eb1f5": {
+      "id": "f1671ea6174eb1f5",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект smartloli/EFAK: A AI-Driven, Distributed and high-performance monitoring system, for comprehensive monitoring and management of kafka cl",
+      "canonical_url": "https://github.com/smartloli/EFAK",
+      "content_hash": "180566740110243a6e4c545fa2852461",
+      "simhash": 3794161135295006600,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "smartlo",
+        "efak",
+        "driven",
+        "distrib",
+        "high",
+        "perform",
+        "monitor",
+        "system",
+        "compreh",
+        "managem",
+        "kafka",
+        "репозит",
+        "github",
+        "3173",
+        "звёзд",
+        "язык",
+        "java",
+        "лицензи",
+        "apache",
+        "описани",
+        "cluster",
+        "темы",
+        "consume",
+        "group",
+        "kafk"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T14:45:43+00:00",
+      "fetched_at": "2026-12-26T14:46:05+00:00",
+      "status": "rejected:Технический релиз/обновление открытого репозитория для узких специалистов, малоинтересно широкой аудитории."
     }
   },
   "url_index": {
@@ -62087,7 +62129,8 @@
     "https://habr.com/ru/articles/1123842": "38647e9c224c7ac3",
     "https://github.com/rlaope/oh-my-hermes": "863fed6fe9020766",
     "https://habr.com/ru/articles/1124482": "975c75c5dbcb5455",
-    "https://habr.com/ru/articles/1125484": "0aeeed82603c981c"
+    "https://habr.com/ru/articles/1125484": "0aeeed82603c981c",
+    "https://github.com/smartloli/EFAK": "f1671ea6174eb1f5"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -63752,6 +63795,7 @@
     "462eb120b61b16c63ab2b801b229c8ac": "38647e9c224c7ac3",
     "7f64c8b4d753154c05beb339ed830b39": "863fed6fe9020766",
     "2f363b661e7f00511a8eb402ba2c8fbf": "975c75c5dbcb5455",
-    "66cd356e5d97ab519901d0efffeef133": "0aeeed82603c981c"
+    "66cd356e5d97ab519901d0efffeef133": "0aeeed82603c981c",
+    "180566740110243a6e4c545fa2852461": "f1671ea6174eb1f5"
   }
 }
