@@ -62976,6 +62976,47 @@
       "published_at": "2026-12-26T06:07:48+00:00",
       "fetched_at": "2026-12-26T22:16:06+00:00",
       "status": "rejected:Археологическая находка, не относится к технологиям или позитивным практическим новостям нашего профиля."
+    },
+    "b38ef60b64b95a16": {
+      "id": "b38ef60b64b95a16",
+      "source_id": "cleantechnica",
+      "title": "12 Months Of Climate Stories For You To Savor",
+      "canonical_url": "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor",
+      "content_hash": "f0ca0c6a269c0f761d540d1d0560135b",
+      "simhash": 9914860604074343099,
+      "tokens": [
+        "months",
+        "climate",
+        "stories",
+        "savor",
+        "2026",
+        "comes",
+        "close",
+        "easy",
+        "dismiss",
+        "due",
+        "stormy",
+        "fierce",
+        "politic",
+        "united",
+        "states",
+        "yet",
+        "even",
+        "though",
+        "often",
+        "interru",
+        "progres",
+        "became",
+        "much",
+        "evident",
+        "year",
+        "here",
+        "doze"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-26T22:39:09+00:00",
+      "fetched_at": "2026-12-26T22:46:04+00:00",
+      "status": "rejected:Это ретроспективная подборка мнений и общая статья-итог года, а не отдельное конкретное технологическое событие или подтвержденный факт."
     }
   },
   "url_index": {
@@ -64706,7 +64747,8 @@
     "https://github.com/r14dd/patent": "805d818b481a42a3",
     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": "1ac07dace14f211e",
     "https://habr.com/ru/articles/1125556": "7c4980b4d0db376b",
-    "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece": "85b0711a473f9467"
+    "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece": "85b0711a473f9467",
+    "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor": "b38ef60b64b95a16"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66437,6 +66479,7 @@
     "ef79c50211a7dc9fc0458db0e6e94cd2": "805d818b481a42a3",
     "27e3d72d2bc8ff990bd3496874d42aa4": "1ac07dace14f211e",
     "6cc9248c16e6d7eceb8c1bcdfb58fb21": "7c4980b4d0db376b",
-    "1cb0c070fbb426fd89f5c5ee160742ac": "85b0711a473f9467"
+    "1cb0c070fbb426fd89f5c5ee160742ac": "85b0711a473f9467",
+    "f0ca0c6a269c0f761d540d1d0560135b": "b38ef60b64b95a16"
   }
 }
