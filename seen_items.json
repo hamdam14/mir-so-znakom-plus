@@ -57783,6 +57783,44 @@
       "published_at": "2026-12-26T02:11:21+00:00",
       "fetched_at": "2026-12-26T02:16:05+00:00",
       "status": "queued_business_idea"
+    },
+    "8be3bfbb23a3fd7f": {
+      "id": "8be3bfbb23a3fd7f",
+      "source_id": "cleantechnica",
+      "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+      "canonical_url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight",
+      "content_hash": "ece1c8b670bb3d0ae140a3adea1401d0",
+      "simhash": 2453780768255746342,
+      "tokens": [
+        "regulat",
+        "eases",
+        "househo",
+        "solar",
+        "require",
+        "philipp",
+        "tighten",
+        "install",
+        "oversig",
+        "departm",
+        "energy",
+        "encoura",
+        "rooftop",
+        "increas",
+        "safety",
+        "service",
+        "quality",
+        "doe",
+        "simplif",
+        "small",
+        "power",
+        "systems",
+        "removin",
+        "some"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-26T02:13:17+00:00",
+      "fetched_at": "2026-12-26T02:31:04+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -59384,7 +59422,8 @@
     "https://washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss": "8f783212da218f24",
     "https://github.com/daedlock/hyperbox": "f9b27f0afd379fb7",
     "https://github.com/genspark-ai/genoffice": "c5304e749e2e665e",
-    "https://github.com/aannoo/hcom": "9cfece64f69b2976"
+    "https://github.com/aannoo/hcom": "9cfece64f69b2976",
+    "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight": "8be3bfbb23a3fd7f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60985,6 +61024,7 @@
     "d3357f19cb176f56e3192fb1047e0c60": "8f783212da218f24",
     "0e6a30c4b30ca3a32bea62e1ca24b6f2": "f9b27f0afd379fb7",
     "968fb04be9152d1b585bc9bc4d444ee4": "c5304e749e2e665e",
-    "52f02039ea0fdb0b99e242f782851997": "9cfece64f69b2976"
+    "52f02039ea0fdb0b99e242f782851997": "9cfece64f69b2976",
+    "ece1c8b670bb3d0ae140a3adea1401d0": "8be3bfbb23a3fd7f"
   }
 }

@@ -4079,6 +4079,36 @@
       "event_date": "2026-12-26",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "f06343ff71dfeb4e",
+      "idempotency_key": "6cb736e41dfc52cca90d2077",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nМинэнерго Филиппин упростило установку домашних солнечных панелей мощностью до 100 кВт, убрав часть бюрократических барьеров для граждан.\n\nОдновременно ведомство ужесточило требования к квалификации монтажников ради пожарной безопасности и качества обслуживания.\n\nИсточник: https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight",
+      "source_url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
+      "source_name": "CleanTechnica",
+      "source_item_id": "8be3bfbb23a3fd7f",
+      "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+      "quality_score": 88.3,
+      "significance_score": 63.1,
+      "interest_score": 63.8,
+      "format_name": "future_shift",
+      "created_at": "2026-12-26T02:31:14+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "ece1c8b670bb3d0ae140a3adea1401d0",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Энергетика",
+      "event_date": "2026-12-26",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

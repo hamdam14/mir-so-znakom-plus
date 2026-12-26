@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151
-    },
-    "2026-12-26": {
-      "quota_pauses": 0,
-      "threads_read_calls": 0,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 0,
-      "llm_output_tokens": 2885,
-      "llm_input_tokens": 19711,
-      "llm_requests": 17
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180
-    },
     "2026-12-23": {
-      "quota_pauses": 466,
       "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
       "llm_input_tokens": 305685,
-      "llm_requests": 259
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "quota_pauses": 466
     },
     "2026-12-25": {
-      "quota_pauses": 56,
       "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
       "llm_input_tokens": 238960,
-      "llm_requests": 180
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "quota_pauses": 56
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "quota_pauses": 0
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "quota_pauses": 129
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "quota_pauses": 33
+    },
+    "2026-12-26": {
+      "threads_read_calls": 0,
+      "llm_input_tokens": 23250,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 3395,
+      "threads_publish_calls": 0,
+      "llm_requests": 20,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -3239,12 +3239,24 @@
     "ae21c58104a08fe2679fb74c312d9cc9": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Появился инструмент hcom на Rust для обмена сообщениями и запуска автономных ИИ-агентов между терминалами.\\n\\nБизнес-идея: агентства могут оказывать услуги по настройке таких межтерминальных сетей для студий разработки. Монетизация идет за счет разового внедрения систем и дальнейшей технической поддержки.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-26T02:16:23+00:00"
+    },
+    "a4bb72c5a91361e3517b1f5ba6b233f0": {
+      "value": "[\n  {\n    \"id\": \"8be3bfbb23a3fd7f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f355bedb9a6b2e11\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Открытый репозиторий сборок с использованием ИИ\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T02:31:09+00:00"
+    },
+    "fecd4e7f991e16d7989c98e8255cbd96": {
+      "value": "{\"text\": \"Власти Филиппин упростили установку домашних солнечных панелей, убрав лишнюю бюрократию для граждан.\\n\\nМинэнерго страны разрешило домовладельцам быстрее подключать микростанции, но одновременно ужесточило требования к квалификации монтажников ради пожарной безопасности. Новые правила затронули все системы мощностью до 100 киловатт.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T02:31:12+00:00"
+    },
+    "04c7230ec68bd01c9e6896be8e833b92": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"Минэнерго Филиппин упростило установку домашних солнечных панелей мощностью до 100 кВт, убрав часть бюрократических барьеров для граждан.\\n\\nОдновременно ведомство ужесточило требования к квалификации монтажников ради пожарной безопасности и качества обслуживания.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T02:31:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 434,
-      "estimated_minutes": 434
+      "runs": 435,
+      "estimated_minutes": 435
     }
   }
 }
