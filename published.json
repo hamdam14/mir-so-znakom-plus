@@ -1808,6 +1808,26 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-25T23:51:29+00:00"
+    },
+    {
+      "id": "99bdcfcf338bcb42",
+      "idempotency_key": "260c0ec14d3d1842a53f76db",
+      "media_id": "18399196867237626",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhZf--vFelW",
+      "rubric": "ai_news",
+      "title": "Open-source проект genspark-ai/genoffice: Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a",
+      "text": "🤖 Новости ИИ\n\nВышел Genoffice — бесплатный open-source офис под лицензией Apache-2.0. Он включает редакторы документов, таблиц, презентаций и PDF со встроенным ИИ-агентом.\n\nИнструмент позволяет редакторам кода вроде Cursor или Claude Code создавать и менять реальные файлы .docx, .xlsx и .pptx локально. Нужен собственный ключ API, доступны версии для macOS, Windows и Linux.\n\nИсточник: https://github.com/genspark-ai/genoffice",
+      "source_url": "https://github.com/genspark-ai/genoffice",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-26T04:31:20+00:00",
+      "published_local_hour": 7,
+      "format_name": "release_brief",
+      "content_hash": "968fb04be9152d1b585bc9bc4d444ee4",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2211,6 +2231,12 @@
       "media_id": "18146307586624381",
       "published_at": "2026-12-25T19:01:19+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "260c0ec14d3d1842a53f76db": {
+      "media_id": "18399196867237626",
+      "published_at": "2026-12-26T04:31:20+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
