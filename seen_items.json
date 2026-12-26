@@ -61455,6 +61455,104 @@
       "published_at": "2026-12-26T17:12:37+00:00",
       "fetched_at": "2026-12-26T17:16:09+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "ebd2dfa54b1c59cd": {
+      "id": "ebd2dfa54b1c59cd",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект CarterPerez-dev/Cybersecurity-Projects: Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or ev",
+      "canonical_url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "content_hash": "e7ba5e4a9c6cf357a11824716dcebd57",
+      "simhash": 13032080279665340264,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "carterp",
+        "dev",
+        "cyberse",
+        "project",
+        "buildin",
+        "ranging",
+        "beginne",
+        "advance",
+        "anyone",
+        "learn",
+        "build",
+        "upon",
+        "use",
+        "referen",
+        "репозит",
+        "github",
+        "10462",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "agpl",
+        "описани",
+        "even",
+        "copy",
+        "directl",
+        "owned"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T17:28:02+00:00",
+      "fetched_at": "2026-12-26T17:31:05+00:00",
+      "status": "rejected:Это репозиторий с учебными проектами по кибербезопасности, а не прорывное новостное событие для широкой аудитории."
+    },
+    "04089aa9d825e221": {
+      "id": "04089aa9d825e221",
+      "source_id": "hacker_news_api",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "canonical_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "content_hash": "00c8ab243f990bd9b2992aad9362a0e4",
+      "simhash": 18030039517291894696,
+      "tokens": [
+        "frontie",
+        "arrives",
+        "laptop",
+        "sized",
+        "open",
+        "models",
+        "approxi",
+        "months",
+        "later",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "149",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T16:19:19+00:00",
+      "fetched_at": "2026-12-26T17:31:05+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "14db18845755fd6a": {
+      "id": "14db18845755fd6a",
+      "source_id": "hacker_news_api",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "canonical_url": "https://github.com/CyberTofue/Superintelligence-1",
+      "content_hash": "d114611401e7f12af330edb94a8d3ec2",
+      "simhash": 2463672687695648042,
+      "tokens": [
+        "superin",
+        "sota",
+        "frontie",
+        "reasoni",
+        "languag",
+        "model",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T15:29:30+00:00",
+      "fetched_at": "2026-12-26T17:31:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -63148,7 +63246,10 @@
     "https://github.com/gmidave/ai-motion-studio": "8fabee37ea9b5018",
     "https://habr.com/ru/companies/bothub/articles/1125506": "769d1876bb3c2b00",
     "https://news.un.org/feed/view/en/story/2026/12/1169068": "7ac31e51f8d68bec",
-    "https://habr.com/ru/articles/1125512": "66cbc48f11bf3050"
+    "https://habr.com/ru/articles/1125512": "66cbc48f11bf3050",
+    "https://github.com/CarterPerez-dev/Cybersecurity-Projects": "ebd2dfa54b1c59cd",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "04089aa9d825e221",
+    "https://github.com/CyberTofue/Superintelligence-1": "14db18845755fd6a"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -64841,6 +64942,9 @@
     "2a98b0400987dc32f20447cb5bdc948d": "8fabee37ea9b5018",
     "607d51b1286f53b56d953582afdd2bbd": "769d1876bb3c2b00",
     "b796d64c531d70d4e40ffef56cfc8b1e": "7ac31e51f8d68bec",
-    "4e6ad6d1ab73fdea61802fd630f4ecbf": "66cbc48f11bf3050"
+    "4e6ad6d1ab73fdea61802fd630f4ecbf": "66cbc48f11bf3050",
+    "e7ba5e4a9c6cf357a11824716dcebd57": "ebd2dfa54b1c59cd",
+    "00c8ab243f990bd9b2992aad9362a0e4": "04089aa9d825e221",
+    "d114611401e7f12af330edb94a8d3ec2": "14db18845755fd6a"
   }
 }

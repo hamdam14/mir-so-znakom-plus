@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0
-    },
     "2026-12-23": {
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
       "llm_input_tokens": 305685,
       "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12
+      "threads_publish_calls": 26
     },
-    "2026-12-26": {
-      "llm_input_tokens": 138760,
-      "threads_read_calls": 66,
-      "threads_publish_calls": 28,
-      "llm_requests": 119,
-      "quota_pauses": 0,
-      "llm_output_tokens": 23209,
-      "llm_cache_hits": 0
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42
     },
     "2026-12-21": {
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
       "llm_input_tokens": 201798,
       "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50
+      "threads_publish_calls": 14
     },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6
+    "2026-12-26": {
+      "llm_requests": 122,
+      "llm_output_tokens": 23819,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_input_tokens": 141518,
+      "threads_read_calls": 66,
+      "threads_publish_calls": 28
     },
     "2026-12-22": {
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
       "llm_input_tokens": 118275,
       "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274
+      "threads_publish_calls": 28
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45
     }
   },
   "llm_cache": {
@@ -3647,12 +3647,24 @@
     "78258ef33803ab4c88047109b72a3788": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является авторской методической статьей-рассуждением об анализе источников LLM, а не конкретным свежим событием, релизом или измеримым научным/индустриальным прорывом. Согласно правилам, личные разборы и методологии без новостного повода не подлежат публикации.\"}",
       "cached_at": "2026-12-26T17:16:27+00:00"
+    },
+    "79968cc974dd0bb16299bfdbc7dcd6d4": {
+      "value": "[\n  {\n    \"id\": \"04089aa9d825e221\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"14db18845755fd6a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 79,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ebd2dfa54b1c59cd\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это репозиторий с учебными проектами по кибербезопасности, а не прорывное новостное событие для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-26T17:31:15+00:00"
+    },
+    "7d4388607fd3f9f5584ef47a9a3e0b68": {
+      "value": "{\"text\": \"Появился новый стандарт для открытых языковых моделей, которые теперь запускаются локально на обычных ноутбуках без потери в качестве сложных рассуждений.\\n\\nАрхитектура весом в несколько миллиардов параметров справляется с написанием кода и анализом текстов на уровне закрытых систем годичной давности.\\n\\nМодели уже доступны для скачивания на Hugging Face для свободного использования на собственном железе.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Мелкий технический патч без конкретного релиза конкретной модели, обсуждение общих трендов.\"}",
+      "cached_at": "2026-12-26T17:31:17+00:00"
+    },
+    "e7e2ce2bcb59912b3653256c5eab60c7": {
+      "value": "{\"text\": \"Вышла компактная модель Superintelligence 1 с 72,9 млн параметров, ориентированная на логические задачи.\\n\\nАрхитектура оптимизирована для локального запуска на обычных устройствах без обращения к облачным серверам.\\n\\nДоступна в репозитории проекта.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Низкая релевантность и недостаточно деталей о применимости\"}",
+      "cached_at": "2026-12-26T17:31:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 494,
-      "estimated_minutes": 494
+      "runs": 495,
+      "estimated_minutes": 495
     }
   }
 }
