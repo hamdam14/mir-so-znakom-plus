@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_input_tokens": 46397,
-      "llm_cache_hits": 0,
-      "llm_requests": 41,
-      "llm_output_tokens": 7046,
-      "quota_pauses": 0,
-      "threads_publish_calls": 10,
-      "threads_read_calls": 27
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285
-    },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
       "llm_requests": 151,
       "llm_output_tokens": 38160,
       "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "threads_read_calls": 38
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12
+    },
+    "2026-12-26": {
+      "llm_requests": 46,
+      "llm_output_tokens": 8046,
+      "quota_pauses": 0,
+      "threads_publish_calls": 12,
+      "llm_input_tokens": 52434,
+      "threads_read_calls": 31,
+      "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -3335,12 +3335,32 @@
     "21d4a59f5fce61d54298906ccc680a15": {
       "value": "[\n  {\n    \"id\": \"16379e5380aee476\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока только любительский опенсорс-проект на GitHub\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-26T07:59:14+00:00"
+    },
+    "e4c90baaa8bebbdfb489c504db71d865": {
+      "value": "[\n  {\n    \"id\": \"e0ae1fbeba30e683\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"eb9f6d6683affa4e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Ожидается доставка образцов для окончательного подтверждения\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8b4ec445e3de9eb1\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это художественный рассказ (сказка), а не практическая новость или научный факт.\"\n  },\n  {\n    \"id\": \"5ae73ea7ee49ad0e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T08:16:17+00:00"
+    },
+    "956b389d10d4c2560e304f9fc4e6611d": {
+      "value": "{\"text\": \"Вышел инструмент Google Flow Agent, который позволяет собирать минутные видеоролики с озвучкой и музыкальным сопровождением прямо в чате.\\n\\nСистема объединяет генерацию визуального ряда, синтез речи и подбор аудиотрека в одном интерфейсе под управлением текстовых команд. Проект уже доступен пользователям платформы Product Hunt.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T08:16:19+00:00"
+    },
+    "0e730061fa5719596582dfb80a721408": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 6, \"grammar\": 7}, \"reject_reason\": \"Продукт с Product Hunt без подтвержденного релиза и реальных пользовательских тестов представляет собой ранний запуск или концепт, что недостаточно для нашей новостной рубрики.\"}",
+      "cached_at": "2026-12-26T08:16:21+00:00"
+    },
+    "cf930fca47f4531dc0ecec8345ff872f": {
+      "value": "{\"text\": \"Инженеры впервые повернули на 180 градусов купол строящегося в Чили телескопа ELT диаметром почти 85 метров. Это огромная подвижная конструкция из стали и бетона весом в тысячи тонн, которая защищает зеркало от ветра.\\n\\nСейчас завершается монтаж панелей оболочки, а первые тестовые наблюдения намечены на конец десятилетия.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T08:16:23+00:00"
+    },
+    "d31d8a0572d217f1a2118c649408b026": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-25\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Инженеры впервые повернули на 180 градусов купол строящегося в Чили телескопа ELT диаметром почти 85 метров. Огромная стальная конструкция весом в тысячи тонн защищает зеркало от ветра.\\n\\nСейчас завершается монтаж панелей оболочки, а первые тестовые наблюдения намечены на конец десятилетия.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T08:16:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 457,
-      "estimated_minutes": 457
+      "runs": 458,
+      "estimated_minutes": 458
     }
   }
 }
