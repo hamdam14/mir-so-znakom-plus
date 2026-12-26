@@ -57845,6 +57845,50 @@
       "published_at": "2026-12-25T04:38:21+00:00",
       "fetched_at": "2026-12-26T03:16:10+00:00",
       "status": "rejected:Локальное обсуждение дизайна интерфейсов, недостаточно широкого интереса для медиа."
+    },
+    "5a7e7981756b655b": {
+      "id": "5a7e7981756b655b",
+      "source_id": "habr_ai",
+      "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
+      "canonical_url": "https://habr.com/ru/articles/1125398",
+      "content_hash": "b1e2adfc5a28cd4ac5b6b790d8c2e5a7",
+      "simhash": 15135588977974178821,
+      "tokens": [
+        "пять",
+        "инженер",
+        "больше",
+        "трёхсот",
+        "серверо",
+        "нулевой",
+        "бюджет",
+        "зачем",
+        "пустили",
+        "сервера",
+        "год",
+        "прошли",
+        "подсказ",
+        "чате",
+        "агента",
+        "который",
+        "сам",
+        "работае",
+        "боевых",
+        "рассказ",
+        "какие",
+        "задачи",
+        "ему",
+        "поручил",
+        "где",
+        "ошибалс",
+        "решения",
+        "осталис",
+        "читать",
+        "далее"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T03:45:51+00:00",
+      "fetched_at": "2026-12-26T03:46:00+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -59448,7 +59492,8 @@
     "https://github.com/genspark-ai/genoffice": "c5304e749e2e665e",
     "https://github.com/aannoo/hcom": "9cfece64f69b2976",
     "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight": "8be3bfbb23a3fd7f",
-    "https://thelibre.news/a-proposal-for-a-new-kde-styling-system": "3b1f0a557c6700cf"
+    "https://thelibre.news/a-proposal-for-a-new-kde-styling-system": "3b1f0a557c6700cf",
+    "https://habr.com/ru/articles/1125398": "5a7e7981756b655b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -61051,6 +61096,7 @@
     "968fb04be9152d1b585bc9bc4d444ee4": "c5304e749e2e665e",
     "52f02039ea0fdb0b99e242f782851997": "9cfece64f69b2976",
     "ece1c8b670bb3d0ae140a3adea1401d0": "8be3bfbb23a3fd7f",
-    "e54c02bacf74a9e48baf82a8dd9d2adb": "3b1f0a557c6700cf"
+    "e54c02bacf74a9e48baf82a8dd9d2adb": "3b1f0a557c6700cf",
+    "b1e2adfc5a28cd4ac5b6b790d8c2e5a7": "5a7e7981756b655b"
   }
 }
