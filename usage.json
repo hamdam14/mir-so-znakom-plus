@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "llm_requests": 180
-    },
     "2026-12-26": {
-      "llm_output_tokens": 966,
-      "threads_read_calls": 0,
+      "llm_output_tokens": 1551,
       "quota_pauses": 0,
       "threads_publish_calls": 0,
-      "llm_input_tokens": 7737,
+      "llm_requests": 10,
       "llm_cache_hits": 0,
-      "llm_requests": 7
+      "threads_read_calls": 0,
+      "llm_input_tokens": 11440
     },
     "2026-12-24": {
       "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
       "quota_pauses": 129,
       "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
+      "llm_requests": 180,
       "llm_cache_hits": 0,
-      "llm_requests": 180
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_requests": 81
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310
     },
     "2026-12-21": {
       "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
       "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
+      "llm_requests": 151,
       "llm_cache_hits": 50,
-      "llm_requests": 151
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798
     },
     "2026-12-23": {
       "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
       "quota_pauses": 466,
       "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
+      "llm_requests": 259,
       "llm_cache_hits": 12,
-      "llm_requests": 259
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275
     }
   },
   "llm_cache": {
@@ -3199,12 +3199,24 @@
     "949015328834decb60919b1eb8fd13c2": {
       "value": "[\n  {\n    \"id\": \"76718a1739b8826f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 60,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"ранняя альфа-версия браузера\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-26T00:32:05+00:00"
+    },
+    "044dcf7669cb614a569f04a6e02759a4": {
+      "value": "[\n  {\n    \"id\": \"5f93a645d808e77c\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Устаревшая подборка проектов от 2019 года, не является актуальной новостью.\"\n  },\n  {\n    \"id\": \"78fff6c5f2547ab0\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезное практическое решение для апгрейда старых устройств.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T01:01:15+00:00"
+    },
+    "caaee09d6d102529716b3bf4e47aab12": {
+      "value": "{\n  \"title\": \"Апгрейд старой периферии на USB-C\",\n  \"text\": \"Разработчики обсуждают набор C-Portify для модернизации старой техники с устаревшими разъемами USB-B на современные USB-C порты.\\n\\nМожно запустить нишевый сервис по апгрейду музыкальных клавиатур, студийных интерфейсов и принтеров для локальных студий и гиков. Доход формируется за счет стоимости комплекта и работы по пайке.\\n\\nГлавный риск — сложность ручной подгонки корпусов под разные платы.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-26T01:01:17+00:00"
+    },
+    "e2ac4c48f0dee040cb857282ea3f65cf": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 5, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 5, \"grammar\": 6}, \"reject_reason\": \"В источнике нет конкретного свежего продукта, официального релиза или проверенного бизнеса — это лишь обсуждение на форуме (Hacker News), содержащее идею без подтвержденного спроса и монетизации.\"}",
+      "cached_at": "2026-12-26T01:01:22+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 427,
-      "estimated_minutes": 427
+      "runs": 428,
+      "estimated_minutes": 428
     }
   }
 }

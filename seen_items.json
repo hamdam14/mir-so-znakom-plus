@@ -57585,6 +57585,32 @@
       "published_at": "2026-12-25T14:05:26+00:00",
       "fetched_at": "2026-12-26T00:31:55+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "5f93a645d808e77c": {
+      "id": "5f93a645d808e77c",
+      "source_id": "hacker_news_api",
+      "title": "Challenging projects every programmer should try (2019)",
+      "canonical_url": "https://austinhenley.com/blog/challengingprojects.html",
+      "content_hash": "c8699697827d931e780cc7afc30e0a99",
+      "simhash": 9955811220941215113,
+      "tokens": [
+        "challen",
+        "project",
+        "every",
+        "program",
+        "try",
+        "2019",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T18:26:27+00:00",
+      "fetched_at": "2026-12-26T01:01:11+00:00",
+      "status": "rejected:Устаревшая подборка проектов от 2019 года, не является актуальной новостью."
     }
   },
   "url_index": {
@@ -59180,7 +59206,8 @@
     "https://typesafe.ai/blog/jev-1-16": "1575af44d4379388",
     "https://github.com/open-pencil/open-pencil": "cdddd2d200fcb8e7",
     "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial": "9a61d1399a732d1a",
-    "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0": "76718a1739b8826f"
+    "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0": "76718a1739b8826f",
+    "https://austinhenley.com/blog/challengingprojects.html": "5f93a645d808e77c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -60775,6 +60802,7 @@
     "c3fcecdce45b3656d3d3a9076dc2831c": "1575af44d4379388",
     "91539986c1216796ed69e18912f4e21d": "cdddd2d200fcb8e7",
     "90218add4f134943dd110a6ff17a8f04": "9a61d1399a732d1a",
-    "f292a0152c2d9f66a523222cff52dbc2": "76718a1739b8826f"
+    "f292a0152c2d9f66a523222cff52dbc2": "76718a1739b8826f",
+    "c8699697827d931e780cc7afc30e0a99": "5f93a645d808e77c"
   }
 }
