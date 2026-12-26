@@ -58589,6 +58589,54 @@
       "published_at": "2026-12-25T19:48:52+00:00",
       "fetched_at": "2026-12-26T08:31:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "a8df1f6e9f008469": {
+      "id": "a8df1f6e9f008469",
+      "source_id": "naked_science",
+      "title": "Китай запланировал испытательную посадку на Луну на год раньше",
+      "canonical_url": "https://naked-science.ru/article/cosmonautics/lanyue-flight",
+      "content_hash": "3ed384fe8892b116fa2408e2e26ba08c",
+      "simhash": 13132562433968299785,
+      "tokens": [
+        "китай",
+        "заплани",
+        "испытат",
+        "посадку",
+        "луну",
+        "год",
+        "раньше",
+        "намерен",
+        "2027",
+        "году",
+        "отправи",
+        "луне",
+        "посадоч",
+        "модуль",
+        "ланьюэ",
+        "экипажа",
+        "ему",
+        "предсто",
+        "опустит",
+        "поверхн",
+        "спутник",
+        "земли",
+        "затем",
+        "стартов",
+        "нее",
+        "еще",
+        "ноябре",
+        "китайск",
+        "констру",
+        "планиро",
+        "провест",
+        "такое",
+        "испытан",
+        "2028"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-26T08:37:32+00:00",
+      "fetched_at": "2026-12-26T08:46:04+00:00",
+      "status": "rejected_topic_saturation"
     }
   },
   "url_index": {
@@ -60212,7 +60260,8 @@
     "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912": "e0ae1fbeba30e683",
     "https://habr.com/ru/companies/sibur_official/articles/1124018": "33eeae0c5120a0f5",
     "https://habr.com/ru/articles/1125412": "5f7de879ee15ec45",
-    "https://producthunt.com/products/stitch-by-google": "7389d899eff44ca8"
+    "https://producthunt.com/products/stitch-by-google": "7389d899eff44ca8",
+    "https://naked-science.ru/article/cosmonautics/lanyue-flight": "a8df1f6e9f008469"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -61835,6 +61884,7 @@
     "6abea05534d7386f140e72e2cdcff690": "e0ae1fbeba30e683",
     "f19f71e674518546f00e8cbfe0a51730": "33eeae0c5120a0f5",
     "c9f52d31cc4f12d15e8678d7da00851d": "5f7de879ee15ec45",
-    "41882e83387694c211abfb543bfbfcc0": "7389d899eff44ca8"
+    "41882e83387694c211abfb543bfbfcc0": "7389d899eff44ca8",
+    "3ed384fe8892b116fa2408e2e26ba08c": "a8df1f6e9f008469"
   }
 }
