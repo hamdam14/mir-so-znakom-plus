@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_requests": 151
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 22627,
-      "llm_input_tokens": 134963,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 66,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_requests": 116
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_requests": 81
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
       "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
       "threads_read_calls": 100,
-      "quota_pauses": 466,
       "threads_publish_calls": 26,
-      "llm_requests": 259
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12
     },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_requests": 180
+    "2026-12-26": {
+      "llm_input_tokens": 138760,
+      "threads_read_calls": 66,
+      "threads_publish_calls": 28,
+      "llm_requests": 119,
+      "quota_pauses": 0,
+      "llm_output_tokens": 23209,
+      "llm_cache_hits": 0
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50
     },
     "2026-12-25": {
-      "llm_output_tokens": 38988,
       "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
       "threads_read_calls": 285,
-      "quota_pauses": 56,
       "threads_publish_calls": 45,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -3635,12 +3635,24 @@
     "9cb6b9793a42d84e93afc52a56e5a107": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2025-12-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Протокол Model Context Protocol перешел под управление Linux Foundation и получил публичный процесс обновлений с гарантией поддержки устаревших функций.\\n\\nЗа два года число доступных серверов выросло до 98 тысяч, а ежемесячные загрузки официальных SDK достигли 700 миллионов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-26T17:01:19+00:00"
+    },
+    "8ae118dc5229e0c331e865ff43386e58": {
+      "value": "[\n  {\n    \"id\": \"7ac31e51f8d68bec\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал сфокусирован на чрезвычайных гуманитарных операциях и бедствиях, что не совсем подходит под формат позитивного медиа о науке и технологиях.\"\n  },\n  {\n    \"id\": \"66cbc48f11bf3050\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T17:16:14+00:00"
+    },
+    "66150815e244d0dd0f3815d6b17638d7": {
+      "value": "{\"text\": \"Исследователи разобрали, как именно языковые модели выбирают источники для ответов и почему ссылки часто ведут на сторонние обзоры вместо профильной документации. Проблема кроется в алгоритмах ранжирования, которые отдают приоритет популярным статьям, а не узкоспециализированным страницам.\\n\\nАвтор предложил методику оценки точности цитирования для бизнеса. Она помогает проверить, попадают ли важные технические нюансы из базы знаний в итоговый ответ модели. Инструмент доступен для самостоятельного тестирования на собственных ресурсах.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T17:16:26+00:00"
+    },
+    "78258ef33803ab4c88047109b72a3788": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является авторской методической статьей-рассуждением об анализе источников LLM, а не конкретным свежим событием, релизом или измеримым научным/индустриальным прорывом. Согласно правилам, личные разборы и методологии без новостного повода не подлежат публикации.\"}",
+      "cached_at": "2026-12-26T17:16:27+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 493,
-      "estimated_minutes": 493
+      "runs": 494,
+      "estimated_minutes": 494
     }
   }
 }
