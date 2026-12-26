@@ -62595,6 +62595,53 @@
       "published_at": "2026-12-26T20:20:01+00:00",
       "fetched_at": "2026-12-26T20:31:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "b57f0a87dbfbfc0c": {
+      "id": "b57f0a87dbfbfc0c",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект qixing-jk/all-api-hub: All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health",
+      "canonical_url": "https://github.com/qixing-jk/all-api-hub",
+      "content_hash": "e6f1d62abb0dd705121b84e672d4652c",
+      "simhash": 13604371160778041624,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "qixing",
+        "api",
+        "hub",
+        "one",
+        "sub2api",
+        "account",
+        "balance",
+        "usage",
+        "dashboa",
+        "auto",
+        "check",
+        "click",
+        "keys",
+        "price",
+        "compari",
+        "health",
+        "репозит",
+        "github",
+        "5538",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "agpl",
+        "описани",
+        "checks",
+        "plus",
+        "advance",
+        "channel",
+        "man"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T20:44:40+00:00",
+      "fetched_at": "2026-12-26T20:46:05+00:00",
+      "status": "rejected:Это технический инструмент для разработчиков (панель управления API-аккаунтами), не представляющий интереса для широкой аудитории."
     }
   },
   "url_index": {
@@ -64316,7 +64363,8 @@
     "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology": "c6bb699645ff7ef7",
     "https://goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free": "29b69a2aa9685825",
     "https://github.com/openclaw/clawsweeper": "fc9d62ec64be581a",
-    "https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html": "230b036267a51189"
+    "https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html": "230b036267a51189",
+    "https://github.com/qixing-jk/all-api-hub": "b57f0a87dbfbfc0c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66038,6 +66086,7 @@
     "9d8dc9b46dc087aacd8e59996bb99794": "c6bb699645ff7ef7",
     "4b3c568f9f862623deda31793f998e31": "29b69a2aa9685825",
     "b385c09d69a7e86a0805aa64041ca6f2": "fc9d62ec64be581a",
-    "827e6abf54c1b63d68c1ecfecc818bfd": "230b036267a51189"
+    "827e6abf54c1b63d68c1ecfecc818bfd": "230b036267a51189",
+    "e6f1d62abb0dd705121b84e672d4652c": "b57f0a87dbfbfc0c"
   }
 }
