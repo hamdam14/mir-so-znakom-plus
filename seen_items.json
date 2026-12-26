@@ -63047,6 +63047,51 @@
       "published_at": "2026-12-26T17:35:31+00:00",
       "fetched_at": "2026-12-26T22:55:02+00:00",
       "status": "rejected:Это новость о критической уязвимости в программном обеспечении (информационная безопасность / баг), что не соответствует позитивной направленности медиа «Мир со знаком плюс»."
+    },
+    "77df854b79eafaf2": {
+      "id": "77df854b79eafaf2",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект agent-sh/agnix: The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for all",
+      "canonical_url": "https://github.com/agent-sh/agnix",
+      "content_hash": "5795bcca7090d345b455968120d08ee7",
+      "simhash": 3615210130237584709,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "agent",
+        "agnix",
+        "missing",
+        "linter",
+        "lsp",
+        "coding",
+        "assista",
+        "validat",
+        "claude",
+        "agents",
+        "skill",
+        "hooks",
+        "mcp",
+        "plugin",
+        "репозит",
+        "github",
+        "532",
+        "звёзд",
+        "язык",
+        "rust",
+        "лицензи",
+        "apache",
+        "описани",
+        "major",
+        "ides",
+        "include",
+        "autofix",
+        "темы"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T23:30:02+00:00",
+      "fetched_at": "2026-12-26T23:31:04+00:00",
+      "status": "rejected:Слишком узкоспециализированный технический релиз репозитория для разработчиков."
     }
   },
   "url_index": {
@@ -64779,7 +64824,8 @@
     "https://habr.com/ru/articles/1125556": "7c4980b4d0db376b",
     "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece": "85b0711a473f9467",
     "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor": "b38ef60b64b95a16",
-    "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": "cfe1241a2388fb09"
+    "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": "cfe1241a2388fb09",
+    "https://github.com/agent-sh/agnix": "77df854b79eafaf2"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66512,6 +66558,7 @@
     "6cc9248c16e6d7eceb8c1bcdfb58fb21": "7c4980b4d0db376b",
     "1cb0c070fbb426fd89f5c5ee160742ac": "85b0711a473f9467",
     "f0ca0c6a269c0f761d540d1d0560135b": "b38ef60b64b95a16",
-    "00f6749ae24ede7fed9d024a8e088673": "cfe1241a2388fb09"
+    "00f6749ae24ede7fed9d024a8e088673": "cfe1241a2388fb09",
+    "5795bcca7090d345b455968120d08ee7": "77df854b79eafaf2"
   }
 }
