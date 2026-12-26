@@ -1828,6 +1828,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "c1d6845096406b70",
+      "idempotency_key": "f3eec07346ab12e9ac8eb0b3",
+      "media_id": "18032103491937334",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhZlIQMDhx_",
+      "rubric": "innovations",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "text": "🚀 Инновации\n\nЭнтомологи годами не могли отслеживать миграцию бабочек-монархов из-за хрупкости насекомых: обычные трекеры были слишком тяжелы.\n\nИнженеры создали устройства весом всего 50 миллиграммов, передающие координаты прямо в мобильное приложение. Технологию уже испытывают в США, фиксируя перелеты на тысячи километров.\n\nИсточник: https://technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+      "source_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source_name": "MIT Technology Review",
+      "published_at": "2026-12-26T05:16:20+00:00",
+      "published_local_hour": 8,
+      "format_name": "problem_solution",
+      "content_hash": "204e4c21acf7a767d44ee030e8fca0b2",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2237,6 +2257,12 @@
       "media_id": "18399196867237626",
       "published_at": "2026-12-26T04:31:20+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "f3eec07346ab12e9ac8eb0b3": {
+      "media_id": "18032103491937334",
+      "published_at": "2026-12-26T05:16:20+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
