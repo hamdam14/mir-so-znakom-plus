@@ -63017,6 +63017,36 @@
       "published_at": "2026-12-26T22:39:09+00:00",
       "fetched_at": "2026-12-26T22:46:04+00:00",
       "status": "rejected:Это ретроспективная подборка мнений и общая статья-итог года, а не отдельное конкретное технологическое событие или подтвержденный факт."
+    },
+    "cfe1241a2388fb09": {
+      "id": "cfe1241a2388fb09",
+      "source_id": "hacker_news_api",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "canonical_url": "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "content_hash": "00f6749ae24ede7fed9d024a8e088673",
+      "simhash": 2713130031938819083,
+      "tokens": [
+        "proxmox",
+        "flaw",
+        "lets",
+        "contain",
+        "console",
+        "users",
+        "run",
+        "command",
+        "root",
+        "host",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T17:35:31+00:00",
+      "fetched_at": "2026-12-26T22:55:02+00:00",
+      "status": "rejected:Это новость о критической уязвимости в программном обеспечении (информационная безопасность / баг), что не соответствует позитивной направленности медиа «Мир со знаком плюс»."
     }
   },
   "url_index": {
@@ -64748,7 +64778,8 @@
     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": "1ac07dace14f211e",
     "https://habr.com/ru/articles/1125556": "7c4980b4d0db376b",
     "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece": "85b0711a473f9467",
-    "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor": "b38ef60b64b95a16"
+    "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor": "b38ef60b64b95a16",
+    "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": "cfe1241a2388fb09"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66480,6 +66511,7 @@
     "27e3d72d2bc8ff990bd3496874d42aa4": "1ac07dace14f211e",
     "6cc9248c16e6d7eceb8c1bcdfb58fb21": "7c4980b4d0db376b",
     "1cb0c070fbb426fd89f5c5ee160742ac": "85b0711a473f9467",
-    "f0ca0c6a269c0f761d540d1d0560135b": "b38ef60b64b95a16"
+    "f0ca0c6a269c0f761d540d1d0560135b": "b38ef60b64b95a16",
+    "00f6749ae24ede7fed9d024a8e088673": "cfe1241a2388fb09"
   }
 }
