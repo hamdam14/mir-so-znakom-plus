@@ -1,58 +1,58 @@
 {
   "daily": {
+    "2026-12-26": {
+      "llm_output_tokens": 13048,
+      "llm_cache_hits": 0,
+      "llm_requests": 70,
+      "llm_input_tokens": 80612,
+      "quota_pauses": 0,
+      "threads_read_calls": 46,
+      "threads_publish_calls": 20
+    },
     "2026-12-25": {
+      "llm_output_tokens": 38988,
       "llm_cache_hits": 6,
       "llm_requests": 180,
-      "llm_output_tokens": 38988,
       "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
+      "quota_pauses": 56,
       "threads_read_calls": 285,
-      "quota_pauses": 56
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "quota_pauses": 33
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "quota_pauses": 0
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "quota_pauses": 466
+      "threads_publish_calls": 45
     },
     "2026-12-24": {
+      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
       "llm_requests": 180,
-      "llm_output_tokens": 52380,
       "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
+      "quota_pauses": 129,
       "threads_read_calls": 177,
-      "quota_pauses": 129
+      "threads_publish_calls": 42
     },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "llm_requests": 69,
-      "llm_output_tokens": 12835,
-      "llm_input_tokens": 79736,
-      "threads_publish_calls": 20,
-      "threads_read_calls": 46,
-      "quota_pauses": 0
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14
     }
   },
   "llm_cache": {
@@ -3447,12 +3447,16 @@
     "73b97098d34ef9086264f692985aaab1": {
       "value": "{\"text\": \"Анализ работы языковых моделей показывает, что при генерации приложений они часто заимствуют фрагменты чужого кода из открытых источников.\\n\\nПроверка через прямые запросы к нейросетям показывает наличие множества заимствований и неоригинальных блоков в итоговых проектах.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Мелкая техническая статья-рассуждение без конкретного нового релиза инструментов.\"}",
       "cached_at": "2026-12-26T11:16:17+00:00"
+    },
+    "201a5f5f03e4be5fa92684b5fd48daac": {
+      "value": "[\n  {\n    \"id\": \"9da21fd9f52920ec\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"19a983762600cdc0\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальная аналитика цен на жилье в США, не соответствует тематике позитивных и научно-технологических новостей для широкой аудитории\"\n  }\n]",
+      "cached_at": "2026-12-26T11:31:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 470,
-      "estimated_minutes": 470
+      "runs": 471,
+      "estimated_minutes": 471
     }
   }
 }

@@ -59422,6 +59422,87 @@
       "published_at": "2026-12-26T11:03:21+00:00",
       "fetched_at": "2026-12-26T11:16:06+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "19a983762600cdc0": {
+      "id": "19a983762600cdc0",
+      "source_id": "fast_company",
+      "title": "104 housing markets where home prices are falling heading into 2027",
+      "canonical_url": "https://fastcompany.com/91662577/housing-market-2027-markets-where-home-prices-are-falling",
+      "content_hash": "47b0f077828902a62fd0d7ce1f233ad5",
+      "simhash": 13077136451044678351,
+      "tokens": [
+        "104",
+        "housing",
+        "markets",
+        "home",
+        "prices",
+        "falling",
+        "heading",
+        "2027",
+        "want",
+        "market",
+        "stories",
+        "lance",
+        "lambert",
+        "resiclu",
+        "inbox",
+        "subscri",
+        "newslet",
+        "based",
+        "analysi",
+        "zillow",
+        "value",
+        "index",
+        "nationa",
+        "aggrega",
+        "rose",
+        "year",
+        "novembe"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-26T11:00:00+00:00",
+      "fetched_at": "2026-12-26T11:31:08+00:00",
+      "status": "rejected:Локальная аналитика цен на жилье в США, не соответствует тематике позитивных и научно-технологических новостей для широкой аудитории"
+    },
+    "9da21fd9f52920ec": {
+      "id": "9da21fd9f52920ec",
+      "source_id": "naked_science",
+      "title": "Россия провела 20-й космический пуск с начала года",
+      "canonical_url": "https://naked-science.ru/article/cosmonautics/plesetsk-20",
+      "content_hash": "3f99a57efd450cdd80a54b97aab4fe3d",
+      "simhash": 8358892390514737007,
+      "tokens": [
+        "россия",
+        "провела",
+        "космиче",
+        "пуск",
+        "начала",
+        "года",
+        "ракета",
+        "союз",
+        "вывела",
+        "орбиту",
+        "спутник",
+        "минобор",
+        "россии",
+        "2026",
+        "пусков",
+        "весь",
+        "2025",
+        "числу",
+        "одновре",
+        "работаю",
+        "страна",
+        "примерн",
+        "вдвое",
+        "превзош",
+        "советск",
+        "максиму"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-26T11:15:22+00:00",
+      "fetched_at": "2026-12-26T11:31:09+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -61064,7 +61145,9 @@
     "https://github.com/riba2534/happyclaw": "89e7fb19b2b8ced3",
     "https://naked-science.ru/article/archeology/hofra-field": "0500e888ebbc3832",
     "https://space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27": "bdaa321d364023b8",
-    "https://habr.com/ru/articles/1125444": "5ce953034c213355"
+    "https://habr.com/ru/articles/1125444": "5ce953034c213355",
+    "https://fastcompany.com/91662577/housing-market-2027-markets-where-home-prices-are-falling": "19a983762600cdc0",
+    "https://naked-science.ru/article/cosmonautics/plesetsk-20": "9da21fd9f52920ec"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -62706,6 +62789,8 @@
     "a27e89c6febcd0fd3e6336e7a380f9b0": "89e7fb19b2b8ced3",
     "0cd7e0d632e90e19ef5cf0a589cece28": "0500e888ebbc3832",
     "4eba1a6e116b2e3c5b711887113fce30": "bdaa321d364023b8",
-    "9c35e94293782d9d3bacfddb36813405": "5ce953034c213355"
+    "9c35e94293782d9d3bacfddb36813405": "5ce953034c213355",
+    "47b0f077828902a62fd0d7ce1f233ad5": "19a983762600cdc0",
+    "3f99a57efd450cdd80a54b97aab4fe3d": "9da21fd9f52920ec"
   }
 }
