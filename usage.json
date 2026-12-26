@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45
+    "2026-12-26": {
+      "threads_read_calls": 73,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 153952,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 25889,
+      "quota_pauses": 27,
+      "llm_requests": 133
     },
     "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "quota_pauses": 129,
       "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 42
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 25361,
-      "llm_input_tokens": 150038,
-      "llm_requests": 130,
-      "quota_pauses": 27,
-      "threads_read_calls": 70,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 30
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_requests": 180
     },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "quota_pauses": 33,
       "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
-      "threads_publish_calls": 14
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_requests": 151
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_requests": 81
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_requests": 180
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "quota_pauses": 466,
       "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
       "llm_cache_hits": 12,
-      "threads_publish_calls": 26
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_requests": 259
     }
   },
   "llm_cache": {
@@ -3747,12 +3747,24 @@
     "5351f08df7e4663e3335493f26bf2ac9": {
       "value": "{\"text\": \"В цифровую эпоху продажи физических дисков внезапно выросли на 47 процентов. Компания Maxell сообщает о резком всплеске спроса на CD и DVD. Покупатели снова выбирают альбомы и фильмы на осязаемых носителях.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-26T18:46:09+00:00"
+    },
+    "c68935605b2c35d5cc9b29dfa026e089": {
+      "value": "[\n  {\n    \"id\": \"cf2ef460d670e15c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"736da7b0f4d486bc\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективный локальный тест разработчика, слишком узкая тема\"\n  }\n]",
+      "cached_at": "2026-12-26T19:01:11+00:00"
+    },
+    "e5d2a2adf979466e2282613177ee4361": {
+      "value": "{\"text\": \"Протокол Model Context Protocol массово вышел в публичный интернет: аудит почти семи тысяч мировых эндпоинтов и тридцати российских продакшн-шлюзов показал неожиданные проблемы с безопасностью.\\n\\nПроверка по стандартам CIS Benchmark выявила уязвимости и сбои авторизации через OAuth 2.1 даже у крупных технологических компаний при подключении ИИ-агентов к данным.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T19:01:13+00:00"
+    },
+    "749d30d7a0980008473b7a6f369258b5": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 6}, \"reject_reason\": \"Материал представляет собой анонс большой обзорной статьи со ссылкой на Хабр («Разбираем в цифрах... Читать далее»), а не самостоятельную новость о завершенном событии. Кроме того, черновик обрывается на описании проблемы без конкретного результата или выводов исследования.\"}",
+      "cached_at": "2026-12-26T19:01:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 499,
-      "estimated_minutes": 499
+      "runs": 500,
+      "estimated_minutes": 500
     }
   }
 }

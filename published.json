@@ -2088,6 +2088,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "10a17bb67aedbfe4",
+      "idempotency_key": "0e0e976b9bc22fd31dd8c06e",
+      "media_id": "18668420497056694",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhbDjlPI0ha",
+      "rubric": "good_news",
+      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+      "text": "🌍 Хорошие новости\n\nКомпания Lease End переоборудовала старый фургон скорой помощи 1990 года в необычные сани Санты.\n\nИнженеры превратили машину в праздничный транспорт, чтобы собирать и доставлять подарки для нуждающихся семей.\n\nИсточник: https://goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch",
+      "source_url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-26T19:01:26+00:00",
+      "published_local_hour": 22,
+      "format_name": "fact_story",
+      "content_hash": "3728efbee8f808d3ee4305acacbc4c4e",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2569,6 +2589,12 @@
       "media_id": "18165170164510716",
       "published_at": "2026-12-26T18:19:59+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "0e0e976b9bc22fd31dd8c06e": {
+      "media_id": "18668420497056694",
+      "published_at": "2026-12-26T19:01:26+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
