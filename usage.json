@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "threads_read_calls": 156,
-      "llm_input_tokens": 192284,
-      "llm_output_tokens": 31268,
-      "llm_requests": 163
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180
-    },
     "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
       "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
       "llm_output_tokens": 79590,
-      "llm_requests": 259
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
       "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
       "llm_output_tokens": 38160,
-      "llm_requests": 151
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14
     },
     "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
       "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
       "llm_output_tokens": 38988,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 193208,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 31472,
+      "llm_requests": 164,
+      "threads_read_calls": 156,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42
     }
   },
   "llm_cache": {
@@ -3879,12 +3879,16 @@
     "a20ef3ed75918483f4493af265a3ac36": {
       "value": "[\n  {\n    \"id\": \"bdc364b683c9a218\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект с открытым исходным кодом\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-26T21:46:06+00:00"
+    },
+    "ec51333fb29edc8e47f2e12ce85c82c7": {
+      "value": "[\n  {\n    \"id\": \"c9bc4cebe5931218\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструмент для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f355bedb9a6b2e11\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Open-source проект для видеомонтажа с помощью ИИ\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T22:01:06+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 512,
-      "estimated_minutes": 512
+      "runs": 513,
+      "estimated_minutes": 513
     }
   }
 }
