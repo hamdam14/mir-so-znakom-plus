@@ -57954,6 +57954,81 @@
       "published_at": "2026-12-26T03:46:00+00:00",
       "fetched_at": "2026-12-26T04:01:03+00:00",
       "status": "queued"
+    },
+    "7d0af49d52a79b6e": {
+      "id": "7d0af49d52a79b6e",
+      "source_id": "new_atlas",
+      "title": "Million-dollar pickup truck blends luxury with ballistic armor",
+      "canonical_url": "https://newatlas.com/automotive/alpine-armoring-condort-pickup-truck",
+      "content_hash": "d8fbb285b7ec6f855b32ba40a508af28",
+      "simhash": 3228051844285587527,
+      "tokens": [
+        "million",
+        "dollar",
+        "pickup",
+        "truck",
+        "blends",
+        "luxury",
+        "ballist",
+        "armor",
+        "happen",
+        "find",
+        "yoursel",
+        "crossha",
+        "hitmen",
+        "paramil",
+        "forces",
+        "frequen",
+        "these",
+        "days",
+        "worth",
+        "conside",
+        "secure",
+        "option",
+        "road",
+        "transpo",
+        "condor",
+        "comes",
+        "continu",
+        "reading",
+        "categor",
+        "automot"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-26T04:03:00+00:00",
+      "fetched_at": "2026-12-26T04:16:05+00:00",
+      "status": "rejected:Узкоспециализированный дорогой товар с уклоном в военную тематику и безопасность от нападений, не соответствует позитивной повестке медиа."
+    },
+    "d5faed055c175e64": {
+      "id": "d5faed055c175e64",
+      "source_id": "entrepreneur",
+      "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
+      "canonical_url": "https://entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-10-person-growth-team-for-your-one-person-business-manager-included-2",
+      "content_hash": "51d8ddd262af0e38bd821f2aa222a000",
+      "simhash": 18406313188033806777,
+      "tokens": [
+        "turn",
+        "chatgpt",
+        "person",
+        "growth",
+        "team",
+        "one",
+        "busines",
+        "manager",
+        "include",
+        "2027",
+        "entrepr",
+        "pull",
+        "ahead",
+        "won",
+        "delegat",
+        "work",
+        "teach"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-26T03:00:00+00:00",
+      "fetched_at": "2026-12-26T04:16:07+00:00",
+      "status": "rejected:Это рекламная или инструктивная статья (how-to) маркетингового характера, а не новость о реальном технологическом достижении."
     }
   },
   "url_index": {
@@ -59560,7 +59635,9 @@
     "https://thelibre.news/a-proposal-for-a-new-kde-styling-system": "3b1f0a557c6700cf",
     "https://habr.com/ru/articles/1125398": "5a7e7981756b655b",
     "https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": "0781734cefe3fa62",
-    "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch": "bbd641b677527942"
+    "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch": "bbd641b677527942",
+    "https://newatlas.com/automotive/alpine-armoring-condort-pickup-truck": "7d0af49d52a79b6e",
+    "https://entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-10-person-growth-team-for-your-one-person-business-manager-included-2": "d5faed055c175e64"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -61166,6 +61243,8 @@
     "e54c02bacf74a9e48baf82a8dd9d2adb": "3b1f0a557c6700cf",
     "b1e2adfc5a28cd4ac5b6b790d8c2e5a7": "5a7e7981756b655b",
     "4b5242f73ed062a23553facfd5786349": "0781734cefe3fa62",
-    "ba584eafbb68e06cca2ee207544a3a75": "bbd641b677527942"
+    "ba584eafbb68e06cca2ee207544a3a75": "bbd641b677527942",
+    "d8fbb285b7ec6f855b32ba40a508af28": "7d0af49d52a79b6e",
+    "51d8ddd262af0e38bd821f2aa222a000": "d5faed055c175e64"
   }
 }
