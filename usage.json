@@ -1,58 +1,58 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_requests": 151
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 96930,
-      "llm_output_tokens": 15946,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "threads_read_calls": 55,
-      "threads_publish_calls": 24,
-      "llm_requests": 84
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_requests": 259
-    },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
       "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
+      "llm_requests": 180,
       "quota_pauses": 56,
       "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_requests": 180
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45
     },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
       "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
+      "llm_requests": 180,
       "quota_pauses": 129,
       "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_requests": 180
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 16473,
+      "llm_requests": 87,
+      "quota_pauses": 0,
+      "threads_read_calls": 55,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 100611,
+      "threads_publish_calls": 24
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
       "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
+      "llm_requests": 81,
       "quota_pauses": 0,
       "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_requests": 81
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28
     }
   },
   "llm_cache": {
@@ -3507,12 +3507,24 @@
     "06bd55dd0420e6c52a3bf8c18825eae1": {
       "value": "{\"text\": \"Раньше считалось, что в жару пчелы охлаждают улей только слаженными усилиями всей семьи. Если часть сборщиц воды выходила из строя, колония рисковала перегреться.\\n\\nТеперь ученые выяснили: здоровые пчелы мгновенно берут на себя работу заболевших собратьев и усиливают вентиляцию. Температурный режим в гнезде восстанавливается всего за полчаса.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Слабая новость без масштабного практического применения для людей, нет измеримого социального результата.\"}",
       "cached_at": "2026-12-26T13:01:34+00:00"
+    },
+    "1fee1265919b4b0453f86cb1e655a011": {
+      "value": "[\n  {\n    \"id\": \"f71cd5334a655969\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Абстрактные рассуждения и философская метафора без конкретных научных фактов и технологических новостей.\"\n  },\n  {\n    \"id\": \"8268807231f4dd3a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T13:16:11+00:00"
+    },
+    "90bf7bf6f62e744b8fa9e7ddeeadcded": {
+      "value": "{\"text\": \"Разработчик протестировал 17 локальных моделей с ИИ-агентом на более чем 500 задачах, чтобы проверить их пригодность для написания кода и настройки конфигураций. Оказалось, что большинство моделей проваливаются на базовых системных требованиях.\\n\\nПо итогам жесткого отбора для реальной ежедневной работы подошли только две модели, способные стабильно справляться с кодингом локально без отправки данных на серверы.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T13:16:14+00:00"
+    },
+    "7a6a8a3f8aa687acec8e0c8d38050bc1": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 7}, \"reject_reason\": \"Материал является авторским тестом/обзором (личная колонка/блог), а не релизом или объективным новостным событием. Согласно правилам, такие материалы отклоняются.\"}",
+      "cached_at": "2026-12-26T13:16:15+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 477,
-      "estimated_minutes": 477
+      "runs": 478,
+      "estimated_minutes": 478
     }
   }
 }
