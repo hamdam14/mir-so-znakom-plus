@@ -61252,6 +61252,75 @@
       "published_at": "2026-12-26T00:39:14+00:00",
       "fetched_at": "2026-12-26T16:31:07+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "6bf1f529271b991e": {
+      "id": "6bf1f529271b991e",
+      "source_id": "hacker_news_api",
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "canonical_url": "https://reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+      "content_hash": "b99715257e7956cd78390dcbdd8af4c5",
+      "simhash": 10285506654487764232,
+      "tokens": [
+        "opus",
+        "check",
+        "project",
+        "skills",
+        "another",
+        "provide",
+        "immedia",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T15:33:02+00:00",
+      "fetched_at": "2026-12-26T16:46:05+00:00",
+      "status": "rejected:Обсуждение на форуме, потенциальный слух или кликбейт без подтвержденного факта."
+    },
+    "8fabee37ea9b5018": {
+      "id": "8fabee37ea9b5018",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект gmidave/ai-motion-studio: all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding a",
+      "canonical_url": "https://github.com/gmidave/ai-motion-studio",
+      "content_hash": "2a98b0400987dc32f20447cb5bdc948d",
+      "simhash": 2382130440863905608,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "gmidave",
+        "motion",
+        "studio",
+        "one",
+        "graphic",
+        "toolkit",
+        "video",
+        "cad",
+        "voice",
+        "audio",
+        "tools",
+        "wired",
+        "coding",
+        "репозит",
+        "github",
+        "625",
+        "звёзд",
+        "язык",
+        "shell",
+        "лицензи",
+        "noasser",
+        "описани",
+        "agents",
+        "темы",
+        "codi"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T16:44:26+00:00",
+      "fetched_at": "2026-12-26T16:46:06+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -62940,7 +63009,9 @@
     "https://space.com/space-exploration/on-this-day-in-space-december-26-2026": "5e8ca9ef10724eb2",
     "https://github.com/paperless-ngx/paperless-ngx": "c0e187a9579317e7",
     "https://goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion": "3118e09b56212c25",
-    "https://asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips": "aff82703c2ce3bb1"
+    "https://asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips": "aff82703c2ce3bb1",
+    "https://reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your": "6bf1f529271b991e",
+    "https://github.com/gmidave/ai-motion-studio": "8fabee37ea9b5018"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -64628,6 +64699,8 @@
     "0b09a5bf5ea64542209fa9224987fc0d": "5e8ca9ef10724eb2",
     "2665d06edba8ab623ad49e975001e17b": "c0e187a9579317e7",
     "e1e334562f78745fdfef2160e718917b": "3118e09b56212c25",
-    "adf209ab17f81431f363592311fd2aad": "aff82703c2ce3bb1"
+    "adf209ab17f81431f363592311fd2aad": "aff82703c2ce3bb1",
+    "b99715257e7956cd78390dcbdd8af4c5": "6bf1f529271b991e",
+    "2a98b0400987dc32f20447cb5bdc948d": "8fabee37ea9b5018"
   }
 }

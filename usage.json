@@ -1,58 +1,58 @@
 {
   "daily": {
     "2026-12-26": {
+      "llm_input_tokens": 130936,
+      "llm_output_tokens": 22187,
+      "quota_pauses": 0,
       "threads_publish_calls": 28,
+      "llm_requests": 113,
       "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_input_tokens": 127252,
-      "llm_requests": 110,
-      "threads_read_calls": 66,
-      "llm_output_tokens": 21651
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
+      "threads_read_calls": 66
     },
     "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
       "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
       "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285
     },
     "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
       "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
       "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
     }
   },
   "llm_cache": {
@@ -3611,12 +3611,24 @@
     "03a5eedc1dd93bede71b96104b185fad": {
       "value": "[\n  {\n    \"id\": \"3118e09b56212c25\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3851b66a15cca5f6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обсуждение слухов и опровержение желтой новости, мало практической ценности\"\n  },\n  {\n    \"id\": \"aff82703c2ce3bb1\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 82,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторные исследования, до массового применения в чипах пройдет время\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5e8ca9ef10724eb2\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Историческая справка (архивная годовщина), а не актуальная инновация\"\n  },\n  {\n    \"id\": \"c0e187a9579317e7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычное обновление популярного утилитарного репозитория, не новость об открытии или прорыве\"\n  }\n]",
       "cached_at": "2026-12-26T16:31:12+00:00"
+    },
+    "bfbf6390fe951d0db153e133718c7789": {
+      "value": "[\n  {\n    \"id\": \"6bf1f529271b991e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обсуждение на форуме, потенциальный слух или кликбейт без подтвержденного факта.\"\n  },\n  {\n    \"id\": \"8fabee37ea9b5018\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект с открытым исходным кодом, находится в активной разработке.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-26T16:46:09+00:00"
+    },
+    "c8515b8461e8895f65521f2f57df9ff9": {
+      "value": "{\"text\": \"Вышел open-source набор инструментов ai-motion-studio для работы с графикой, видео и трехмерными объектами. Пакет объединяет 38 утилит для монтажа, CAD и аудио, которые напрямую подключаются к кодинг-агентам.\\n\\nПроект помогает автоматизировать создание визуального контента и сборку роликов прямо из среды разработки. Исходный код доступен на GitHub в открытом репозитории разработчика.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-26T16:46:14+00:00"
+    },
+    "876450a1f2642c50d416c34358a4d9d1": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-26\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Проект на GitHub без измеримого релиза, прорыва или официального обновления продукта представляет собой лишь набор репозиториев со звездочками, что не дотягивает до уровня значимой новости для широкой аудитории.\"}",
+      "cached_at": "2026-12-26T16:46:16+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 491,
-      "estimated_minutes": 491
+      "runs": 492,
+      "estimated_minutes": 492
     }
   }
 }
