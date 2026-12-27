@@ -63271,6 +63271,33 @@
       "published_at": "2026-12-25T19:02:26+00:00",
       "fetched_at": "2026-12-27T01:31:06+00:00",
       "status": "rejected:Слишком узкоспециализированная техническая тема для широкой аудитории."
+    },
+    "ff8865b83d518ddb": {
+      "id": "ff8865b83d518ddb",
+      "source_id": "hacker_news_api",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "canonical_url": "https://lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "content_hash": "1ba3d07e4584de04c6014409a6faa05e",
+      "simhash": 11107202442579588130,
+      "tokens": [
+        "buffer",
+        "overflo",
+        "detecti",
+        "already",
+        "clean",
+        "qwen3",
+        "32b",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T21:18:28+00:00",
+      "fetched_at": "2026-12-27T02:16:03+00:00",
+      "status": "rejected:Обсуждение на форуме без конкретного подтвержденного релиза или факта"
     }
   },
   "url_index": {
@@ -65009,7 +65036,8 @@
     "https://github.com/langchain-ai/langgraph": "f6c70459672c9d0b",
     "https://habr.com/ru/articles/1125570": "8ff1d2b4f948499f",
     "https://ukpirateradio.co.uk/": "321d9a7040c7175c",
-    "https://github.com/bazelbuild/bazel/issues/32824": "c1f72807c804923b"
+    "https://github.com/bazelbuild/bazel/issues/32824": "c1f72807c804923b",
+    "https://lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": "ff8865b83d518ddb"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66748,6 +66776,7 @@
     "53fd3167ab8b103d94a16a594857a5b3": "f6c70459672c9d0b",
     "1ff10c20ed8488a09dda516c0e00aa98": "8ff1d2b4f948499f",
     "e40be2e5e97a1012d6e4855f331ba988": "321d9a7040c7175c",
-    "54260091797f1fd790a0ca6e056589be": "c1f72807c804923b"
+    "54260091797f1fd790a0ca6e056589be": "c1f72807c804923b",
+    "1ba3d07e4584de04c6014409a6faa05e": "ff8865b83d518ddb"
   }
 }
