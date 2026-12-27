@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 72050,
-      "threads_read_calls": 42,
-      "llm_output_tokens": 12263,
-      "llm_requests": 66,
-      "quota_pauses": 0,
-      "threads_publish_calls": 22,
-      "llm_cache_hits": 2
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12
-    },
     "2026-12-26": {
-      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
       "threads_read_calls": 239,
       "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0
+      "llm_input_tokens": 196063
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
       "threads_read_calls": 85,
       "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274
+      "llm_input_tokens": 118275
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
       "threads_read_calls": 38,
       "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50
+      "llm_input_tokens": 201798
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_requests": 69,
+      "threads_publish_calls": 22,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 42,
+      "llm_output_tokens": 12917,
+      "llm_input_tokens": 75686
     }
   },
   "llm_cache": {
@@ -4172,12 +4172,24 @@
     "7ac714515a7e0ad651ebc8154040cea5": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Это личная колонка, авторский опыт и рефлексия по итогам эксперимента, а не конкретный релиз или новость о событии. Согласно правилам, авторские мнения и личный опыт отклоняются.\"}",
       "cached_at": "2026-12-27T11:16:29+00:00"
+    },
+    "c168fa4578888543ce60356bd9098fb4": {
+      "value": "[\n  {\n    \"id\": \"c11a42acc5e9e70d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"238ca28cb10b3162\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкотехническая новость (релиз декодера) для широкой аудитории\"\n  },\n  {\n    \"id\": \"0b8c8b4d92a843ac\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T11:31:12+00:00"
+    },
+    "f1212bea06efaac78e499c369f8ea661": {
+      "value": "{\"text\": \"Спустя почти 60 лет алгоритмы проанализировали исторические снимки Земли, сделанные экипажем «Аполлона-8» в 1968 году. На архивных кадрах обнаружили редкую оптическую вспышку от атмосферного ядерного испытания в Китае.\\n\\nНейросети помогли сопоставить забытые кадры с архивными данными геомагнитной активности того периода. Доступно в открытом исследовании.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T11:31:14+00:00"
+    },
+    "5e1ea4397ed3390b86601a6be3bdff10": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Алгоритмы проанализировали исторические снимки Земли, сделанные экипажем «Аполлона-8» в 1968 году. На архивных кадрах обнаружили редкую оптическую вспышку от атмосферного ядерного испытания в Китае.\\n\\nНейросети помогли сопоставить забытые кадры с архивными данными геомагнитной активности того периода.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T11:31:16+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 567,
-      "estimated_minutes": 567
+      "runs": 568,
+      "estimated_minutes": 568
     }
   }
 }

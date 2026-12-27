@@ -64757,6 +64757,78 @@
       "published_at": "2026-12-27T11:09:50+00:00",
       "fetched_at": "2026-12-27T11:16:22+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "238ca28cb10b3162": {
+      "id": "238ca28cb10b3162",
+      "source_id": "hacker_news_api",
+      "title": "Dav1d 1.6.0 Concorde",
+      "canonical_url": "https://jbkempf.com/blog/2026/dav1d-1.6.0",
+      "content_hash": "3d3b46f8a53d8b66506bdb764010d20a",
+      "simhash": 729752211046813834,
+      "tokens": [
+        "dav1d",
+        "concord",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "144",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T06:48:48+00:00",
+      "fetched_at": "2026-12-27T11:31:08+00:00",
+      "status": "rejected:Слишком узкотехническая новость (релиз декодера) для широкой аудитории"
+    },
+    "c11a42acc5e9e70d": {
+      "id": "c11a42acc5e9e70d",
+      "source_id": "habr_ai",
+      "title": "ИИ помог обнаружить на снимках Земли вспышку от китайского ядерного испытания 1968 года",
+      "canonical_url": "https://habr.com/ru/articles/1125650",
+      "content_hash": "3d9d0db42d02bd4a093fc672b8adcc66",
+      "simhash": 7063677150511971941,
+      "tokens": [
+        "помог",
+        "обнаруж",
+        "снимках",
+        "земли",
+        "вспышку",
+        "китайск",
+        "ядерног",
+        "испытан",
+        "1968",
+        "года",
+        "году",
+        "когда",
+        "америка",
+        "астрона",
+        "возвращ",
+        "первой",
+        "пилотир",
+        "миссии",
+        "орбиту",
+        "луны",
+        "камера",
+        "борту",
+        "корабля",
+        "аполлон",
+        "запечат",
+        "одни",
+        "самых",
+        "ранних",
+        "снимков",
+        "космоса",
+        "спустя",
+        "почти",
+        "лет",
+        "искусст",
+        "интелле",
+        "выявил"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T11:17:25+00:00",
+      "fetched_at": "2026-12-27T11:31:08+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -66536,7 +66608,9 @@
     "https://habr.com/ru/articles/1125636": "465118859fbb912e",
     "https://fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback": "49ec2b1378c4c7d2",
     "https://habr.com/ru/articles/1125648": "0c698e4af031861c",
-    "https://habr.com/ru/articles/1125646": "bf7f5f9a91a3535c"
+    "https://habr.com/ru/articles/1125646": "bf7f5f9a91a3535c",
+    "https://jbkempf.com/blog/2026/dav1d-1.6.0": "238ca28cb10b3162",
+    "https://habr.com/ru/articles/1125650": "c11a42acc5e9e70d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -68316,6 +68390,8 @@
     "6469a883b2e11ef5103cb5dc0b89f92e": "465118859fbb912e",
     "856b1d12a02989582ed1b4a2a86cb3b3": "49ec2b1378c4c7d2",
     "cbf395a4242fa08b92b21d89a6f30b15": "0c698e4af031861c",
-    "35be05229592cf26143385df2b70fa1a": "bf7f5f9a91a3535c"
+    "35be05229592cf26143385df2b70fa1a": "bf7f5f9a91a3535c",
+    "3d3b46f8a53d8b66506bdb764010d20a": "238ca28cb10b3162",
+    "3d9d0db42d02bd4a093fc672b8adcc66": "c11a42acc5e9e70d"
   }
 }

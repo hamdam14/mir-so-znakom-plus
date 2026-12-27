@@ -4949,6 +4949,36 @@
       "event_date": "2026-12-27",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "34939d6bb34e7ae0",
+      "idempotency_key": "27b6b6dd9f0a001d5134b25c",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nАлгоритмы проанализировали исторические снимки Земли, сделанные экипажем «Аполлона-8» в 1968 году. На архивных кадрах обнаружили редкую оптическую вспышку от атмосферного ядерного испытания в Китае.\n\nНейросети помогли сопоставить забытые кадры с архивными данными геомагнитной активности того периода.\n\nИсточник: https://habr.com/ru/articles/1125650",
+      "source_url": "https://habr.com/ru/articles/1125650/?utm_campaign=1125650&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "c11a42acc5e9e70d",
+      "title": "ИИ помог обнаружить на снимках Земли вспышку от китайского ядерного испытания 1968 года",
+      "quality_score": 90.0,
+      "significance_score": 70.1,
+      "interest_score": 79.6,
+      "format_name": "workflow_change",
+      "created_at": "2026-12-27T11:31:16+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "3d9d0db42d02bd4a093fc672b8adcc66",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-27",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
