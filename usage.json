@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
+    "2026-12-27": {
+      "llm_input_tokens": 162015,
+      "llm_requests": 143,
       "quota_pauses": 0,
-      "llm_output_tokens": 25930
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 28783,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 87
     },
     "2026-12-23": {
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
+      "llm_requests": 259,
       "quota_pauses": 466,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-27": {
-      "llm_requests": 140,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 158057,
-      "threads_read_calls": 87,
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "llm_output_tokens": 28120
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
     },
     "2026-12-26": {
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
       "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
+      "llm_requests": 168,
       "quota_pauses": 27,
-      "llm_output_tokens": 32054
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
     }
   },
   "llm_cache": {
@@ -4468,12 +4468,24 @@
     "3b2f14263adfd387814acc46c72def5d": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел open-source проект KiCAD MCP Server. Это мост по протоколу MCP, который позволяет языковым моделям вроде Claude напрямую управлять средой проектирования плат KiCAD.\\n\\nИнструмент дает возможность нейросетям собирать электронные схемы и разводить печатные платы по текстовому запросу. Проект опубликован на GitHub под лицензией MIT.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-27T20:01:15+00:00"
+    },
+    "9db1e3d4d771e56059b0fe9613e72c47": {
+      "value": "[\n  {\n    \"id\": \"df782c849c4ea42e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока концепт и разработка инженеров\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"879dcc94b76bd86f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"690f1a22de834ce7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"утилитарный технический скрипт с узкой аудиторией разработчиков\"\n  }\n]",
+      "cached_at": "2026-12-27T20:16:08+00:00"
+    },
+    "4cfd7cb06241390126300cc45a106a08": {
+      "value": "{\"text\": \"Разработчик разделил память coding-агента для долгих задач на две части. LLM Wiki хранит стабильные выводы и факты, а система Beads отслеживает текущий ход работ в виде графа задач с зависимостями.\\n\\nПодход помог в рефакторинге модели на 400 млн строк, исключив путаницу агента между устаревшими гипотезами и проверенными результатами сессий.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T20:16:10+00:00"
+    },
+    "e22f08bc10739e9c8e87ee0222984c44": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-27\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 5,\n    \"credibility\": 8,\n    \"interest\": 6,\n    \"usefulness\": 7,\n    \"naturalness\": 8,\n    \"grammar\": 9\n  },\n  \"reject_reason\": \"Материал является авторской статьей-описанием метода (личным опытом разработчика), а не свежим релизом, запуском продукта или институциональным событием. Согласно правилам, авторский опыт и архитектурные разборы не подходят для новостной ленты.\"\n}",
+      "cached_at": "2026-12-27T20:16:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 602,
-      "estimated_minutes": 602
+      "runs": 603,
+      "estimated_minutes": 603
     }
   }
 }
