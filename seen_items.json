@@ -63244,6 +63244,33 @@
       "published_at": "2026-12-26T20:44:20+00:00",
       "fetched_at": "2026-12-27T01:01:05+00:00",
       "status": "rejected:Узкоспециализированный архив исторического аудио, не относится к технологиям будущего или вдохновляющим позитивным новостям широкого профиля."
+    },
+    "c1f72807c804923b": {
+      "id": "c1f72807c804923b",
+      "source_id": "hacker_news_api",
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "canonical_url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "content_hash": "54260091797f1fd790a0ca6e056589be",
+      "simhash": 10566636754828580632,
+      "tokens": [
+        "project",
+        "skymeta",
+        "increme",
+        "porting",
+        "bazel",
+        "java",
+        "rust",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "125",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-25T19:02:26+00:00",
+      "fetched_at": "2026-12-27T01:31:06+00:00",
+      "status": "rejected:Слишком узкоспециализированная техническая тема для широкой аудитории."
     }
   },
   "url_index": {
@@ -64981,7 +65008,8 @@
     "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift": "d1bcfe087b945da6",
     "https://github.com/langchain-ai/langgraph": "f6c70459672c9d0b",
     "https://habr.com/ru/articles/1125570": "8ff1d2b4f948499f",
-    "https://ukpirateradio.co.uk/": "321d9a7040c7175c"
+    "https://ukpirateradio.co.uk/": "321d9a7040c7175c",
+    "https://github.com/bazelbuild/bazel/issues/32824": "c1f72807c804923b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66719,6 +66747,7 @@
     "deea01581bba8b45f4a238563e4a2f92": "d1bcfe087b945da6",
     "53fd3167ab8b103d94a16a594857a5b3": "f6c70459672c9d0b",
     "1ff10c20ed8488a09dda516c0e00aa98": "8ff1d2b4f948499f",
-    "e40be2e5e97a1012d6e4855f331ba988": "321d9a7040c7175c"
+    "e40be2e5e97a1012d6e4855f331ba988": "321d9a7040c7175c",
+    "54260091797f1fd790a0ca6e056589be": "c1f72807c804923b"
   }
 }
