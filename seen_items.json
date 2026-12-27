@@ -63830,6 +63830,37 @@
       "published_at": "2026-12-26T15:00:02+00:00",
       "fetched_at": "2026-12-27T06:31:11+00:00",
       "status": "queued"
+    },
+    "492c2badb80d94ab": {
+      "id": "492c2badb80d94ab",
+      "source_id": "bbc_science_env",
+      "title": "Can putting away digital screens make for a happier life?",
+      "canonical_url": "https://bbc.co.uk/news/articles/cvlyjy0g99jxo?at_campaign=rss&at_medium=RSS",
+      "content_hash": "05c19790f60a6dde74099721e8d173b2",
+      "simhash": 3448013436980501029,
+      "tokens": [
+        "putting",
+        "away",
+        "digital",
+        "screens",
+        "make",
+        "happier",
+        "life",
+        "many",
+        "adults",
+        "spend",
+        "four",
+        "hours",
+        "online",
+        "day",
+        "somethi",
+        "else",
+        "time"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-27T06:38:24+00:00",
+      "fetched_at": "2026-12-27T06:46:11+00:00",
+      "status": "rejected:Слишком абстрактное рассуждение о времени за экраном без конкретного прорывного исследования или события"
     }
   },
   "url_index": {
@@ -65582,7 +65613,8 @@
     "https://media.mit.edu/projects/non-overlapping-floral-patterns/overview": "e12166a158c68117",
     "https://fastcompany.com/91653492/track-your-well-being-the-way-you-track-your-kpis": "a41936f373b5f0e0",
     "https://github.com/pipipi-pikachu/PPTist": "f6fef5987c97b689",
-    "https://spectrum.ieee.org/analog-ai-chips": "30c3bea56f4421cd"
+    "https://spectrum.ieee.org/analog-ai-chips": "30c3bea56f4421cd",
+    "https://bbc.co.uk/news/articles/cvlyjy0g99jxo?at_campaign=rss&at_medium=RSS": "492c2badb80d94ab"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -67335,6 +67367,7 @@
     "60fbf1e83a27f9362365ebfd1c8ef7fe": "e12166a158c68117",
     "be9d5803ff125d4c54fea4b0344c7582": "a41936f373b5f0e0",
     "ee6c01185ecc8f7cb463d91dbf69ce4d": "f6fef5987c97b689",
-    "913a78f2f61f825e098fb6ff95c94e85": "30c3bea56f4421cd"
+    "913a78f2f61f825e098fb6ff95c94e85": "30c3bea56f4421cd",
+    "05c19790f60a6dde74099721e8d173b2": "492c2badb80d94ab"
   }
 }
