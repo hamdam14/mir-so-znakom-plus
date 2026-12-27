@@ -63671,6 +63671,34 @@
       "published_at": "2026-12-27T04:48:11+00:00",
       "fetched_at": "2026-12-27T05:01:25+00:00",
       "status": "rejected:Это авторская колонке с рассуждениями о политике и настроениях избирателей, а не конкретная технологическая новость или позитивное достижение."
+    },
+    "e12166a158c68117": {
+      "id": "e12166a158c68117",
+      "source_id": "hacker_news_api",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "canonical_url": "https://media.mit.edu/projects/non-overlapping-floral-patterns/overview",
+      "content_hash": "60fbf1e83a27f9362365ebfd1c8ef7fe",
+      "simhash": 11137526144856004106,
+      "tokens": [
+        "filling",
+        "arbitra",
+        "shapes",
+        "non",
+        "overlap",
+        "procedu",
+        "floral",
+        "pattern",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "128",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T20:01:22+00:00",
+      "fetched_at": "2026-12-27T05:31:17+00:00",
+      "status": "rejected:Слишком узкоспециализированная техническая тема для широкой аудитории."
     }
   },
   "url_index": {
@@ -65419,7 +65447,8 @@
     "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service": "9a1b358a7a9761cf",
     "https://newatlas.com/automotive/denza-nurburgring-record": "14ca5f263c1161ca",
     "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger": "dc61ab877ce97269",
-    "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers": "21a6489af05791d5"
+    "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers": "21a6489af05791d5",
+    "https://media.mit.edu/projects/non-overlapping-floral-patterns/overview": "e12166a158c68117"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -67168,6 +67197,7 @@
     "d583bdff23ac079d0eb6ca01dd887b09": "9a1b358a7a9761cf",
     "ed88d39e5d4275e1c0a24dd6f34671ce": "14ca5f263c1161ca",
     "371bd8a517bb704324dc2a5c81924368": "dc61ab877ce97269",
-    "6f7a5e5adb95ea0acdeed31560fec071": "21a6489af05791d5"
+    "6f7a5e5adb95ea0acdeed31560fec071": "21a6489af05791d5",
+    "60fbf1e83a27f9362365ebfd1c8ef7fe": "e12166a158c68117"
   }
 }
