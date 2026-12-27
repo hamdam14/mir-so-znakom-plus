@@ -1,67 +1,67 @@
 {
   "daily": {
     "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 82857,
-      "llm_output_tokens": 14709,
-      "threads_publish_calls": 24,
+      "threads_read_calls": 52,
       "llm_cache_hits": 3,
-      "threads_read_calls": 49,
-      "llm_requests": 75
-    },
-    "2026-12-22": {
+      "llm_input_tokens": 83846,
+      "llm_requests": 76,
       "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_requests": 81
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_requests": 259
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_requests": 180
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_requests": 180
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_requests": 151
+      "llm_output_tokens": 15037,
+      "threads_publish_calls": 26
     },
     "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
       "threads_read_calls": 239,
-      "llm_requests": 168
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45
     }
   },
   "llm_cache": {
@@ -4208,12 +4208,16 @@
     "d009a50788a80f487a33b410785fa3e0": {
       "value": "{\"text\": \"Вышел материал с разбором методов интерпретации нейросетей за пять лет работы с XAI. Авторы объясняют, почему удаление ключевого признака не всегда меняет ответ модели.\\n\\nСтатья помогает разобраться, как работают подходы к объяснению решений на примере графовых сетей и с какими ограничениями сталкиваются исследователи.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Это аналитическая статья-обзор, а не конкретный релиз инструмента или модели ИИ.\"}",
       "cached_at": "2026-12-27T12:31:15+00:00"
+    },
+    "3733fc686e1dd358b1d3de15cb79b594": {
+      "value": "[\n  {\n    \"id\": \"9c867139e0dd3f3b\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная техническая заметка для разработчиков, малоинтересна широкой аудитории\"\n  },\n  {\n    \"id\": \"0b8c8b4d92a843ac\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычная рутинная техническая работа на МКС (ремонт системы охлаждения), не тянет на прорывную новость\"\n  },\n  {\n    \"id\": \"0f3b10134241ad24\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T12:46:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 572,
-      "estimated_minutes": 572
+      "runs": 573,
+      "estimated_minutes": 573
     }
   }
 }

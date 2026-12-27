@@ -2393,6 +2393,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "a504d799cede91ea",
+      "idempotency_key": "6978758a73d18a95e1096a8e",
+      "media_id": "17965324008278206",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhc9bmVlTpN",
+      "rubric": "ai_news",
+      "title": "Open-source проект yuruotong1/autoMate: Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-driven local automation assistant th",
+      "text": "🤖 Новости ИИ\n\nНа GitHub набирает популярность проект autoMate — локальный ИИ-ассистент на Swift для управления компьютером с помощью естественного языка. Программа работает как агент автоматизации: принимает текстовые команды и выполняет рутинные задачи в системе вместо пользователя.\n\nПроект распространяется по свободной лицензии MIT. Исходный код открыт для разработчиков.\n\nИсточник: https://github.com/yuruotong1/autoMate",
+      "source_url": "https://github.com/yuruotong1/autoMate",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-27T12:46:22+00:00",
+      "published_local_hour": 15,
+      "format_name": "workflow_change",
+      "content_hash": "aa19342584a496ee7ee19ca3db85c1ad",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2934,6 +2954,12 @@
       "media_id": "17874221124662565",
       "published_at": "2026-12-27T11:16:40+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "6978758a73d18a95e1096a8e": {
+      "media_id": "17965324008278206",
+      "published_at": "2026-12-27T12:46:22+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

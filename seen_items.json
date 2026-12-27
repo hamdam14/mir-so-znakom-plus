@@ -65145,6 +65145,85 @@
       "published_at": "2026-12-27T12:18:02+00:00",
       "fetched_at": "2026-12-27T12:31:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "9c867139e0dd3f3b": {
+      "id": "9c867139e0dd3f3b",
+      "source_id": "simon_willison",
+      "title": "Publishing Git repos with a static site generator",
+      "canonical_url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "content_hash": "d7674ce14f8a9f0d470a0a8b75ac855d",
+      "simhash": 2511074828712103736,
+      "tokens": [
+        "publish",
+        "git",
+        "repos",
+        "static",
+        "site",
+        "generat",
+        "lovely",
+        "piece",
+        "work",
+        "alex",
+        "chan",
+        "migrate",
+        "public",
+        "project",
+        "github",
+        "own",
+        "hosting",
+        "taking",
+        "advanta",
+        "dumb",
+        "protoco",
+        "which",
+        "support",
+        "serving",
+        "read",
+        "only",
+        "copy",
+        "reposit"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T12:25:25+00:00",
+      "fetched_at": "2026-12-27T12:46:08+00:00",
+      "status": "rejected:Слишком узкоспециализированная техническая заметка для разработчиков, малоинтересна широкой аудитории"
+    },
+    "0b8c8b4d92a843ac": {
+      "id": "0b8c8b4d92a843ac",
+      "source_id": "space_com",
+      "title": "Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today",
+      "canonical_url": "https://space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+      "content_hash": "d53f24be4befef19754b183c8831757c",
+      "simhash": 15610996049680534054,
+      "tokens": [
+        "watch",
+        "astrona",
+        "take",
+        "year",
+        "end",
+        "spacewa",
+        "repair",
+        "vital",
+        "iss",
+        "cooling",
+        "system",
+        "today",
+        "two",
+        "continu",
+        "work",
+        "restori",
+        "interna",
+        "space",
+        "station",
+        "during",
+        "sunday",
+        "dec",
+        "2026"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-27T11:00:00+00:00",
+      "fetched_at": "2026-12-27T12:46:07+00:00",
+      "status": "rejected:Обычная рутинная техническая работа на МКС (ремонт системы охлаждения), не тянет на прорывную новость"
     }
   },
   "url_index": {
@@ -66934,7 +67013,9 @@
     "https://newatlas.com/bicycles/top-10-bicycle-innovations-2026": "ded9710ecca055d6",
     "https://simonwillison.net/2026/Dec/27/hn-51072289": "7ca653417517c23a",
     "https://goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake": "648eedba4655e998",
-    "https://habr.com/ru/articles/1125666": "2f10e8727adf6690"
+    "https://habr.com/ru/articles/1125666": "2f10e8727adf6690",
+    "https://simonwillison.net/2026/Dec/27/git-repos-static": "9c867139e0dd3f3b",
+    "https://space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today": "0b8c8b4d92a843ac"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -68724,6 +68805,8 @@
     "303eae1f4f2081ec025b39c8b2ed02a1": "ded9710ecca055d6",
     "1629ce621cf628195d4ba08405b3701b": "7ca653417517c23a",
     "ae76b0fd4d99435d9b8f7b42722027af": "648eedba4655e998",
-    "ff4ae1e58c68dd68377ad50d52cd939d": "2f10e8727adf6690"
+    "ff4ae1e58c68dd68377ad50d52cd939d": "2f10e8727adf6690",
+    "d7674ce14f8a9f0d470a0a8b75ac855d": "9c867139e0dd3f3b",
+    "d53f24be4befef19754b183c8831757c": "0b8c8b4d92a843ac"
   }
 }
