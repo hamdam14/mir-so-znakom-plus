@@ -1,27 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-25T17:01:18+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 373 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-25T17:01:21+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник nature_news (Nature Journal) недоступен 27 раз(а) подряд: HTTP 503",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-25T17:16:05+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 374 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-25T17:16:07+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2077,27 @@
       "component": "threads_api",
       "severity": "error",
       "message": "Ошибка публикации e6e1ff085931c927: Контейнер 18103685660139099 завершился со статусом ERROR: ERROR",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-27T04:46:08+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 45 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-27T04:46:10+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник nature_news (Nature Journal) недоступен 45 раз(а) подряд: HTTP 503",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-27T04:46:13+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации 42c54b25b4d5c015: Threads API HTTP 400 (code=24): The requested resource does not exist",
       "details": {}
     }
   ]
