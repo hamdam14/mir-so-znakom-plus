@@ -1,67 +1,67 @@
 {
   "daily": {
     "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
       "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27
     },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
       "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33
     },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0
     },
     "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
       "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129
     },
     "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_requests": 69,
-      "threads_publish_calls": 22,
-      "llm_cache_hits": 2,
+      "llm_output_tokens": 13714,
+      "llm_requests": 72,
+      "llm_input_tokens": 79515,
       "threads_read_calls": 42,
-      "llm_output_tokens": 12917,
-      "llm_input_tokens": 75686
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 22,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466
     }
   },
   "llm_cache": {
@@ -4184,12 +4184,24 @@
     "5e1ea4397ed3390b86601a6be3bdff10": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Алгоритмы проанализировали исторические снимки Земли, сделанные экипажем «Аполлона-8» в 1968 году. На архивных кадрах обнаружили редкую оптическую вспышку от атмосферного ядерного испытания в Китае.\\n\\nНейросети помогли сопоставить забытые кадры с архивными данными геомагнитной активности того периода.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-27T11:31:16+00:00"
+    },
+    "38e65ed2f9ec784a3f81b4a2797aa013": {
+      "value": "[\n  {\n    \"id\": \"8c8e3a2f8f26baf7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика потери работы из-за AI несет тревожный и негативный оттенок, не подходит под позитивный формат медиа.\"\n  },\n  {\n    \"id\": \"0b8c8b4d92a843ac\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dd30a6a84db74c54\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая техническая новость про ранний github-репозиторий без масштабного практического события.\"\n  },\n  {\n    \"id\": \"248d180bbd9aa60d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект локального AI-ассистента для управления компьютером.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T11:46:09+00:00"
+    },
+    "a8a17409248b0ab1800172b126a8e4bb": {
+      "value": "{\"text\": \"На GitHub набирает популярность проект autoMate — локальный ИИ-ассистент на Swift для управления компьютером с помощью естественного языка.\\n\\nПрограмма работает как агент автоматизации: принимает текстовые команды и выполняет рутинные задачи в системе вместо пользователя. Проект распространяется по лицензии MIT.\\n\\nКод открыт для изучения.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T11:46:10+00:00"
+    },
+    "cbb0245de9118ed4041076c59e1f9bdc": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-27\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"На GitHub набирает популярность проект autoMate — локальный ИИ-ассистент на Swift для управления компьютером с помощью естественного языка. Программа работает как агент автоматизации: принимает текстовые команды и выполняет рутинные задачи в системе вместо пользователя.\\n\\nПроект распространяется по свободной лицензии MIT. Исходный код открыт для разработчиков.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-27T11:46:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 568,
-      "estimated_minutes": 568
+      "runs": 569,
+      "estimated_minutes": 569
     }
   }
 }
