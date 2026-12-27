@@ -66172,6 +66172,52 @@
       "published_at": "2026-12-27T15:30:07+00:00",
       "fetched_at": "2026-12-27T15:31:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "e3495b0a5fca7629": {
+      "id": "e3495b0a5fca7629",
+      "source_id": "un_news",
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "canonical_url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "content_hash": "beda673e4cdd51360b6d28ce3e090417",
+      "simhash": 9418195199360362785,
+      "tokens": [
+        "baby",
+        "cries",
+        "day",
+        "night",
+        "mothers",
+        "hungry",
+        "famine",
+        "threate",
+        "south",
+        "sudan",
+        "conflic",
+        "extreme",
+        "weather",
+        "shrinki",
+        "humanit",
+        "assista",
+        "challen",
+        "reachin",
+        "people",
+        "deepen",
+        "hunger",
+        "across",
+        "three",
+        "women",
+        "reveal",
+        "human",
+        "cost",
+        "crisis",
+        "pushing",
+        "familie",
+        "towards",
+        "catastr"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-27T12:00:00+00:00",
+      "fetched_at": "2026-12-27T15:46:06+00:00",
+      "status": "rejected:negative_or_tragedy"
     }
   },
   "url_index": {
@@ -67988,7 +68034,8 @@
     "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work": "9942334ed02f2349",
     "https://happyeconews.com/how-a-custom-home-builder-turns-a-clients-vision-into-reality": "5b0ef226b81d164b",
     "https://github.com/timmyy123/LLM-Hub": "d0a0d016e3afddce",
-    "https://github.com/ohdearquant/lionagi": "39859090e3157cce"
+    "https://github.com/ohdearquant/lionagi": "39859090e3157cce",
+    "https://news.un.org/feed/view/en/story/2026/12/1169072": "e3495b0a5fca7629"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -69805,6 +69852,7 @@
     "6d11c5bb09b92504304f4d6e6d553bf2": "9942334ed02f2349",
     "ae14c888e5c4b27d132c0f4f3355cea2": "5b0ef226b81d164b",
     "c59f6182c19bf7aa0102254905ccd6b6": "d0a0d016e3afddce",
-    "34b4203881d3360de5c32f965ceda198": "39859090e3157cce"
+    "34b4203881d3360de5c32f965ceda198": "39859090e3157cce",
+    "beda673e4cdd51360b6d28ce3e090417": "e3495b0a5fca7629"
   }
 }
