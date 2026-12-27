@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685
-    },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
       "llm_cache_hits": 50,
       "llm_requests": 151,
       "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798
+      "llm_output_tokens": 38160
     },
     "2026-12-25": {
-      "llm_output_tokens": 38988,
       "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
       "llm_cache_hits": 6,
       "llm_requests": 180,
       "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960
+      "llm_output_tokens": 38988
     },
     "2026-12-26": {
-      "llm_output_tokens": 32054,
       "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
       "llm_cache_hits": 0,
       "llm_requests": 168,
       "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063
+      "llm_output_tokens": 32054
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 90460,
+      "quota_pauses": 0,
+      "llm_cache_hits": 3,
+      "llm_requests": 82,
+      "threads_read_calls": 57,
+      "llm_output_tokens": 16354
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
       "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
       "llm_cache_hits": 274,
       "llm_requests": 81,
       "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275
+      "llm_output_tokens": 25930
     },
-    "2026-12-27": {
-      "llm_output_tokens": 16143,
+    "2026-12-23": {
       "threads_publish_calls": 26,
-      "llm_cache_hits": 3,
-      "llm_requests": 81,
-      "threads_read_calls": 54,
-      "quota_pauses": 0,
-      "llm_input_tokens": 89619
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
     }
   },
   "llm_cache": {
@@ -4232,12 +4232,16 @@
     "d2b277e2dffbb32112eeb71a66dbb377": {
       "value": "[\n  {\n    \"id\": \"55bcb948d0cb6681\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная и потенциально тревожная техническая тема (криптографические уязвимости).\"\n  },\n  {\n    \"id\": \"e58e0610d3020fcd\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-27T13:16:26+00:00"
+    },
+    "261927f05ac96ca3c061f40c97244c97": {
+      "value": "[\n  {\n    \"id\": \"04514a11a25f9a48\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a11bf5c87d575225\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал посвящен убыточному проекту и нефтяным провалам, что не соответствует позитивной тематике медиа\"\n  }\n]",
+      "cached_at": "2026-12-27T13:31:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 575,
-      "estimated_minutes": 575
+      "runs": 576,
+      "estimated_minutes": 576
     }
   }
 }

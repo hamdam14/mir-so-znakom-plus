@@ -2413,6 +2413,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "4357856d3665c5fe",
+      "idempotency_key": "536f46cb0839743f13892841",
+      "media_id": "18136834076309599",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhdClWpkSlR",
+      "rubric": "innovations",
+      "title": "Don’t Count The US Wind Industry Out Yet",
+      "text": "🚀 Инновации\n\nВ Калифорнии 25 новых мощных ветрогенераторов на хребте Горганза заменили 161 устаревшую турбину. Современные агрегаты занимают меньше земли, но вырабатывают больше энергии за счет увеличенной высоты лопастей и высокого КПД.\n\nПроект уже полностью завершен и стабильно работает в реальной энергосистеме штата.\n\nИсточник: https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy",
+      "source_url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
+      "source_name": "CleanTechnica",
+      "published_at": "2026-12-27T13:31:26+00:00",
+      "published_local_hour": 16,
+      "format_name": "future_shift",
+      "content_hash": "becb48c667fad8a215749770f37202d2",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2960,6 +2980,12 @@
       "media_id": "17965324008278206",
       "published_at": "2026-12-27T12:46:22+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "536f46cb0839743f13892841": {
+      "media_id": "18136834076309599",
+      "published_at": "2026-12-27T13:31:26+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

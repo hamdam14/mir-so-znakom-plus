@@ -65462,6 +65462,52 @@
       "published_at": "2026-12-27T13:00:00+00:00",
       "fetched_at": "2026-12-27T13:16:22+00:00",
       "status": "rejected:below_threshold(q=64.7,s=51.6,i=80.6)"
+    },
+    "a11bf5c87d575225": {
+      "id": "a11bf5c87d575225",
+      "source_id": "habr_business",
+      "title": "Маклак — самая убыточная скважина в мире",
+      "canonical_url": "https://habr.com/ru/articles/1125594",
+      "content_hash": "3be29055454477c9e6c87d10505b97c5",
+      "simhash": 15171325293668989,
+      "tokens": [
+        "маклак",
+        "самая",
+        "убыточн",
+        "скважин",
+        "мире",
+        "добыча",
+        "нефти",
+        "газа",
+        "приноси",
+        "только",
+        "доходы",
+        "иной",
+        "раз",
+        "колосса",
+        "расходы",
+        "шельфе",
+        "аляски",
+        "стала",
+        "самым",
+        "дорогим",
+        "проваль",
+        "проекто",
+        "всю",
+        "историю",
+        "нефтедо",
+        "маклаки",
+        "сапожки",
+        "сделанн",
+        "шкуры",
+        "оленя",
+        "тюленя",
+        "нос"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-27T13:20:34+00:00",
+      "fetched_at": "2026-12-27T13:31:08+00:00",
+      "status": "rejected:Материал посвящен убыточному проекту и нефтяным провалам, что не соответствует позитивной тематике медиа"
     }
   },
   "url_index": {
@@ -67259,7 +67305,8 @@
     "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html": "ce06bf0ebf885891",
     "https://habr.com/ru/articles/1125674": "35ec685871059bcf",
     "https://eprint.iacr.org/2026/3595": "55bcb948d0cb6681",
-    "https://space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you": "e58e0610d3020fcd"
+    "https://space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you": "e58e0610d3020fcd",
+    "https://habr.com/ru/articles/1125594": "a11bf5c87d575225"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -69057,6 +69104,7 @@
     "2077cb844d23e2a02179dcb050e8f5e6": "ce06bf0ebf885891",
     "a76eb6031de825f1b109814754c1d7aa": "35ec685871059bcf",
     "e4a744fefc4f0e63edf290cffda277d0": "55bcb948d0cb6681",
-    "ba71d5b600ea40584b228c067c08efda": "e58e0610d3020fcd"
+    "ba71d5b600ea40584b228c067c08efda": "e58e0610d3020fcd",
+    "3be29055454477c9e6c87d10505b97c5": "a11bf5c87d575225"
   }
 }
