@@ -5339,6 +5339,36 @@
       "event_date": "2026-12-27",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "3384615d231517a3",
+      "idempotency_key": "292ef4188b8b0962ab4f70fd",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nНа зимних трассах Китая заработала трехтысячная сверхбыстрая зарядная станция мощностью до 1500 киловатт. Сеть развернули в регионах с суровым климатом для проверки оборудования в экстремальных условиях. Инженеры внедрили систему терморегуляции, которая подготавливает батарею к заряду в сильные морозы.\n\nИсточник: https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
+      "source_url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+      "source_name": "Electrek (EV & Clean Energy)",
+      "source_item_id": "3b0bcde890395f4b",
+      "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+      "quality_score": 88.3,
+      "significance_score": 75.9,
+      "interest_score": 83.0,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-27T20:31:14+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "ff40ba3c81521bd2b64bd6b991c583cf",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Транспорт",
+      "event_date": "2026-12-27",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

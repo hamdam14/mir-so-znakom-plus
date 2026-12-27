@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 162015,
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "llm_requests": 143,
-      "llm_output_tokens": 28783,
-      "threads_read_calls": 187
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177
-    },
     "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
       "quota_pauses": 27,
-      "llm_requests": 168,
       "llm_output_tokens": 32054,
-      "threads_read_calls": 239
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0
     },
     "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
       "quota_pauses": 466,
-      "llm_requests": 259,
       "llm_output_tokens": 79590,
-      "threads_read_calls": 100
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 29589,
+      "llm_requests": 147,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 187,
+      "llm_input_tokens": 166710,
+      "llm_cache_hits": 4
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -4480,12 +4480,28 @@
     "e22f08bc10739e9c8e87ee0222984c44": {
       "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-27\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 5,\n    \"credibility\": 8,\n    \"interest\": 6,\n    \"usefulness\": 7,\n    \"naturalness\": 8,\n    \"grammar\": 9\n  },\n  \"reject_reason\": \"Материал является авторской статьей-описанием метода (личным опытом разработчика), а не свежим релизом, запуском продукта или институциональным событием. Согласно правилам, авторский опыт и архитектурные разборы не подходят для новостной ленты.\"\n}",
       "cached_at": "2026-12-27T20:16:13+00:00"
+    },
+    "0be3857aa196beca839436223806364e": {
+      "value": "[\n  {\n    \"id\": \"3b0bcde890395f4b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"35831fa7e199ff7c\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"589ab4074a21f4f8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T20:31:09+00:00"
+    },
+    "1bdc72b34bfe550dc2ec7e72832d0b0c": {
+      "value": "{\"text\": \"Биологи выяснили, что удивительная способность менять пол помогает рыбам-клоунам защищать свои популяции от вымирания. Такая особенность позволяет этим обитателям коралловых рифов быстро восстанавливать численность даже при резком сокращении числа взрослых особей.\\n\\nИсследование показало высокую устойчивость социальных групп в Индо-Тихоокеанском регионе к внешним угрозам.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Это описание природного механизма без конкретного нового события, достижения или измеримого результата по спасению.\"}",
+      "cached_at": "2026-12-27T20:31:11+00:00"
+    },
+    "460b039058dd18f978fd1c27e2b5ad4f": {
+      "value": "{\"text\": \"На самых суровых зимних трассах Китая заработала трехтысячная сверхбыстрая зарядная станция мощностью до 1500 киловатт.\\n\\nИнженеры создали систему, которая подогревает аккумулятор перед подключением, поэтому даже в сильный мороз машина восполняет запас хода за считанные минуты.\\n\\nПервые станции уже прошли тесты при минус сорока градусах.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T20:31:12+00:00"
+    },
+    "cd137f2d385a59c22d5a6908ca82aad7": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"На зимних трассах Китая заработала трехтысячная сверхбыстрая зарядная станция мощностью до 1500 киловатт. Сеть развернули в регионах с суровым климатом для проверки оборудования в экстремальных условиях.\\n\\nИнженеры внедрили систему терморегуляции, которая подготавливает батарею к заряду в сильные морозы. Первые комплексы уже прошли испытания при температурах до минус сорока градусов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T20:31:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 603,
-      "estimated_minutes": 603
+      "runs": 604,
+      "estimated_minutes": 604
     }
   }
 }
