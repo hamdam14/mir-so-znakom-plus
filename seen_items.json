@@ -63298,6 +63298,52 @@
       "published_at": "2026-12-26T21:18:28+00:00",
       "fetched_at": "2026-12-27T02:16:03+00:00",
       "status": "rejected:Обсуждение на форуме без конкретного подтвержденного релиза или факта"
+    },
+    "2d813fd6f80b6557": {
+      "id": "2d813fd6f80b6557",
+      "source_id": "fast_company",
+      "title": "The case for embracing boredom this holiday season",
+      "canonical_url": "https://fastcompany.com/91662758/doing-absolutely-nothing-holiday-season",
+      "content_hash": "b90f169de3a87e62e505a354c1461f51",
+      "simhash": 3185244584340652517,
+      "tokens": [
+        "case",
+        "embraci",
+        "boredom",
+        "holiday",
+        "season",
+        "below",
+        "maartje",
+        "willems",
+        "lona",
+        "aalders",
+        "share",
+        "five",
+        "key",
+        "insight",
+        "book",
+        "bored",
+        "dutch",
+        "art",
+        "living",
+        "well",
+        "doing",
+        "absolut",
+        "nothing",
+        "freelan",
+        "journal",
+        "contrib",
+        "public",
+        "radio",
+        "program",
+        "never",
+        "sleep",
+        "aga"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-26T16:00:00+00:00",
+      "fetched_at": "2026-12-27T03:01:06+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -65037,7 +65083,8 @@
     "https://habr.com/ru/articles/1125570": "8ff1d2b4f948499f",
     "https://ukpirateradio.co.uk/": "321d9a7040c7175c",
     "https://github.com/bazelbuild/bazel/issues/32824": "c1f72807c804923b",
-    "https://lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": "ff8865b83d518ddb"
+    "https://lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": "ff8865b83d518ddb",
+    "https://fastcompany.com/91662758/doing-absolutely-nothing-holiday-season": "2d813fd6f80b6557"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66777,6 +66824,7 @@
     "1ff10c20ed8488a09dda516c0e00aa98": "8ff1d2b4f948499f",
     "e40be2e5e97a1012d6e4855f331ba988": "321d9a7040c7175c",
     "54260091797f1fd790a0ca6e056589be": "c1f72807c804923b",
-    "1ba3d07e4584de04c6014409a6faa05e": "ff8865b83d518ddb"
+    "1ba3d07e4584de04c6014409a6faa05e": "ff8865b83d518ddb",
+    "b90f169de3a87e62e505a354c1461f51": "2d813fd6f80b6557"
   }
 }
