@@ -67391,6 +67391,51 @@
       "published_at": "2026-12-27T16:51:00+00:00",
       "fetched_at": "2026-12-27T19:46:08+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "271dd9fa89ac2c1f": {
+      "id": "271dd9fa89ac2c1f",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект mixelpixx/KiCAD-MCP-Server: KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to dire",
+      "canonical_url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+      "content_hash": "7a1dad39b49f0fb74ffd940e0935ee9e",
+      "simhash": 3368230048111089115,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "mixelpi",
+        "kicad",
+        "mcp",
+        "server",
+        "model",
+        "context",
+        "protoco",
+        "impleme",
+        "enables",
+        "large",
+        "languag",
+        "models",
+        "llms",
+        "like",
+        "claude",
+        "dire",
+        "репозит",
+        "github",
+        "4168",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "mit",
+        "описани",
+        "directl",
+        "interac",
+        "printed"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T19:59:35+00:00",
+      "fetched_at": "2026-12-27T20:01:07+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -69238,7 +69283,8 @@
     "https://events.ccc.de/congress/2026/infos/startpage.html": "98cbd8112fdfc6cc",
     "https://goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms": "915ac8b226ec86cf",
     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": "0a07fb97452883d6",
-    "http://chunkofcoal.com/posts/gpu-json": "ea310c885ed1f81c"
+    "http://chunkofcoal.com/posts/gpu-json": "ea310c885ed1f81c",
+    "https://github.com/mixelpixx/KiCAD-MCP-Server": "271dd9fa89ac2c1f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -71086,6 +71132,7 @@
     "1c40e899d63f6f6a1e9e06a754b6d04c": "98cbd8112fdfc6cc",
     "bbfc584bbeb1ad782a8ec7c73ac2c66d": "915ac8b226ec86cf",
     "d46b433af5733d1b9cd2e1611458fee2": "0a07fb97452883d6",
-    "bd7c078572d72bf88e4b9395057086b2": "ea310c885ed1f81c"
+    "bd7c078572d72bf88e4b9395057086b2": "ea310c885ed1f81c",
+    "7a1dad39b49f0fb74ffd940e0935ee9e": "271dd9fa89ac2c1f"
   }
 }
