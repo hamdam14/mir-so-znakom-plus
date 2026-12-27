@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85
-    },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
+    "2026-12-27": {
       "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 187,
+      "llm_output_tokens": 32281,
+      "llm_input_tokens": 180607,
+      "llm_requests": 159
     },
     "2026-12-25": {
-      "llm_cache_hits": 6,
       "threads_publish_calls": 45,
-      "llm_requests": 180,
       "quota_pauses": 56,
-      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
       "llm_output_tokens": 38988,
-      "threads_read_calls": 285
+      "llm_input_tokens": 238960,
+      "llm_requests": 180
     },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
+    "2026-12-24": {
       "threads_publish_calls": 42,
-      "llm_requests": 158,
-      "quota_pauses": 0,
-      "llm_input_tokens": 179766,
-      "llm_output_tokens": 32049,
-      "threads_read_calls": 187
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168
     },
     "2026-12-23": {
-      "llm_cache_hits": 12,
       "threads_publish_calls": 26,
-      "llm_requests": 259,
       "quota_pauses": 466,
-      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
       "llm_output_tokens": 79590,
-      "threads_read_calls": 100
+      "llm_input_tokens": 305685,
+      "llm_requests": 259
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -4540,12 +4540,16 @@
     "5ad76c1238acf2f3d198826aa7f190a1": {
       "value": "{\"text\": \"Попугаи кеа и дельфины издают особые звуки не только во время игр, но и чтобы просто выразить радость. Ученые из нескольких университетов выяснили это, проанализировав поведение трех социально сложных видов животных.\\n\\nИсследователи записали звуки общения этих животных в разных ситуациях.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Нейтральное научное исследование без конкретного практического позитивного результата для людей или природы\"}",
       "cached_at": "2026-12-27T22:01:13+00:00"
+    },
+    "6a90fb1fdff6e9d9154e6e03a68eef7f": {
+      "value": "[\n  {\n    \"id\": \"8477ab600a0b9fc7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политическая тема, угрозы и негатив, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"3bb7d61ad76c11a3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычное зеркало репозитория на GitHub, нет конкретного яркого новостного повода или релиза для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-27T22:16:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 611,
-      "estimated_minutes": 611
+      "runs": 612,
+      "estimated_minutes": 612
     }
   }
 }

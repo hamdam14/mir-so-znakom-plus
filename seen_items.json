@@ -68071,6 +68071,81 @@
       "published_at": "2026-12-27T22:00:01+00:00",
       "fetched_at": "2026-12-27T22:01:06+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "8477ab600a0b9fc7": {
+      "id": "8477ab600a0b9fc7",
+      "source_id": "techcrunch_ai",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "canonical_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "content_hash": "ca0a76479aa664aec52183af051aa2d2",
+      "simhash": 7527714077392913185,
+      "tokens": [
+        "trump",
+        "warns",
+        "republi",
+        "chip",
+        "export",
+        "bill",
+        "make",
+        "attack",
+        "taiwan",
+        "inevita",
+        "message",
+        "sent",
+        "behalf",
+        "preside",
+        "donald",
+        "reporte",
+        "warned",
+        "congres",
+        "control",
+        "end",
+        "literal",
+        "world",
+        "war",
+        "iii"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T22:15:00+00:00",
+      "fetched_at": "2026-12-27T22:16:05+00:00",
+      "status": "rejected:Политическая тема, угрозы и негатив, не подходит для позитивного медиа."
+    },
+    "3bb7d61ad76c11a3": {
+      "id": "3bb7d61ad76c11a3",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект qelectrotech/qelectrotech-source-mirror: Main QET repository, Bugtracker: https://qelectrotech.org/bugtracker/ Nightly Windows Builds : https://qelectrotech.gith",
+      "canonical_url": "https://github.com/qelectrotech/qelectrotech-source-mirror",
+      "content_hash": "7ce09c81513f8e6c00835635c9ee93a6",
+      "simhash": 2181179215301473226,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "qelectr",
+        "mirror",
+        "main",
+        "qet",
+        "reposit",
+        "bugtrac",
+        "https",
+        "org",
+        "nightly",
+        "windows",
+        "builds",
+        "gith",
+        "репозит",
+        "github",
+        "696",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "gpl",
+        "описани"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T22:11:13+00:00",
+      "fetched_at": "2026-12-27T22:16:06+00:00",
+      "status": "rejected:Обычное зеркало репозитория на GitHub, нет конкретного яркого новостного повода или релиза для широкой аудитории."
     }
   },
   "url_index": {
@@ -69934,7 +70009,9 @@
     "https://habr.com/ru/articles/1125852": "07d486344d8b14a3",
     "https://github.com/learnhouse/learnhouse": "ed1b3453938a5057",
     "https://github.com/T8RIN/ImageToolbox": "2ab63f86ffb259aa",
-    "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html": "b401e10b74e13ca7"
+    "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html": "b401e10b74e13ca7",
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": "8477ab600a0b9fc7",
+    "https://github.com/qelectrotech/qelectrotech-source-mirror": "3bb7d61ad76c11a3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -71798,6 +71875,8 @@
     "919161e94380913f7c7a49c6647f6f37": "07d486344d8b14a3",
     "32ed8b0bc18c00a848da2f3dd8dffb97": "ed1b3453938a5057",
     "6fae9876aa0a107ba1e6787a4a96faea": "2ab63f86ffb259aa",
-    "eafacc94e43b791738e71af73958f98d": "b401e10b74e13ca7"
+    "eafacc94e43b791738e71af73958f98d": "b401e10b74e13ca7",
+    "ca0a76479aa664aec52183af051aa2d2": "8477ab600a0b9fc7",
+    "7ce09c81513f8e6c00835635c9ee93a6": "3bb7d61ad76c11a3"
   }
 }
