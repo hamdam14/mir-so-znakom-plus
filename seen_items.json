@@ -64263,6 +64263,40 @@
       "published_at": "2026-12-26T08:33:41+00:00",
       "fetched_at": "2026-12-27T08:31:06+00:00",
       "status": "queued"
+    },
+    "51b68f8f82367334": {
+      "id": "51b68f8f82367334",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект langchain-ai/deepagents: The batteries-included agent harness.",
+      "canonical_url": "https://github.com/langchain-ai/deepagents",
+      "content_hash": "0a7703f6018f09961a127c4fc4e35ce7",
+      "simhash": 3750037614757680489,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "langcha",
+        "deepage",
+        "batteri",
+        "include",
+        "agent",
+        "harness",
+        "репозит",
+        "github",
+        "32266",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "enginee"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T08:44:49+00:00",
+      "fetched_at": "2026-12-27T08:46:18+00:00",
+      "status": "rejected:Слишком узкоспециализированный технический релиз репозитория для широкой аудитории."
     }
   },
   "url_index": {
@@ -66029,7 +66063,8 @@
     "https://producthunt.com/products/blood-browser": "515f1da494259a47",
     "https://producthunt.com/products/traversal-remote-desktop": "27a2d37565fdd940",
     "https://github.com/frankbria/ralph-claude-code": "568edf680f5d192d",
-    "https://producthunt.com/products/kineforge-walker": "d0b65c0f01d145f8"
+    "https://producthunt.com/products/kineforge-walker": "d0b65c0f01d145f8",
+    "https://github.com/langchain-ai/deepagents": "51b68f8f82367334"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -67796,6 +67831,7 @@
     "f90bcc60ec8a0beb4726c1444dcd3cb1": "515f1da494259a47",
     "408b3aaf46a623ed203ba14654ae342d": "27a2d37565fdd940",
     "5a52743f97c86f9f006f17dea3de0898": "568edf680f5d192d",
-    "c67bbfdbee2d3b282e49723cea13b2a4": "d0b65c0f01d145f8"
+    "c67bbfdbee2d3b282e49723cea13b2a4": "d0b65c0f01d145f8",
+    "0a7703f6018f09961a127c4fc4e35ce7": "51b68f8f82367334"
   }
 }
