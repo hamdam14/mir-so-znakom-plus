@@ -4829,6 +4829,36 @@
       "event_date": "2026-12-26",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "12a00c6febf50a21",
+      "idempotency_key": "d6fb095770eb4e5a27e188e6",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nИнженеры создали интерактивную браузерную демо-версию, в которой виртуальный робот прямо во вкладке учится ходить с помощью алгоритмов обучения с подкреплением.\n\nПроект наглядно показывает, как искусственный интеллект методом проб и ошибок рассчитывает баланс. Весь процесс обучения модели занимает около двух минут.\n\nИсточник: https://producthunt.com/products/kineforge-walker",
+      "source_url": "https://www.producthunt.com/products/kineforge-walker",
+      "source_name": "Product Hunt",
+      "source_item_id": "d0b65c0f01d145f8",
+      "title": "KineForge Walker",
+      "quality_score": 88.3,
+      "significance_score": 62.1,
+      "interest_score": 75.0,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-27T08:31:17+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "c67bbfdbee2d3b282e49723cea13b2a4",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Робототехника",
+      "event_date": "2026-12-26",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

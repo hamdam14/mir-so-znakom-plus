@@ -64177,6 +64177,92 @@
       "published_at": "2026-12-27T04:13:34+00:00",
       "fetched_at": "2026-12-27T08:16:03+00:00",
       "status": "rejected_github_in_innovations"
+    },
+    "27a2d37565fdd940": {
+      "id": "27a2d37565fdd940",
+      "source_id": "product_hunt",
+      "title": "Traversal: Remote Desktop",
+      "canonical_url": "https://producthunt.com/products/traversal-remote-desktop",
+      "content_hash": "408b3aaf46a623ed203ba14654ae342d",
+      "simhash": 3033682971625995729,
+      "tokens": [
+        "travers",
+        "remote",
+        "desktop",
+        "mac",
+        "iphone",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T16:39:03+00:00",
+      "fetched_at": "2026-12-27T08:31:06+00:00",
+      "status": "rejected:Промо продукта / реклама софта без крупного общественного или технологического прорыва."
+    },
+    "568edf680f5d192d": {
+      "id": "568edf680f5d192d",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект frankbria/ralph-claude-code: Autonomous AI development loop for Claude Code with intelligent exit detection",
+      "canonical_url": "https://github.com/frankbria/ralph-claude-code",
+      "content_hash": "5a52743f97c86f9f006f17dea3de0898",
+      "simhash": 2777550625141768001,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "frankbr",
+        "ralph",
+        "claude",
+        "code",
+        "autonom",
+        "develop",
+        "loop",
+        "intelli",
+        "exit",
+        "detecti",
+        "репозит",
+        "github",
+        "9750",
+        "звёзд",
+        "язык",
+        "shell",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "agent",
+        "agents",
+        "tools"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T08:30:14+00:00",
+      "fetched_at": "2026-12-27T08:31:06+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "d0b65c0f01d145f8": {
+      "id": "d0b65c0f01d145f8",
+      "source_id": "product_hunt",
+      "title": "KineForge Walker",
+      "canonical_url": "https://producthunt.com/products/kineforge-walker",
+      "content_hash": "c67bbfdbee2d3b282e49723cea13b2a4",
+      "simhash": 9410635451143125321,
+      "tokens": [
+        "kinefor",
+        "walker",
+        "watch",
+        "small",
+        "robot",
+        "learn",
+        "walk",
+        "live",
+        "browser",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T08:33:41+00:00",
+      "fetched_at": "2026-12-27T08:31:06+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -65940,7 +66026,10 @@
     "https://fastcompany.com/91659326/the-craziest-leadership-stories-of-2026-and-what-to-learn-from-them": "a30b1222c4236f9c",
     "https://producthunt.com/products/whatthefuck-in": "935c9f63f1d55331",
     "https://producthunt.com/products/t3-code": "aa47816f054755b6",
-    "https://producthunt.com/products/blood-browser": "515f1da494259a47"
+    "https://producthunt.com/products/blood-browser": "515f1da494259a47",
+    "https://producthunt.com/products/traversal-remote-desktop": "27a2d37565fdd940",
+    "https://github.com/frankbria/ralph-claude-code": "568edf680f5d192d",
+    "https://producthunt.com/products/kineforge-walker": "d0b65c0f01d145f8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -67704,6 +67793,9 @@
     "51d550c21998d47b344bd4f68e0dd9f9": "a30b1222c4236f9c",
     "6b14cb3ddc816b506cb33306ed6db90f": "935c9f63f1d55331",
     "d177211ce414fc38714ea12b0d64d3c5": "aa47816f054755b6",
-    "f90bcc60ec8a0beb4726c1444dcd3cb1": "515f1da494259a47"
+    "f90bcc60ec8a0beb4726c1444dcd3cb1": "515f1da494259a47",
+    "408b3aaf46a623ed203ba14654ae342d": "27a2d37565fdd940",
+    "5a52743f97c86f9f006f17dea3de0898": "568edf680f5d192d",
+    "c67bbfdbee2d3b282e49723cea13b2a4": "d0b65c0f01d145f8"
   }
 }
