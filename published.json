@@ -2333,6 +2333,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "dc9c3f0fd8f5efe3",
+      "idempotency_key": "7e08d678308fe2d831fc35b7",
+      "media_id": "18169437898500236",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhco1ZelVHi",
+      "rubric": "innovations",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "text": "🚀 Инновации\n\nУспешно прошли первые клинические испытания таблетки для выведения радиоактивных металлов из организма.\n\nПрепарат хорошо переносится добровольцами в ходе тестов на людях, однако впереди масштабные проверки безопасности.\n\nИсточник: https://michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "source_url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "source_name": "Hacker News (Official Firebase API)",
+      "published_at": "2026-12-27T09:46:25+00:00",
+      "published_local_hour": 12,
+      "format_name": "future_shift",
+      "content_hash": "4512ef5c1d99e60dda9f04672db64677",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2856,6 +2876,12 @@
       "media_id": "18131458579917870",
       "published_at": "2026-12-27T09:01:20+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "7e08d678308fe2d831fc35b7": {
+      "media_id": "18169437898500236",
+      "published_at": "2026-12-27T09:46:25+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
