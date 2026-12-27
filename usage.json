@@ -1,67 +1,67 @@
 {
   "daily": {
+    "2026-12-27": {
+      "llm_requests": 86,
+      "llm_cache_hits": 3,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 95017,
+      "quota_pauses": 0,
+      "llm_output_tokens": 17208,
+      "threads_read_calls": 57
+    },
     "2026-12-21": {
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
       "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
       "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38
     },
     "2026-12-25": {
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
       "threads_publish_calls": 45,
       "llm_input_tokens": 238960,
       "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285
     },
     "2026-12-24": {
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 42,
       "llm_input_tokens": 233310,
       "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 90460,
-      "quota_pauses": 0,
-      "llm_cache_hits": 3,
-      "llm_requests": 82,
-      "threads_read_calls": 57,
-      "llm_output_tokens": 16354
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177
     },
     "2026-12-23": {
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
       "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
       "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239
     }
   },
   "llm_cache": {
@@ -4236,12 +4236,28 @@
     "261927f05ac96ca3c061f40c97244c97": {
       "value": "[\n  {\n    \"id\": \"04514a11a25f9a48\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a11bf5c87d575225\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал посвящен убыточному проекту и нефтяным провалам, что не соответствует позитивной тематике медиа\"\n  }\n]",
       "cached_at": "2026-12-27T13:31:14+00:00"
+    },
+    "87a5113ae298f58ba1e7787446cf0dfd": {
+      "value": "[\n  {\n    \"id\": \"04514a11a25f9a48\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f4e3b626bef0e761\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Трагическое событие (гибель людей), не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"ed5a929d6c931d45\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3081a1b7cef2e3dd\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T13:46:29+00:00"
+    },
+    "4de26d9cc52ff19d75be1d9d114c885c": {
+      "value": "{\"text\": \"Вышел open-source проект xyne-spaces с лицензией Apache-2.0. Это среда для совместной работы людей и автономных агентов в рамках одной организации.\\n\\nПлатформа объединяет задачи команды и ИИ-помощников в едином рабочем пространстве для управления проектами и автоматизации рутины.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T13:46:33+00:00"
+    },
+    "527e05159d1de993e62a0886034f4e02": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Отсутствует прорывное событие: упоминание репозитория с базовым описанием концепции без релиза конкретной версии, прорывных метрик или крупных обновлений не тянет на новостной повод для рубрики.\"}",
+      "cached_at": "2026-12-27T13:46:38+00:00"
+    },
+    "8914bb49dde6f74943658dbfc3f7f6bf": {
+      "value": "{\"text\": \"Инженеры выпустили обновление Asahi Linux 7.4 для запуска полноценной системы на компьютерах Apple Silicon с процессорами M1 и M2.\\n\\nРазработчики переписали драйверы графического ускорителя, чтобы интерфейс работал плавно, а окна открывались без задержек. Сейчас проект находится на стадии активного тестирования, поэтому часть периферийных устройств еще требует доработки.\\n\\nВ этой версии поддержка встроенного дисплея появилась для всех моделей ноутбуков.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Слишком узкая тема, интересная только разработчикам и гикам.\"}",
+      "cached_at": "2026-12-27T13:46:39+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 576,
-      "estimated_minutes": 576
+      "runs": 577,
+      "estimated_minutes": 577
     }
   }
 }

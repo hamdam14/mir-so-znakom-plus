@@ -65508,6 +65508,120 @@
       "published_at": "2026-12-27T13:20:34+00:00",
       "fetched_at": "2026-12-27T13:31:08+00:00",
       "status": "rejected:Материал посвящен убыточному проекту и нефтяным провалам, что не соответствует позитивной тематике медиа"
+    },
+    "04514a11a25f9a48": {
+      "id": "04514a11a25f9a48",
+      "source_id": "hacker_news_api",
+      "title": "Dither is a programming language for creative coding",
+      "canonical_url": "https://dither-lang.netlify.app/",
+      "content_hash": "a5ced009d3580bd11feea72c784d2054",
+      "simhash": 627277181355874250,
+      "tokens": [
+        "dither",
+        "program",
+        "languag",
+        "creativ",
+        "coding",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T03:57:34+00:00",
+      "fetched_at": "2026-12-27T13:46:24+00:00",
+      "status": "rejected:below_threshold(q=58.3,s=53.8,i=63.8)"
+    },
+    "f4e3b626bef0e761": {
+      "id": "f4e3b626bef0e761",
+      "source_id": "bbc_science_env",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "canonical_url": "https://bbc.co.uk/news/articles/c3y0085rxvlko?at_campaign=rss&at_medium=RSS",
+      "content_hash": "733925876ad4ce2d8754fdba562f0846",
+      "simhash": 12975636044501075758,
+      "tokens": [
+        "linked",
+        "heatwav",
+        "bolivia",
+        "kills",
+        "preside",
+        "rodrigo",
+        "paz",
+        "deeply",
+        "saddene",
+        "deaths",
+        "tempera",
+        "reached",
+        "40c"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-27T13:34:38+00:00",
+      "fetched_at": "2026-12-27T13:46:24+00:00",
+      "status": "rejected:Трагическое событие (гибель людей), не подходит для позитивного медиа."
+    },
+    "3081a1b7cef2e3dd": {
+      "id": "3081a1b7cef2e3dd",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект juspay/xyne-spaces: The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai",
+      "canonical_url": "https://github.com/juspay/xyne-spaces",
+      "content_hash": "43c19cbe879366df50aa1604e6f64689",
+      "simhash": 8561025630068459338,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "juspay",
+        "xyne",
+        "spaces",
+        "org",
+        "collabo",
+        "platfor",
+        "humans",
+        "agents",
+        "explore",
+        "https",
+        "репозит",
+        "github",
+        "947",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "tools",
+        "automat"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T13:43:28+00:00",
+      "fetched_at": "2026-12-27T13:46:24+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "ed5a929d6c931d45": {
+      "id": "ed5a929d6c931d45",
+      "source_id": "hacker_news_api",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "canonical_url": "https://asahilinux.org/2026/12/progress-report-7-4",
+      "content_hash": "0fd1b1041266a6c6012936875427a9a5",
+      "simhash": 14570469281512299650,
+      "tokens": [
+        "asahi",
+        "linux",
+        "progres",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "145",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T10:13:54+00:00",
+      "fetched_at": "2026-12-27T13:46:24+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -67306,7 +67420,11 @@
     "https://habr.com/ru/articles/1125674": "35ec685871059bcf",
     "https://eprint.iacr.org/2026/3595": "55bcb948d0cb6681",
     "https://space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you": "e58e0610d3020fcd",
-    "https://habr.com/ru/articles/1125594": "a11bf5c87d575225"
+    "https://habr.com/ru/articles/1125594": "a11bf5c87d575225",
+    "https://dither-lang.netlify.app/": "04514a11a25f9a48",
+    "https://bbc.co.uk/news/articles/c3y0085rxvlko?at_campaign=rss&at_medium=RSS": "f4e3b626bef0e761",
+    "https://github.com/juspay/xyne-spaces": "3081a1b7cef2e3dd",
+    "https://asahilinux.org/2026/12/progress-report-7-4": "ed5a929d6c931d45"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -69105,6 +69223,10 @@
     "a76eb6031de825f1b109814754c1d7aa": "35ec685871059bcf",
     "e4a744fefc4f0e63edf290cffda277d0": "55bcb948d0cb6681",
     "ba71d5b600ea40584b228c067c08efda": "e58e0610d3020fcd",
-    "3be29055454477c9e6c87d10505b97c5": "a11bf5c87d575225"
+    "3be29055454477c9e6c87d10505b97c5": "a11bf5c87d575225",
+    "a5ced009d3580bd11feea72c784d2054": "04514a11a25f9a48",
+    "733925876ad4ce2d8754fdba562f0846": "f4e3b626bef0e761",
+    "43c19cbe879366df50aa1604e6f64689": "3081a1b7cef2e3dd",
+    "0fd1b1041266a6c6012936875427a9a5": "ed5a929d6c931d45"
   }
 }
