@@ -67647,6 +67647,50 @@
       "published_at": "2026-12-27T16:36:40+00:00",
       "fetched_at": "2026-12-27T20:31:04+00:00",
       "status": "queued"
+    },
+    "6d9048816b25fc76": {
+      "id": "6d9048816b25fc76",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект The-Art-of-Hacking/h4cker: This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hackin",
+      "canonical_url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "content_hash": "119a2e6ca486224fd81d74d1079a72b9",
+      "simhash": 15298259657547865640,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "art",
+        "hacking",
+        "h4cker",
+        "reposit",
+        "maintai",
+        "omar",
+        "santos",
+        "santoso",
+        "include",
+        "thousan",
+        "resourc",
+        "related",
+        "ethical",
+        "hackin",
+        "репозит",
+        "github",
+        "30825",
+        "звёзд",
+        "язык",
+        "jupyter",
+        "noteboo",
+        "лицензи",
+        "mit",
+        "описани",
+        "bug",
+        "bountie",
+        "digital"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T20:45:41+00:00",
+      "fetched_at": "2026-12-27T20:46:04+00:00",
+      "status": "rejected:Это просто сборник ссылок на репозиторий по этичному хакингу, нет конкретного новостного события."
     }
   },
   "url_index": {
@@ -69500,7 +69544,8 @@
     "https://newatlas.com/wearables/georgia-tech-eim-wearable-sensor-muscle-fiber": "df782c849c4ea42e",
     "https://habr.com/ru/articles/1125836": "879dcc94b76bd86f",
     "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html": "35831fa7e199ff7c",
-    "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways": "3b0bcde890395f4b"
+    "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways": "3b0bcde890395f4b",
+    "https://github.com/The-Art-of-Hacking/h4cker": "6d9048816b25fc76"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -71354,6 +71399,7 @@
     "7bfa6c089312108c638d9cb4b68de069": "df782c849c4ea42e",
     "51aa201d44b38180206406a146703dc2": "879dcc94b76bd86f",
     "864f244daaeda9de9a52cf23bbcb6f55": "35831fa7e199ff7c",
-    "ff40ba3c81521bd2b64bd6b991c583cf": "3b0bcde890395f4b"
+    "ff40ba3c81521bd2b64bd6b991c583cf": "3b0bcde890395f4b",
+    "119a2e6ca486224fd81d74d1079a72b9": "6d9048816b25fc76"
   }
 }
