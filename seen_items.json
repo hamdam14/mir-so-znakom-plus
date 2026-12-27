@@ -66627,6 +66627,80 @@
       "published_at": "2026-12-27T16:30:10+00:00",
       "fetched_at": "2026-12-27T16:31:06+00:00",
       "status": "rejected:Рядовой технический релиз репозитория для разработчиков, малоинтересный широкой аудитории."
+    },
+    "c5592a9075a389f6": {
+      "id": "c5592a9075a389f6",
+      "source_id": "fast_company",
+      "title": "These are the best design books of 2026",
+      "canonical_url": "https://fastcompany.com/91659612/best-design-books",
+      "content_hash": "59a875dc6c57a52e71909a5d70c6ae0f",
+      "simhash": 2127866722925058005,
+      "tokens": [
+        "these",
+        "best",
+        "design",
+        "books",
+        "2026",
+        "offer",
+        "self",
+        "examina",
+        "like",
+        "many",
+        "tend",
+        "year",
+        "end",
+        "titles",
+        "list",
+        "which",
+        "range",
+        "history",
+        "educati",
+        "monogra",
+        "academi",
+        "texts",
+        "attempt",
+        "closely",
+        "examine",
+        "positio",
+        "wor"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-27T16:15:03+00:00",
+      "fetched_at": "2026-12-27T16:37:58+00:00",
+      "status": "rejected:Подборка книг, рекламный/обзорный характер, нет конкретного крупного события."
+    },
+    "7eb9d8ac9cd566d3": {
+      "id": "7eb9d8ac9cd566d3",
+      "source_id": "space_com",
+      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+      "canonical_url": "https://space.com/space-exploration/on-this-day-in-space-december-27-2026",
+      "content_hash": "e7fc5aa352c81f9d19a2d1006fe2a525",
+      "simhash": 16839629814442996271,
+      "tokens": [
+        "day",
+        "space",
+        "dec",
+        "1984",
+        "scienti",
+        "discove",
+        "infamou",
+        "mars",
+        "meteori",
+        "allan",
+        "hills",
+        "84001",
+        "antarct",
+        "one",
+        "most",
+        "famous",
+        "found",
+        "here",
+        "matters"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-27T16:30:24+00:00",
+      "fetched_at": "2026-12-27T16:37:57+00:00",
+      "status": "rejected:Архивная дата (годовщина события из прошлого), не является свежей новостью или инновацией."
     }
   },
   "url_index": {
@@ -68454,7 +68528,9 @@
     "https://habr.com/ru/articles/1125778": "9ed77103661b3c6c",
     "https://sciencedaily.com/releases/2026/12/261221080327.htm": "5abf3b0fff2b921d",
     "https://habr.com/ru/articles/1125784": "51edf6d217dcebd1",
-    "https://github.com/dragon1086/prism-insight": "d75643e8abdbf56b"
+    "https://github.com/dragon1086/prism-insight": "d75643e8abdbf56b",
+    "https://fastcompany.com/91659612/best-design-books": "c5592a9075a389f6",
+    "https://space.com/space-exploration/on-this-day-in-space-december-27-2026": "7eb9d8ac9cd566d3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -70282,6 +70358,8 @@
     "942cea3712fb9dd70237ec77b28ca320": "9ed77103661b3c6c",
     "b560acd75c73fcb1d43d331d87e5c442": "5abf3b0fff2b921d",
     "0c54ec239aa6f233080afde152513d79": "51edf6d217dcebd1",
-    "71abd0219868535b462b18da396aa107": "d75643e8abdbf56b"
+    "71abd0219868535b462b18da396aa107": "d75643e8abdbf56b",
+    "59a875dc6c57a52e71909a5d70c6ae0f": "c5592a9075a389f6",
+    "e7fc5aa352c81f9d19a2d1006fe2a525": "7eb9d8ac9cd566d3"
   }
 }
