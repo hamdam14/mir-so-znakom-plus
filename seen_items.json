@@ -67727,6 +67727,39 @@
       "published_at": "2026-12-27T20:25:37+00:00",
       "fetched_at": "2026-12-27T21:01:05+00:00",
       "status": "rejected:Слишком локальная политико-энергетическая новость США, малоинтересна широкой аудитории"
+    },
+    "f2a7c393d9be2a6b": {
+      "id": "f2a7c393d9be2a6b",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект symfony/ai: Symfony AI is a set of components that integrate AI capabilities into PHP applications",
+      "canonical_url": "https://github.com/symfony/ai",
+      "content_hash": "ffb78a52db94f1f8e9abcae03d94869d",
+      "simhash": 3219747676085960988,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "symfony",
+        "set",
+        "compone",
+        "integra",
+        "capabil",
+        "php",
+        "applica",
+        "репозит",
+        "github",
+        "1261",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T20:59:25+00:00",
+      "fetched_at": "2026-12-27T21:03:02+00:00",
+      "status": "queued_business_idea"
     }
   },
   "url_index": {
@@ -69582,7 +69615,8 @@
     "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html": "35831fa7e199ff7c",
     "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways": "3b0bcde890395f4b",
     "https://github.com/The-Art-of-Hacking/h4cker": "6d9048816b25fc76",
-    "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal": "589ab4074a21f4f8"
+    "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal": "589ab4074a21f4f8",
+    "https://github.com/symfony/ai": "f2a7c393d9be2a6b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -71438,6 +71472,7 @@
     "864f244daaeda9de9a52cf23bbcb6f55": "35831fa7e199ff7c",
     "ff40ba3c81521bd2b64bd6b991c583cf": "3b0bcde890395f4b",
     "119a2e6ca486224fd81d74d1079a72b9": "6d9048816b25fc76",
-    "53f36ab412114303640d90a5c5727bc7": "589ab4074a21f4f8"
+    "53f36ab412114303640d90a5c5727bc7": "589ab4074a21f4f8",
+    "ffb78a52db94f1f8e9abcae03d94869d": "f2a7c393d9be2a6b"
   }
 }
