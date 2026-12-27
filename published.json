@@ -2473,6 +2473,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "2ce518e0038e57ae",
+      "idempotency_key": "5d93bf3556afebbbb665a83c",
+      "media_id": "17973319482212335",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhdaoppnIaA",
+      "rubric": "good_news",
+      "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+      "text": "🌍 Хорошие новости\n\nВ Греции обнаружили мозаичный пол площадью 150 квадратных метров из тысяч мелких камней возрастом 2,5 тысячи лет.\n\nНаходку сделали в античной школе города Миеза, где, по данным археологов, Аристотель обучал молодого Александра Македонского.\n\nИсточник: https://goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught",
+      "source_url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-27T17:01:35+00:00",
+      "published_local_hour": 20,
+      "format_name": "fact_story",
+      "content_hash": "3c84c3b7c1f031081b70bc9f6f7a2471",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3038,6 +3058,12 @@
       "media_id": "18033793793926878",
       "published_at": "2026-12-27T15:01:29+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "5d93bf3556afebbbb665a83c": {
+      "media_id": "17973319482212335",
+      "published_at": "2026-12-27T17:01:35+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }

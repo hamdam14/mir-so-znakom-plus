@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-27": {
-      "llm_output_tokens": 23010,
-      "llm_requests": 113,
-      "llm_cache_hits": 3,
-      "llm_input_tokens": 126809,
-      "threads_publish_calls": 34,
-      "threads_read_calls": 72,
-      "quota_pauses": 0
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "quota_pauses": 27
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "quota_pauses": 33
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
+    "2026-12-25": {
       "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "quota_pauses": 129
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
       "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "quota_pauses": 0
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
       "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
       "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "quota_pauses": 466
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
     },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
+    "2026-12-24": {
       "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "quota_pauses": 56
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239
+    },
+    "2026-12-27": {
+      "llm_requests": 118,
+      "threads_publish_calls": 36,
+      "llm_input_tokens": 133757,
+      "llm_output_tokens": 24174,
+      "quota_pauses": 0,
+      "llm_cache_hits": 3,
+      "threads_read_calls": 76
     }
   },
   "llm_cache": {
@@ -4360,12 +4360,32 @@
     "852d6b72e14d2d9529b9cf254f745f66": {
       "value": "[\n  {\n    \"id\": \"3b0bcde890395f4b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c5592a9075a389f6\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Подборка книг, рекламный/обзорный характер, нет конкретного крупного события.\"\n  },\n  {\n    \"id\": \"7eb9d8ac9cd566d3\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Архивная дата (годовщина события из прошлого), не является свежей новостью или инновацией.\"\n  }\n]",
       "cached_at": "2026-12-27T16:38:02+00:00"
+    },
+    "705d53c896023358fc59acfb424a29a7": {
+      "value": "[\n  {\n    \"id\": \"97de0eec255d13a5\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8b3b1ef30c06e2c1\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узко и не имеет широкого практического или новостного значения для медиа.\"\n  },\n  {\n    \"id\": \"4d943bdddeb5d716\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4278bb1e5731c81e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о кибератаках и угрозах безопасности носит негативный характер, что противоречит концепции позитивного медиа.\"\n  },\n  {\n    \"id\": \"ae277b7070fc0da5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T17:01:12+00:00"
+    },
+    "e38d505832e10b8d0eedc8d479d7a220": {
+      "value": "{\"text\": \"В Греции нашли уникальный мозаичный пол из тысяч мелких камешек возрастом 2,5 тысячи лет. Находка площадью 150 квадратных метров сделана в северной части страны, в античной школе города Миеза.\\n\\nПо данным археологов, именно в этом зале великий философ Аристотель обучал молодого Александра Македонского и других учеников царской знати.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T17:01:17+00:00"
+    },
+    "790597dbbde4a3bb47dfaa0c0212a802": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"История\", \"corrected_text\": \"В Греции обнаружили мозаичный пол площадью 150 квадратных метров из тысяч мелких камней возрастом 2,5 тысячи лет.\\n\\nНаходку сделали в античной школе города Миеза, где, по данным археологов, Аристотель обучал молодого Александра Македонского.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T17:01:20+00:00"
+    },
+    "640c5c580dfb17d54135fc14bfb438ff": {
+      "value": "{\"text\": \"Вышел Wegent — открытое рабочее пространство на Rust для автономной разработки и автоматизации задач. Инструмент распространяется под лицензией Apache-2.0 и предназначен для самостоятельного развертывания на собственных серверах.\\n\\nПлатформа помогает планировать и писать код без использования закрытых облачных сервисов. Исходный код уже доступен в репозитории на GitHub.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T17:01:23+00:00"
+    },
+    "cafe62918c41df3fc1918225c3fdce61": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_org\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел Wegent — открытое рабочее пространство на Rust для автономной разработки и автоматизации задач. Инструмент распространяется под лицензией Apache-2.0 и предназначен для самостоятельного развертывания на серверах.\\n\\nПлатформа помогает планировать и писать код без использования закрытых облачных сервисов. Исходный код уже доступен в репозитории на GitHub.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T17:01:24+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 589,
-      "estimated_minutes": 589
+      "runs": 590,
+      "estimated_minutes": 590
     }
   }
 }
