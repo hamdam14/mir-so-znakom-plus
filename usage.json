@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930
-    },
     "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_requests": 180,
       "quota_pauses": 56,
       "llm_cache_hits": 6,
+      "threads_read_calls": 285,
       "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
       "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988
+      "llm_requests": 180
     },
     "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_requests": 180,
       "quota_pauses": 129,
       "llm_cache_hits": 0,
+      "threads_read_calls": 177,
       "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
       "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160
+      "llm_requests": 180
     },
     "2026-12-27": {
-      "threads_read_calls": 187,
-      "llm_requests": 155,
       "quota_pauses": 0,
       "llm_cache_hits": 4,
+      "threads_read_calls": 187,
       "threads_publish_calls": 42,
-      "llm_input_tokens": 176323,
-      "llm_output_tokens": 31140
-    },
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054
+      "llm_output_tokens": 31372,
+      "llm_input_tokens": 177204,
+      "llm_requests": 156
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_requests": 259,
       "quota_pauses": 466,
       "llm_cache_hits": 12,
+      "threads_read_calls": 100,
       "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
       "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590
+      "llm_requests": 259
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
     }
   },
   "llm_cache": {
@@ -4528,12 +4528,16 @@
     "551621524276464e5c5b06d57aad38f4": {
       "value": "[\n  {\n    \"id\": \"cd521484bccd5aae\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личный опыт автора о кибератаках и стрессе, слишком узкая и тревожная тематика для позитивного медиа.\"\n  },\n  {\n    \"id\": \"ebdac364ea32c345\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полноценный open-source проект для автоматизации контента.\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-27T21:16:57+00:00"
+    },
+    "e01c6f30475cbbcb89027093272e0dfd": {
+      "value": "[\n  {\n    \"id\": \"a3ce5e302e4d4d0d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективная дискуссия и мнение автора, а не конкретная новость или прорыв.\"\n  },\n  {\n    \"id\": \"f43e9cb770a52087\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Технический релиз/обновление открытого репозитория для узких специалистов, малоинтересно широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-27T21:31:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 608,
-      "estimated_minutes": 608
+      "runs": 609,
+      "estimated_minutes": 609
     }
   }
 }
