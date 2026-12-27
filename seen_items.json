@@ -63861,6 +63861,49 @@
       "published_at": "2026-12-27T06:38:24+00:00",
       "fetched_at": "2026-12-27T06:46:11+00:00",
       "status": "rejected:Слишком абстрактное рассуждение о времени за экраном без конкретного прорывного исследования или события"
+    },
+    "aa6be22fd657fbf3": {
+      "id": "aa6be22fd657fbf3",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект asgeirtj/system_prompts_leaks: Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, e",
+      "canonical_url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "content_hash": "6edd71f85443bbce67b72e15aaea0c80",
+      "simhash": 498522364828741388,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "asgeirt",
+        "system",
+        "prompts",
+        "leaks",
+        "leaked",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "hidden",
+        "prompt",
+        "every",
+        "popular",
+        "chatbot",
+        "full",
+        "репозит",
+        "github",
+        "75396",
+        "звёзд",
+        "язык",
+        "javascr",
+        "лицензи",
+        "cc0",
+        "описани",
+        "version",
+        "since",
+        "202"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T07:16:09+00:00",
+      "fetched_at": "2026-12-27T07:16:18+00:00",
+      "status": "rejected:публикация сливов системных промптов коммерческих моделей не несёт созидательной ценности для позитивного научно-технологического медиа"
     }
   },
   "url_index": {
@@ -65614,7 +65657,8 @@
     "https://fastcompany.com/91653492/track-your-well-being-the-way-you-track-your-kpis": "a41936f373b5f0e0",
     "https://github.com/pipipi-pikachu/PPTist": "f6fef5987c97b689",
     "https://spectrum.ieee.org/analog-ai-chips": "30c3bea56f4421cd",
-    "https://bbc.co.uk/news/articles/cvlyjy0g99jxo?at_campaign=rss&at_medium=RSS": "492c2badb80d94ab"
+    "https://bbc.co.uk/news/articles/cvlyjy0g99jxo?at_campaign=rss&at_medium=RSS": "492c2badb80d94ab",
+    "https://github.com/asgeirtj/system_prompts_leaks": "aa6be22fd657fbf3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -67368,6 +67412,7 @@
     "be9d5803ff125d4c54fea4b0344c7582": "a41936f373b5f0e0",
     "ee6c01185ecc8f7cb463d91dbf69ce4d": "f6fef5987c97b689",
     "913a78f2f61f825e098fb6ff95c94e85": "30c3bea56f4421cd",
-    "05c19790f60a6dde74099721e8d173b2": "492c2badb80d94ab"
+    "05c19790f60a6dde74099721e8d173b2": "492c2badb80d94ab",
+    "6edd71f85443bbce67b72e15aaea0c80": "aa6be22fd657fbf3"
   }
 }
