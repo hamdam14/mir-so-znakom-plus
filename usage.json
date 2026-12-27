@@ -1,67 +1,67 @@
 {
   "daily": {
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054
+    },
     "2026-12-25": {
       "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
       "llm_requests": 180,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
       "llm_cache_hits": 6,
-      "threads_read_calls": 285
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988
     },
     "2026-12-24": {
       "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
       "llm_requests": 180,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
       "llm_cache_hits": 0,
-      "threads_read_calls": 177
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380
     },
     "2026-12-21": {
       "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
       "llm_requests": 151,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590
     },
     "2026-12-27": {
       "quota_pauses": 0,
-      "llm_output_tokens": 10879,
-      "llm_input_tokens": 62515,
-      "threads_publish_calls": 18,
-      "llm_requests": 58,
+      "llm_requests": 59,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 20,
       "llm_cache_hits": 2,
-      "threads_read_calls": 34
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239
+      "llm_input_tokens": 63241,
+      "llm_output_tokens": 10992
     }
   },
   "llm_cache": {
@@ -4140,12 +4140,16 @@
     "501d9e7e664c2954a7189b7c046e0874": {
       "value": "{\"text\": \"Искусственный интеллект становится массовым инструментом индивидуального обучения, меняя подход к получению знаний. Модели подстраиваются под темп и уровень конкретного пользователя, заменяя стандартные учебные программы.\\n\\nТехнология уже доступна для самостоятельных занятий и построения персональных траекторий.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Отказ: это философская колонка/эссе о трендах образования, а не конкретный релиз или практический инструмент.\"}",
       "cached_at": "2026-12-27T10:16:25+00:00"
+    },
+    "af4ddab120440f612ea233ee0f35fa17": {
+      "value": "[\n  {\n    \"id\": \"19e8d3c7b3005f7e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока это проект с открытым исходным кодом на ранней стадии популярности.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T10:31:12+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 563,
-      "estimated_minutes": 563
+      "runs": 564,
+      "estimated_minutes": 564
     }
   }
 }
