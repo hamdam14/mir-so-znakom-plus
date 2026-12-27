@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85
-    },
     "2026-12-24": {
       "llm_output_tokens": 52380,
-      "llm_requests": 180,
+      "threads_publish_calls": 42,
       "llm_input_tokens": 233310,
+      "llm_requests": 180,
       "llm_cache_hits": 0,
       "quota_pauses": 129,
-      "threads_publish_calls": 42,
       "threads_read_calls": 177
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "threads_read_calls": 239
     },
     "2026-12-21": {
       "llm_output_tokens": 38160,
-      "llm_requests": 151,
+      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
+      "llm_requests": 151,
       "llm_cache_hits": 50,
       "quota_pauses": 33,
-      "threads_publish_calls": 14,
       "threads_read_calls": 38
     },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_read_calls": 85
+    },
     "2026-12-27": {
-      "llm_output_tokens": 17208,
-      "llm_requests": 86,
-      "llm_input_tokens": 95017,
+      "llm_output_tokens": 17444,
+      "threads_publish_calls": 30,
+      "llm_input_tokens": 95899,
+      "llm_requests": 87,
       "llm_cache_hits": 3,
       "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 57
+      "threads_read_calls": 61
     },
     "2026-12-23": {
       "llm_output_tokens": 79590,
-      "llm_requests": 259,
+      "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
+      "llm_requests": 259,
       "llm_cache_hits": 12,
       "quota_pauses": 466,
-      "threads_publish_calls": 26,
       "threads_read_calls": 100
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "threads_read_calls": 285
     }
   },
   "llm_cache": {
@@ -4252,12 +4252,16 @@
     "8914bb49dde6f74943658dbfc3f7f6bf": {
       "value": "{\"text\": \"Инженеры выпустили обновление Asahi Linux 7.4 для запуска полноценной системы на компьютерах Apple Silicon с процессорами M1 и M2.\\n\\nРазработчики переписали драйверы графического ускорителя, чтобы интерфейс работал плавно, а окна открывались без задержек. Сейчас проект находится на стадии активного тестирования, поэтому часть периферийных устройств еще требует доработки.\\n\\nВ этой версии поддержка встроенного дисплея появилась для всех моделей ноутбуков.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Слишком узкая тема, интересная только разработчикам и гикам.\"}",
       "cached_at": "2026-12-27T13:46:39+00:00"
+    },
+    "33fc005fb3a9b7461c271da87bbc8b75": {
+      "value": "[\n  {\n    \"id\": \"3fa8bcd5caa9ee1d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективное мнение, разговорное обсуждение рынка труда и страха увольнений, не подходит под позитивный формат медиа.\"\n  },\n  {\n    \"id\": \"702df37c0e0da1e7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычный опенсорс-репозиторий без крупного релиза или заметного прорыва для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-27T14:16:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 578,
-      "estimated_minutes": 578
+      "runs": 579,
+      "estimated_minutes": 579
     }
   }
 }

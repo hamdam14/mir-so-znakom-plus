@@ -2433,6 +2433,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "687516ceb3f112cf",
+      "idempotency_key": "ba8fce032f551bc5892c3408",
+      "media_id": "17927805234530925",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhdHu5DEZFa",
+      "rubric": "innovations",
+      "title": "Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)",
+      "text": "🚀 Инновации\n\nБританский кирпичный завод намерен отказаться от природного газа и перевести промышленные печи на зеленый водород. Инженеры проектируют установку для отработки технологии водородного обжига.\n\nПроект закладывает основу для декарбонизации аналогичных тяжелых производств по всему миру.\n\nИсточник: https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger",
+      "source_url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
+      "source_name": "CleanTechnica",
+      "published_at": "2026-12-27T14:16:24+00:00",
+      "published_local_hour": 17,
+      "format_name": "future_shift",
+      "content_hash": "371bd8a517bb704324dc2a5c81924368",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2985,6 +3005,12 @@
     "536f46cb0839743f13892841": {
       "media_id": "18136834076309599",
       "published_at": "2026-12-27T13:31:26+00:00",
+      "rubric": "innovations",
+      "dry_run": false
+    },
+    "ba8fce032f551bc5892c3408": {
+      "media_id": "17927805234530925",
+      "published_at": "2026-12-27T14:16:24+00:00",
       "rubric": "innovations",
       "dry_run": false
     }
