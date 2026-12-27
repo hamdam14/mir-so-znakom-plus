@@ -2313,6 +2313,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "fd1f286b1c705a9c",
+      "idempotency_key": "97d1dd4303849a1ab1a34ce4",
+      "media_id": "18131458579917870",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhcjrJtlrif",
+      "rubric": "ai_news",
+      "title": "T3 Code v0.1.18",
+      "text": "🤖 Новости ИИ\n\nВышло приложение T3 Code версии 0.1.18. Это open-source платформа для одновременного запуска нескольких кодинг-агентов из единого интерфейса.\n\nИнструмент позволяет упорядочить работу с различными AI-помощниками внутри одной рабочей среды.\n\nИсточник: https://producthunt.com/products/t3-code",
+      "source_url": "https://www.producthunt.com/products/t3-code",
+      "source_name": "Product Hunt",
+      "published_at": "2026-12-27T09:01:20+00:00",
+      "published_local_hour": 12,
+      "format_name": "practical_takeaway",
+      "content_hash": "d177211ce414fc38714ea12b0d64d3c5",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2830,6 +2850,12 @@
       "media_id": "18097870043506453",
       "published_at": "2026-12-27T08:16:29+00:00",
       "rubric": "business_idea",
+      "dry_run": false
+    },
+    "97d1dd4303849a1ab1a34ce4": {
+      "media_id": "18131458579917870",
+      "published_at": "2026-12-27T09:01:20+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
