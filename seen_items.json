@@ -67760,6 +67760,59 @@
       "published_at": "2026-12-27T20:59:25+00:00",
       "fetched_at": "2026-12-27T21:03:02+00:00",
       "status": "queued_business_idea"
+    },
+    "cd521484bccd5aae": {
+      "id": "cd521484bccd5aae",
+      "source_id": "habr_ai",
+      "title": "Как мне пришлось стать из солодевелопера солобезопасником, и как я настроил агентов на защиту от атак на мой сервис",
+      "canonical_url": "https://habr.com/ru/articles/1125466",
+      "content_hash": "aa8d7a5872aeb467108611bcc9550690",
+      "simhash": 4542195324661942271,
+      "tokens": [
+        "мне",
+        "пришлос",
+        "стать",
+        "солодев",
+        "солобез",
+        "настрои",
+        "агентов",
+        "защиту",
+        "атак",
+        "мой",
+        "сервис",
+        "делаю",
+        "один",
+        "финансо",
+        "судя",
+        "всему",
+        "достато",
+        "успешно",
+        "последн",
+        "время",
+        "меня",
+        "нон",
+        "стоп",
+        "атакуют",
+        "дата",
+        "центров",
+        "всего",
+        "мира",
+        "сводка",
+        "атаке",
+        "выгляди",
+        "первые",
+        "трое",
+        "суток",
+        "когда",
+        "началос",
+        "несколь",
+        "месяцев",
+        "назад"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T21:02:05+00:00",
+      "fetched_at": "2026-12-27T21:16:16+00:00",
+      "status": "rejected:Личный опыт автора о кибератаках и стрессе, слишком узкая и тревожная тематика для позитивного медиа."
     }
   },
   "url_index": {
@@ -69616,7 +69669,8 @@
     "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways": "3b0bcde890395f4b",
     "https://github.com/The-Art-of-Hacking/h4cker": "6d9048816b25fc76",
     "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal": "589ab4074a21f4f8",
-    "https://github.com/symfony/ai": "f2a7c393d9be2a6b"
+    "https://github.com/symfony/ai": "f2a7c393d9be2a6b",
+    "https://habr.com/ru/articles/1125466": "cd521484bccd5aae"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -71473,6 +71527,7 @@
     "ff40ba3c81521bd2b64bd6b991c583cf": "3b0bcde890395f4b",
     "119a2e6ca486224fd81d74d1079a72b9": "6d9048816b25fc76",
     "53f36ab412114303640d90a5c5727bc7": "589ab4074a21f4f8",
-    "ffb78a52db94f1f8e9abcae03d94869d": "f2a7c393d9be2a6b"
+    "ffb78a52db94f1f8e9abcae03d94869d": "f2a7c393d9be2a6b",
+    "aa8d7a5872aeb467108611bcc9550690": "cd521484bccd5aae"
   }
 }
