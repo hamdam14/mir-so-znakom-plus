@@ -1,20 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-25T12:46:10+00:00",
-      "component": "threads_api",
-      "severity": "error",
-      "message": "Ошибка публикации f15116e12dd7fd1d: Контейнер 18103327259139099 завершился со статусом ERROR: ERROR",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-25T13:01:24+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 356 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-25T13:01:27+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2084,20 @@
       "component": "collector",
       "severity": "warning",
       "message": "Источник nature_news (Nature Journal) недоступен 28 раз(а) подряд: HTTP 503",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-27T01:01:06+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник robot_report (The Robot Report) недоступен 29 раз(а) подряд: HTTP 403",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-27T01:01:08+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник nature_news (Nature Journal) недоступен 29 раз(а) подряд: HTTP 503",
       "details": {}
     }
   ]

@@ -63219,6 +63219,31 @@
       "published_at": "2026-12-27T00:21:35+00:00",
       "fetched_at": "2026-12-27T00:31:06+00:00",
       "status": "queued"
+    },
+    "321d9a7040c7175c": {
+      "id": "321d9a7040c7175c",
+      "source_id": "hacker_news_api",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "canonical_url": "https://ukpirateradio.co.uk/",
+      "content_hash": "e40be2e5e97a1012d6e4855f331ba988",
+      "simhash": 9851060569317258787,
+      "tokens": [
+        "pirate",
+        "radio",
+        "archive",
+        "british",
+        "station",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "124",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T20:44:20+00:00",
+      "fetched_at": "2026-12-27T01:01:05+00:00",
+      "status": "rejected:Узкоспециализированный архив исторического аудио, не относится к технологиям будущего или вдохновляющим позитивным новостям широкого профиля."
     }
   },
   "url_index": {
@@ -64955,7 +64980,8 @@
     "https://github.com/agent-sh/agnix": "77df854b79eafaf2",
     "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift": "d1bcfe087b945da6",
     "https://github.com/langchain-ai/langgraph": "f6c70459672c9d0b",
-    "https://habr.com/ru/articles/1125570": "8ff1d2b4f948499f"
+    "https://habr.com/ru/articles/1125570": "8ff1d2b4f948499f",
+    "https://ukpirateradio.co.uk/": "321d9a7040c7175c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66692,6 +66718,7 @@
     "5795bcca7090d345b455968120d08ee7": "77df854b79eafaf2",
     "deea01581bba8b45f4a238563e4a2f92": "d1bcfe087b945da6",
     "53fd3167ab8b103d94a16a594857a5b3": "f6c70459672c9d0b",
-    "1ff10c20ed8488a09dda516c0e00aa98": "8ff1d2b4f948499f"
+    "1ff10c20ed8488a09dda516c0e00aa98": "8ff1d2b4f948499f",
+    "e40be2e5e97a1012d6e4855f331ba988": "321d9a7040c7175c"
   }
 }
