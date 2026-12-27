@@ -2213,6 +2213,26 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-26T23:32:20+00:00"
+    },
+    {
+      "id": "42c54b25b4d5c015",
+      "idempotency_key": "77303156b048e685fa45f5bc",
+      "media_id": "18162241399469780",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhcGfmQFtOK",
+      "rubric": "innovations",
+      "title": "1,582-hp hypercar takes the production EV Nürburgring crown",
+      "text": "🚀 Инновации\n\nЭлектрокар Denza Z Racing от BYD преодолел Северную петлю Нюрбургринга за 6 минут и 50,964 секунды. Мощность силовой установки 1582-сильного суперкара позволила установить новый рекорд трассы среди серийных машин на электротяге.\n\nИнженеры доработали аэродинамику и систему терморегуляции батареи для стабильной работы на предельных нагрузках.\n\nИсточник: https://newatlas.com/automotive/denza-nurburgring-record",
+      "source_url": "https://newatlas.com/automotive/denza-nurburgring-record/",
+      "source_name": "New Atlas",
+      "published_at": "2026-12-27T05:01:36+00:00",
+      "published_local_hour": 8,
+      "format_name": "future_shift",
+      "content_hash": "ed88d39e5d4275e1c0a24dd6f34671ce",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2700,6 +2720,12 @@
       "media_id": "18668420497056694",
       "published_at": "2026-12-26T19:01:26+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "77303156b048e685fa45f5bc": {
+      "media_id": "18162241399469780",
+      "published_at": "2026-12-27T05:01:36+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

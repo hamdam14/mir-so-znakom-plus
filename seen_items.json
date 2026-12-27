@@ -63631,6 +63631,46 @@
       "published_at": "2026-12-27T04:10:46+00:00",
       "fetched_at": "2026-12-27T04:31:08+00:00",
       "status": "queued"
+    },
+    "21a6489af05791d5": {
+      "id": "21a6489af05791d5",
+      "source_id": "cleantechnica",
+      "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
+      "canonical_url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers",
+      "content_hash": "6f7a5e5adb95ea0acdeed31560fec071",
+      "simhash": 6143614735696113966,
+      "tokens": [
+        "climate",
+        "won",
+        "electri",
+        "transpo",
+        "next",
+        "phase",
+        "needs",
+        "doers",
+        "fewer",
+        "talkers",
+        "been",
+        "driving",
+        "years",
+        "lately",
+        "thinkin",
+        "idea",
+        "sounds",
+        "strange",
+        "generat",
+        "longer",
+        "motivat",
+        "voters",
+        "especia",
+        "because",
+        "current",
+        "admin"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-27T04:48:11+00:00",
+      "fetched_at": "2026-12-27T05:01:25+00:00",
+      "status": "rejected:Это авторская колонке с рассуждениями о политике и настроениях избирателей, а не конкретная технологическая новость или позитивное достижение."
     }
   },
   "url_index": {
@@ -65378,7 +65418,8 @@
     "https://github.com/flatkey-ai/flatkey-cli": "7903ac5ff0e2676d",
     "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service": "9a1b358a7a9761cf",
     "https://newatlas.com/automotive/denza-nurburgring-record": "14ca5f263c1161ca",
-    "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger": "dc61ab877ce97269"
+    "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger": "dc61ab877ce97269",
+    "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers": "21a6489af05791d5"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -67126,6 +67167,7 @@
     "3582014c3511379b55fe805a33ee3c30": "7903ac5ff0e2676d",
     "d583bdff23ac079d0eb6ca01dd887b09": "9a1b358a7a9761cf",
     "ed88d39e5d4275e1c0a24dd6f34671ce": "14ca5f263c1161ca",
-    "371bd8a517bb704324dc2a5c81924368": "dc61ab877ce97269"
+    "371bd8a517bb704324dc2a5c81924368": "dc61ab877ce97269",
+    "6f7a5e5adb95ea0acdeed31560fec071": "21a6489af05791d5"
   }
 }
