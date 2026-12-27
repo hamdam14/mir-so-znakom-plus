@@ -2373,6 +2373,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "ed3fa27c6e2864d1",
+      "idempotency_key": "16384d3c9481359ec3cd3b62",
+      "media_id": "17874221124662565",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhczKdPG9Gz",
+      "rubric": "good_news",
+      "title": "YouTube’s ambient music scene has a new selling point: ‘no AI’",
+      "text": "🌍 Хорошие новости\n\nФоновые ролики для учебы все чаще заполняют сгенерированные нейросетями картинки и треки. Художница Ханна Коули ответила на это серией уютных анимаций с пометкой «без ИИ» в названиях.\n\nЗа три недели ее первый ролик собрал почти 200 тысяч просмотров, а суммарно шесть видео автора преодолели отметку в 868 тысяч.\n\nИсточник: https://fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
+      "source_url": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
+      "source_name": "Fast Company",
+      "published_at": "2026-12-27T11:16:40+00:00",
+      "published_local_hour": 14,
+      "format_name": "contrast_progress",
+      "content_hash": "856b1d12a02989582ed1b4a2a86cb3b3",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2908,6 +2928,12 @@
       "media_id": "17925251460246121",
       "published_at": "2026-12-27T10:31:24+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "16384d3c9481359ec3cd3b62": {
+      "media_id": "17874221124662565",
+      "published_at": "2026-12-27T11:16:40+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
