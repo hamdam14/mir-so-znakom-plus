@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
+    "2026-12-25": {
       "llm_requests": 180,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "threads_read_calls": 177,
       "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "threads_read_calls": 177
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "threads_read_calls": 239
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_read_calls": 38
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_read_calls": 85
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 17444,
-      "threads_publish_calls": 30,
-      "llm_input_tokens": 95899,
-      "llm_requests": 87,
-      "llm_cache_hits": 3,
-      "quota_pauses": 0,
-      "threads_read_calls": 61
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
       "llm_requests": 259,
+      "threads_read_calls": 100,
       "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_read_calls": 100
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466
     },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_read_calls": 285
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0
+    },
+    "2026-12-27": {
+      "llm_requests": 92,
+      "threads_read_calls": 61,
+      "llm_cache_hits": 3,
+      "llm_output_tokens": 18441,
+      "llm_input_tokens": 102333,
+      "threads_publish_calls": 30,
+      "quota_pauses": 0
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -4256,12 +4256,32 @@
     "33fc005fb3a9b7461c271da87bbc8b75": {
       "value": "[\n  {\n    \"id\": \"3fa8bcd5caa9ee1d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективное мнение, разговорное обсуждение рынка труда и страха увольнений, не подходит под позитивный формат медиа.\"\n  },\n  {\n    \"id\": \"702df37c0e0da1e7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычный опенсорс-репозиторий без крупного релиза или заметного прорыва для широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-27T14:16:14+00:00"
+    },
+    "48c6c1d23ce54dd40f9b9ce998fe11c2": {
+      "value": "[\n  {\n    \"id\": \"818018fe585dd0c4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"27f19e67f5278dd3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Частная жалоба на баг и работу сервиса, не подходит под позитивный научно-технологический формат медиа.\"\n  },\n  {\n    \"id\": \"a7f8a34bcc94dbc5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8fcb549629999fc8\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T14:31:21+00:00"
+    },
+    "777b3b456a8b1692759c0e89c31c9123": {
+      "value": "{\"text\": \"Вышел фреймворк Kelos для запуска автономных ИИ-агентов прямо в Kubernetes. Инструмент написан на Go и распределяет задачи по написанию кода внутри привычной инфраструктуры команд разработки.\\n\\nПроект опубликован на GitHub под свободной лицензией Apache-2.0.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T14:31:23+00:00"
+    },
+    "4932303bddb5a003f0623be4ff43e0c3": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел фреймворк Kelos для запуска автономных ИИ-агентов прямо в Kubernetes. Инструмент написан на Go и распределяет задачи по написанию кода внутри привычной инфраструктуры команд разработки.\\n\\nПроект опубликован на GitHub под свободной лицензией Apache-2.0.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T14:31:29+00:00"
+    },
+    "0b7f978c059c816b7e1c7fa7d4fd80b4": {
+      "value": "{\"text\": \"Компания Siemens создала гибридный локомотив Vectron X Dual Mode, который автоматически переключается между контактной сетью и дизельным генератором.\\n\\nЭто позволяет грузовым поездам схадить с электрифицированных путей на обычные ветки без замены локомотива, экономя время и топливо на маневрах.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T14:31:34+00:00"
+    },
+    "c7560bab47c1e1654b7ea48d46b56655": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Компания Siemens разработала гибридный локомотив Vectron X Dual Mode, способный автоматически переключаться между контактной сетью и дизельным генератором.\\n\\nЭто позволяет грузовым поездам съезжать с электрифицированных магистралей на обычные ветки без смены локомотива.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T14:31:45+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 579,
-      "estimated_minutes": 579
+      "runs": 580,
+      "estimated_minutes": 580
     }
   }
 }
