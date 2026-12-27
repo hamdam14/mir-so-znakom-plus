@@ -5099,6 +5099,36 @@
       "event_date": "2026-12-27",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "7a2c538b3713b7a1",
+      "idempotency_key": "0d70dc9a38fba71d99b908fa",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nЛогистическая компания 4 Gen Logistics задействовала на маршрутах порта Лонг-Бич двадцать электрических грузовиков Volvo VNR.\n\nМашины перевозят грузы с терминалов на склады без сжигания топлива. Тяжелый транспорт проходит ежедневную эксплуатацию на коротких плечах доставки, преодолевая до 440 километров на одной зарядке.\n\nИсточник: https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work",
+      "source_url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
+      "source_name": "Electrek (EV & Clean Energy)",
+      "source_item_id": "9942334ed02f2349",
+      "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+      "quality_score": 88.3,
+      "significance_score": 71.2,
+      "interest_score": 71.4,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-27T15:17:29+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "6d11c5bb09b92504304f4d6e6d553bf2",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Транспорт",
+      "event_date": "2026-12-27",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
