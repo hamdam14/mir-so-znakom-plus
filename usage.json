@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 115604,
-      "threads_publish_calls": 32,
-      "llm_requests": 104,
-      "threads_read_calls": 65,
-      "llm_output_tokens": 20628,
-      "llm_cache_hits": 3,
-      "quota_pauses": 0
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_requests": 259
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
       "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
       "llm_cache_hits": 6,
-      "quota_pauses": 56
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_requests": 180
     },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
       "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
       "llm_cache_hits": 0,
-      "quota_pauses": 129
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_requests": 180
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "llm_requests": 168
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_requests": 151
+    },
+    "2026-12-27": {
+      "threads_read_calls": 65,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 3,
+      "llm_input_tokens": 116319,
+      "llm_output_tokens": 20758,
+      "quota_pauses": 0,
+      "llm_requests": 105
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
       "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
       "llm_cache_hits": 274,
-      "quota_pauses": 0
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -4324,12 +4324,16 @@
     "50e8793cfcdd1796ef50c8f5c65a1567": {
       "value": "{\"text\": \"Вышел open-source фреймворк lionagi на Python для управления ИИ-агентами. Проект помогает оркестрировать потоки данных и автоматизировать работу с языковыми моделями.\\n\\nРаспространяется под лицензией Apache-2.0 на GitHub.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 6, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Мелкий технический проект с низким интересом для широкой аудитории\"}",
       "cached_at": "2026-12-27T15:31:11+00:00"
+    },
+    "6dcac55cdc8d958ecea9f2b015d6de0f": {
+      "value": "[\n  {\n    \"id\": \"981974b5d2bbc38a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это технический опенсорс-репозиторий для разработчиков, а не готовая новость о прорыве или практическом применении для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-27T16:02:01+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 585,
-      "estimated_minutes": 585
+      "runs": 586,
+      "estimated_minutes": 586
     }
   }
 }
