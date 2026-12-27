@@ -67261,6 +67261,81 @@
       "published_at": "2026-12-27T18:47:10+00:00",
       "fetched_at": "2026-12-27T19:01:23+00:00",
       "status": "queued"
+    },
+    "98cbd8112fdfc6cc": {
+      "id": "98cbd8112fdfc6cc",
+      "source_id": "hacker_news_api",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "canonical_url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "content_hash": "1c40e899d63f6f6a1e9e06a754b6d04c",
+      "simhash": 9813929909212009490,
+      "tokens": [
+        "model",
+        "citizen",
+        "40th",
+        "chaos",
+        "communi",
+        "congres",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T15:05:27+00:00",
+      "fetched_at": "2026-12-27T19:31:11+00:00",
+      "status": "rejected:Слишком абстрактное обсуждение на форуме без оформленного практического релиза или новости"
+    },
+    "915ac8b226ec86cf": {
+      "id": "915ac8b226ec86cf",
+      "source_id": "goodnewsnetwork",
+      "title": "LA Collects 3.3Bil Gallons of Rainwater During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+      "canonical_url": "https://goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms",
+      "content_hash": "bbfc584bbeb1ad782a8ec7c73ac2c66d",
+      "simhash": 7265976280823405357,
+      "tokens": [
+        "collect",
+        "3bil",
+        "gallons",
+        "rainwat",
+        "during",
+        "recent",
+        "storms",
+        "equal",
+        "000",
+        "olympic",
+        "sized",
+        "pools",
+        "followi",
+        "powerfu",
+        "decembe",
+        "brought",
+        "days",
+        "heavy",
+        "rain",
+        "los",
+        "angeles",
+        "officia",
+        "announc",
+        "city",
+        "able",
+        "capture",
+        "store",
+        "billion",
+        "stormwa",
+        "enough",
+        "fill",
+        "swimmin",
+        "cumulat",
+        "amount",
+        "capt"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-27T19:28:23+00:00",
+      "fetched_at": "2026-12-27T19:31:09+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -69104,7 +69179,9 @@
     "https://habr.com/ru/companies/globalsign/articles/1125806": "5452d05abe4fa84d",
     "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future": "b5773eb602f58f50",
     "https://habr.com/ru/articles/1122596": "a6ee634cfcbc53c8",
-    "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in": "7f7d4dd139de64a7"
+    "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in": "7f7d4dd139de64a7",
+    "https://events.ccc.de/congress/2026/infos/startpage.html": "98cbd8112fdfc6cc",
+    "https://goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms": "915ac8b226ec86cf"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -70948,6 +71025,8 @@
     "7def4285947f17a51eeb2489436014f0": "5452d05abe4fa84d",
     "7cf2c83dfcaeef06ba25083e5e9a9d86": "b5773eb602f58f50",
     "779bb28646a838c13043115d51a90e95": "a6ee634cfcbc53c8",
-    "0bf9a6620539fbe5494cda0c4afddc29": "7f7d4dd139de64a7"
+    "0bf9a6620539fbe5494cda0c4afddc29": "7f7d4dd139de64a7",
+    "1c40e899d63f6f6a1e9e06a754b6d04c": "98cbd8112fdfc6cc",
+    "bbfc584bbeb1ad782a8ec7c73ac2c66d": "915ac8b226ec86cf"
   }
 }

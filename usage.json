@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151
     },
     "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 146536,
-      "llm_requests": 130,
+      "llm_input_tokens": 150464,
       "threads_publish_calls": 40,
-      "llm_output_tokens": 26403,
+      "threads_read_calls": 83,
+      "quota_pauses": 0,
       "llm_cache_hits": 4,
-      "threads_read_calls": 83
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38
+      "llm_output_tokens": 27034,
+      "llm_requests": 133
     },
     "2026-12-22": {
-      "quota_pauses": 0,
       "llm_input_tokens": 118275,
-      "llm_requests": 81,
       "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
       "llm_cache_hits": 274,
-      "threads_read_calls": 85
+      "llm_output_tokens": 25930,
+      "llm_requests": 81
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -4428,12 +4428,24 @@
     "4f5e1463b861472cfa20467b87aeb6dd": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"Фермер из Юты сдал в аренду 1100 акров своей земли под солнечные панели и сделал их самым прибыльным активом.\\n\\nЭлектроэнергия от солнца приносит больший доход, чем любая традиционная сельхозкультура за всю историю семейного ранчо.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-27T19:01:47+00:00"
+    },
+    "162dc1420ea256c5f9540549213ae2d7": {
+      "value": "[\n  {\n    \"id\": \"915ac8b226ec86cf\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ea310c885ed1f81c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Техническая разработка для узких специалистов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"98cbd8112fdfc6cc\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактное обсуждение на форуме без оформленного практического релиза или новости\"\n  }\n]",
+      "cached_at": "2026-12-27T19:31:16+00:00"
+    },
+    "369a1ff4c74092d0dda17f255aa8989d": {
+      "value": "{\"text\": \"Раньше ливневые воды в Лос-Анджелесе просто утекали в океан, создавая риск наводнений.\\n\\nЗа недавние штормы городские службы смогли поймать и сохранить 3,3 миллиарда галлонов дождевой воды. Этого хватит на год для 40 тысяч домов.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T19:31:20+00:00"
+    },
+    "0035f0c4d26276caf6693d91024bd57d": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Раньше ливневые воды в Лос-Анджелесе уходили в океан и создавали угрозу наводнений. За недавние штормы городские службы смогли собрать и сохранить 3,3 миллиарда галлонов дождевой воды.\\n\\nОбъема хватит, чтобы заполнить более пяти тысяч олимпийских бассейнов. Вода пойдет на нужды местных домохозяйств.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T19:31:22+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 599,
-      "estimated_minutes": 599
+      "runs": 600,
+      "estimated_minutes": 600
     }
   }
 }
