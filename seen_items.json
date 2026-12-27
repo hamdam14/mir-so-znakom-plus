@@ -67691,6 +67691,42 @@
       "published_at": "2026-12-27T20:45:41+00:00",
       "fetched_at": "2026-12-27T20:46:04+00:00",
       "status": "rejected:Это просто сборник ссылок на репозиторий по этичному хакингу, нет конкретного новостного события."
+    },
+    "589ab4074a21f4f8": {
+      "id": "589ab4074a21f4f8",
+      "source_id": "cleantechnica",
+      "title": "It’s Game On For Big Power Vs. Little Power",
+      "canonical_url": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal",
+      "content_hash": "53f36ab412114303640d90a5c5727bc7",
+      "simhash": 4935946394676135264,
+      "tokens": [
+        "game",
+        "big",
+        "power",
+        "little",
+        "baaja",
+        "reforms",
+        "propell",
+        "distrib",
+        "energy",
+        "resourc",
+        "ders",
+        "movemen",
+        "center",
+        "stage",
+        "shuttin",
+        "down",
+        "window",
+        "coal",
+        "revival",
+        "post",
+        "appeare",
+        "cleante"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-27T20:25:37+00:00",
+      "fetched_at": "2026-12-27T21:01:05+00:00",
+      "status": "rejected:Слишком локальная политико-энергетическая новость США, малоинтересна широкой аудитории"
     }
   },
   "url_index": {
@@ -69545,7 +69581,8 @@
     "https://habr.com/ru/articles/1125836": "879dcc94b76bd86f",
     "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html": "35831fa7e199ff7c",
     "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways": "3b0bcde890395f4b",
-    "https://github.com/The-Art-of-Hacking/h4cker": "6d9048816b25fc76"
+    "https://github.com/The-Art-of-Hacking/h4cker": "6d9048816b25fc76",
+    "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal": "589ab4074a21f4f8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -71400,6 +71437,7 @@
     "51aa201d44b38180206406a146703dc2": "879dcc94b76bd86f",
     "864f244daaeda9de9a52cf23bbcb6f55": "35831fa7e199ff7c",
     "ff40ba3c81521bd2b64bd6b991c583cf": "3b0bcde890395f4b",
-    "119a2e6ca486224fd81d74d1079a72b9": "6d9048816b25fc76"
+    "119a2e6ca486224fd81d74d1079a72b9": "6d9048816b25fc76",
+    "53f36ab412114303640d90a5c5727bc7": "589ab4074a21f4f8"
   }
 }
