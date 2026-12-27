@@ -63904,6 +63904,30 @@
       "published_at": "2026-12-27T07:16:09+00:00",
       "fetched_at": "2026-12-27T07:16:18+00:00",
       "status": "rejected:публикация сливов системных промптов коммерческих моделей не несёт созидательной ценности для позитивного научно-технологического медиа"
+    },
+    "ddab5c2b4f52a405": {
+      "id": "ddab5c2b4f52a405",
+      "source_id": "hacker_news_api",
+      "title": "C/C++: Faster Than Light Compiler",
+      "canonical_url": "https://rysana.com/ftlc",
+      "content_hash": "de8e0d18d497d6e24d62ce7ec45d2635",
+      "simhash": 729610647347681794,
+      "tokens": [
+        "faster",
+        "light",
+        "compile",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "140",
+        "коммент",
+        "126",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T20:23:20+00:00",
+      "fetched_at": "2026-12-27T07:31:01+00:00",
+      "status": "rejected:Это обсуждение на форуме с кликбейтным заголовком без реального подтвержденного технологического прорыва."
     }
   },
   "url_index": {
@@ -65658,7 +65682,8 @@
     "https://github.com/pipipi-pikachu/PPTist": "f6fef5987c97b689",
     "https://spectrum.ieee.org/analog-ai-chips": "30c3bea56f4421cd",
     "https://bbc.co.uk/news/articles/cvlyjy0g99jxo?at_campaign=rss&at_medium=RSS": "492c2badb80d94ab",
-    "https://github.com/asgeirtj/system_prompts_leaks": "aa6be22fd657fbf3"
+    "https://github.com/asgeirtj/system_prompts_leaks": "aa6be22fd657fbf3",
+    "https://rysana.com/ftlc": "ddab5c2b4f52a405"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -67413,6 +67438,7 @@
     "ee6c01185ecc8f7cb463d91dbf69ce4d": "f6fef5987c97b689",
     "913a78f2f61f825e098fb6ff95c94e85": "30c3bea56f4421cd",
     "05c19790f60a6dde74099721e8d173b2": "492c2badb80d94ab",
-    "6edd71f85443bbce67b72e15aaea0c80": "aa6be22fd657fbf3"
+    "6edd71f85443bbce67b72e15aaea0c80": "aa6be22fd657fbf3",
+    "de8e0d18d497d6e24d62ce7ec45d2635": "ddab5c2b4f52a405"
   }
 }
