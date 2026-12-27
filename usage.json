@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_requests": 259
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "llm_requests": 180
+    "2026-12-27": {
+      "llm_input_tokens": 125002,
+      "threads_publish_calls": 34,
+      "llm_cache_hits": 3,
+      "threads_read_calls": 68,
+      "quota_pauses": 0,
+      "llm_output_tokens": 22442,
+      "llm_requests": 111
     },
     "2026-12-24": {
-      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
       "threads_publish_calls": 42,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
       "quota_pauses": 129,
+      "llm_output_tokens": 52380,
       "llm_requests": 180
     },
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "llm_requests": 168
-    },
     "2026-12-21": {
-      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
       "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
       "quota_pauses": 33,
+      "llm_output_tokens": 38160,
       "llm_requests": 151
     },
-    "2026-12-27": {
-      "threads_read_calls": 65,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 3,
-      "llm_input_tokens": 116319,
-      "llm_output_tokens": 20758,
-      "quota_pauses": 0,
-      "llm_requests": 105
-    },
     "2026-12-22": {
-      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
       "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
       "quota_pauses": 0,
+      "llm_output_tokens": 25930,
       "llm_requests": 81
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -4328,12 +4328,36 @@
     "6dcac55cdc8d958ecea9f2b015d6de0f": {
       "value": "[\n  {\n    \"id\": \"981974b5d2bbc38a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это технический опенсорс-репозиторий для разработчиков, а не готовая новость о прорыве или практическом применении для широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-27T16:02:01+00:00"
+    },
+    "af4c3c51e8960213d8e491e85b504856": {
+      "value": "[\n  {\n    \"id\": \"57d1b56e9bd34a59\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка-дайджест (список лучших небоскребов года), а не отдельное конкретное научно-технологическое событие.\"\n  },\n  {\n    \"id\": \"5abf3b0fff2b921d\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"66ae2e2651c61885\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока ранние научные исследования, до клинического применения пройдет время\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e51907595867cf3b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"разработка на стадии лабораторного прототипа\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d5fcca23ac760aac\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Криминал, скандалы и расследования не подходят под формат позитивного медиа.\"\n  },\n  {\n    \"id\": \"5d30e498712e0941\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективный личный опыт и жалобы на ИИ («боль»), не несет практической ценности или прорывной новости.\"\n  },\n  {\n    \"id\": \"9ed77103661b3c6c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"708a235b2ddf1284\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мотивационная колонка / общие советы, нет конкретного факта или технологии.\"\n  }\n]",
+      "cached_at": "2026-12-27T16:16:15+00:00"
+    },
+    "cc023f2ae45eb157b9a725f025c65fe1": {
+      "value": "{\"text\": \"Ученые научились перепрограммировать иммунные клетки так, чтобы они гораздо эффективнее распознавали и уничтожали опухоли.\\n\\nЭксперимент показал, что блокировка всего одного конкретного белка в организме в разы усиливает естественную защиту против рака. Пока это ранние лабораторные исследования на начальном этапе.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T16:16:17+00:00"
+    },
+    "f70d71c28e8e94a9235c308d9f9159fa": {
+      "value": "{\"text\": \"Шесть языковых моделей получили задачу написать тетрис с играющим ботом. Пять из шести ботов в итоге опираются на два известных набора весов из старых открытых гайдов.\\n\\nПри этом стоимость генерации кода у моделей различалась в 151 раз при схожем итоговом результате. Эксперимент показал, что свежие модели часто воспроизводят классические алгоритмы из обучающей выборки вместо оригинальных решений.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T16:16:19+00:00"
+    },
+    "9dccf4955ec3995027cc7e38669fe722": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Шесть языковых моделей получили задачу написать тетрис с играющим ботом. Пять из шести ботов в итоге опираются на два известных набора весов из старых открытых гайдов.\\n\\nПри этом стоимость генерации кода у моделей различалась в 151 раз при схожем итоговом результате. Эксперимент показал, что современные модели воспроизводят классические алгоритмы из выборки вместо оригинальных решений.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T16:16:21+00:00"
+    },
+    "fde9588d375f4d15d0993a35390445bf": {
+      "value": "{\"text\": \"Обычная замена соли на калийсольный аналог способна помочь миллионам людей лучше контролировать артериальное давление. Однако исследование показало, что к 2020 году такой простой способ использовали лишь 2,5 процента взрослых американцев.\\n\\nУченые выяснили, что этот доступный метод профилактики сердечно-сосудистых заболеваний незаслуженно обходят вниманием. Масштабный переход на полезный аналог соли может существенно снизить риски для здоровья.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T16:16:27+00:00"
+    },
+    "d8cc7a01fe875a1aff7a6aea316f61b4": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Медицина\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 7}, \"reject_reason\": \"Событие датировано 2026 годом из будущего (ошибка в источнике или модели), а само исследование констатирует негативный или удручающий факт низкой популярности соли вместо позитивного достижения, что не подходит для рубрики good_news.\"}",
+      "cached_at": "2026-12-27T16:16:28+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 586,
-      "estimated_minutes": 586
+      "runs": 587,
+      "estimated_minutes": 587
     }
   }
 }
