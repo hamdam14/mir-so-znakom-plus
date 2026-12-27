@@ -63092,6 +63092,47 @@
       "published_at": "2026-12-26T23:30:02+00:00",
       "fetched_at": "2026-12-26T23:31:04+00:00",
       "status": "rejected:Слишком узкоспециализированный технический релиз репозитория для разработчиков."
+    },
+    "d1bcfe087b945da6": {
+      "id": "d1bcfe087b945da6",
+      "source_id": "new_atlas",
+      "title": "Coin-sized helicopter can lift more than four times its weight",
+      "canonical_url": "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift",
+      "content_hash": "deea01581bba8b45f4a238563e4a2f92",
+      "simhash": 18202704939312866584,
+      "tokens": [
+        "coin",
+        "sized",
+        "helicop",
+        "lift",
+        "four",
+        "times",
+        "weight",
+        "weighin",
+        "much",
+        "paper",
+        "clip",
+        "tiny",
+        "develop",
+        "generat",
+        "enough",
+        "carry",
+        "objects",
+        "own",
+        "continu",
+        "reading",
+        "categor",
+        "technol",
+        "tags",
+        "insect",
+        "drones",
+        "miniatu",
+        "univers"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-27T00:03:00+00:00",
+      "fetched_at": "2026-12-27T00:16:02+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -64825,7 +64866,8 @@
     "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece": "85b0711a473f9467",
     "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor": "b38ef60b64b95a16",
     "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": "cfe1241a2388fb09",
-    "https://github.com/agent-sh/agnix": "77df854b79eafaf2"
+    "https://github.com/agent-sh/agnix": "77df854b79eafaf2",
+    "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift": "d1bcfe087b945da6"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66559,6 +66601,7 @@
     "1cb0c070fbb426fd89f5c5ee160742ac": "85b0711a473f9467",
     "f0ca0c6a269c0f761d540d1d0560135b": "b38ef60b64b95a16",
     "00f6749ae24ede7fed9d024a8e088673": "cfe1241a2388fb09",
-    "5795bcca7090d345b455968120d08ee7": "77df854b79eafaf2"
+    "5795bcca7090d345b455968120d08ee7": "77df854b79eafaf2",
+    "deea01581bba8b45f4a238563e4a2f92": "d1bcfe087b945da6"
   }
 }
