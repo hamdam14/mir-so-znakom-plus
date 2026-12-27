@@ -64546,6 +64546,77 @@
       "published_at": "2026-12-27T08:37:14+00:00",
       "fetched_at": "2026-12-27T10:01:07+00:00",
       "status": "queued"
+    },
+    "58aff9ca7b12ac91": {
+      "id": "58aff9ca7b12ac91",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект mariadb-operator/mariadb-operator: 🦭 Run and operate MariaDB in a cloud native way",
+      "canonical_url": "https://github.com/mariadb-operator/mariadb-operator",
+      "content_hash": "da0c4461cd01959f59339561dc5b9d54",
+      "simhash": 2750041274214807885,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "mariadb",
+        "operato",
+        "run",
+        "operate",
+        "cloud",
+        "native",
+        "way",
+        "репозит",
+        "github",
+        "1045",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "agent",
+        "skills",
+        "agentic",
+        "backup",
+        "cert",
+        "manager"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T10:13:42+00:00",
+      "fetched_at": "2026-12-27T10:16:15+00:00",
+      "status": "rejected:технический релиз/репозиторий без широкого новостного повода для массовой аудитории"
+    },
+    "465118859fbb912e": {
+      "id": "465118859fbb912e",
+      "source_id": "habr_ai",
+      "title": "Самообразование и ИИ",
+      "canonical_url": "https://habr.com/ru/articles/1125636",
+      "content_hash": "6469a883b2e11ef5103cb5dc0b89f92e",
+      "simhash": 379872265706271283,
+      "tokens": [
+        "самообр",
+        "истории",
+        "образов",
+        "можно",
+        "выделит",
+        "перелом",
+        "момента",
+        "книгопе",
+        "доступ",
+        "информа",
+        "всеобще",
+        "бесплат",
+        "учителю",
+        "интерне",
+        "массовы",
+        "индивид",
+        "читать",
+        "далее"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T10:09:05+00:00",
+      "fetched_at": "2026-12-27T10:16:16+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -66320,7 +66391,9 @@
     "https://producthunt.com/products/learning-loop-lab": "7e72fac9e4da4358",
     "https://github.com/Wing900/ManimCat": "75e74fd88b98adde",
     "https://github.com/d-kuro/gwq": "225e72e3a0b225e8",
-    "https://habr.com/ru/articles/1125610": "a45a93bd1d8f3b10"
+    "https://habr.com/ru/articles/1125610": "a45a93bd1d8f3b10",
+    "https://github.com/mariadb-operator/mariadb-operator": "58aff9ca7b12ac91",
+    "https://habr.com/ru/articles/1125636": "465118859fbb912e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -68095,6 +68168,8 @@
     "b446e529b4efdb0500a6dd20a385e747": "7e72fac9e4da4358",
     "74e743e2f75444158947f9fb8e481f0f": "75e74fd88b98adde",
     "3fc887785bf051322cd954b16969f531": "225e72e3a0b225e8",
-    "a04ffd02fcb23de9b0c21a3a3b8d8a5b": "a45a93bd1d8f3b10"
+    "a04ffd02fcb23de9b0c21a3a3b8d8a5b": "a45a93bd1d8f3b10",
+    "da0c4461cd01959f59339561dc5b9d54": "58aff9ca7b12ac91",
+    "6469a883b2e11ef5103cb5dc0b89f92e": "465118859fbb912e"
   }
 }
