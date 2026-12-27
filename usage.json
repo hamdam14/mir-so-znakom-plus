@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_requests": 168,
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
       "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-25": {
       "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310
     },
     "2026-12-23": {
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
       "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685
     },
     "2026-12-21": {
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798
     },
-    "2026-12-24": {
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
       "llm_requests": 180,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
       "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063
     },
     "2026-12-22": {
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
       "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275
     },
     "2026-12-27": {
-      "llm_requests": 80,
-      "llm_cache_hits": 3,
-      "threads_read_calls": 54,
-      "llm_input_tokens": 88874,
-      "quota_pauses": 0,
+      "llm_output_tokens": 16143,
       "threads_publish_calls": 26,
-      "llm_output_tokens": 15935
+      "llm_cache_hits": 3,
+      "llm_requests": 81,
+      "threads_read_calls": 54,
+      "quota_pauses": 0,
+      "llm_input_tokens": 89619
     }
   },
   "llm_cache": {
@@ -4228,12 +4228,16 @@
     "447a4bb21b3d8829c8d8c58f9b370573": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 6, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8, \"grammar\": 9}, \"reject_reason\": \"В источнике упоминается запуск модели Gemma 4, однако на данный момент (2024-2026 годы) модели Gemma 4 еще не существует в официальном релизе (последние актуальные версии — Gemma 2). Материал выглядит как техническая фантазия или преждевременный черновик с недостоверными данными, что нарушает требования достоверности.\"}",
       "cached_at": "2026-12-27T13:01:21+00:00"
+    },
+    "d2b277e2dffbb32112eeb71a66dbb377": {
+      "value": "[\n  {\n    \"id\": \"55bcb948d0cb6681\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная и потенциально тревожная техническая тема (криптографические уязвимости).\"\n  },\n  {\n    \"id\": \"e58e0610d3020fcd\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T13:16:26+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 574,
-      "estimated_minutes": 574
+      "runs": 575,
+      "estimated_minutes": 575
     }
   }
 }

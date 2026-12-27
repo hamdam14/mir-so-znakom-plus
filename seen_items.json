@@ -65401,6 +65401,67 @@
       "published_at": "2026-12-27T12:44:34+00:00",
       "fetched_at": "2026-12-27T13:01:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "55bcb948d0cb6681": {
+      "id": "55bcb948d0cb6681",
+      "source_id": "hacker_news_api",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "canonical_url": "https://eprint.iacr.org/2026/3595",
+      "content_hash": "e4a744fefc4f0e63edf290cffda277d0",
+      "simhash": 748394809437754624,
+      "tokens": [
+        "collisi",
+        "attacks",
+        "sha",
+        "512",
+        "step",
+        "practic",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "132",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T11:10:56+00:00",
+      "fetched_at": "2026-12-27T13:16:22+00:00",
+      "status": "rejected:Слишком узкоспециализированная и потенциально тревожная техническая тема (криптографические уязвимости)."
+    },
+    "e58e0610d3020fcd": {
+      "id": "e58e0610d3020fcd",
+      "source_id": "space_com",
+      "title": "Our 6 favorite astrophotos of 2026, captured by you",
+      "canonical_url": "https://space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+      "content_hash": "ba71d5b600ea40584b228c067c08efda",
+      "simhash": 6308863025866529254,
+      "tokens": [
+        "favorit",
+        "astroph",
+        "2026",
+        "capture",
+        "norther",
+        "lights",
+        "dancing",
+        "above",
+        "boeing",
+        "dreamli",
+        "totalit",
+        "greenla",
+        "celebra",
+        "some",
+        "most",
+        "spectac",
+        "images",
+        "shared",
+        "readers",
+        "contrib",
+        "year"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-27T13:00:00+00:00",
+      "fetched_at": "2026-12-27T13:16:22+00:00",
+      "status": "rejected:below_threshold(q=64.7,s=51.6,i=80.6)"
     }
   },
   "url_index": {
@@ -67196,7 +67257,9 @@
     "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and": "5950fba5d78d1ae6",
     "https://habr.com/ru/companies/ispsystem/articles/1125676": "8637341b2484a139",
     "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html": "ce06bf0ebf885891",
-    "https://habr.com/ru/articles/1125674": "35ec685871059bcf"
+    "https://habr.com/ru/articles/1125674": "35ec685871059bcf",
+    "https://eprint.iacr.org/2026/3595": "55bcb948d0cb6681",
+    "https://space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you": "e58e0610d3020fcd"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -68992,6 +69055,8 @@
     "a3a0dbae023918e1e8c2cb53509c3769": "5950fba5d78d1ae6",
     "1a9bdb873af5a14cd4d2eb1e455094ae": "8637341b2484a139",
     "2077cb844d23e2a02179dcb050e8f5e6": "ce06bf0ebf885891",
-    "a76eb6031de825f1b109814754c1d7aa": "35ec685871059bcf"
+    "a76eb6031de825f1b109814754c1d7aa": "35ec685871059bcf",
+    "e4a744fefc4f0e63edf290cffda277d0": "55bcb948d0cb6681",
+    "ba71d5b600ea40584b228c067c08efda": "e58e0610d3020fcd"
   }
 }
