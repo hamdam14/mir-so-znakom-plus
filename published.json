@@ -2493,6 +2493,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "2ce0763a6d42b4df",
+      "idempotency_key": "3786c05e0bb37ea6f2910439",
+      "media_id": "18185036179443326",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhdfxUhm2uQ",
+      "rubric": "ai_news",
+      "title": "Open-source проект wecode-ai/Wegent: Plan, build, and deliver with an open-source, self-hostable AI workspace for coding, collaboration, and automation.",
+      "text": "🤖 Новости ИИ\n\nВышел Wegent — открытое рабочее пространство на Rust для автономной разработки и автоматизации задач. Инструмент распространяется под лицензией Apache-2.0 и предназначен для самостоятельного развертывания на серверах.\n\nПлатформа помогает планировать и писать код без использования закрытых облачных сервисов. Исходный код уже доступен в репозитории на GitHub.\n\nИсточник: https://github.com/wecode-ai/Wegent",
+      "source_url": "https://github.com/wecode-ai/Wegent",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-27T17:46:27+00:00",
+      "published_local_hour": 20,
+      "format_name": "release_brief",
+      "content_hash": "3551cf70815e94825ad7ea2fb5ecc3c1",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3064,6 +3084,12 @@
       "media_id": "17973319482212335",
       "published_at": "2026-12-27T17:01:35+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "3786c05e0bb37ea6f2910439": {
+      "media_id": "18185036179443326",
+      "published_at": "2026-12-27T17:46:27+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

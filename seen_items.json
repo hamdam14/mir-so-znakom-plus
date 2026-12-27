@@ -66979,6 +66979,53 @@
       "published_at": "2026-12-27T16:33:16+00:00",
       "fetched_at": "2026-12-27T17:16:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "1b4e2581c916e74b": {
+      "id": "1b4e2581c916e74b",
+      "source_id": "habr_ai",
+      "title": "Маршрутизация запросов в LLM как задача управления",
+      "canonical_url": "https://habr.com/ru/companies/bothub/articles/1125802",
+      "content_hash": "c8037b068afb7f436f22a78b54cb2a38",
+      "simhash": 17841428168682738032,
+      "tokens": [
+        "маршрут",
+        "запросо",
+        "llm",
+        "задача",
+        "управле",
+        "всякой",
+        "команды",
+        "держуще",
+        "продакш",
+        "времене",
+        "выраста",
+        "портфел",
+        "моделей",
+        "условно",
+        "дешевые",
+        "берут",
+        "себя",
+        "рутину",
+        "средние",
+        "тянут",
+        "основно",
+        "поток",
+        "флагман",
+        "достают",
+        "особенн",
+        "тяжелые",
+        "случаи",
+        "внутри",
+        "такого",
+        "цены",
+        "весьма",
+        "различа",
+        "логич"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T17:38:32+00:00",
+      "fetched_at": "2026-12-27T17:46:08+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -68815,7 +68862,8 @@
     "https://goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught": "97de0eec255d13a5",
     "https://github.com/wecode-ai/Wegent": "ae277b7070fc0da5",
     "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "4d943bdddeb5d716",
-    "https://habr.com/ru/articles/1125792": "8aa2744cbd3ca5ce"
+    "https://habr.com/ru/articles/1125792": "8aa2744cbd3ca5ce",
+    "https://habr.com/ru/companies/bothub/articles/1125802": "1b4e2581c916e74b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -70652,6 +70700,7 @@
     "3c84c3b7c1f031081b70bc9f6f7a2471": "97de0eec255d13a5",
     "3551cf70815e94825ad7ea2fb5ecc3c1": "ae277b7070fc0da5",
     "34b6e9a46d0c7a5f3e9e9176602d523b": "4d943bdddeb5d716",
-    "4115af0833cdfb65258b429b0dcaa55b": "8aa2744cbd3ca5ce"
+    "4115af0833cdfb65258b429b0dcaa55b": "8aa2744cbd3ca5ce",
+    "c8037b068afb7f436f22a78b54cb2a38": "1b4e2581c916e74b"
   }
 }
