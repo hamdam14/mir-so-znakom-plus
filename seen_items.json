@@ -67026,6 +67026,42 @@
       "published_at": "2026-12-27T17:38:32+00:00",
       "fetched_at": "2026-12-27T17:46:08+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "6877bc18326933a2": {
+      "id": "6877bc18326933a2",
+      "source_id": "bbc_science_env",
+      "title": "US northeast braces for another powerful winter storm",
+      "canonical_url": "https://bbc.co.uk/news/articles/c3x22jev7rpqo?at_campaign=rss&at_medium=RSS",
+      "content_hash": "830d1308d5fac5c95a49135d76b1419d",
+      "simhash": 10811755964823972545,
+      "tokens": [
+        "northea",
+        "braces",
+        "another",
+        "powerfu",
+        "winter",
+        "storm",
+        "major",
+        "cities",
+        "includi",
+        "york",
+        "philade",
+        "washing",
+        "under",
+        "flood",
+        "watches",
+        "ahead",
+        "nor",
+        "easter",
+        "forecas",
+        "sweep",
+        "through",
+        "region"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-27T17:48:06+00:00",
+      "fetched_at": "2026-12-27T18:01:07+00:00",
+      "status": "rejected:Негативная новость о стихийном бедствии и шторме, не подходит по концепции позитивного медиа."
     }
   },
   "url_index": {
@@ -68863,7 +68899,8 @@
     "https://github.com/wecode-ai/Wegent": "ae277b7070fc0da5",
     "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "4d943bdddeb5d716",
     "https://habr.com/ru/articles/1125792": "8aa2744cbd3ca5ce",
-    "https://habr.com/ru/companies/bothub/articles/1125802": "1b4e2581c916e74b"
+    "https://habr.com/ru/companies/bothub/articles/1125802": "1b4e2581c916e74b",
+    "https://bbc.co.uk/news/articles/c3x22jev7rpqo?at_campaign=rss&at_medium=RSS": "6877bc18326933a2"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -70701,6 +70738,7 @@
     "3551cf70815e94825ad7ea2fb5ecc3c1": "ae277b7070fc0da5",
     "34b6e9a46d0c7a5f3e9e9176602d523b": "4d943bdddeb5d716",
     "4115af0833cdfb65258b429b0dcaa55b": "8aa2744cbd3ca5ce",
-    "c8037b068afb7f436f22a78b54cb2a38": "1b4e2581c916e74b"
+    "c8037b068afb7f436f22a78b54cb2a38": "1b4e2581c916e74b",
+    "830d1308d5fac5c95a49135d76b1419d": "6877bc18326933a2"
   }
 }
