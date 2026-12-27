@@ -63344,6 +63344,45 @@
       "published_at": "2026-12-26T16:00:00+00:00",
       "fetched_at": "2026-12-27T03:01:06+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "4569547cb3ccc3ea": {
+      "id": "4569547cb3ccc3ea",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект VPSDance/ai-proxy-rules: AI 服务分流规则集，每日自动更新。覆盖 200+ AI 服务，整合多源规则，自动比对补漏，可按地区、用途或单个服务订阅。适配 Clash / Mihomo、sing-box、Surge 等代理客户端。",
+      "canonical_url": "https://github.com/VPSDance/ai-proxy-rules",
+      "content_hash": "9a0b03b2ffe955123d9674770adf7c68",
+      "simhash": 3359852395515766091,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "vpsdanc",
+        "proxy",
+        "rules",
+        "200",
+        "clash",
+        "mihomo",
+        "sing",
+        "box",
+        "surge",
+        "репозит",
+        "github",
+        "928",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "anthrop",
+        "chatgpt",
+        "claude"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T03:15:41+00:00",
+      "fetched_at": "2026-12-27T03:16:10+00:00",
+      "status": "rejected:Узкоспециализированный инструмент для настройки сетевых прокси, не является прорывной новостью или общеинтересным событием в сфере ИИ."
     }
   },
   "url_index": {
@@ -65084,7 +65123,8 @@
     "https://ukpirateradio.co.uk/": "321d9a7040c7175c",
     "https://github.com/bazelbuild/bazel/issues/32824": "c1f72807c804923b",
     "https://lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": "ff8865b83d518ddb",
-    "https://fastcompany.com/91662758/doing-absolutely-nothing-holiday-season": "2d813fd6f80b6557"
+    "https://fastcompany.com/91662758/doing-absolutely-nothing-holiday-season": "2d813fd6f80b6557",
+    "https://github.com/VPSDance/ai-proxy-rules": "4569547cb3ccc3ea"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66825,6 +66865,7 @@
     "e40be2e5e97a1012d6e4855f331ba988": "321d9a7040c7175c",
     "54260091797f1fd790a0ca6e056589be": "c1f72807c804923b",
     "1ba3d07e4584de04c6014409a6faa05e": "ff8865b83d518ddb",
-    "b90f169de3a87e62e505a354c1461f51": "2d813fd6f80b6557"
+    "b90f169de3a87e62e505a354c1461f51": "2d813fd6f80b6557",
+    "9a0b03b2ffe955123d9674770adf7c68": "4569547cb3ccc3ea"
   }
 }
