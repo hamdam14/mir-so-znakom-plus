@@ -63383,6 +63383,49 @@
       "published_at": "2026-12-27T03:15:41+00:00",
       "fetched_at": "2026-12-27T03:16:10+00:00",
       "status": "rejected:Узкоспециализированный инструмент для настройки сетевых прокси, не является прорывной новостью или общеинтересным событием в сфере ИИ."
+    },
+    "84b92a2093b8a746": {
+      "id": "84b92a2093b8a746",
+      "source_id": "cleantechnica",
+      "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
+      "canonical_url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate",
+      "content_hash": "1de1a2c347d43deadca30e5aceb444c0",
+      "simhash": 17093474037839530406,
+      "tokens": [
+        "spacex",
+        "buildin",
+        "data",
+        "centers",
+        "faster",
+        "anyone",
+        "helping",
+        "hurting",
+        "climate",
+        "become",
+        "biggest",
+        "builder",
+        "country",
+        "maybe",
+        "world",
+        "started",
+        "xai",
+        "colossu",
+        "memphis",
+        "less",
+        "three",
+        "years",
+        "buildou",
+        "spread",
+        "mississ",
+        "down",
+        "starbas",
+        "texas",
+        "arizona"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-27T03:24:14+00:00",
+      "fetched_at": "2026-12-27T03:31:05+00:00",
+      "status": "rejected:Материал задает провокационный вопрос о вреде климату и содержит спекулятивные оценки, что не соответствует позитивному формату медиа."
     }
   },
   "url_index": {
@@ -65124,7 +65167,8 @@
     "https://github.com/bazelbuild/bazel/issues/32824": "c1f72807c804923b",
     "https://lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": "ff8865b83d518ddb",
     "https://fastcompany.com/91662758/doing-absolutely-nothing-holiday-season": "2d813fd6f80b6557",
-    "https://github.com/VPSDance/ai-proxy-rules": "4569547cb3ccc3ea"
+    "https://github.com/VPSDance/ai-proxy-rules": "4569547cb3ccc3ea",
+    "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate": "84b92a2093b8a746"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66866,6 +66910,7 @@
     "54260091797f1fd790a0ca6e056589be": "c1f72807c804923b",
     "1ba3d07e4584de04c6014409a6faa05e": "ff8865b83d518ddb",
     "b90f169de3a87e62e505a354c1461f51": "2d813fd6f80b6557",
-    "9a0b03b2ffe955123d9674770adf7c68": "4569547cb3ccc3ea"
+    "9a0b03b2ffe955123d9674770adf7c68": "4569547cb3ccc3ea",
+    "1de1a2c347d43deadca30e5aceb444c0": "84b92a2093b8a746"
   }
 }
