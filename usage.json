@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 10174,
-      "llm_cache_hits": 1,
-      "threads_publish_calls": 18,
-      "llm_requests": 54,
-      "threads_read_calls": 34,
-      "llm_input_tokens": 58172
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685
-    },
     "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
       "threads_publish_calls": 45,
       "llm_requests": 180,
+      "llm_cache_hits": 6,
       "threads_read_calls": 285,
-      "llm_input_tokens": 238960
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988
     },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590
     },
     "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
       "threads_publish_calls": 32,
       "llm_requests": 168,
+      "llm_cache_hits": 0,
       "threads_read_calls": 239,
-      "llm_input_tokens": 196063
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 60800,
+      "threads_publish_calls": 18,
+      "llm_requests": 56,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 34,
+      "quota_pauses": 0,
+      "llm_output_tokens": 10522
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380
     }
   },
   "llm_cache": {
@@ -4124,12 +4124,20 @@
     "d9c53f5f873f713ae64d095fe61cb150": {
       "value": "[\n  {\n    \"id\": \"a45a93bd1d8f3b10\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"225e72e3a0b225e8\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический инструмент для разработчиков, не подходит для широкой аудитории Threads\"\n  },\n  {\n    \"id\": \"8ce5944d3d3a9859\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-27T09:46:14+00:00"
+    },
+    "0a49d5e85d560a41aa27ff92187e9271": {
+      "value": "{\"text\": \"Обычный ошейник научился замерять пульс, дыхание и уровень активности кошек и собак. Устройство от Maven Pet крепится на ремешок и круглосуточно передает данные о самочувствии питомца в мобильное приложение.\\n\\nГаджет распознает даже частоту вылизывания и объем выпитой воды, помогая заметить скрытые проблемы со здоровьем на этапе лабораторных тестов.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T10:01:11+00:00"
+    },
+    "73fb483db755e77a6cf267e5b9b947f7": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"Компания Maven Pet представила датчик для ошейников, который круглосуточно фиксирует пульс, дыхание, физическую активность и потребление воды кошек и собак. Устройство передает показатели в мобильное приложение.\\n\\nГаджет также распознает частоту вылизывания питомца, позволяя владельцам вовремя заметить изменения в самочувствии животного.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T10:01:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 561,
-      "estimated_minutes": 561
+      "runs": 562,
+      "estimated_minutes": 562
     }
   }
 }

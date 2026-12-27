@@ -64505,6 +64505,47 @@
       "published_at": "2026-12-27T09:44:20+00:00",
       "fetched_at": "2026-12-27T09:46:10+00:00",
       "status": "rejected:Слишком узкоспециализированный технический инструмент для разработчиков, не подходит для широкой аудитории Threads"
+    },
+    "a45a93bd1d8f3b10": {
+      "id": "a45a93bd1d8f3b10",
+      "source_id": "habr_ai",
+      "title": "Представлен датчик Maven Pet для отслеживания показателей здоровья питомцев",
+      "canonical_url": "https://habr.com/ru/articles/1125610",
+      "content_hash": "a04ffd02fcb23de9b0c21a3a3b8d8a5b",
+      "simhash": 9567287009201960567,
+      "tokens": [
+        "предста",
+        "датчик",
+        "maven",
+        "pet",
+        "отслежи",
+        "показат",
+        "здоровь",
+        "питомце",
+        "компани",
+        "который",
+        "крепитс",
+        "ошейник",
+        "собаки",
+        "кошки",
+        "фиксиру",
+        "частоту",
+        "сердечн",
+        "сокраще",
+        "дыхание",
+        "потребл",
+        "воды",
+        "вылизыв",
+        "физичес",
+        "активно",
+        "другие",
+        "читать",
+        "далее"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T08:37:14+00:00",
+      "fetched_at": "2026-12-27T10:01:07+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -66278,7 +66319,8 @@
     "https://habr.com/ru/articles/1125616": "07c60619de9984a4",
     "https://producthunt.com/products/learning-loop-lab": "7e72fac9e4da4358",
     "https://github.com/Wing900/ManimCat": "75e74fd88b98adde",
-    "https://github.com/d-kuro/gwq": "225e72e3a0b225e8"
+    "https://github.com/d-kuro/gwq": "225e72e3a0b225e8",
+    "https://habr.com/ru/articles/1125610": "a45a93bd1d8f3b10"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -68052,6 +68094,7 @@
     "3496b2731675daeb888c0474195e9743": "07c60619de9984a4",
     "b446e529b4efdb0500a6dd20a385e747": "7e72fac9e4da4358",
     "74e743e2f75444158947f9fb8e481f0f": "75e74fd88b98adde",
-    "3fc887785bf051322cd954b16969f531": "225e72e3a0b225e8"
+    "3fc887785bf051322cd954b16969f531": "225e72e3a0b225e8",
+    "a04ffd02fcb23de9b0c21a3a3b8d8a5b": "a45a93bd1d8f3b10"
   }
 }

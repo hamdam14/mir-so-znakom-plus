@@ -4889,6 +4889,36 @@
       "event_date": "2026-12-27",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "3a0e4226cc05f531",
+      "idempotency_key": "133a73b2bc130479ce3bb2a8",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nКомпания Maven Pet представила датчик для ошейников, который круглосуточно фиксирует пульс, дыхание, физическую активность и потребление воды кошек и собак. Устройство передает показатели в мобильное приложение.\n\nГаджет также распознает частоту вылизывания питомца, позволяя владельцам вовремя заметить изменения в самочувствии животного.\n\nИсточник: https://habr.com/ru/articles/1125610",
+      "source_url": "https://habr.com/ru/articles/1125610/?utm_campaign=1125610&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "a45a93bd1d8f3b10",
+      "title": "Представлен датчик Maven Pet для отслеживания показателей здоровья питомцев",
+      "quality_score": 86.7,
+      "significance_score": 68.0,
+      "interest_score": 81.3,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-27T10:01:14+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "a04ffd02fcb23de9b0c21a3a3b8d8a5b",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Технологии",
+      "event_date": "2026-12-27",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }
