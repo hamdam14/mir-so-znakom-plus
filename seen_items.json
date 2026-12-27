@@ -67222,6 +67222,45 @@
       "published_at": "2026-12-27T18:03:53+00:00",
       "fetched_at": "2026-12-27T18:16:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "7f7d4dd139de64a7": {
+      "id": "7f7d4dd139de64a7",
+      "source_id": "electrek_ev",
+      "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+      "canonical_url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
+      "content_hash": "0bf9a6620539fbe5494cda0c4afddc29",
+      "simhash": 17492458209903171411,
+      "tokens": [
+        "future",
+        "coexist",
+        "farming",
+        "utah",
+        "rancher",
+        "leases",
+        "100",
+        "acres",
+        "cashes",
+        "fourth",
+        "generat",
+        "leased",
+        "his",
+        "solar",
+        "power",
+        "only",
+        "most",
+        "profita",
+        "part",
+        "busines",
+        "nothing",
+        "farm",
+        "match",
+        "panels",
+        "earn"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-27T18:47:10+00:00",
+      "fetched_at": "2026-12-27T19:01:23+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -69064,7 +69103,8 @@
     "https://news.un.org/feed/view/en/story/2026/12/1169076": "61fbc24f8013e564",
     "https://habr.com/ru/companies/globalsign/articles/1125806": "5452d05abe4fa84d",
     "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future": "b5773eb602f58f50",
-    "https://habr.com/ru/articles/1122596": "a6ee634cfcbc53c8"
+    "https://habr.com/ru/articles/1122596": "a6ee634cfcbc53c8",
+    "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in": "7f7d4dd139de64a7"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -70907,6 +70947,7 @@
     "b6b816ad120d4d22de98e70921a363df": "61fbc24f8013e564",
     "7def4285947f17a51eeb2489436014f0": "5452d05abe4fa84d",
     "7cf2c83dfcaeef06ba25083e5e9a9d86": "b5773eb602f58f50",
-    "779bb28646a838c13043115d51a90e95": "a6ee634cfcbc53c8"
+    "779bb28646a838c13043115d51a90e95": "a6ee634cfcbc53c8",
+    "0bf9a6620539fbe5494cda0c4afddc29": "7f7d4dd139de64a7"
   }
 }
