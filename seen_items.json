@@ -64400,6 +64400,69 @@
       "published_at": "2026-12-27T09:05:23+00:00",
       "fetched_at": "2026-12-27T09:16:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "7e72fac9e4da4358": {
+      "id": "7e72fac9e4da4358",
+      "source_id": "product_hunt",
+      "title": "Learning Loop Lab",
+      "canonical_url": "https://producthunt.com/products/learning-loop-lab",
+      "content_hash": "b446e529b4efdb0500a6dd20a385e747",
+      "simhash": 16862825087872219481,
+      "tokens": [
+        "learnin",
+        "loop",
+        "lab",
+        "moving",
+        "diagram",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T18:28:51+00:00",
+      "fetched_at": "2026-12-27T09:27:10+00:00",
+      "status": "rejected:Недостаточно информации для публикации, формат ссылки-обсуждения"
+    },
+    "75e74fd88b98adde": {
+      "id": "75e74fd88b98adde",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Wing900/ManimCat: EN: ManimCat: AI-generated math animations from natural language. High-quality Manim rendering with LaTeX support and au",
+      "canonical_url": "https://github.com/Wing900/ManimCat",
+      "content_hash": "74e743e2f75444158947f9fb8e481f0f",
+      "simhash": 11920649317326021976,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "wing900",
+        "manimca",
+        "generat",
+        "math",
+        "animati",
+        "natural",
+        "languag",
+        "high",
+        "quality",
+        "manim",
+        "renderi",
+        "latex",
+        "support",
+        "репозит",
+        "github",
+        "528",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "agpl",
+        "описани",
+        "auto",
+        "code",
+        "fixing"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T09:27:06+00:00",
+      "fetched_at": "2026-12-27T09:27:10+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -66170,7 +66233,9 @@
     "https://github.com/langchain-ai/deepagents": "51b68f8f82367334",
     "https://fastcompany.com/91662769/5-ways-to-solve-hard-problems-like-a-neuroscientist": "56d069eb0c669c38",
     "https://osaidefense.org/": "6fd913927e75da6e",
-    "https://habr.com/ru/articles/1125616": "07c60619de9984a4"
+    "https://habr.com/ru/articles/1125616": "07c60619de9984a4",
+    "https://producthunt.com/products/learning-loop-lab": "7e72fac9e4da4358",
+    "https://github.com/Wing900/ManimCat": "75e74fd88b98adde"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -67941,6 +68006,8 @@
     "0a7703f6018f09961a127c4fc4e35ce7": "51b68f8f82367334",
     "f435a1aa9e7f463a18b6d9ac80f59505": "56d069eb0c669c38",
     "fffb818709347a54a068ae5efa2b4fe3": "6fd913927e75da6e",
-    "3496b2731675daeb888c0474195e9743": "07c60619de9984a4"
+    "3496b2731675daeb888c0474195e9743": "07c60619de9984a4",
+    "b446e529b4efdb0500a6dd20a385e747": "7e72fac9e4da4358",
+    "74e743e2f75444158947f9fb8e481f0f": "75e74fd88b98adde"
   }
 }

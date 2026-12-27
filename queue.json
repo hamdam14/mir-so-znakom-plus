@@ -4859,6 +4859,36 @@
       "event_date": "2026-12-26",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "819ffdb4a653e253",
+      "idempotency_key": "d2bad50ad413d83973634b08",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nВышел open-source проект ManimCat, который превращает текстовое описание в математические анимации на движке Manim. Инструмент поддерживает формулы через LaTeX и самостоятельно исправляет ошибки в коде при генерации.\n\nПроект опубликован на GitHub под лицензией AGPL-3.0.\n\nИсточник: https://github.com/Wing900/ManimCat",
+      "source_url": "https://github.com/Wing900/ManimCat",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "source_item_id": "75e74fd88b98adde",
+      "title": "Open-source проект Wing900/ManimCat: EN: ManimCat: AI-generated math animations from natural language. High-quality Manim rendering with LaTeX support and au",
+      "quality_score": 88.3,
+      "significance_score": 69.8,
+      "interest_score": 82.4,
+      "format_name": "release_brief",
+      "created_at": "2026-12-27T09:27:24+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "74e743e2f75444158947f9fb8e481f0f",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-27",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
