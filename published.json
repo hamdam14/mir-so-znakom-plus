@@ -2293,6 +2293,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "c0f0f3591bcfa02f",
+      "idempotency_key": "4503e53c62461bb5cfd40e11",
+      "media_id": "18097870043506453",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhceicDlcRN",
+      "rubric": "business_idea",
+      "title": "Поиск уникальности софта до релиза",
+      "text": "💡 Бизнес-идея дня\n\nРазработчики часто тратят время на создание уже существующих утилит. Запустите сервис проверки кода на уникальность по базам open-source и патентов на базе инструмента r14dd/patent.\n\nМодель монетизации включает разовая оплату за аудит репозитория или ежемесячную подписку для проверки новых релизов.\n\nИсточник: https://github.com/r14dd/patent",
+      "source_url": "https://github.com/r14dd/patent",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-27T08:16:29+00:00",
+      "published_local_hour": 11,
+      "format_name": "trend_hypothesis",
+      "content_hash": "06f2e556f7e19b4227eabc886bc2f12a",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -2804,6 +2824,12 @@
       "media_id": "18105060770451359",
       "published_at": "2026-12-27T07:31:13+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "4503e53c62461bb5cfd40e11": {
+      "media_id": "18097870043506453",
+      "published_at": "2026-12-27T08:16:29+00:00",
+      "rubric": "business_idea",
       "dry_run": false
     }
   }

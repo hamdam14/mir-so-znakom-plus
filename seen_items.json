@@ -64042,6 +64042,141 @@
       "published_at": "2026-12-27T07:46:02+00:00",
       "fetched_at": "2026-12-27T07:46:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "e428c728fa4323b7": {
+      "id": "e428c728fa4323b7",
+      "source_id": "product_hunt",
+      "title": "Tower of HN",
+      "canonical_url": "https://producthunt.com/products/tower-of-hn",
+      "content_hash": "394b9bb7aa1e3fada50febc4e4b55550",
+      "simhash": 4801204470799226508,
+      "tokens": [
+        "tower",
+        "walk",
+        "hacker",
+        "hear",
+        "comment",
+        "loud",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T05:57:05+00:00",
+      "fetched_at": "2026-12-27T08:16:03+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "a30b1222c4236f9c": {
+      "id": "a30b1222c4236f9c",
+      "source_id": "fast_company",
+      "title": "The craziest leadership stories of 2026—and what to learn from them",
+      "canonical_url": "https://fastcompany.com/91659326/the-craziest-leadership-stories-of-2026-and-what-to-learn-from-them",
+      "content_hash": "51d550c21998d47b344bd4f68e0dd9f9",
+      "simhash": 10726120810145059540,
+      "tokens": [
+        "crazies",
+        "leaders",
+        "stories",
+        "2026",
+        "learn",
+        "year",
+        "full",
+        "hard",
+        "lessons",
+        "handful",
+        "lost",
+        "way",
+        "affairs",
+        "set",
+        "off",
+        "major",
+        "nationa",
+        "securit",
+        "concern",
+        "social",
+        "media",
+        "videos",
+        "led",
+        "consens",
+        "cringe",
+        "scandal",
+        "tough",
+        "miss",
+        "time",
+        "tell"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-27T08:00:00+00:00",
+      "fetched_at": "2026-12-27T08:16:04+00:00",
+      "status": "rejected:Негатив, скандалы и PR-провалы лидеров не соответствуют позитивной концепции медиа."
+    },
+    "935c9f63f1d55331": {
+      "id": "935c9f63f1d55331",
+      "source_id": "product_hunt",
+      "title": "whatthefuck.in",
+      "canonical_url": "https://producthunt.com/products/whatthefuck-in",
+      "content_hash": "6b14cb3ddc816b506cb33306ed6db90f",
+      "simhash": 16864125939915513869,
+      "tokens": [
+        "whatthe",
+        "everyda",
+        "things",
+        "cut",
+        "half",
+        "chart",
+        "every",
+        "day",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T16:46:28+00:00",
+      "fetched_at": "2026-12-27T08:16:03+00:00",
+      "status": "rejected:Слишком развлекательный и малозначительный контент без реальной пользы."
+    },
+    "aa47816f054755b6": {
+      "id": "aa47816f054755b6",
+      "source_id": "product_hunt",
+      "title": "T3 Code v0.1.18",
+      "canonical_url": "https://producthunt.com/products/t3-code",
+      "content_hash": "d177211ce414fc38714ea12b0d64d3c5",
+      "simhash": 8079819279031827721,
+      "tokens": [
+        "code",
+        "run",
+        "coding",
+        "agents",
+        "one",
+        "open",
+        "source",
+        "app",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-26T08:41:55+00:00",
+      "fetched_at": "2026-12-27T08:16:03+00:00",
+      "status": "queued"
+    },
+    "515f1da494259a47": {
+      "id": "515f1da494259a47",
+      "source_id": "product_hunt",
+      "title": "Blood Browser",
+      "canonical_url": "https://producthunt.com/products/blood-browser",
+      "content_hash": "f90bcc60ec8a0beb4726c1444dcd3cb1",
+      "simhash": 9948816297972431309,
+      "tokens": [
+        "blood",
+        "browser",
+        "headles",
+        "written",
+        "scratch",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T04:13:34+00:00",
+      "fetched_at": "2026-12-27T08:16:03+00:00",
+      "status": "rejected_github_in_innovations"
     }
   },
   "url_index": {
@@ -65800,7 +65935,12 @@
     "https://rysana.com/ftlc": "ddab5c2b4f52a405",
     "https://github.com/AstrBotDevs/AstrBot": "f6c9b0fca645df5d",
     "https://github.com/Kilo-Org/kilocode": "b54f262bbd623702",
-    "https://github.com/amd/gaia": "3efb3ac55c4b739c"
+    "https://github.com/amd/gaia": "3efb3ac55c4b739c",
+    "https://producthunt.com/products/tower-of-hn": "e428c728fa4323b7",
+    "https://fastcompany.com/91659326/the-craziest-leadership-stories-of-2026-and-what-to-learn-from-them": "a30b1222c4236f9c",
+    "https://producthunt.com/products/whatthefuck-in": "935c9f63f1d55331",
+    "https://producthunt.com/products/t3-code": "aa47816f054755b6",
+    "https://producthunt.com/products/blood-browser": "515f1da494259a47"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -67559,6 +67699,11 @@
     "de8e0d18d497d6e24d62ce7ec45d2635": "ddab5c2b4f52a405",
     "ca1421912ceccc605eebe46feea64b5f": "f6c9b0fca645df5d",
     "94145511e9973f8431e2dcb48cfdd824": "b54f262bbd623702",
-    "38178f0d656f4b66fdb8105950895905": "3efb3ac55c4b739c"
+    "38178f0d656f4b66fdb8105950895905": "3efb3ac55c4b739c",
+    "394b9bb7aa1e3fada50febc4e4b55550": "e428c728fa4323b7",
+    "51d550c21998d47b344bd4f68e0dd9f9": "a30b1222c4236f9c",
+    "6b14cb3ddc816b506cb33306ed6db90f": "935c9f63f1d55331",
+    "d177211ce414fc38714ea12b0d64d3c5": "aa47816f054755b6",
+    "f90bcc60ec8a0beb4726c1444dcd3cb1": "515f1da494259a47"
   }
 }
