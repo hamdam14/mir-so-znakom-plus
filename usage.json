@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-27": {
-      "llm_input_tokens": 125002,
-      "threads_publish_calls": 34,
-      "llm_cache_hits": 3,
-      "threads_read_calls": 68,
-      "quota_pauses": 0,
-      "llm_output_tokens": 22442,
-      "llm_requests": 111
-    },
     "2026-12-24": {
       "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
       "llm_cache_hits": 0,
-      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
       "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380
     },
     "2026-12-21": {
       "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
       "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160
     },
     "2026-12-26": {
       "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
       "llm_cache_hits": 0,
-      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
       "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 125864,
+      "llm_cache_hits": 3,
+      "threads_publish_calls": 34,
+      "quota_pauses": 0,
+      "llm_requests": 112,
+      "threads_read_calls": 70,
+      "llm_output_tokens": 22698
     },
     "2026-12-25": {
       "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
       "llm_cache_hits": 6,
-      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
       "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
     }
   },
   "llm_cache": {
@@ -4352,12 +4352,16 @@
     "d8cc7a01fe875a1aff7a6aea316f61b4": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Медицина\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 7}, \"reject_reason\": \"Событие датировано 2026 годом из будущего (ошибка в источнике или модели), а само исследование констатирует негативный или удручающий факт низкой популярности соли вместо позитивного достижения, что не подходит для рубрики good_news.\"}",
       "cached_at": "2026-12-27T16:16:28+00:00"
+    },
+    "c0b1d3a68e049a35db87476ac5a472a4": {
+      "value": "[\n  {\n    \"id\": \"51edf6d217dcebd1\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личный опыт автора, частный проект по сбору справочника, не имеет широкого практического или новостного значения для массовой аудитории.\"\n  },\n  {\n    \"id\": \"d75643e8abdbf56b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Обычный опенсорс-репозиторий без масштабных подтвержденных кейсов.\",\n    \"reject_reason\": \"Рядовой технический релиз репозитория для разработчиков, малоинтересный широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-27T16:31:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 587,
-      "estimated_minutes": 587
+      "runs": 588,
+      "estimated_minutes": 588
     }
   }
 }
