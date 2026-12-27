@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 49802,
-      "llm_cache_hits": 1,
-      "threads_read_calls": 30,
-      "llm_requests": 47,
-      "threads_publish_calls": 16,
-      "quota_pauses": 0,
-      "llm_output_tokens": 8559
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054
-    },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
       "threads_publish_calls": 28,
       "quota_pauses": 0,
-      "llm_output_tokens": 25930
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_requests": 81
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_requests": 180
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_requests": 180
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 16,
+      "quota_pauses": 0,
+      "llm_input_tokens": 53434,
+      "llm_cache_hits": 1,
+      "llm_output_tokens": 9269,
+      "threads_read_calls": 30,
+      "llm_requests": 50
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_requests": 259
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_requests": 168
     }
   },
   "llm_cache": {
@@ -4096,12 +4096,24 @@
     "1cdbba7126f66fd762d2cf31f51289e5": {
       "value": "[\n  {\n    \"id\": \"a45a93bd1d8f3b10\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Коммерческий продукт\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-27T09:01:09+00:00"
+    },
+    "8917649c78e98b8e80ef5f937f048219": {
+      "value": "[\n  {\n    \"id\": \"56d069eb0c669c38\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Промо-материал книги, реклама авторского подхода без конкретного научного прорыва.\"\n  },\n  {\n    \"id\": \"07c60619de9984a4\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практический кейс внедрения ИИ в банковской сфере\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a45a93bd1d8f3b10\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6fd913927e75da6e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком короткое обсуждение без содержательного текста и контекста.\"\n  }\n]",
+      "cached_at": "2026-12-27T09:16:16+00:00"
+    },
+    "e92aeb93a07fefc836af697be66a5849": {
+      "value": "{\"text\": \"Инженер из банка приспособил Codex App Server для автоматического расследования дефектов в коде.\\n\\nАгент сам запрашивает недостающие данные у техподдержки и решает, когда передать готовый отчёт профильным разработчикам.\\n\\nРешение тестировали на внутренних процессах команды сопровождения.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T09:16:18+00:00"
+    },
+    "d0add9a7b0d530597ea7faeef67bf1b8": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является личным опытом (кейсом) разработчика на Хабре, а не новостью о глобальном релизе или подтвержденном отраслевом стандарте. Не подходит под строгие критерии свежего масштабного события для медиа.\"}",
+      "cached_at": "2026-12-27T09:16:20+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 558,
-      "estimated_minutes": 558
+      "runs": 559,
+      "estimated_minutes": 559
     }
   }
 }
