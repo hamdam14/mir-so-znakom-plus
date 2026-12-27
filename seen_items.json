@@ -67336,6 +67336,61 @@
       "published_at": "2026-12-27T19:28:23+00:00",
       "fetched_at": "2026-12-27T19:31:09+00:00",
       "status": "queued"
+    },
+    "0a07fb97452883d6": {
+      "id": "0a07fb97452883d6",
+      "source_id": "techcrunch_ai",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "canonical_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "content_hash": "d46b433af5733d1b9cd2e1611458fee2",
+      "simhash": 4038128065204571434,
+      "tokens": [
+        "google",
+        "adding",
+        "guardra",
+        "prevent",
+        "gemini",
+        "weakeni",
+        "cryptog",
+        "fraught",
+        "decisio",
+        "tech",
+        "compani",
+        "restric",
+        "model",
+        "capabil",
+        "name",
+        "safety"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T19:32:22+00:00",
+      "fetched_at": "2026-12-27T19:46:08+00:00",
+      "status": "queued"
+    },
+    "ea310c885ed1f81c": {
+      "id": "ea310c885ed1f81c",
+      "source_id": "hacker_news_api",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "canonical_url": "http://chunkofcoal.com/posts/gpu-json",
+      "content_hash": "bd7c078572d72bf88e4b9395057086b2",
+      "simhash": 5342946762184127658,
+      "tokens": [
+        "json",
+        "huang",
+        "algorit",
+        "parsing",
+        "gpus",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "214",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T16:51:00+00:00",
+      "fetched_at": "2026-12-27T19:46:08+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -69181,7 +69236,9 @@
     "https://habr.com/ru/articles/1122596": "a6ee634cfcbc53c8",
     "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in": "7f7d4dd139de64a7",
     "https://events.ccc.de/congress/2026/infos/startpage.html": "98cbd8112fdfc6cc",
-    "https://goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms": "915ac8b226ec86cf"
+    "https://goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms": "915ac8b226ec86cf",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": "0a07fb97452883d6",
+    "http://chunkofcoal.com/posts/gpu-json": "ea310c885ed1f81c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -71027,6 +71084,8 @@
     "779bb28646a838c13043115d51a90e95": "a6ee634cfcbc53c8",
     "0bf9a6620539fbe5494cda0c4afddc29": "7f7d4dd139de64a7",
     "1c40e899d63f6f6a1e9e06a754b6d04c": "98cbd8112fdfc6cc",
-    "bbfc584bbeb1ad782a8ec7c73ac2c66d": "915ac8b226ec86cf"
+    "bbfc584bbeb1ad782a8ec7c73ac2c66d": "915ac8b226ec86cf",
+    "d46b433af5733d1b9cd2e1611458fee2": "0a07fb97452883d6",
+    "bd7c078572d72bf88e4b9395057086b2": "ea310c885ed1f81c"
   }
 }

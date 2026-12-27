@@ -2533,6 +2533,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "9939670c501f2ff1",
+      "idempotency_key": "0329cb6706f8cbd8b4275ddf",
+      "media_id": "18084228812571320",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhdthMnFh3w",
+      "rubric": "good_news",
+      "title": "LA Collects 3.3Bil Gallons of Rainwater During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+      "text": "🌍 Хорошие новости\n\nРаньше ливневые воды в Лос-Анджелесе уходили в океан и создавали угрозу наводнений. За недавние штормы городские службы смогли собрать и сохранить 3,3 миллиарда галлонов дождевой воды.\n\nОбъема хватит, чтобы заполнить более пяти тысяч олимпийских бассейнов. Вода пойдет на нужды местных домохозяйств.\n\nИсточник: https://goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms",
+      "source_url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-27T19:46:35+00:00",
+      "published_local_hour": 22,
+      "format_name": "contrast_progress",
+      "content_hash": "bbfc584bbeb1ad782a8ec7c73ac2c66d",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3115,6 +3135,12 @@
     "2256c892a776dedba7918a81": {
       "media_id": "18145723540555249",
       "published_at": "2026-12-27T19:01:56+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "0329cb6706f8cbd8b4275ddf": {
+      "media_id": "18084228812571320",
+      "published_at": "2026-12-27T19:46:35+00:00",
       "rubric": "good_news",
       "dry_run": false
     }
