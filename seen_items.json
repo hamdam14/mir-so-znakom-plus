@@ -63426,6 +63426,84 @@
       "published_at": "2026-12-27T03:24:14+00:00",
       "fetched_at": "2026-12-27T03:31:05+00:00",
       "status": "rejected:Материал задает провокационный вопрос о вреде климату и содержит спекулятивные оценки, что не соответствует позитивному формату медиа."
+    },
+    "5cdd4403307557df": {
+      "id": "5cdd4403307557df",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект garylab/MakeMoneyWithAI: A list of open-source AI projects you can use to generate income easily.",
+      "canonical_url": "https://github.com/garylab/MakeMoneyWithAI",
+      "content_hash": "2c0847c0c91dc87a06002ea75475006d",
+      "simhash": 8570068494873752396,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "garylab",
+        "makemon",
+        "list",
+        "project",
+        "use",
+        "generat",
+        "income",
+        "easily",
+        "репозит",
+        "github",
+        "1382",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "agent",
+        "agents",
+        "deepfak",
+        "llm"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T04:14:37+00:00",
+      "fetched_at": "2026-12-27T04:16:02+00:00",
+      "status": "rejected:Это сборник ссылок и утилит для быстрого заработка (get-rich-quick), что попадает под критерий спама и промо-акций."
+    },
+    "7903ac5ff0e2676d": {
+      "id": "7903ac5ff0e2676d",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект flatkey-ai/flatkey-cli: Flatkey media generation CLI for images, videos, audio, text, credits, and model discovery.",
+      "canonical_url": "https://github.com/flatkey-ai/flatkey-cli",
+      "content_hash": "3582014c3511379b55fe805a33ee3c30",
+      "simhash": 2775096100652545517,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "flatkey",
+        "cli",
+        "media",
+        "generat",
+        "images",
+        "videos",
+        "audio",
+        "text",
+        "credits",
+        "model",
+        "discove",
+        "репозит",
+        "github",
+        "783",
+        "звёзд",
+        "язык",
+        "javascr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "image"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T04:14:08+00:00",
+      "fetched_at": "2026-12-27T04:16:02+00:00",
+      "status": "rejected:below_threshold(q=60.5,s=55.8,i=66.3)"
     }
   },
   "url_index": {
@@ -65168,7 +65246,9 @@
     "https://lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": "ff8865b83d518ddb",
     "https://fastcompany.com/91662758/doing-absolutely-nothing-holiday-season": "2d813fd6f80b6557",
     "https://github.com/VPSDance/ai-proxy-rules": "4569547cb3ccc3ea",
-    "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate": "84b92a2093b8a746"
+    "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate": "84b92a2093b8a746",
+    "https://github.com/garylab/MakeMoneyWithAI": "5cdd4403307557df",
+    "https://github.com/flatkey-ai/flatkey-cli": "7903ac5ff0e2676d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -66911,6 +66991,8 @@
     "1ba3d07e4584de04c6014409a6faa05e": "ff8865b83d518ddb",
     "b90f169de3a87e62e505a354c1461f51": "2d813fd6f80b6557",
     "9a0b03b2ffe955123d9674770adf7c68": "4569547cb3ccc3ea",
-    "1de1a2c347d43deadca30e5aceb444c0": "84b92a2093b8a746"
+    "1de1a2c347d43deadca30e5aceb444c0": "84b92a2093b8a746",
+    "2c0847c0c91dc87a06002ea75475006d": "5cdd4403307557df",
+    "3582014c3511379b55fe805a33ee3c30": "7903ac5ff0e2676d"
   }
 }
