@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-27": {
-      "llm_output_tokens": 19037,
-      "llm_cache_hits": 3,
-      "llm_input_tokens": 106056,
-      "quota_pauses": 0,
-      "threads_read_calls": 61,
-      "threads_publish_calls": 30,
-      "llm_requests": 95
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33
     },
     "2026-12-26": {
-      "llm_output_tokens": 32054,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
       "threads_publish_calls": 32,
-      "llm_requests": 168
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_requests": 259
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_requests": 151
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
       "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
       "threads_publish_calls": 28,
-      "llm_requests": 81
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466
     },
     "2026-12-24": {
-      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
       "threads_publish_calls": 42,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 3,
+      "threads_publish_calls": 32,
+      "llm_requests": 97,
+      "threads_read_calls": 65,
+      "llm_input_tokens": 107492,
+      "llm_output_tokens": 19272,
+      "quota_pauses": 0
     },
     "2026-12-25": {
-      "llm_output_tokens": 38988,
       "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
       "threads_publish_calls": 45,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56
     }
   },
   "llm_cache": {
@@ -4288,12 +4288,20 @@
     "c92e86dcc717fab4827e0262cd8e85ad": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Петербург теперь доступен в браузере в масштабе 1:1. Разработчик Пётр Тихомиров создал цифровую копию города, где на основе реальных карт воссоздано более ста тысяч зданий.\\n\\nИнтерактивная песочница объединяет нейросети и игровые алгоритмы. Пользователи могут управлять персонажами, устраивать наводнения или перемещаться по улицам на автомобиле в формате веб-прототипа.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-27T14:46:29+00:00"
+    },
+    "3b975bd8c44a5c4b711b9eb4eb4334f7": {
+      "value": "[\n  {\n    \"id\": \"af2b9d3bded9c246\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T15:01:12+00:00"
+    },
+    "bfc21de15befa441c845ea20795f09a7": {
+      "value": "{\"text\": \"Google DeepMind внедрил в модель Gemini специализированную защиту от криптоаналитических угроз. Функция помогает предотвратить уязвимости, связанные с обработкой сложных математических шифров и цифровых кодов.\\n\\nЗащита работает автоматически на уровне серверов разработчика для всех корпоративных и публичных пользователей.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Мелкий технический патч безопасности без конкретной пользы для рядового пользователя.\"}",
+      "cached_at": "2026-12-27T15:01:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 581,
-      "estimated_minutes": 581
+      "runs": 582,
+      "estimated_minutes": 582
     }
   }
 }

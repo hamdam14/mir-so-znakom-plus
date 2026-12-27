@@ -2453,6 +2453,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "3a1cbf55fb50c256",
+      "idempotency_key": "57268fa3cb46ce4eee9a6319",
+      "media_id": "18033793793926878",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhdM5B0FdEp",
+      "rubric": "ai_news",
+      "title": "Open-source проект kelos-dev/kelos: Kelos - The Kubernetes-native framework for orchestrating autonomous AI coding agents.",
+      "text": "🤖 Новости ИИ\n\nВышел фреймворк Kelos для запуска автономных ИИ-агентов прямо в Kubernetes. Инструмент написан на Go и распределяет задачи по написанию кода внутри привычной инфраструктуры команд разработки.\n\nПроект опубликован на GitHub под свободной лицензией Apache-2.0.\n\nИсточник: https://github.com/kelos-dev/kelos",
+      "source_url": "https://github.com/kelos-dev/kelos",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-27T15:01:29+00:00",
+      "published_local_hour": 18,
+      "format_name": "practical_takeaway",
+      "content_hash": "62f702d2cd4f9c953d0fd44ff84a6e56",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3012,6 +3032,12 @@
       "media_id": "17927805234530925",
       "published_at": "2026-12-27T14:16:24+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "57268fa3cb46ce4eee9a6319": {
+      "media_id": "18033793793926878",
+      "published_at": "2026-12-27T15:01:29+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

@@ -65916,6 +65916,24 @@
       "published_at": "2026-12-27T14:31:20+00:00",
       "fetched_at": "2026-12-27T14:46:04+00:00",
       "status": "queued"
+    },
+    "af2b9d3bded9c246": {
+      "id": "af2b9d3bded9c246",
+      "source_id": "deepmind_blog",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "content_hash": "061b4951a97eb3b87348b839b6cd67bf",
+      "simhash": 4833451191938877015,
+      "tokens": [
+        "dedicat",
+        "cryptan",
+        "safegua",
+        "gemini"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "fetched_at": "2026-12-27T15:01:09+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -67725,7 +67743,8 @@
     "https://github.com/kelos-dev/kelos": "8fcb549629999fc8",
     "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive": "818018fe585dd0c4",
     "https://fastcompany.com/91657740/12-trends-that-will-rewrite-the-rules-of-business-in-2027-leadership-innovation-trends-leadership": "203b89e3ada48a6e",
-    "https://habr.com/ru/articles/1125730": "10e576f5dcc3342e"
+    "https://habr.com/ru/articles/1125730": "10e576f5dcc3342e",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "af2b9d3bded9c246"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -69535,6 +69554,7 @@
     "62f702d2cd4f9c953d0fd44ff84a6e56": "8fcb549629999fc8",
     "20d87e44743b32cac6d16ddf510c1710": "818018fe585dd0c4",
     "a7188c93d966c1ec6bf2a25eee8eb636": "203b89e3ada48a6e",
-    "51244fe46933cc0176f9d3fed93b3187": "10e576f5dcc3342e"
+    "51244fe46933cc0176f9d3fed93b3187": "10e576f5dcc3342e",
+    "061b4951a97eb3b87348b839b6cd67bf": "af2b9d3bded9c246"
   }
 }
