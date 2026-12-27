@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "threads_publish_calls": 32
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_cache_hits": 50
     },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 42
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "llm_cache_hits": 0
     },
     "2026-12-27": {
-      "llm_input_tokens": 811,
       "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_requests": 1,
+      "llm_input_tokens": 4685,
+      "threads_publish_calls": 0,
+      "llm_output_tokens": 786,
       "threads_read_calls": 0,
-      "llm_output_tokens": 202,
-      "threads_publish_calls": 0
+      "llm_requests": 4,
+      "llm_cache_hits": 0
     },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
       "quota_pauses": 466,
-      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
       "llm_requests": 259,
-      "threads_publish_calls": 26
+      "llm_cache_hits": 12
     },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "threads_publish_calls": 28
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_publish_calls": 14
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "llm_cache_hits": 0
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
       "quota_pauses": 56,
-      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
       "llm_requests": 180,
-      "threads_publish_calls": 45
+      "llm_cache_hits": 6
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -3912,12 +3912,24 @@
     "d56c090b2e29ff0c8093ede6d480b16f": {
       "value": "[\n  {\n    \"id\": \"d1bcfe087b945da6\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока только лабораторный прототип\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ae277b7070fc0da5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"открытый исходный код, проект развивается сообществом\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-27T00:16:07+00:00"
+    },
+    "32f17af84ae0edc87bad0fd66211079d": {
+      "value": "[\n  {\n    \"id\": \"8ff1d2b4f948499f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f6c70459672c9d0b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Сухой технический релиз репозитория на GitHub без описания конкретного прорывного события или новости.\"\n  }\n]",
+      "cached_at": "2026-12-27T00:31:10+00:00"
+    },
+    "c08f5b0a8969d57c68f7c29308bc68f0": {
+      "value": "{\"text\": \"ИИ добрался до фундаментальной математики: модели за пару месяцев опубликовали сотни рукописей с доказательствами сложных гипотез, включая уравнения Навье — Стокса. Журнал Science назвал это главным научным событием года.\\n\\nПроблема в том, что алгоритмы выдают готовый результат без понятного людям логического пути. Проверять такие выкладки приходится месяцами, из-за чего научное сообщество разделилось во мнениях.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 9, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T00:31:13+00:00"
+    },
+    "dbad0e25dbabfe3de0c3b8a7935103ae": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"ИИ добрался до фундаментальной математики: нейросети опубликовали сотни рукописей с доказательствами сложных гипотез, включая уравнения Навье — Стокса. Журнал Science назвал это главным научным событием года.\\n\\nПроблема в том, что алгоритмы выдают результат без понятного людям логического пути. Проверять такие выкладки приходится месяцами, из-за чего математическое сообщество разделилось во мнениях.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T00:31:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 522,
-      "estimated_minutes": 522
+      "runs": 523,
+      "estimated_minutes": 523
     }
   }
 }

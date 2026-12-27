@@ -4679,6 +4679,36 @@
       "event_date": "2026-12-26",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "e6e1ff085931c927",
+      "idempotency_key": "bb47e6200f4e0a7c80994c61",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nИИ добрался до фундаментальной математики: нейросети опубликовали сотни рукописей с доказательствами сложных гипотез, включая уравнения Навье — Стокса. Журнал Science назвал это главным научным событием года.\n\nПроблема в том, что алгоритмы выдают результат без понятного людям логического пути. Проверять такие выкладки приходится месяцами, из-за чего математическое сообщество разделилось во мнениях.\n\nИсточник: https://habr.com/ru/articles/1125570",
+      "source_url": "https://habr.com/ru/articles/1125570/?utm_campaign=1125570&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "8ff1d2b4f948499f",
+      "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
+      "quality_score": 90.0,
+      "significance_score": 78.3,
+      "interest_score": 85.8,
+      "format_name": "workflow_change",
+      "created_at": "2026-12-27T00:31:14+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "1ff10c20ed8488a09dda516c0e00aa98",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-27",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
