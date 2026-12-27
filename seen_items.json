@@ -68146,6 +68146,46 @@
       "published_at": "2026-12-27T22:11:13+00:00",
       "fetched_at": "2026-12-27T22:16:06+00:00",
       "status": "rejected:Обычное зеркало репозитория на GitHub, нет конкретного яркого новостного повода или релиза для широкой аудитории."
+    },
+    "a90d0c409de49377": {
+      "id": "a90d0c409de49377",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект OskarGroth/ZeroKit: An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+      "canonical_url": "https://github.com/OskarGroth/ZeroKit",
+      "content_hash": "47e5dac970b70035d7c4c5d2f2f96e56",
+      "simhash": 2632381344830088456,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "oskargr",
+        "zerokit",
+        "explora",
+        "direct",
+        "metal",
+        "apple",
+        "platfor",
+        "agentic",
+        "era",
+        "репозит",
+        "github",
+        "327",
+        "звёзд",
+        "язык",
+        "swift",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "accessi",
+        "appkit",
+        "ios",
+        "macos"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T22:58:08+00:00",
+      "fetched_at": "2026-12-27T23:01:05+00:00",
+      "status": "rejected:Слишком узкоспециализированный репозиторий для разработчиков, малоинтересный широкой аудитории Threads"
     }
   },
   "url_index": {
@@ -70011,7 +70051,8 @@
     "https://github.com/T8RIN/ImageToolbox": "2ab63f86ffb259aa",
     "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html": "b401e10b74e13ca7",
     "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": "8477ab600a0b9fc7",
-    "https://github.com/qelectrotech/qelectrotech-source-mirror": "3bb7d61ad76c11a3"
+    "https://github.com/qelectrotech/qelectrotech-source-mirror": "3bb7d61ad76c11a3",
+    "https://github.com/OskarGroth/ZeroKit": "a90d0c409de49377"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -71877,6 +71918,7 @@
     "6fae9876aa0a107ba1e6787a4a96faea": "2ab63f86ffb259aa",
     "eafacc94e43b791738e71af73958f98d": "b401e10b74e13ca7",
     "ca0a76479aa664aec52183af051aa2d2": "8477ab600a0b9fc7",
-    "7ce09c81513f8e6c00835635c9ee93a6": "3bb7d61ad76c11a3"
+    "7ce09c81513f8e6c00835635c9ee93a6": "3bb7d61ad76c11a3",
+    "47e5dac970b70035d7c4c5d2f2f96e56": "a90d0c409de49377"
   }
 }
