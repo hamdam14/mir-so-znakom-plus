@@ -5069,6 +5069,36 @@
       "event_date": "2026-12-27",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "1c9fdf93f01c09c3",
+      "idempotency_key": "1e76cd914696f395dc653144",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nПетербург теперь доступен в браузере в масштабе 1:1. Разработчик Пётр Тихомиров создал цифровую копию города, где на основе реальных карт воссоздано более ста тысяч зданий.\n\nИнтерактивная песочница объединяет нейросети и игровые алгоритмы. Пользователи могут управлять персонажами, устраивать наводнения или перемещаться по улицам на автомобиле в формате веб-прототипа.\n\nИсточник: https://habr.com/ru/articles/1125730",
+      "source_url": "https://habr.com/ru/articles/1125730/?utm_campaign=1125730&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "10e576f5dcc3342e",
+      "title": "Представлен онлайн проект «Петербург в браузере в масштабе 1:1» на базе реальной карты",
+      "quality_score": 90.0,
+      "significance_score": 68.0,
+      "interest_score": 83.4,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-27T14:46:29+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "51244fe46933cc0176f9d3fed93b3187",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-27",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
