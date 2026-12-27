@@ -4919,6 +4919,36 @@
       "event_date": "2026-12-27",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "ed3fa27c6e2864d1",
+      "idempotency_key": "16384d3c9481359ec3cd3b62",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nФоновые ролики для учебы все чаще заполняют сгенерированные нейросетями картинки и треки. Художница Ханна Коули ответила на это серией уютных анимаций с пометкой «без ИИ» в названиях.\n\nЗа три недели ее первый ролик собрал почти 200 тысяч просмотров, а суммарно шесть видео автора преодолели отметку в 868 тысяч.\n\nИсточник: https://fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
+      "source_url": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
+      "source_name": "Fast Company",
+      "source_item_id": "49ec2b1378c4c7d2",
+      "title": "YouTube’s ambient music scene has a new selling point: ‘no AI’",
+      "quality_score": 90.0,
+      "significance_score": 63.1,
+      "interest_score": 74.3,
+      "format_name": "contrast_progress",
+      "created_at": "2026-12-27T10:46:17+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "856b1d12a02989582ed1b4a2a86cb3b3",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусство",
+      "event_date": "2026-12-27",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

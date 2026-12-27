@@ -64617,6 +64617,55 @@
       "published_at": "2026-12-27T10:09:05+00:00",
       "fetched_at": "2026-12-27T10:16:16+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "49ec2b1378c4c7d2": {
+      "id": "49ec2b1378c4c7d2",
+      "source_id": "fast_company",
+      "title": "YouTube’s ambient music scene has a new selling point: ‘no AI’",
+      "canonical_url": "https://fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
+      "content_hash": "856b1d12a02989582ed1b4a2a86cb3b3",
+      "simhash": 2634593414675960375,
+      "tokens": [
+        "youtube",
+        "ambient",
+        "music",
+        "scene",
+        "selling",
+        "point",
+        "hannah",
+        "cowley",
+        "kept",
+        "noticin",
+        "same",
+        "kinds",
+        "videos",
+        "playing",
+        "backgro",
+        "people",
+        "instagr",
+        "vlogs",
+        "idyllic",
+        "snow",
+        "covered",
+        "scenes",
+        "softly",
+        "lit",
+        "librari",
+        "rain",
+        "soaked",
+        "coffee",
+        "shops",
+        "artist",
+        "based",
+        "cambrid",
+        "england",
+        "year",
+        "old"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-27T10:11:00+00:00",
+      "fetched_at": "2026-12-27T10:46:06+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -66393,7 +66442,8 @@
     "https://github.com/d-kuro/gwq": "225e72e3a0b225e8",
     "https://habr.com/ru/articles/1125610": "a45a93bd1d8f3b10",
     "https://github.com/mariadb-operator/mariadb-operator": "58aff9ca7b12ac91",
-    "https://habr.com/ru/articles/1125636": "465118859fbb912e"
+    "https://habr.com/ru/articles/1125636": "465118859fbb912e",
+    "https://fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback": "49ec2b1378c4c7d2"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -68170,6 +68220,7 @@
     "3fc887785bf051322cd954b16969f531": "225e72e3a0b225e8",
     "a04ffd02fcb23de9b0c21a3a3b8d8a5b": "a45a93bd1d8f3b10",
     "da0c4461cd01959f59339561dc5b9d54": "58aff9ca7b12ac91",
-    "6469a883b2e11ef5103cb5dc0b89f92e": "465118859fbb912e"
+    "6469a883b2e11ef5103cb5dc0b89f92e": "465118859fbb912e",
+    "856b1d12a02989582ed1b4a2a86cb3b3": "49ec2b1378c4c7d2"
   }
 }
