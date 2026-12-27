@@ -1,67 +1,67 @@
 {
   "daily": {
-    "2026-12-25": {
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
+    "2026-12-27": {
       "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
+      "llm_input_tokens": 138203,
+      "llm_cache_hits": 3,
+      "llm_requests": 122,
+      "threads_read_calls": 76,
+      "llm_output_tokens": 24802,
+      "threads_publish_calls": 36
     },
     "2026-12-23": {
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
       "quota_pauses": 466,
+      "llm_input_tokens": 305685,
       "llm_cache_hits": 12,
-      "threads_read_calls": 100
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26
     },
     "2026-12-24": {
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
       "quota_pauses": 129,
+      "llm_input_tokens": 233310,
       "llm_cache_hits": 0,
-      "threads_read_calls": 177
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28
     },
     "2026-12-21": {
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
       "quota_pauses": 33,
+      "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45
     },
     "2026-12-26": {
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
       "quota_pauses": 27,
+      "llm_input_tokens": 196063,
       "llm_cache_hits": 0,
-      "threads_read_calls": 239
-    },
-    "2026-12-27": {
-      "llm_requests": 118,
-      "threads_publish_calls": 36,
-      "llm_input_tokens": 133757,
-      "llm_output_tokens": 24174,
-      "quota_pauses": 0,
-      "llm_cache_hits": 3,
-      "threads_read_calls": 76
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32
     }
   },
   "llm_cache": {
@@ -4380,12 +4380,28 @@
     "cafe62918c41df3fc1918225c3fdce61": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_org\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел Wegent — открытое рабочее пространство на Rust для автономной разработки и автоматизации задач. Инструмент распространяется под лицензией Apache-2.0 и предназначен для самостоятельного развертывания на серверах.\\n\\nПлатформа помогает планировать и писать код без использования закрытых облачных сервисов. Исходный код уже доступен в репозитории на GitHub.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-27T17:01:24+00:00"
+    },
+    "a3a38b8bbbd4f5c43464efca935250f9": {
+      "value": "[\n  {\n    \"id\": \"4d943bdddeb5d716\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8aa2744cbd3ca5ce\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практический опыт разработчика\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-27T17:16:15+00:00"
+    },
+    "097077b99bfc7b2f4080474d6741db7b": {
+      "value": "{\"text\": \"Чипы Nvidia стали занимать от 6 до 9% мировых мощностей литографии глубокого ультрафиолета. Еще в 2023 году этот показатель составлял всего 1%.\\n\\nТакой скачок показывает, насколько вырос масштаб производства кремния для систем машинного обучения на фабриках TSMC за последние годы.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 6, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Это статистическая оценка рынка железа, а не релиз модели, инструмента или практический кейс применения ИИ.\"}",
+      "cached_at": "2026-12-27T17:16:16+00:00"
+    },
+    "0eca3c474f47f009f6e172715abc8389": {
+      "value": "{\"text\": \"Разработчик научил систему MyLLM делить сложные задачи на подзадачи и распределять их между специализированными агентами вроде Claude Code и Grok Build. \\n\\nГлавная сложность была в синхронизации: теперь основной агент сам ставит ТЗ коллегам и собирает итоговый код. Функция уже доступна в личном шлюзе авторского проекта.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-27T17:16:20+00:00"
+    },
+    "aef1ada2004899768cee04a2726acaa0": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал основан на личном опыте и разработке автора (личный шлюз), что не является значимым мировым или индустриальным событием для ленты новостей.\"}",
+      "cached_at": "2026-12-27T17:16:23+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 590,
-      "estimated_minutes": 590
+      "runs": 591,
+      "estimated_minutes": 591
     }
   }
 }

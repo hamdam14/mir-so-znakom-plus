@@ -66899,6 +66899,86 @@
       "published_at": "2026-12-27T17:00:56+00:00",
       "fetched_at": "2026-12-27T17:01:07+00:00",
       "status": "queued"
+    },
+    "4d943bdddeb5d716": {
+      "id": "4d943bdddeb5d716",
+      "source_id": "hacker_news_api",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "canonical_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "content_hash": "34b6e9a46d0c7a5f3e9e9176602d523b",
+      "simhash": 6643360516822931082,
+      "tokens": [
+        "nvidia",
+        "chips",
+        "use",
+        "world",
+        "euv",
+        "capacit",
+        "2023",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "133",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T13:29:24+00:00",
+      "fetched_at": "2026-12-27T17:16:06+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "8aa2744cbd3ca5ce": {
+      "id": "8aa2744cbd3ca5ce",
+      "source_id": "habr_ai",
+      "title": "Как я научил агента делить задачу на части и раздавать их другим агентам",
+      "canonical_url": "https://habr.com/ru/articles/1125792",
+      "content_hash": "4115af0833cdfb65258b429b0dcaa55b",
+      "simhash": 14657670944230000948,
+      "tokens": [
+        "научил",
+        "агента",
+        "делить",
+        "задачу",
+        "части",
+        "раздава",
+        "другим",
+        "агентам",
+        "две",
+        "недели",
+        "назад",
+        "писал",
+        "myllm",
+        "свой",
+        "шлюз",
+        "подписо",
+        "агентов",
+        "claude",
+        "code",
+        "grok",
+        "build",
+        "codex",
+        "kimi",
+        "других",
+        "тех",
+        "пор",
+        "вышло",
+        "выпуска",
+        "шлюза",
+        "переска",
+        "буду",
+        "расскаж",
+        "одну",
+        "вещь",
+        "которую",
+        "доделал",
+        "сегодня",
+        "подзада",
+        "устр"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T16:33:16+00:00",
+      "fetched_at": "2026-12-27T17:16:07+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -68733,7 +68813,9 @@
     "https://tinyapps.org/": "8b3b1ef30c06e2c1",
     "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": "4278bb1e5731c81e",
     "https://goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught": "97de0eec255d13a5",
-    "https://github.com/wecode-ai/Wegent": "ae277b7070fc0da5"
+    "https://github.com/wecode-ai/Wegent": "ae277b7070fc0da5",
+    "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "4d943bdddeb5d716",
+    "https://habr.com/ru/articles/1125792": "8aa2744cbd3ca5ce"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -70568,6 +70650,8 @@
     "59c94f685b12872f7d1dc22eef79d0aa": "8b3b1ef30c06e2c1",
     "ffc0cf4327285dfa33a8d21cef8d76cd": "4278bb1e5731c81e",
     "3c84c3b7c1f031081b70bc9f6f7a2471": "97de0eec255d13a5",
-    "3551cf70815e94825ad7ea2fb5ecc3c1": "ae277b7070fc0da5"
+    "3551cf70815e94825ad7ea2fb5ecc3c1": "ae277b7070fc0da5",
+    "34b6e9a46d0c7a5f3e9e9176602d523b": "4d943bdddeb5d716",
+    "4115af0833cdfb65258b429b0dcaa55b": "8aa2744cbd3ca5ce"
   }
 }
