@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
+    "2026-12-27": {
+      "llm_requests": 164,
       "threads_publish_calls": 42,
-      "threads_read_calls": 177
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989
     },
     "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
       "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
       "threads_publish_calls": 32,
-      "threads_read_calls": 239
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054
     },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38
+    "2026-12-24": {
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380
     },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
     },
     "2026-12-28": {
-      "llm_output_tokens": 16278,
-      "llm_input_tokens": 77986,
-      "llm_requests": 66,
+      "llm_requests": 70,
+      "threads_publish_calls": 18,
+      "llm_input_tokens": 83942,
+      "quota_pauses": 0,
       "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "threads_publish_calls": 16,
-      "threads_read_calls": 40
+      "threads_read_calls": 44,
+      "llm_output_tokens": 17522
     },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
       "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988
     }
   },
   "llm_cache": {
@@ -4837,12 +4837,28 @@
     "cd889ab7051a655598c37d08e81b7beb": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Японские филологи выбрали главным словом года неологизм «гюрареру», который означает «быть вытесненным искусственным интеллектом с работы». Термин образован от звукоподражания технологической сингулярности и страдательного залога, зафиксировав тревогу общества на фоне массового внедрения алгоритмов в офисах.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T09:46:21+00:00"
+    },
+    "173213a636ae687c273f4864af3ea1c5": {
+      "value": "[\n  {\n    \"id\": \"9f7fd6180c13f26d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5bf9c8ea8db5356d\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d80221f7f67b9e6a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Исследование экспериментального подхода к защите моделей\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b5cdb08665cf028d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мнение/колонка автора без новых практических данных или прорыва\"\n  },\n  {\n    \"id\": \"11c695f926631d40\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективное размышление, слишком общее для формата полезных новостей\"\n  },\n  {\n    \"id\": \"226da1769f60543d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком короткая и пустая новость без деталей и контекста\"\n  },\n  {\n    \"id\": \"70962809b27fdb37\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T10:01:51+00:00"
+    },
+    "fe1fe4450d5454f3ce1af1f934483145": {
+      "value": "{\"text\": \"Выпущен метод запуска локальных языковых моделей на старых компьютерах Mac с процессорами Intel Core i7. Подход позволяет добиться скорости генерации в 50–60 токенов в секунду без использования современных видеокарт.\\n\\nТехнология задействует неиспользуемые вычислительные ресурсы старого «железа» через оптимизацию работы с памятью. Решение подходит тем, кто хочет запускать ИИ локально без покупки дорогих ускорителей.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 8, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T10:01:53+00:00"
+    },
+    "aaeed8a2963c786806fcee4a4af4ce31": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Первоисточник является авторской статьей-инструкцией (личным опытом) на Хабре, а не официальным релизом или научным открытием с конкретным измеримым результатом мирового масштаба. Событие описывает частный метод оптимизации энтузиаста, что не соответствует строгому критерию свежего и масштабного события для медиа.\"}",
+      "cached_at": "2026-12-28T10:01:56+00:00"
+    },
+    "31e129c36c2696f8ff6c31580dfbc600": {
+      "value": "{\"text\": \"В Денисовой пещере археологи нашли сотни древних артефактов, включая редкие украшения верхнего палеолита.\\n\\nСреди находки — миниатюрные бусины-кольца, аккуратно вырезанные из бивня мамонта и скорлупы страусиных яиц.\\n\\nВозраст обнаруженных в удаленной галерее предметов оценивается в десятки тысяч лет.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Археологическая находка без прямого позитивного результата для качества жизни, спасения или восстановления природы. Интересный научный факт, но не подходит под жесткие критерии рубрики хороших новостей.\"}",
+      "cached_at": "2026-12-28T10:02:05+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 659,
-      "estimated_minutes": 659
+      "runs": 660,
+      "estimated_minutes": 660
     }
   }
 }

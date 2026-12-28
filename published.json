@@ -2772,6 +2772,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "0b9ae14bd4844aae",
+      "idempotency_key": "14d3b10965b02b270a2ad8a9",
+      "media_id": "18035020079730804",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhfPcV3Ebhi",
+      "rubric": "good_news",
+      "title": "EU LIFE Program Funding for Nature and Climate Reaches €390 Million Across Europe",
+      "text": "🌍 Хорошие новости\n\nПрограмма ЕС LIFE направила 390 млн евро на поддержку 135 экологических проектов по всей Европе. Финансирование охватывает инициативы по защите редких видов животных, сокращению выбросов и развитию чистой энергетики.\n\nИсточник: https://happyeconews.com/eu-life-program-funding-for-nature-and-climate",
+      "source_url": "https://happyeconews.com/eu-life-program-funding-for-nature-and-climate/",
+      "source_name": "Happy Eco News",
+      "published_at": "2026-12-28T10:02:16+00:00",
+      "published_local_hour": 13,
+      "format_name": "human_impact",
+      "content_hash": "841a6a9b3a4b4a92aa74031701ac3d21",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3391,6 +3411,12 @@
       "media_id": "18050421476833229",
       "published_at": "2026-12-28T08:01:34+00:00",
       "rubric": "business_idea",
+      "dry_run": false
+    },
+    "14d3b10965b02b270a2ad8a9": {
+      "media_id": "18035020079730804",
+      "published_at": "2026-12-28T10:02:16+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
