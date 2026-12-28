@@ -2,75 +2,75 @@
   "daily": {
     "2026-12-22": {
       "llm_requests": 81,
+      "threads_publish_calls": 28,
       "llm_output_tokens": 25930,
       "quota_pauses": 0,
-      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
       "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0
+      "threads_read_calls": 85
     },
     "2026-12-24": {
       "llm_requests": 180,
+      "threads_publish_calls": 42,
       "llm_output_tokens": 52380,
       "quota_pauses": 129,
-      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
       "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0
+      "threads_read_calls": 177
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285
     },
     "2026-12-28": {
-      "llm_requests": 121,
-      "llm_output_tokens": 31766,
-      "quota_pauses": 0,
+      "llm_requests": 125,
       "threads_publish_calls": 30,
-      "llm_input_tokens": 149997,
-      "threads_read_calls": 174,
-      "llm_cache_hits": 0
+      "llm_output_tokens": 33168,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 156016,
+      "threads_read_calls": 176
     }
   },
   "llm_cache": {
@@ -5057,12 +5057,28 @@
     "b59a8dae4e6dc9f371dae2dd8dbbf447": {
       "value": "{\"text\": \"В первые дни января ночное небо украсит один из самых ярких потоков года — Квадрантиды. Ожидается до 120 «падающих звезд» в час.\\n\\nМетеоры будут пролетать на высокой скорости вплоть до 12 января, а пик видимости придется на ночь с 3 на 4 января.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Событие носит нейтральный астрономический характер и не имеет конкретного измеримого результата или пользы для людей в рамках рубрики хороших новостей.\"}",
       "cached_at": "2026-12-28T14:31:16+00:00"
+    },
+    "8105d22f94b48e3956f6abbefce827e5": {
+      "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"35cbe772c7f7e224\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Неподтвержденный скандал/слух\"\n  },\n  {\n    \"id\": \"b34e3bc8b9c91143\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личная рефлексия автора, мало полезного контента для широкой аудитории\"\n  },\n  {\n    \"id\": \"f1ef335ff54359c9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7c8510df8a1f918e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"68d043474fb6f542\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"acfa254a981cf29b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 15,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Шутка или сатирическое обсуждение, нет конкретного полезного факта\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5da795dd3401dfb9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 76,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T14:46:23+00:00"
+    },
+    "9f90158338cad4d88a0da0470c3af51f": {
+      "value": "{\"text\": \"Компания AGIMA поделилась опытом внедрения ИИ в рабочие процессы команды на реальных проектах. Месячный пилот редактора Cursor показал, что главный эффект технологии кроется не в разгоне каждого сотрудника, а в упрощении передачи задач между специалистами.\\n\\nВместо формальных воркшопов команда тестировала управляемую автоматизацию на действующих процессах, исключив бесполезные практики. Пилотный доступ к инструменту организуют по подписке для разработчиков.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 6, \"credibility\": 7, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Статья-эссе/опыт без конкретного релиза модели или инструмента, оценка ниже порога 8\"}",
+      "cached_at": "2026-12-28T14:46:25+00:00"
+    },
+    "e72c6575ba168272fff43873d50885cc": {
+      "value": "{\"text\": \"Вышел практический опыт создания 36-секундного мультфильма с озвучкой и двумя героями через нейросети. Автор собрал ролик из девяти планов без дублей, используя русскоязычные промпты.\\n\\nПолный цикл производства обошелся в сумму от 415 до 461 рубля при прямой генерации, а российские агрегаторы оценили аналогичный объем видео в диапазоне от 389 до 1080 рублей.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T14:46:31+00:00"
+    },
+    "379645a7ee9d1b759fd3cf3c304c35f6": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является авторским гайдом и личным экспериментом (кейсом) по генерации мультфильма, а не самостоятельным релизом технологии или значимым индустриальным событием. Согласно правилам, личный опыт и туториалы не подходят под строгие критерии новостной ленты.\"}",
+      "cached_at": "2026-12-28T14:46:33+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 678,
-      "estimated_minutes": 678
+      "runs": 679,
+      "estimated_minutes": 679
     }
   }
 }
