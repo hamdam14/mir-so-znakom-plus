@@ -2732,6 +2732,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "dfd8cfd8df8c89fe",
+      "idempotency_key": "6b703f9bd925d5027cfa9665",
+      "media_id": "18133855201914306",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhe6wzFkb3T",
+      "rubric": "innovations",
+      "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+      "text": "🚀 Инновации\n\nКомпания Siemens разработала гибридный локомотив Vectron X Dual Mode, способный автоматически переключаться между контактной сетью и дизельным генератором.\n\nЭто позволяет грузовым поездам съезжать с электрифицированных магистралей на обычные ветки без смены локомотива.\n\nИсточник: https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive",
+      "source_url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
+      "source_name": "Electrek (EV & Clean Energy)",
+      "published_at": "2026-12-28T07:01:34+00:00",
+      "published_local_hour": 10,
+      "format_name": "how_it_works",
+      "content_hash": "20d87e44743b32cac6d16ddf510c1710",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3339,6 +3359,12 @@
       "media_id": "18107246957386669",
       "published_at": "2026-12-28T05:31:18+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "6b703f9bd925d5027cfa9665": {
+      "media_id": "18133855201914306",
+      "published_at": "2026-12-28T07:01:34+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

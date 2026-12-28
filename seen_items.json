@@ -69721,6 +69721,79 @@
       "published_at": "2026-12-28T00:46:43+00:00",
       "fetched_at": "2026-12-28T06:46:07+00:00",
       "status": "rejected:Технический сбой сервиса, не подходит под формат позитивных и практичных новостей."
+    },
+    "858042fa7413095c": {
+      "id": "858042fa7413095c",
+      "source_id": "happy_eco_news",
+      "title": "EU LIFE Program Funding for Nature and Climate Reaches €390 Million Across Europe",
+      "canonical_url": "https://happyeconews.com/eu-life-program-funding-for-nature-and-climate",
+      "content_hash": "841a6a9b3a4b4a92aa74031701ac3d21",
+      "simhash": 13895647710555289925,
+      "tokens": [
+        "life",
+        "program",
+        "funding",
+        "nature",
+        "climate",
+        "reaches",
+        "390",
+        "million",
+        "across",
+        "europe",
+        "happy",
+        "eco",
+        "backing",
+        "135",
+        "project",
+        "protect",
+        "wildlif",
+        "cut",
+        "emissio",
+        "boost",
+        "clean",
+        "energy",
+        "europ"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-28T07:00:00+00:00",
+      "fetched_at": "2026-12-28T07:01:05+00:00",
+      "status": "queued"
+    },
+    "21a66ccbcd7f4377": {
+      "id": "21a66ccbcd7f4377",
+      "source_id": "habr_ai",
+      "title": "Google внедрит механизмы для усиления криптографии из‑за Gemini",
+      "canonical_url": "https://habr.com/ru/articles/1125898",
+      "content_hash": "ca19230065ad89bab21cc24c1aebdd0a",
+      "simhash": 5800075526990690595,
+      "tokens": [
+        "google",
+        "внедрит",
+        "механиз",
+        "усилени",
+        "криптог",
+        "gemini",
+        "заявила",
+        "принима",
+        "меры",
+        "предотв",
+        "использ",
+        "своих",
+        "новейши",
+        "моделей",
+        "искусст",
+        "интелле",
+        "взлома",
+        "широко",
+        "распрос",
+        "схем",
+        "читать",
+        "далее"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T06:57:45+00:00",
+      "fetched_at": "2026-12-28T07:01:07+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -71624,7 +71697,9 @@
     "https://habr.com/ru/companies/psb/articles/1125374": "ede89a795d455fa2",
     "https://habr.com/ru/articles/1125770": "d62a1df3ceca8c33",
     "https://habr.com/ru/articles/1125664": "6ed9273c9432a84e",
-    "https://status.ansible.community/": "71e720fc18100f96"
+    "https://status.ansible.community/": "71e720fc18100f96",
+    "https://happyeconews.com/eu-life-program-funding-for-nature-and-climate": "858042fa7413095c",
+    "https://habr.com/ru/articles/1125898": "21a66ccbcd7f4377"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -73528,6 +73603,8 @@
     "0dacc47e3f1b64ca2518d25ff2d7e7d2": "ede89a795d455fa2",
     "aefd2e4820f33ee9801d8f9dcb5f8711": "d62a1df3ceca8c33",
     "7189ebe1809c143604ec627c42a164ba": "6ed9273c9432a84e",
-    "36ffb390d35b3e9a6f0700f52a6f8fcb": "71e720fc18100f96"
+    "36ffb390d35b3e9a6f0700f52a6f8fcb": "71e720fc18100f96",
+    "841a6a9b3a4b4a92aa74031701ac3d21": "858042fa7413095c",
+    "ca19230065ad89bab21cc24c1aebdd0a": "21a66ccbcd7f4377"
   }
 }
