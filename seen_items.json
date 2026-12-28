@@ -77051,6 +77051,36 @@
       "published_at": "2026-12-28T17:40:04+00:00",
       "fetched_at": "2026-12-28T17:46:05+00:00",
       "status": "rejected_topic_saturation"
+    },
+    "7b7e97d80ac665c7": {
+      "id": "7b7e97d80ac665c7",
+      "source_id": "medicalxpress",
+      "title": "School phone bans help curb cyberbullying and boost mental health, principals say",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-school-curb-cyberbullying-boost-mental.html",
+      "content_hash": "6de351c78c109232c43b042c9013a5d7",
+      "simhash": 15383955525956313409,
+      "tokens": [
+        "school",
+        "phone",
+        "bans",
+        "help",
+        "curb",
+        "cyberbu",
+        "boost",
+        "mental",
+        "health",
+        "princip",
+        "say",
+        "cellpho",
+        "improve",
+        "student",
+        "well",
+        "being"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-28T18:00:02+00:00",
+      "fetched_at": "2026-12-28T18:01:07+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -79140,7 +79170,8 @@
     "https://techxplore.com/news/2026-12-source-tool-ai-pipelines-unnecessary.html": "ad2f228cd02850a7",
     "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images": "add244472e521b45",
     "https://phys.org/news/2026-12-visualize-essential-cellular-machinery-recovers.html": "21520a508ef82a95",
-    "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html": "2c49b82548f03d37"
+    "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html": "2c49b82548f03d37",
+    "https://medicalxpress.com/news/2026-12-school-curb-cyberbullying-boost-mental.html": "7b7e97d80ac665c7"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -81230,6 +81261,7 @@
     "e08f49dbdd911521a530d9147254b605": "ad2f228cd02850a7",
     "f2a0f8e21b7cf2ca616e6e8ee592f00e": "add244472e521b45",
     "58bca2bf97d0b61e9279720007650ccc": "21520a508ef82a95",
-    "8df720a3df8c5e652e0d064e267c3359": "2c49b82548f03d37"
+    "8df720a3df8c5e652e0d064e267c3359": "2c49b82548f03d37",
+    "6de351c78c109232c43b042c9013a5d7": "7b7e97d80ac665c7"
   }
 }
