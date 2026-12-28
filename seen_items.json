@@ -78092,6 +78092,28 @@
       "published_at": "2026-12-28T19:39:32+00:00",
       "fetched_at": "2026-12-28T21:16:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "bf39e7b8e83ad2dc": {
+      "id": "bf39e7b8e83ad2dc",
+      "source_id": "hacker_news_api",
+      "title": "Time to DeClaude",
+      "canonical_url": "https://de-claude.net/",
+      "content_hash": "2200993ee18930329ad557dfd96c0d79",
+      "simhash": 766844768413734400,
+      "tokens": [
+        "time",
+        "declaud",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "207",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T20:36:07+00:00",
+      "fetched_at": "2026-12-28T21:31:08+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -80210,7 +80232,8 @@
     "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": "3ab6ce41de290545",
     "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": "1470ba68869dd8d6",
     "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working": "a068fd6653d1a36b",
-    "https://publicdomainreview.org/features/entering-the-public-domain/2027": "84f82568d4c4266c"
+    "https://publicdomainreview.org/features/entering-the-public-domain/2027": "84f82568d4c4266c",
+    "https://de-claude.net/": "bf39e7b8e83ad2dc"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -82329,6 +82352,7 @@
     "86b4062cad4d9588336f35724730a9ee": "3ab6ce41de290545",
     "cd9fc53db2b84631e7c7af39267174dd": "1470ba68869dd8d6",
     "bfc5c011b24e4ee5eb8408f02f39a42c": "a068fd6653d1a36b",
-    "fbc33390b03e5963e3b151aaaccd0794": "84f82568d4c4266c"
+    "fbc33390b03e5963e3b151aaaccd0794": "84f82568d4c4266c",
+    "2200993ee18930329ad557dfd96c0d79": "bf39e7b8e83ad2dc"
   }
 }
