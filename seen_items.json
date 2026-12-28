@@ -68583,6 +68583,33 @@
       "published_at": "2026-12-28T03:09:28+00:00",
       "fetched_at": "2026-12-28T03:16:04+00:00",
       "status": "rejected:Мнение и личная рефлексия разработчика об уходе эпохи, излишне пессимистичный тон, не подходит для позитивного медиа."
+    },
+    "1c3d80293cde5ef6": {
+      "id": "1c3d80293cde5ef6",
+      "source_id": "hacker_news_api",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "canonical_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "content_hash": "78cef45692c4c9c795afe90308779520",
+      "simhash": 9982001340800873762,
+      "tokens": [
+        "anthrop",
+        "enginee",
+        "confirm",
+        "putting",
+        "trojan",
+        "claude",
+        "desktop",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "133",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T02:32:15+00:00",
+      "fetched_at": "2026-12-28T03:31:02+00:00",
+      "status": "rejected:Негативный контекст (троян, кибербезопасность/скандал) не подходит для позитивного медиа."
     }
   },
   "url_index": {
@@ -70458,7 +70485,8 @@
     "https://fastcompany.com/91660789/maybe-the-enterprise-ai-laggards-are-onto-something": "ed7d7052df7ea7fa",
     "https://optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2": "ab11e1a9be1fd6c1",
     "https://github.com/EverMind-AI/Raven": "e0f7effb4f22a393",
-    "https://habr.com/ru/articles/1125870": "d7f869bb60c93c7f"
+    "https://habr.com/ru/articles/1125870": "d7f869bb60c93c7f",
+    "https://twitter.com/addyosmani/status/2137276318526148657": "1c3d80293cde5ef6"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -72334,6 +72362,7 @@
     "03918f8f10c02b7a3741ad0399a17856": "ed7d7052df7ea7fa",
     "7d9c60eac5e8a57adbd992d901eb706e": "ab11e1a9be1fd6c1",
     "14bf78ea6082d6cecfd527ec8464609a": "e0f7effb4f22a393",
-    "39de1745e049dca47a8896ff132fa8d8": "d7f869bb60c93c7f"
+    "39de1745e049dca47a8896ff132fa8d8": "d7f869bb60c93c7f",
+    "78cef45692c4c9c795afe90308779520": "1c3d80293cde5ef6"
   }
 }
