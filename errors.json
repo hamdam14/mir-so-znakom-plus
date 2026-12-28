@@ -1,13 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-27T05:16:11+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник nature_news (Nature Journal) недоступен 47 раз(а) подряд: HTTP 503",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-27T05:31:18+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2091,13 @@
       "component": "collector",
       "severity": "warning",
       "message": "Источник nature_news (Nature Journal) недоступен 187 раз(а) подряд: HTTP 503",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-28T16:01:12+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник nature_news (Nature Journal) недоступен 188 раз(а) подряд: HTTP 503",
       "details": {}
     }
   ]
