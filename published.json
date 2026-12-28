@@ -2969,6 +2969,26 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-28T14:06:17+00:00"
+    },
+    {
+      "id": "3504495d2ae3c51f",
+      "idempotency_key": "f8dfb9f02317ca3790bba480",
+      "media_id": "18008342058030712",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhfzaXgkUYg",
+      "rubric": "good_news",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "text": "🌍 Хорошие новости\n\nУченые определили ключевые питательные вещества, которых не хватает пчелам в условиях сокращения диких цветов. Новая минеральная добавка помогла увеличить численность и выживаемость семей в пятнадцать раз.\n\nМасштабные полевые тесты показали, что подкормка восстанавливает ослабленные колонии насекомых за один сезон.\n\nИсточник: https://sciencedaily.com/releases/2026/12/261220203223.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "source_name": "Hacker News (Official Firebase API)",
+      "published_at": "2026-12-28T15:16:32+00:00",
+      "published_local_hour": 18,
+      "format_name": "human_impact",
+      "content_hash": "66c446137198afead5426c7bb9318226",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3623,6 +3643,12 @@
     "210dc62af960e4c29e68775b": {
       "media_id": "18021136689002501",
       "published_at": "2026-12-28T13:46:26+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "f8dfb9f02317ca3790bba480": {
+      "media_id": "18008342058030712",
+      "published_at": "2026-12-28T15:16:32+00:00",
       "rubric": "good_news",
       "dry_run": false
     }

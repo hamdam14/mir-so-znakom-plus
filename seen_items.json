@@ -75213,6 +75213,72 @@
       "published_at": "2026-12-28T14:38:00+00:00",
       "fetched_at": "2026-12-28T15:01:08+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "38fc4dbd79a9f1d5": {
+      "id": "38fc4dbd79a9f1d5",
+      "source_id": "theverge_ai",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "canonical_url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "content_hash": "59661f8eefc1be5c7c2536b8cc5e28c7",
+      "simhash": 825372716353890125,
+      "tokens": [
+        "trump",
+        "refuses",
+        "sign",
+        "tougher",
+        "export",
+        "control",
+        "bill",
+        "let",
+        "become",
+        "law",
+        "preside",
+        "donald",
+        "won",
+        "limitin",
+        "china",
+        "access",
+        "advance",
+        "chips",
+        "allow",
+        "reporte",
+        "earlier",
+        "cnbc",
+        "truth",
+        "social",
+        "post",
+        "sunday",
+        "writes",
+        "legisla",
+        "misguid"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T15:13:10+00:00",
+      "fetched_at": "2026-12-28T15:16:10+00:00",
+      "status": "rejected:Политический контент и регуляторные споры не подходят для позитивного медиа"
+    },
+    "b82b89da6aeeebf8": {
+      "id": "b82b89da6aeeebf8",
+      "source_id": "hacker_news_api",
+      "title": "Joining Thinking Machines",
+      "canonical_url": "https://andyrdt.com/posts/joining-thinking-machines",
+      "content_hash": "f464559a7680ce5ad466a2b858d0a8fc",
+      "simhash": 590448179332814336,
+      "tokens": [
+        "joining",
+        "thinkin",
+        "machine",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "122",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T08:42:48+00:00",
+      "fetched_at": "2026-12-28T15:16:10+00:00",
+      "status": "rejected:Слишком короткая ссылка-обсуждение без конкретного полезного события"
     }
   },
   "url_index": {
@@ -77253,7 +77319,9 @@
     "https://habr.com/ru/articles/1126256": "f1ef335ff54359c9",
     "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance": "0614420bd75c95a2",
     "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions": "a51b2412666109c9",
-    "https://nplus1.ru/news/2026/12/28/onustus-caribaeus": "68d043474fb6f542"
+    "https://nplus1.ru/news/2026/12/28/onustus-caribaeus": "68d043474fb6f542",
+    "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": "38fc4dbd79a9f1d5",
+    "https://andyrdt.com/posts/joining-thinking-machines": "b82b89da6aeeebf8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -79294,6 +79362,8 @@
     "375b483ad7c867947bd3d0790243818d": "f1ef335ff54359c9",
     "bb6c39d1cddebfe26f11289d9c42a172": "0614420bd75c95a2",
     "43f3df37ba36fd384b8484c8bc9763c4": "a51b2412666109c9",
-    "f3e0ae08b92df5cd872aeefb0024fb77": "68d043474fb6f542"
+    "f3e0ae08b92df5cd872aeefb0024fb77": "68d043474fb6f542",
+    "59661f8eefc1be5c7c2536b8cc5e28c7": "38fc4dbd79a9f1d5",
+    "f464559a7680ce5ad466a2b858d0a8fc": "b82b89da6aeeebf8"
   }
 }
