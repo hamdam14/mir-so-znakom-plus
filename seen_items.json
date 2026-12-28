@@ -68487,6 +68487,49 @@
       "published_at": "2026-12-28T00:00:29+00:00",
       "fetched_at": "2026-12-28T02:16:05+00:00",
       "status": "queued"
+    },
+    "e0f7effb4f22a393": {
+      "id": "e0f7effb4f22a393",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект EverMind-AI/Raven: The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collab",
+      "canonical_url": "https://github.com/EverMind-AI/Raven",
+      "content_hash": "14bf78ea6082d6cecfd527ec8464609a",
+      "simhash": 4452603623917867855,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "evermin",
+        "raven",
+        "harness",
+        "super",
+        "agent",
+        "trusted",
+        "persist",
+        "self",
+        "evolvin",
+        "multi",
+        "ecosyst",
+        "domain",
+        "collab",
+        "репозит",
+        "github",
+        "6496",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "apache",
+        "описани",
+        "collabo",
+        "темы",
+        "agents",
+        "anthrop"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T02:42:31+00:00",
+      "fetched_at": "2026-12-28T02:46:08+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -70360,7 +70403,8 @@
     "https://habr.com/ru/articles/1125866": "2ad73d8eb94f0425",
     "https://newatlas.com/energy/new-electrodes-halide-ion-batteries": "a4e60274c39ae318",
     "https://fastcompany.com/91660789/maybe-the-enterprise-ai-laggards-are-onto-something": "ed7d7052df7ea7fa",
-    "https://optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2": "ab11e1a9be1fd6c1"
+    "https://optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2": "ab11e1a9be1fd6c1",
+    "https://github.com/EverMind-AI/Raven": "e0f7effb4f22a393"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -72234,6 +72278,7 @@
     "a3467f012cff1761cc444c39395677e6": "2ad73d8eb94f0425",
     "76497182d0fe4a62ae03fd079a637870": "a4e60274c39ae318",
     "03918f8f10c02b7a3741ad0399a17856": "ed7d7052df7ea7fa",
-    "7d9c60eac5e8a57adbd992d901eb706e": "ab11e1a9be1fd6c1"
+    "7d9c60eac5e8a57adbd992d901eb706e": "ab11e1a9be1fd6c1",
+    "14bf78ea6082d6cecfd527ec8464609a": "e0f7effb4f22a393"
   }
 }
