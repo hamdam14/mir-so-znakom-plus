@@ -77792,6 +77792,49 @@
       "published_at": "2026-12-28T15:40:59+00:00",
       "fetched_at": "2026-12-28T20:16:29+00:00",
       "status": "rejected:title_too_short"
+    },
+    "6738895c4b604770": {
+      "id": "6738895c4b604770",
+      "source_id": "medicalxpress",
+      "title": "CAR T-cell therapy: New insights into processes in the bone marrow",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-car-cell-therapy-insights-bone.html",
+      "content_hash": "ca0525cce4f2351de825896dc1da848e",
+      "simhash": 8421499438238291800,
+      "tokens": [
+        "car",
+        "cell",
+        "therapy",
+        "insight",
+        "process",
+        "bone",
+        "marrow",
+        "achieve",
+        "remarka",
+        "success",
+        "even",
+        "patient",
+        "cancers",
+        "difficu",
+        "treat",
+        "however",
+        "some",
+        "experie",
+        "serious",
+        "persist",
+        "side",
+        "effect",
+        "fails",
+        "fully",
+        "recover",
+        "leaving",
+        "blood",
+        "product",
+        "impai"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-28T20:27:45+00:00",
+      "fetched_at": "2026-12-28T20:31:11+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -79901,7 +79944,8 @@
     "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html": "4e8d13f4ab59a16a",
     "https://github.com/bpwhelan/GameSentenceMiner": "7e7f8bcf8e323b35",
     "https://habr.com/ru/articles/1126352": "6a2a6bab873a4513",
-    "https://qbasically.com/": "a17b4549f5f61411"
+    "https://qbasically.com/": "a17b4549f5f61411",
+    "https://medicalxpress.com/news/2026-12-car-cell-therapy-insights-bone.html": "6738895c4b604770"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -82011,6 +82055,7 @@
     "8c9eff2a4f532d1f0b643857e2276b92": "4e8d13f4ab59a16a",
     "bbf1f6539bc1add28479c57ef541ef0f": "7e7f8bcf8e323b35",
     "0ba7f50098b59290dda16f35733e6cc0": "6a2a6bab873a4513",
-    "6f204c75fc08755df830152531851ecb": "a17b4549f5f61411"
+    "6f204c75fc08755df830152531851ecb": "a17b4549f5f61411",
+    "ca0525cce4f2351de825896dc1da848e": "6738895c4b604770"
   }
 }
