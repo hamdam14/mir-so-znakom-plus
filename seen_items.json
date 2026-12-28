@@ -68530,6 +68530,59 @@
       "published_at": "2026-12-28T02:42:31+00:00",
       "fetched_at": "2026-12-28T02:46:08+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "d7f869bb60c93c7f": {
+      "id": "d7f869bb60c93c7f",
+      "source_id": "habr_ai",
+      "title": "[Перевод] Конец эпохи: десять лет инди-хакинга, которому ИИ положил конец (и что дальше)",
+      "canonical_url": "https://habr.com/ru/articles/1125870",
+      "content_hash": "39de1745e049dca47a8896ff132fa8d8",
+      "simhash": 2601893928758356502,
+      "tokens": [
+        "перевод",
+        "конец",
+        "эпохи",
+        "десять",
+        "лет",
+        "инди",
+        "хакинга",
+        "котором",
+        "положил",
+        "дальше",
+        "статьи",
+        "где",
+        "кори",
+        "зью",
+        "независ",
+        "разрабо",
+        "создате",
+        "saas",
+        "pegasus",
+        "подводи",
+        "итоги",
+        "десяти",
+        "работы",
+        "себя",
+        "размышл",
+        "том",
+        "какое",
+        "место",
+        "останет",
+        "человек",
+        "мире",
+        "стремит",
+        "развива",
+        "прошло",
+        "почти",
+        "тех",
+        "пор",
+        "взял",
+        "тво"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T03:09:28+00:00",
+      "fetched_at": "2026-12-28T03:16:04+00:00",
+      "status": "rejected:Мнение и личная рефлексия разработчика об уходе эпохи, излишне пессимистичный тон, не подходит для позитивного медиа."
     }
   },
   "url_index": {
@@ -70404,7 +70457,8 @@
     "https://newatlas.com/energy/new-electrodes-halide-ion-batteries": "a4e60274c39ae318",
     "https://fastcompany.com/91660789/maybe-the-enterprise-ai-laggards-are-onto-something": "ed7d7052df7ea7fa",
     "https://optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2": "ab11e1a9be1fd6c1",
-    "https://github.com/EverMind-AI/Raven": "e0f7effb4f22a393"
+    "https://github.com/EverMind-AI/Raven": "e0f7effb4f22a393",
+    "https://habr.com/ru/articles/1125870": "d7f869bb60c93c7f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -72279,6 +72333,7 @@
     "76497182d0fe4a62ae03fd079a637870": "a4e60274c39ae318",
     "03918f8f10c02b7a3741ad0399a17856": "ed7d7052df7ea7fa",
     "7d9c60eac5e8a57adbd992d901eb706e": "ab11e1a9be1fd6c1",
-    "14bf78ea6082d6cecfd527ec8464609a": "e0f7effb4f22a393"
+    "14bf78ea6082d6cecfd527ec8464609a": "e0f7effb4f22a393",
+    "39de1745e049dca47a8896ff132fa8d8": "d7f869bb60c93c7f"
   }
 }
