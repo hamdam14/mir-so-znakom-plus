@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "threads_read_calls": 239
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_requests": 180
     },
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
       "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
       "quota_pauses": 0,
-      "threads_read_calls": 85
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "threads_read_calls": 285
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "threads_read_calls": 177
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "threads_read_calls": 38
+      "llm_cache_hits": 274,
+      "llm_requests": 81
     },
     "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
       "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
       "quota_pauses": 466,
-      "threads_read_calls": 100
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 169345,
-      "llm_requests": 134,
-      "threads_publish_calls": 34,
-      "llm_output_tokens": 37760,
-      "quota_pauses": 0,
-      "threads_read_calls": 185
+      "llm_cache_hits": 12,
+      "llm_requests": 259
     },
     "2026-12-27": {
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
       "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
       "quota_pauses": 0,
-      "threads_read_calls": 287
+      "llm_cache_hits": 4,
+      "llm_requests": 164
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "llm_requests": 168
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_requests": 151
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_requests": 180
+    },
+    "2026-12-28": {
+      "threads_read_calls": 185,
+      "llm_output_tokens": 39137,
+      "threads_publish_calls": 34,
+      "llm_input_tokens": 173547,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_requests": 137
     }
   },
   "llm_cache": {
@@ -5109,12 +5109,24 @@
     "06a1b2d3a4c799cb1926a9c7bbd60cdd": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Раньше диагностику болезни Альцгеймера проводили с помощью сложных сканирований мозга. Теперь ученые одобрили точный анализ крови, который выявляет патологические изменения у пациентов с нарушениями памяти.\\n\\nКрупное международное исследование показало, что новый метод существенно повышает точность врачебных диагнозов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T16:01:45+00:00"
+    },
+    "8a7a3ab4a6d870bd5e0c7b50cc1de1a4": {
+      "value": "[\n  {\n    \"id\": \"a8c79678f02fd9fd\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая техническая тема (архитектура DNS инфраструктуры GitHub), не подходит для широкой аудитории.\"\n  },\n  {\n    \"id\": \"cec5225133ba7ba6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Маркетинговый промо-материал от Google про новогодние обещания.\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5cb84cca64f1bc14\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Раннее исследование на клеточном уровне\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ddd256c85b8e551a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Спекулятивный материал о путешествиях во времени.\"\n  },\n  {\n    \"id\": \"9d43e5285301cac6\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 68,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8c7d6cb3518c0635\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Просто релиз старой компьютерной игры (NetHack), не подходит под тематику.\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"85c8b646b4431536\",\n    \"accept\": false,\n    \"rubric\": \"business_idea\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Интервью/советы по бизнесу, околосветская хроника.\"\n  },\n  {\n    \"id\": \"16e793696bd06e0c\",\n    \"accept\": false,\n    \"rubric\": \"business_idea\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал о корпоративных пиар-кризисах и вакансиях, не является позитивной новостью или технологией.\"\n  }\n]",
+      "cached_at": "2026-12-28T16:16:32+00:00"
+    },
+    "7840ae065e596670185f08bcd28aa00c": {
+      "value": "{\"text\": \"Ученые открыли белковый переключатель KLF17, который управляет активацией генов на самом раннем этапе развития человеческих эмбрионов. \\n\\nВ ходе экспериментов выяснилось, что при дефиците этого белка деление клеток сначала идет нормально, но эмбрионы не могут развиться дальше стадии восьми клеток. \\n\\nРезультаты опубликованы в журнале Developmental Cell 24 декабря.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Это раннее фундаментальное исследование на клеточном уровне без конкретного практического результата или улучшения качества жизни на данный момент.\"}",
+      "cached_at": "2026-12-28T16:16:33+00:00"
+    },
+    "61560c645984f08406c839c82caf5b97": {
+      "value": "{\"text\": \"В 2026 году масштабное исследование генома африканских слонов раскрыло тайны их древней миграции и помогло точнее оценить современные угрозы.\\n\\nУченые сопоставили ДНК саванных и лесных гигантов, чтобы понять пути их исторического расселения. Полученные данные уже используют для защиты миграционных коридоров.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Обзорная статья за год с упором на вызовы и конфликты, а не конкретный позитивный результат прямо сейчас\"}",
+      "cached_at": "2026-12-28T16:16:38+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 684,
-      "estimated_minutes": 684
+      "runs": 685,
+      "estimated_minutes": 685
     }
   }
 }
