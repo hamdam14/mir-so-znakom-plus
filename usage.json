@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0
-    },
     "2026-12-21": {
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
       "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
       "llm_requests": 151,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0
+      "threads_read_calls": 38
     },
     "2026-12-25": {
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
       "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
       "llm_requests": 180,
       "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56
+      "threads_read_calls": 285
     },
     "2026-12-28": {
-      "llm_output_tokens": 12740,
-      "llm_requests": 52,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 29,
-      "llm_input_tokens": 61112,
       "threads_publish_calls": 14,
-      "quota_pauses": 0
+      "quota_pauses": 0,
+      "llm_output_tokens": 13492,
+      "llm_input_tokens": 65953,
+      "llm_requests": 56,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 29
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
     }
   },
   "llm_cache": {
@@ -4781,12 +4781,28 @@
     "47e8164a54cb0ede2eda0c3e9b6da7f9": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исследование основано на анализе анкет и статистических данных, что относится к социологическим/психологическим наблюдениям и не является жестким инновационным технологическим прорывом для рубрики innovations.\"}",
       "cached_at": "2026-12-28T08:16:16+00:00"
+    },
+    "79b00701b13e9ef951eabd457849678b": {
+      "value": "[\n  {\n    \"id\": \"72a59617aee0e4d6\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a8d4f2e28f6228e1\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"355dd41b1bdab500\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Список советов/прогноз по поиску работы, нет конкретного позитивного практического открытия или события.\"\n  }\n]",
+      "cached_at": "2026-12-28T08:31:56+00:00"
+    },
+    "7881b9ba88c642f4714b6d53ce1a60f7": {
+      "value": "{\"text\": \"Потеря контекста между сессиями ИИ-агентов — главная боль при долгой разработке. Решить ее помогает привязка памяти агента к системе контроля версий Git.\\n\\nКаждый шаг и исправление сбоя фиксируются в репозитории. В новой сессии агент считывает историю коммитов и продолжает задачу с того места, где остановился в пятницу.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T08:31:58+00:00"
+    },
+    "788287f5d1578b1926ef0b4a419cc312": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 7, \"naturalness\": 8, \"grammar\": 9}, \"reject_reason\": \"Это авторская колонка с описанием метода разработчика, а не свежее новостное событие, релиз или запуск продукта.\"}",
+      "cached_at": "2026-12-28T08:31:59+00:00"
+    },
+    "70f1c096939cd57b57690267255db75f": {
+      "value": "{\"text\": \"Разработчик создал бесплатный планер для прокрастинаторов, который помогает справляться с делами без выгорания. В сервисе можно разбивать сложные задачи на микрошаги и засчитывать даже небольшие успехи вроде части отжиманий.\\n\\nПроект уже доступен в сети для всех, кто хочет планировать день в комфортном темпе.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7}, \"reject_reason\": \"Это личный пет-проект разработчика с Habr, а не масштабное социальное или научное событие. Низкая значимость для новостной рубрики.\"}",
+      "cached_at": "2026-12-28T08:32:02+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 653,
-      "estimated_minutes": 653
+      "runs": 654,
+      "estimated_minutes": 654
     }
   }
 }
