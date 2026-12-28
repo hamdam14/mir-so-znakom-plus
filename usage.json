@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960
-    },
     "2026-12-23": {
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
       "llm_output_tokens": 79590,
       "threads_read_calls": 100,
-      "llm_input_tokens": 305685
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_requests": 259
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_requests": 151
     },
     "2026-12-28": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 6,
-      "llm_requests": 28,
+      "llm_input_tokens": 32359,
+      "llm_output_tokens": 6512,
+      "threads_read_calls": 14,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 5874,
-      "threads_read_calls": 11,
-      "llm_input_tokens": 28452
+      "threads_publish_calls": 8,
+      "quota_pauses": 0,
+      "llm_requests": 31
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_requests": 81
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_requests": 168
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_requests": 180
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
+      "llm_requests": 164
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -4685,12 +4685,24 @@
     "20b1044d2495cd98aea85f0228d62294": {
       "value": "[\n  {\n    \"id\": \"c11dcf6ff387ade9\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Инструкция по удалению личных данных — это полезный гайд, но формат не подходит под основные рубрики позитивного и технологического медиа.\"\n  },\n  {\n    \"id\": \"ba2cf03cc575aed7\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личный негативный опыт и токсичные отношения не соответствуют формату позитивного медиа.\"\n  },\n  {\n    \"id\": \"9ed90b08fbf8fe65\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактное обсуждение без конкретного технологического инфоповода или научного открытия.\"\n  }\n]",
       "cached_at": "2026-12-28T06:01:27+00:00"
+    },
+    "76972f40f99452ee80802bb98e309077": {
+      "value": "[\n  {\n    \"id\": \"d2442e3f2d8a8c07\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость носит общий пессимистичный характер и критикует тренды, что не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"7fbab5a7e9fc76e5\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"20fd8bfe6625c89d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал о кишечной инфекции и рисках в бассейне не соответствует позитивной направленности медиа.\"\n  }\n]",
+      "cached_at": "2026-12-28T06:16:11+00:00"
+    },
+    "5a26cbd47bb22cde190d0294a153313d": {
+      "value": "{\"text\": \"Румынские педиатры проверили метод самоприкорма, когда младенцы сами берут кусочки еды руками вместо кормления с ложки.\\n\\nВ испытаниях с участием детей от шести месяцев до года не нашлось разницы в риске подавиться между двумя способами при условии правильной подготовки еды родителями.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T06:16:13+00:00"
+    },
+    "67df2e0434875f70433e212331a9411f": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Румынские педиатры проверили метод самоприкорма, при котором младенцы сами берут кусочки еды руками вместо кормления с ложки. \\n\\nВ испытаниях с участием детей от шести месяцев до года не нашлось разницы в риске подавиться между двумя способами при правильной подготовке еды родителями.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T06:16:17+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 643,
-      "estimated_minutes": 643
+      "runs": 644,
+      "estimated_minutes": 644
     }
   }
 }
