@@ -2872,6 +2872,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "43cfd11de53321b5",
+      "idempotency_key": "210dc62af960e4c29e68775b",
+      "media_id": "18021136689002501",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhfpGB8nHum",
+      "rubric": "good_news",
+      "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+      "text": "🌍 Хорошие новости\n\n99-летний ветеран ВМС США Эд Черни получил диплом Университета Центральной Флориды, став самым возрастным выпускником в истории вуза.\n\nВ 13 лет он бросил школу из-за бедности, прошел Вторую мировую войну, а спустя десятилетия вернулся к учебе ради своей давней мечты.\n\nИсточник: https://goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate",
+      "source_url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-28T13:46:26+00:00",
+      "published_local_hour": 16,
+      "format_name": "fact_story",
+      "content_hash": "21b55f353a9dcba07393ae3297af6070",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3520,6 +3540,12 @@
     "276c48ea3175e486dac45a77": {
       "media_id": "17916458298305572",
       "published_at": "2026-12-28T13:02:35+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "210dc62af960e4c29e68775b": {
+      "media_id": "18021136689002501",
+      "published_at": "2026-12-28T13:46:26+00:00",
       "rubric": "good_news",
       "dry_run": false
     }

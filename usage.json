@@ -1,75 +1,75 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56
-    },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
       "llm_requests": 81,
       "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
       "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "quota_pauses": 466
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
       "llm_requests": 151,
       "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
       "quota_pauses": 33
     },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0
+    "2026-12-25": {
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "quota_pauses": 56
     },
     "2026-12-28": {
-      "llm_input_tokens": 134744,
+      "llm_requests": 111,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 135886,
+      "llm_output_tokens": 28475,
       "llm_cache_hits": 0,
-      "threads_read_calls": 58,
-      "llm_output_tokens": 28023,
-      "llm_requests": 110,
-      "threads_publish_calls": 26,
+      "threads_read_calls": 61,
+      "quota_pauses": 0
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
       "quota_pauses": 0
     },
     "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
       "llm_requests": 168,
       "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
       "quota_pauses": 27
     },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
       "llm_requests": 180,
       "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
       "quota_pauses": 129
     }
   },
@@ -5013,12 +5013,16 @@
     "20c79d6832f519d8eeb2a17599816028": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Образование\", \"corrected_text\": \"99-летний ветеран ВМС США Эд Черни получил диплом Университета Центральной Флориды, став самым возрастным выпускником в истории вуза.\\n\\nВ 13 лет он бросил школу из-за бедности, прошел Вторую мировую войну, а спустя десятилетия вернулся к учебе ради своей давней мечты.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T13:31:22+00:00"
+    },
+    "90a6fdbcd6b0b681e84ad0f7e2ed875e": {
+      "value": "[\n  {\n    \"id\": \"28461e4f5d6d3b06\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока строится прототип, первый полёт запланирован на 2027 год.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2857a3d15d37f4d8\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о вырубке лесов и критике брендов относится к экологическому негативу.\"\n  },\n  {\n    \"id\": \"bb82b59d4daf14eb\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личные размышления автора, художественный отрывок книги, а не новость об ИИ.\"\n  },\n  {\n    \"id\": \"69ddf5eaeac49c8a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзорный развлекательный пост, не привязанный к конкретному научному или технологическому прорыву.\"\n  }\n]",
+      "cached_at": "2026-12-28T13:46:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 674,
-      "estimated_minutes": 674
+      "runs": 675,
+      "estimated_minutes": 675
     }
   }
 }
