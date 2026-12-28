@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_requests": 81
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_requests": 259
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0,
-      "llm_requests": 164
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_requests": 151
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_requests": 180
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 178577,
-      "threads_read_calls": 187,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 40213,
-      "threads_publish_calls": 34,
-      "quota_pauses": 0,
-      "llm_requests": 141
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_requests": 180
-    },
     "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
       "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "quota_pauses": 27,
       "llm_output_tokens": 32054,
       "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_requests": 168
+      "threads_read_calls": 239
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 182996,
+      "llm_requests": 144,
+      "quota_pauses": 0,
+      "llm_output_tokens": 41121,
+      "threads_publish_calls": 36,
+      "threads_read_calls": 191
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100
     }
   },
   "llm_cache": {
@@ -5137,12 +5137,24 @@
     "59f9e289c8c51ad572cb264ce91be54a": {
       "value": "{\"text\": \"Ученые выяснили, как гамма-линоленовая кислота из масла примулы вечерней влияет на ткани.\\n\\nВ ходе экспериментов вещество снизило сократимость гладких мышц кишечника на биологических образцах.\\n\\nПолученные данные помогут в разработке новых средств.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Раннее лабораторное исследование на животных, нет конкретного измеримого результата для человека, низкая ценность для широкой аудитории.\"}",
       "cached_at": "2026-12-28T16:31:33+00:00"
+    },
+    "2b4d68db0d2a79851baeb6aa577f8303": {
+      "value": "[\n  {\n    \"id\": \"ed2ff176e05f5c83\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"16b4c499d52fc1af\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"47ab0d8432cbf7f4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личный блог/эксперимент автора, слишком узкий и субъективный материал для общего медиа\"\n  },\n  {\n    \"id\": \"c31ccb028cc5e3fd\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком нишевая и развлекательная новость без широкого практического или научного значения\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T16:46:20+00:00"
+    },
+    "274ae3b368e9ecd6a3ad4d90e1fc6e64": {
+      "value": "{\"text\": \"В США зафиксирован рекорд волонтерства: в 2025 году через организации помогали 83,8 миллиона человек. Это почти треть населения страны.\\n\\nДобровольцы поддержали продовольственные банки, школы, больницы и приюты. Двухлетнее исследование подтвердило самый высокий показатель за всю историю наблюдений.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T16:46:22+00:00"
+    },
+    "a29e7ec0427cae4cc8fc2dac52e2a3f8": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Общество\", \"corrected_text\": \"В США зафиксирован рекорд волонтерства: в 2025 году через организации помогали 83,8 миллиона человек. Это почти треть населения страны.\\n\\nДобровольцы поддержали продовольственные банки, школы, больницы и приюты. Масштабное двухлетнее исследование подтвердило самый высокий показатель за всю историю наблюдений.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T16:46:28+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 686,
-      "estimated_minutes": 686
+      "runs": 687,
+      "estimated_minutes": 687
     }
   }
 }

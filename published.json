@@ -3009,6 +3009,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "50348cc6e788dcb7",
+      "idempotency_key": "5ac40bf7aca4a7e171d2638d",
+      "media_id": "17952213639384690",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhf9uKQEeEV",
+      "rubric": "innovations",
+      "title": "AI agents helped researchers beat human competitors in top cosmology contest",
+      "text": "🚀 Инновации\n\nИскусственный интеллект помог исследователям обойти людей в престижном конкурсе по космологии. Команда задействовала ИИ-агентов для создания модели машинного обучения, которая анализирует снимки глубокого космоса точнее экспертов.\n\nАлгоритм создан для работы с реальными астрофизическими данными.\n\nИсточник: https://space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+      "source_url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+      "source_name": "Space.com",
+      "published_at": "2026-12-28T16:46:39+00:00",
+      "published_local_hour": 19,
+      "format_name": "problem_solution",
+      "content_hash": "a3d9df2fa1b1121d4573b5f0a84c9310",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3676,6 +3696,12 @@
       "media_id": "18136305739832453",
       "published_at": "2026-12-28T16:01:54+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "5ac40bf7aca4a7e171d2638d": {
+      "media_id": "17952213639384690",
+      "published_at": "2026-12-28T16:46:39+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
