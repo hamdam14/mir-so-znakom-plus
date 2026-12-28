@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-25": {
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38
-    },
-    "2026-12-28": {
-      "llm_requests": 91,
-      "llm_output_tokens": 23651,
-      "llm_input_tokens": 109678,
-      "quota_pauses": 0,
-      "threads_publish_calls": 24,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 54
-    },
     "2026-12-23": {
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
       "threads_publish_calls": 26,
       "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
       "threads_read_calls": 100
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 24,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 25116,
+      "llm_requests": 97,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118557,
+      "threads_read_calls": 54
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285
     }
   },
   "llm_cache": {
@@ -4937,12 +4937,36 @@
     "9367d1a6aba48d7e8e6925fcd549a3f1": {
       "value": "[\n  {\n    \"id\": \"cbabff8a4141e73c\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная тематика (алкоголь, похмелье), не соответствует позитивному формату медиа.\"\n  },\n  {\n    \"id\": \"90ab12ae6e3eaec6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 15,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Киберинцидент, сбой систем — негатив и катастрофа, отклоняется по правилам безопасности.\"\n  },\n  {\n    \"id\": \"4212b9ae8068e881\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал носит дискуссионный и скептический характер о проблемах с ИИ, а не позитивную или конструктивную технологическую новость.\"\n  }\n]",
       "cached_at": "2026-12-28T12:31:35+00:00"
+    },
+    "4229c88166b1d79cefd920ded78f1751": {
+      "value": "[\n  {\n    \"id\": \"1cd77ffdca1ad1e4\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8baa1e0d2c414ade\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личное эссе / карьерный блог, нет практической или технологической ценности\"\n  },\n  {\n    \"id\": \"4f9630e49113ef86\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"46f32f6c53032e94\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Анонс новостной рассылки, промо-материал\"\n  },\n  {\n    \"id\": \"8d8e91a38e353d17\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1eb634e9972081f8\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рекламный материал образовательных курсов (Яндекс Практикум)\"\n  }\n]",
+      "cached_at": "2026-12-28T12:46:10+00:00"
+    },
+    "916dc1ca8af633c677eb0171ef295963": {
+      "value": "{\"text\": \"В Первой Грузовой компании запустили пять ИИ-агентов для аналитики железнодорожных перевозок, подготовки отчетов и учета трудозатрат. Еще семь таких помощников находятся на стадии разработки.\\n\\nСистемы берут на себя рутинную обработку данных и освобождают сотрудников для профильных задач. Опыт внедрения показал, что автоматизация требует четкого разделения зон ответственности между людьми и алгоритмами.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Низкая оценка полезности для широкой аудитории (кейс конкретной компании без универсального инструмента или открытого релиза)\"}",
+      "cached_at": "2026-12-28T12:46:11+00:00"
+    },
+    "e57c862fd967b93e45b95251ee0f07f7": {
+      "value": "{\"text\": \"Раньше реки Лондона прятали в подземные трубы, а теперь их возвращают на поверхность ради экологии.\\n\\nПервый такой проект в северной части города уже оживил местный район. Теперь мэрия представила план по расчистке и выходу на свет других скрытых водоемов столицы.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T12:46:13+00:00"
+    },
+    "fd969aef363b4205bab43da58db33fc1": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"В Лондоне решили вернуть на поверхность скрытые под землей реки. Успешный опыт восстановления 500-ярдного притока Пиммес-Брук показал пользу таких проектов для природы.\\n\\nТеперь мэрия представила масштабный план по выходу на свет других упрятанных в трубы водоемов столицы.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T12:46:17+00:00"
+    },
+    "b4ecfd3fa9de2c59931cfb65140207cc": {
+      "value": "{\"text\": \"Вышли новые подходы к проектированию агентных циклов для долгих задач. На длинных дистанциях модели вроде Claude Opus 4.5 и GPT-5.1-Codex-Max способны работать часами, но часто зацикливаются на ошибках или теряют контекст.\\n\\nИнженеры предлагают ограничивать число итераций и разделять память агентов. Это снижает риск того, что система отчитается об успехе после сотого неудачного шага.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T12:46:20+00:00"
+    },
+    "314e5db93b440648e00ee51d2b25649d": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-28\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 5,\n    \"credibility\": 7,\n    \"interest\": 6,\n    \"usefulness\": 6,\n    \"naturalness\": 7,\n    \"grammar\": 8\n  },\n  \"reject_reason\": \"Материал является обзорной статьей/разбором архитектурных подходов (авторской колонкой) с Хабра, а не конкретным свежим релизом продукта, запуском или измеримым прикладным результатом с подтвержденным успехом. Рубрика требует новость о событии, а не рассуждения о проблемах агентных циклов.\"\n}",
+      "cached_at": "2026-12-28T12:46:22+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 670,
-      "estimated_minutes": 670
+      "runs": 671,
+      "estimated_minutes": 671
     }
   }
 }
