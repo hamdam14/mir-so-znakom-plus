@@ -3049,6 +3049,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "c715bd25fa225feb",
+      "idempotency_key": "decb424aeaed4ed6bbbf4de7",
+      "media_id": "18130591586296354",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhgIBqeG2nY",
+      "rubric": "innovations",
+      "title": "World's first fully loaded C+L-band hollow-core fiber field transmission using fully commercial equipment",
+      "text": "🚀 Инновации\n\nИнженеры из Гонконга впервые разогнали передачу данных до 77,6 терабит в секунду по кабелю с пустотелой сердцевиной. Свет в таком волокне идет по воздуху, опережая обычные лучи на треть и сокращая задержки.\n\nИспытания прошли на реальной линии с использованием полностью коммерческого оборудования. Это открывает дорогу к созданию сверхбыстрых сетей для дата-центров и облачных систем.\n\nИсточник: https://techxplore.com/news/2026-12-world-fully-cl-band-hollow.html",
+      "source_url": "https://techxplore.com/news/2026-12-world-fully-cl-band-hollow.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-28T18:16:42+00:00",
+      "published_local_hour": 21,
+      "format_name": "how_it_works",
+      "content_hash": "f93e93a649e36136b59fc7a7c23f57c7",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3728,6 +3748,12 @@
       "media_id": "18123410084088620",
       "published_at": "2026-12-28T17:31:35+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "decb424aeaed4ed6bbbf4de7": {
+      "media_id": "18130591586296354",
+      "published_at": "2026-12-28T18:16:42+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

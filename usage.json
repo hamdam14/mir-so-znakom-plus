@@ -2,75 +2,75 @@
   "daily": {
     "2026-12-25": {
       "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
+      "llm_requests": 180,
       "llm_cache_hits": 6,
-      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
       "llm_output_tokens": 38988
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054
     },
     "2026-12-21": {
       "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
       "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590
     },
     "2026-12-27": {
       "quota_pauses": 0,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
       "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
       "llm_output_tokens": 32989
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930
     },
     "2026-12-28": {
       "quota_pauses": 0,
-      "threads_read_calls": 194,
-      "llm_input_tokens": 215579,
-      "threads_publish_calls": 38,
+      "llm_requests": 170,
       "llm_cache_hits": 0,
-      "llm_requests": 167,
-      "llm_output_tokens": 48041
+      "threads_read_calls": 198,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 219651,
+      "llm_output_tokens": 49021
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380
     }
   },
   "llm_cache": {
@@ -5241,12 +5241,24 @@
     "9e3131e5422245e1bd90b07dafdfbd19": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"В первоисточнике отсутствует конкретное свежее событие, исследование или официальный релиз с четкими данными — представлен лишь общий вопрос и мнение директоров без конкретики и точной даты исследования.\"}",
       "cached_at": "2026-12-28T18:01:18+00:00"
+    },
+    "8a7724c2b103d5d648e83ff5de598fc7": {
+      "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c959afaa3e3b9f1e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"71023c30d74ceffb\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока лабораторная разработка\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b310e1d93d554803\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 74,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b2ae09879e22edcb\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал слишком абстрактный, нет четкого практического или новостного инфоповода\"\n  },\n  {\n    \"id\": \"51babe3a4f8a2ef4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Просто ссылка на обсуждение, недостаточно контента для полноценной новости\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T18:16:18+00:00"
+    },
+    "165fc01178bdf0825349ced59d833e71": {
+      "value": "{\"text\": \"Компания WEX совместно с AWS запустила шлюз Model Context Protocol на базе Amazon Bedrock AgentCore для 6500 сотрудников и ИИ-агентов.\\n\\nСистема дает авторизованный через Okta доступ к Jira, GitHub и Splunk, сохраняя привязку каждого действия к конкретному пользователю.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T18:16:21+00:00"
+    },
+    "442dec77dd8203759fa6404aca1ec473": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Компания WEX совместно с AWS запустила шлюз Model Context Protocol на базе Amazon Bedrock AgentCore для 6500 сотрудников и ИИ-агентов.\\n\\nСистема дает авторизованный через Okta доступ к корпоративным сервисам Jira, GitHub и Splunk с привязкой каждого действия к конкретному имени.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T18:16:31+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 692,
-      "estimated_minutes": 692
+      "runs": 693,
+      "estimated_minutes": 693
     }
   }
 }

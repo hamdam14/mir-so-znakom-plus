@@ -77081,6 +77081,103 @@
       "published_at": "2026-12-28T18:00:02+00:00",
       "fetched_at": "2026-12-28T18:01:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "b2ae09879e22edcb": {
+      "id": "b2ae09879e22edcb",
+      "source_id": "habr_business",
+      "title": "Ограниченная рациональность",
+      "canonical_url": "https://habr.com/ru/articles/1101984",
+      "content_hash": "840cc6e8fbd401f4f1c55058f9f8e772",
+      "simhash": 3055366536427796263,
+      "tokens": [
+        "огранич",
+        "рациона",
+        "герберт",
+        "саймон",
+        "получил",
+        "нобелев",
+        "премию",
+        "описани",
+        "того",
+        "повседн",
+        "жизни",
+        "делает",
+        "почти",
+        "каждый",
+        "человек",
+        "читать",
+        "дальше"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-28T18:04:18+00:00",
+      "fetched_at": "2026-12-28T18:16:12+00:00",
+      "status": "rejected:Материал слишком абстрактный, нет четкого практического или новостного инфоповода"
+    },
+    "51babe3a4f8a2ef4": {
+      "id": "51babe3a4f8a2ef4",
+      "source_id": "hacker_news_api",
+      "title": "Claymation with Three.js",
+      "canonical_url": "https://github.com/fournarin/claymation",
+      "content_hash": "29ca66794667b4f962e9f583939479ea",
+      "simhash": 734140633100508674,
+      "tokens": [
+        "claymat",
+        "three",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "169",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T16:52:49+00:00",
+      "fetched_at": "2026-12-28T18:16:10+00:00",
+      "status": "rejected:Просто ссылка на обсуждение, недостаточно контента для полноценной новости"
+    },
+    "b310e1d93d554803": {
+      "id": "b310e1d93d554803",
+      "source_id": "aws_ml",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "content_hash": "6b035d6d4094f57cb3f3e35338020b2b",
+      "simhash": 3781092167210496171,
+      "tokens": [
+        "wex",
+        "built",
+        "shared",
+        "identit",
+        "aware",
+        "mcp",
+        "gateway",
+        "people",
+        "agents",
+        "amazon",
+        "bedrock",
+        "agentco",
+        "aws",
+        "profess",
+        "service",
+        "model",
+        "context",
+        "protoco",
+        "gives",
+        "nearly",
+        "500",
+        "growing",
+        "number",
+        "governe",
+        "okta",
+        "authent",
+        "access",
+        "enterpr",
+        "systems",
+        "like"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T18:05:17+00:00",
+      "fetched_at": "2026-12-28T18:16:10+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -79171,7 +79268,10 @@
     "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images": "add244472e521b45",
     "https://phys.org/news/2026-12-visualize-essential-cellular-machinery-recovers.html": "21520a508ef82a95",
     "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html": "2c49b82548f03d37",
-    "https://medicalxpress.com/news/2026-12-school-curb-cyberbullying-boost-mental.html": "7b7e97d80ac665c7"
+    "https://medicalxpress.com/news/2026-12-school-curb-cyberbullying-boost-mental.html": "7b7e97d80ac665c7",
+    "https://habr.com/ru/articles/1101984": "b2ae09879e22edcb",
+    "https://github.com/fournarin/claymation": "51babe3a4f8a2ef4",
+    "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": "b310e1d93d554803"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -81262,6 +81362,9 @@
     "f2a0f8e21b7cf2ca616e6e8ee592f00e": "add244472e521b45",
     "58bca2bf97d0b61e9279720007650ccc": "21520a508ef82a95",
     "8df720a3df8c5e652e0d064e267c3359": "2c49b82548f03d37",
-    "6de351c78c109232c43b042c9013a5d7": "7b7e97d80ac665c7"
+    "6de351c78c109232c43b042c9013a5d7": "7b7e97d80ac665c7",
+    "840cc6e8fbd401f4f1c55058f9f8e772": "b2ae09879e22edcb",
+    "29ca66794667b4f962e9f583939479ea": "51babe3a4f8a2ef4",
+    "6b035d6d4094f57cb3f3e35338020b2b": "b310e1d93d554803"
   }
 }
