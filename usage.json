@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652
-    },
     "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
       "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
       "threads_read_calls": 239,
-      "llm_input_tokens": 196063
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054
     },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
       "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
       "threads_read_calls": 85,
-      "llm_input_tokens": 118275
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989
     },
     "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
       "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
       "threads_read_calls": 177,
-      "llm_input_tokens": 233310
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380
     },
     "2026-12-28": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 42972,
-      "threads_publish_calls": 36,
-      "llm_requests": 150,
       "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_requests": 158,
+      "threads_publish_calls": 36,
       "threads_read_calls": 191,
-      "llm_input_tokens": 191600
+      "llm_input_tokens": 202590,
+      "llm_output_tokens": 44967
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988
     }
   },
   "llm_cache": {
@@ -5173,12 +5173,44 @@
     "a1985423ca9c5d07d3bdbd9060e981f8": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"Инженеры из Гонконга впервые разогнали передачу данных до 77,6 терабит в секунду по кабелю с пустотелой сердцевиной. Свет в таком волокне идет по воздуху, опережая обычные лучи на треть и сокращая задержки.\\n\\nИспытания прошли на реальной линии с использованием полностью коммерческого оборудования. Это открывает дорогу к созданию сверхбыстрых сетей для дата-центров и облачных систем.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T17:01:54+00:00"
+    },
+    "74f6ad76c5c908f8769cbf25c5f93bae": {
+      "value": "[\n  {\n    \"id\": \"ed2ff176e05f5c83\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"636d1d68663da99f\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 82,\n    \"interest\": 79,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока лабораторное исследование на животных/клетках\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6b9578cc8c447880\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"96aaeb0330ca2b1c\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 83,\n    \"interest\": 76,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"лабораторный прототип ткани\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c8ce7d7090c94c4f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 86,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"коммерческий выход ожидается в будущем\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7ea729673224feb8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 78,\n    \"interest\": 84,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"ранние эксперименты, эффективность для людей не доказана\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"28461e4f5d6d3b06\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 84,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"разработка в процессе создания\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d24839c7b85f5805\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"узкоспециализированный релиз для разработчиков облачной инфраструктуры AWS\"\n  },\n  {\n    \"id\": \"b9b5f642c84505bf\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком академическая и узкая вирусологическая статья\"\n  }\n]",
+      "cached_at": "2026-12-28T17:16:16+00:00"
+    },
+    "fab3302f8973f3372d045396fa153b7e": {
+      "value": "{\"text\": \"\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 1, \"credibility\": 1, \"interest\": 1, \"usefulness\": 1, \"naturalness\": 1}, \"reject_reason\": \"Новость не относится к искусственному интеллекту, это сообщение о профсоюзах разработчиков игр.\"}",
+      "cached_at": "2026-12-28T17:16:29+00:00"
+    },
+    "90f73bfea685f9dd488afc1b23d1dd01": {
+      "value": "{\"text\": \"Селен помогает иммунной системе вовремя останавливать воспаление в кишечнике.\\n\\nУченые выяснили, что микроэлемент активирует особый биологический переключатель, который запускает восстановление тканей.\\n\\nЛабораторные тесты показали снижение воспалительных процессов на клетках.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:16:30+00:00"
+    },
+    "8c4aacfae2b912bf3572be5fd36e69ea": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Селен помогает иммунной системе вовремя останавливать воспаление в кишечнике. Ученые выяснили, что этот микроэлемент активирует биологический переключатель, запускающий восстановление тканей.\\n\\nЛабораторные тесты на клеточных культурах показали заметное снижение воспалительных процессов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:16:36+00:00"
+    },
+    "bdf9abda7e02e36ef019a8a7305fae14": {
+      "value": "{\"text\": \"Популярная добавка для зрения зеаксантин может усилить иммунный ответ при борьбе с опухолями.\\n\\nВ ходе ранних лабораторных экспериментов вещество помогло сделать иммунотерапию рака результативнее.\\n\\nУченые планируют дальнейшие исследования, чтобы проверить действие нутриента.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Раннее исследование на лабораторном этапе, эффективность для людей не доказана. Риск ложных медицинских надежд.\"}",
+      "cached_at": "2026-12-28T17:16:37+00:00"
+    },
+    "1ae096af1aab949762ba53168a863970": {
+      "value": "{\"text\": \"Биоинженеры научились печатать мышечную ткань с микрососудами внутри. Это поможет восстанавливать крупные травмы, когда организм не справляется сам. Пока метод испытан в лаборатории.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Это лабораторный прототип на ранней стадии без клинического результата на пациентах, новость носит исследовательский, а не прикладной характер для реального улучшения жизни прямо сейчас.\"}",
+      "cached_at": "2026-12-28T17:16:43+00:00"
+    },
+    "cb91ec58bb4f6a0675795052b77a947c": {
+      "value": "{\"text\": \"Всего 20 минут медитации в день помогают мозгу точнее распознавать собственные промахи. К такому выводу пришли исследователи, изучившие активность нервной системы у практикующих осознанность.\\n\\nРегулярные короткие сессии укрепляют нейронные связи, отвечающие за концентрацию внимания. Это снижает количество мелких бытовых ошибок в повседневных делах на практике.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:16:46+00:00"
+    },
+    "645a2ec88ad2288eb4da6f7fe2422030": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Всего 20 минут медитации в день помогают мозгу точнее распознавать собственные промахи. К такому выводу пришли исследователи, изучившие активность нервной системы у практикующих осознанность.\\n\\nРегулярные короткие сессии укрепляют нейронные связи, отвечающие за концентрацию внимания. Это снижает количество мелких ошибок в повседневных делах.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:16:47+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 688,
-      "estimated_minutes": 688
+      "runs": 689,
+      "estimated_minutes": 689
     }
   }
 }
