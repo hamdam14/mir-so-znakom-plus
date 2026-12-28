@@ -69794,6 +69794,43 @@
       "published_at": "2026-12-28T06:57:45+00:00",
       "fetched_at": "2026-12-28T07:01:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "22c4e90e95f965d5": {
+      "id": "22c4e90e95f965d5",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект llm-d/llm-d-router: llm-d Router: The intelligent entry point for inference requests",
+      "canonical_url": "https://github.com/llm-d/llm-d-router",
+      "content_hash": "96cf0f25f88b1656563a8b8913f004c4",
+      "simhash": 3912431703849923917,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "llm",
+        "router",
+        "intelli",
+        "entry",
+        "point",
+        "inferen",
+        "request",
+        "репозит",
+        "github",
+        "530",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "gateway",
+        "api",
+        "kuberne",
+        "network"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T07:14:33+00:00",
+      "fetched_at": "2026-12-28T07:16:26+00:00",
+      "status": "rejected:Слишком узкоспециализированная техническая новость (репозиторий для разработчиков без широкого инфоповода)."
     }
   },
   "url_index": {
@@ -71699,7 +71736,8 @@
     "https://habr.com/ru/articles/1125664": "6ed9273c9432a84e",
     "https://status.ansible.community/": "71e720fc18100f96",
     "https://happyeconews.com/eu-life-program-funding-for-nature-and-climate": "858042fa7413095c",
-    "https://habr.com/ru/articles/1125898": "21a66ccbcd7f4377"
+    "https://habr.com/ru/articles/1125898": "21a66ccbcd7f4377",
+    "https://github.com/llm-d/llm-d-router": "22c4e90e95f965d5"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -73605,6 +73643,7 @@
     "7189ebe1809c143604ec627c42a164ba": "6ed9273c9432a84e",
     "36ffb390d35b3e9a6f0700f52a6f8fcb": "71e720fc18100f96",
     "841a6a9b3a4b4a92aa74031701ac3d21": "858042fa7413095c",
-    "ca19230065ad89bab21cc24c1aebdd0a": "21a66ccbcd7f4377"
+    "ca19230065ad89bab21cc24c1aebdd0a": "21a66ccbcd7f4377",
+    "96cf0f25f88b1656563a8b8913f004c4": "22c4e90e95f965d5"
   }
 }

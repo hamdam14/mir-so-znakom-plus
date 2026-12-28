@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_requests": 259
-    },
     "2026-12-28": {
+      "llm_requests": 40,
       "quota_pauses": 0,
-      "llm_input_tokens": 42259,
+      "llm_input_tokens": 43131,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 10,
-      "llm_output_tokens": 8266,
       "threads_read_calls": 22,
-      "llm_cache_hits": 0,
-      "llm_requests": 39
-    },
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "llm_requests": 164
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_requests": 180
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_requests": 151
+      "llm_output_tokens": 8480
     },
     "2026-12-26": {
+      "llm_requests": 168,
       "quota_pauses": 27,
       "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
       "llm_cache_hits": 0,
-      "llm_requests": 168
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054
     },
     "2026-12-25": {
+      "llm_requests": 180,
       "quota_pauses": 56,
       "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
       "llm_cache_hits": 6,
-      "llm_requests": 180
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380
     },
     "2026-12-22": {
+      "llm_requests": 81,
       "quota_pauses": 0,
       "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
       "llm_cache_hits": 274,
-      "llm_requests": 81
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160
     }
   },
   "llm_cache": {
@@ -4729,12 +4729,16 @@
     "fa413c903e97edb55095624baedcdd2e": {
       "value": "{\"text\": \"Google начала внедрять защитные механизмы, которые не позволят моделям Gemini помогать в атаках на современные криптографические алгоритмы. Компания усиливает безопасность после тестов, показавших риски применения ИИ для взлома цифровых шифров.\\n\\nНовые фильтры уже интегрируются в обновления нейросетей.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Мелкая новость безопасности без конкретных практических инструментов для пользователя.\"}",
       "cached_at": "2026-12-28T07:01:22+00:00"
+    },
+    "e0c48b8b066fc7e37c48fa3b84cd3a51": {
+      "value": "[\n  {\n    \"id\": \"22c4e90e95f965d5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная техническая новость (репозиторий для разработчиков без широкого инфоповода).\"\n  },\n  {\n    \"id\": \"9d02fe0cd5a0c40b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T07:16:31+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 647,
-      "estimated_minutes": 647
+      "runs": 648,
+      "estimated_minutes": 648
     }
   }
 }
