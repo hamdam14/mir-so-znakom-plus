@@ -73466,6 +73466,99 @@
       "published_at": "2026-12-28T12:15:12+00:00",
       "fetched_at": "2026-12-28T12:16:14+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "cbabff8a4141e73c": {
+      "id": "cbabff8a4141e73c",
+      "source_id": "medicalxpress",
+      "title": "People booze more during the holidays and have the hangovers to show for it",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-people-booze-holidays-hangovers.html",
+      "content_hash": "2762042390097adda9c764d8ad6d8e65",
+      "simhash": 4114084725170721577,
+      "tokens": [
+        "people",
+        "booze",
+        "during",
+        "holiday",
+        "hangove",
+        "show",
+        "occasio",
+        "family",
+        "friends",
+        "festivi",
+        "boozing",
+        "well"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-28T12:20:01+00:00",
+      "fetched_at": "2026-12-28T12:31:28+00:00",
+      "status": "rejected:Негативная тематика (алкоголь, похмелье), не соответствует позитивному формату медиа."
+    },
+    "90ab12ae6e3eaec6": {
+      "id": "90ab12ae6e3eaec6",
+      "source_id": "hacker_news_api",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "canonical_url": "https://it.arizona.edu/incident",
+      "content_hash": "2582fe38b518d79df637f9c122af2155",
+      "simhash": 9980035347432275210,
+      "tokens": [
+        "univers",
+        "arizona",
+        "systems",
+        "down",
+        "cyberse",
+        "inciden",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T03:45:35+00:00",
+      "fetched_at": "2026-12-28T12:31:30+00:00",
+      "status": "rejected:Киберинцидент, сбой систем — негатив и катастрофа, отклоняется по правилам безопасности."
+    },
+    "4212b9ae8068e881": {
+      "id": "4212b9ae8068e881",
+      "source_id": "theverge_ai",
+      "title": "The year AI broke our faith in the written world",
+      "canonical_url": "https://theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "content_hash": "dc66d3852cf559b352c32f5e8a6e3129",
+      "simhash": 9036571307310088669,
+      "tokens": [
+        "year",
+        "broke",
+        "faith",
+        "written",
+        "world",
+        "writing",
+        "everywh",
+        "fanfict",
+        "website",
+        "opinion",
+        "pages",
+        "major",
+        "newspap",
+        "small",
+        "literar",
+        "journal",
+        "never",
+        "heard",
+        "magazin",
+        "publish",
+        "pulling",
+        "books",
+        "whose",
+        "authors",
+        "been",
+        "credibl",
+        "accused"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T12:30:00+00:00",
+      "fetched_at": "2026-12-28T12:31:29+00:00",
+      "status": "rejected:Материал носит дискуссионный и скептический характер о проблемах с ИИ, а не позитивную или конструктивную технологическую новость."
     }
   },
   "url_index": {
@@ -75460,7 +75553,10 @@
     "https://nplus1.ru/news/2026/12/28/malagasy-geckos-planthopper-honeydew": "2daa158d456abbd3",
     "https://ivysly.com/blog/i-give-up-on-games": "85ff8283fc6c4fc1",
     "https://newatlas.com/aging/garlic-compound-strengthens-muscles-age": "8a1b4613448614f3",
-    "https://github.com/agno-agi/agno": "07273ec9453bdedb"
+    "https://github.com/agno-agi/agno": "07273ec9453bdedb",
+    "https://medicalxpress.com/news/2026-12-people-booze-holidays-hangovers.html": "cbabff8a4141e73c",
+    "https://it.arizona.edu/incident": "90ab12ae6e3eaec6",
+    "https://theverge.com/tech/1062023/pangram-ai-writing-2026": "4212b9ae8068e881"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -77455,6 +77551,9 @@
     "7d60e2137e070adb7be6fd7dbde19861": "2daa158d456abbd3",
     "211281d683e9fea6446c2a55afe6bed6": "85ff8283fc6c4fc1",
     "07e19e6c52fac728777b6ff75eb081b9": "8a1b4613448614f3",
-    "109310ea0d08f6a4eb3b9b335c50e78a": "07273ec9453bdedb"
+    "109310ea0d08f6a4eb3b9b335c50e78a": "07273ec9453bdedb",
+    "2762042390097adda9c764d8ad6d8e65": "cbabff8a4141e73c",
+    "2582fe38b518d79df637f9c122af2155": "90ab12ae6e3eaec6",
+    "dc66d3852cf559b352c32f5e8a6e3129": "4212b9ae8068e881"
   }
 }
