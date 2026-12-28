@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160
-    },
     "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_requests": 164,
       "llm_cache_hits": 4,
-      "threads_read_calls": 287,
       "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
       "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-22": {
+      "threads_read_calls": 287,
       "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930
+      "llm_requests": 164
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_requests": 180
     },
     "2026-12-28": {
-      "quota_pauses": 0,
-      "llm_requests": 170,
       "llm_cache_hits": 0,
-      "threads_read_calls": 198,
       "threads_publish_calls": 40,
-      "llm_input_tokens": 219651,
-      "llm_output_tokens": 49021
+      "llm_output_tokens": 51242,
+      "llm_input_tokens": 231676,
+      "threads_read_calls": 198,
+      "quota_pauses": 0,
+      "llm_requests": 179
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_requests": 168
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_requests": 81
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_requests": 259
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_requests": 151
     },
     "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_requests": 180,
       "llm_cache_hits": 0,
-      "threads_read_calls": 177,
       "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
       "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -5253,12 +5253,48 @@
     "442dec77dd8203759fa6404aca1ec473": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Компания WEX совместно с AWS запустила шлюз Model Context Protocol на базе Amazon Bedrock AgentCore для 6500 сотрудников и ИИ-агентов.\\n\\nСистема дает авторизованный через Okta доступ к корпоративным сервисам Jira, GitHub и Splunk с привязкой каждого действия к конкретному имени.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T18:16:31+00:00"
+    },
+    "1986496a00c5557765777bd4467dc578": {
+      "value": "[\n  {\n    \"id\": \"ed2ff176e05f5c83\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c959afaa3e3b9f1e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 76,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"943468132f3cd365\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока лабораторный прототип\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9ac300f7999f9a53\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"негатив, отмены рейсов из-за шторма и чрезвычайное положение\"\n  },\n  {\n    \"id\": \"bb88b92d7d2ebf21\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"фундаментальное исследование на дрожжах\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"24dd6d9098d1f724\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"366a3343a963ea64\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T18:32:09+00:00"
+    },
+    "374fcf25b4a4d2906537672e68863ecf": {
+      "value": "{\"text\": \"Популярный веб-фреймворк FastAPI получил нативную поддержку протокола MCP с помощью библиотеки FastMCP. Теперь разработчики могут быстро превращать любые эндпоинты в готовые инструменты для контекстного взаимодействия с языковыми моделями.\\n\\nИнтеграция избавляет от ручного написания схем и парсеров при создании ИИ-агентов. Доступно для проектов на Python с последним обновлением пакета.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T18:32:11+00:00"
+    },
+    "81aed30a35e1bc951d64d758b044978b": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Популярный веб-фреймворк FastAPI получил нативную поддержку протокола MCP с помощью библиотеки FastMCP. Теперь разработчики могут быстро превращать любые эндпоинты в готовые инструменты для контекстного взаимодействия с языковыми моделями.\\n\\nИнтеграция избавляет от ручного написания схем и парсеров при создании ИИ-агентов. Обновление уже доступно для проектов на Python.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T18:32:13+00:00"
+    },
+    "e5a96de5416cf17ed17dac0c9a4db204": {
+      "value": "{\"text\": \"Ученые собрали первую в мире глобальную аудиобиблиотеку, записав уникальное жужжание 53 видов опасных комаров.\\n\\nМассив звуков поможет обучить нейросети быстро и безопасно распознавать насекомых-переносчиков болезней по звуку полета через обычный смартфон.\\n\\nБаза находится в открытом доступе для исследователей со всего мира.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T18:32:18+00:00"
+    },
+    "9faea4630e96b9181581c89ce572484a": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Биология\", \"corrected_text\": \"Ученые собрали первую в мире глобальную аудиобиблиотеку, записав жужжание 53 видов опасных комаров. Массив звуков нужен для обучения нейросетей, которые смогут распознавать насекомых-переносчиков по звуку полета.\\n\\nБаза уже опубликована в открытом доступе для исследователей со всего мира.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T18:32:19+00:00"
+    },
+    "b21bb44d46579fce83eca28de9a3cf38": {
+      "value": "{\"text\": \"Телескоп «Джеймс Уэбб» запечатлел рождение звезд в Малом Магеллановом Облаке, где около 4 миллионов лет назад столкнулись два облака водорода.\\n\\nАстрономический снимок региона NGC 602 позволяет ученым в деталях изучить процессы формирования светил в условиях, близких к условиям ранней Вселенной.\\n\\nПроцесс звездообразования в этой области начался примерно 8 миллионов лет назад.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T18:32:34+00:00"
+    },
+    "bde6a5a6deedc2a83cbb822dfde50104": {
+      "value": "{\"text\": \"Биологи из Токийского университета составили полную карту химических модификаций митохондриальных РНК у дрожжей.\\n\\nУченые выяснили, как именно клетки перестраивают свою работу при нехватке питания и перегреве. Полученные данные помогут лучше понять клеточные стресс-реакции.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Фундаментальное исследование на дрожжах без немедленного прикладного результата для людей. Не подходит под жесткие критерии рубрики.\"}",
+      "cached_at": "2026-12-28T18:32:36+00:00"
+    },
+    "514140ad6ebf71a2d7020c6f6e98ed83": {
+      "value": "{\"text\": \"Телескоп «Джеймс Уэбб» впервые зафиксировал в космосе инфракрасный след углеродных молекул, которые раньше не удавалось заметить в этом спектре.\\n\\nИсследователи из Чепменского университета использовали данные обсерватории, чтобы изучить сложные химические соединения в зонах формирования звезд и углеродных обларах. Наблюдения охватывают диапазон длин волн от 5 до 28 микрометров.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T18:32:38+00:00"
+    },
+    "3337140cea678e5a51feb70784c7acbd": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Телескоп «Джеймс Уэбб» впервые зафиксировал в космосе инфракрасный след углеродных молекул, которые раньше не удавалось заметить в этом спектре.\\n\\nИсследователи из Чепменского университета использовали новые данные обсерватории в диапазоне от 5 до 28 микрометров для изучения химических процессов в зонах формирования звезд.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T18:32:40+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 693,
-      "estimated_minutes": 693
+      "runs": 694,
+      "estimated_minutes": 694
     }
   }
 }
