@@ -77835,6 +77835,43 @@
       "published_at": "2026-12-28T20:27:45+00:00",
       "fetched_at": "2026-12-28T20:31:11+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "b4d3d77263e3263b": {
+      "id": "b4d3d77263e3263b",
+      "source_id": "goodnewsnetwork",
+      "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+      "canonical_url": "https://goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90",
+      "content_hash": "045682b72e921766913c3b0da1f97662",
+      "simhash": 12938107460176208445,
+      "tokens": [
+        "commerc",
+        "scanner",
+        "design",
+        "cuts",
+        "patient",
+        "radiati",
+        "exposur",
+        "chinese",
+        "hospita",
+        "started",
+        "use",
+        "photon",
+        "countin",
+        "substan",
+        "improve",
+        "form",
+        "technol",
+        "reduces",
+        "develop",
+        "neusoft",
+        "medical",
+        "systems",
+        "decade"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-28T20:30:32+00:00",
+      "fetched_at": "2026-12-28T20:46:03+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -79945,7 +79982,8 @@
     "https://github.com/bpwhelan/GameSentenceMiner": "7e7f8bcf8e323b35",
     "https://habr.com/ru/articles/1126352": "6a2a6bab873a4513",
     "https://qbasically.com/": "a17b4549f5f61411",
-    "https://medicalxpress.com/news/2026-12-car-cell-therapy-insights-bone.html": "6738895c4b604770"
+    "https://medicalxpress.com/news/2026-12-car-cell-therapy-insights-bone.html": "6738895c4b604770",
+    "https://goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90": "b4d3d77263e3263b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -82056,6 +82094,7 @@
     "bbf1f6539bc1add28479c57ef541ef0f": "7e7f8bcf8e323b35",
     "0ba7f50098b59290dda16f35733e6cc0": "6a2a6bab873a4513",
     "6f204c75fc08755df830152531851ecb": "a17b4549f5f61411",
-    "ca0525cce4f2351de825896dc1da848e": "6738895c4b604770"
+    "ca0525cce4f2351de825896dc1da848e": "6738895c4b604770",
+    "045682b72e921766913c3b0da1f97662": "b4d3d77263e3263b"
   }
 }
