@@ -1,76 +1,76 @@
 {
   "daily": {
     "2026-12-24": {
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
       "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
       "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-28": {
-      "threads_read_calls": 4,
-      "threads_publish_calls": 2,
-      "llm_cache_hits": 0,
-      "llm_requests": 16,
-      "quota_pauses": 0,
-      "llm_output_tokens": 3087,
-      "llm_input_tokens": 15945
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
       "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
       "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-28": {
+      "quota_pauses": 0,
+      "llm_requests": 17,
+      "threads_publish_calls": 2,
+      "llm_input_tokens": 16902,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 4,
+      "llm_output_tokens": 3386
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989
     }
   },
   "llm_cache": {
@@ -4637,12 +4637,16 @@
     "0948d75250c817ca0e25c90c0570626d": {
       "value": "{\"text\": \"Переход на электротранспорт создает тысячи новых рабочих мест по всему миру. В Кении развивают производство электромотоциклов, в Индии запускают электробусы, а в США перепрофилируют автозаводы.\\n\\nПрограммы переобучения помогают сотрудникам освоить зеленые профессии на производстве электрокаров.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Слишком общая рассужденческая статья без конкретного единичного события, цифр или измеримого результата\"}",
       "cached_at": "2026-12-28T04:16:15+00:00"
+    },
+    "f397cb9c00abcbbd12e08c8b8571a233": {
+      "value": "[\n  {\n    \"id\": \"2cc7f7ec94c898a4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 88,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"исследование на небольшой выборке участников\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d964ca8540c8943c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"обсуждение технических энтузиастов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"77ea957fcd3fe1db\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 74,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"фундаментальное исследование на животных\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T04:31:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 636,
-      "estimated_minutes": 636
+      "runs": 637,
+      "estimated_minutes": 637
     }
   }
 }
