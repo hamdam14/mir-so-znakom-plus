@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988
-    },
     "2026-12-22": {
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
       "llm_requests": 81,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-28": {
-      "threads_read_calls": 29,
-      "quota_pauses": 0,
-      "llm_input_tokens": 55915,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 14,
-      "llm_requests": 49,
-      "llm_output_tokens": 11332
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0
     },
     "2026-12-21": {
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
       "llm_requests": 151,
-      "llm_output_tokens": 38160
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 12740,
+      "llm_requests": 52,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 29,
+      "llm_input_tokens": 61112,
+      "threads_publish_calls": 14,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -4769,12 +4769,24 @@
     "124f6cc0e6b02b0ea960faed530ba119": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 9, \"credibility\": 6, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"В черновике есть недостоверные детали, которых нет в источнике: утверждение про 'передачу карт экологам для защиты к концу года' и выводы о действиях властей додуманы автором поста.\"}",
       "cached_at": "2026-12-28T08:01:21+00:00"
+    },
+    "2e3fa17148362a0338c0ea9e2ed82dba": {
+      "value": "[\n  {\n    \"id\": \"424409a31ab0bcc1\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 25,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный кейс корпоративной разработки, малоинтересный широкой аудитории.\"\n  },\n  {\n    \"id\": \"bba01a1b69e8f996\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Исследование основано на анализе анкет и статистических данных, индивидуальные особенности могут сильно отличаться.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7ded816272cbb97b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Техническая статья для программистов, слишком узкая тематика.\"\n  },\n  {\n    \"id\": \"dd5beb03539658cb\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Профессиональный опыт узкого специалиста (архитектора/BIM-менеджера), не формат для широкого медиа.\"\n  },\n  {\n    \"id\": \"4d55f53756de9d96\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоотраслевой дайджест экосистемы 1С.\"\n  },\n  {\n    \"id\": \"44babe4677615f6d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный материал о внутреннем корпоративном инструменте поиска.\"\n  },\n  {\n    \"id\": \"a0326c0a57d775b9\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Чисто системный сисадминский траблшутинг, слишком узко.\"\n  },\n  {\n    \"id\": \"a183fa0efb1cfbf1\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкотехническая статья для ML-инженеров о чанкинге моделей.\"\n  },\n  {\n    \"id\": \"74a061a1a555a8a5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал сфокусирован на кибератаках и проблемах безопасности, что нарушает правила позитивного медиа.\"\n  },\n  {\n    \"id\": \"613854f6df603da3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политическая и новостная повестка с признаками негатива, не подходит по тематике.\"\n  }\n]",
+      "cached_at": "2026-12-28T08:16:13+00:00"
+    },
+    "af343f54c952a90e4d8ef2c294d29ac4": {
+      "value": "{\"text\": \"Анализ данных почти двух миллионов человек показал неожиданное расписание работы нашего мозга. Пик скорости обработки информации приходится на 13:10, а максимальная концентрация внимания достигается около 06:46.\\n\\nИсследователи проанализировали более 1,8 миллиона анкет, зафиксировав точное время суточных пиков для разных когнитивных функций.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T08:16:15+00:00"
+    },
+    "47e8164a54cb0ede2eda0c3e9b6da7f9": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исследование основано на анализе анкет и статистических данных, что относится к социологическим/психологическим наблюдениям и не является жестким инновационным технологическим прорывом для рубрики innovations.\"}",
+      "cached_at": "2026-12-28T08:16:16+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 652,
-      "estimated_minutes": 652
+      "runs": 653,
+      "estimated_minutes": 653
     }
   }
 }
