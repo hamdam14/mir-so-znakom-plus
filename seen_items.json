@@ -78366,6 +78366,49 @@
       "published_at": "2026-12-28T19:51:59+00:00",
       "fetched_at": "2026-12-28T22:31:11+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "6b6e33fc3c4d1b78": {
+      "id": "6b6e33fc3c4d1b78",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Razee4315/Paperling: A minimal, distraction-free markdown editor built with Tauri, React, and TypeScript",
+      "canonical_url": "https://github.com/Razee4315/Paperling",
+      "content_hash": "ef97215e8830ffa434394eee5c84560a",
+      "simhash": 8559899678755697996,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "razee43",
+        "paperli",
+        "minimal",
+        "distrac",
+        "free",
+        "markdow",
+        "editor",
+        "built",
+        "tauri",
+        "react",
+        "typescr",
+        "репозит",
+        "github",
+        "616",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "cross",
+        "platfor",
+        "desktop",
+        "app",
+        "dev",
+        "tools"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T22:46:44+00:00",
+      "fetched_at": "2026-12-28T22:47:07+00:00",
+      "status": "rejected:below_threshold(q=60.4,s=50.0,i=73.0)"
     }
   },
   "url_index": {
@@ -80492,7 +80535,8 @@
     "https://entrepreneur.com/building-a-business/the-4-part-scorecard-every-leader-should-use-before-investing-in-ai": "cb2c5e9a30bab70f",
     "https://entrepreneur.com/entrepreneurs/10-ways-to-be-more-successful-in-your-personal-and-professional-life-in-2027": "86df86071edf4782",
     "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": "ba3175e53a2dc769",
-    "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": "db1590f97df5074f"
+    "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": "db1590f97df5074f",
+    "https://github.com/Razee4315/Paperling": "6b6e33fc3c4d1b78"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -82619,6 +82663,7 @@
     "f4fe3fb889f48f1b43bb5bb1d542232f": "cb2c5e9a30bab70f",
     "b938132957e3e8482d600a32306c9c7b": "86df86071edf4782",
     "eacf09148e874c68bcf2a83ec62afc85": "ba3175e53a2dc769",
-    "6efb4888c8c5f0ff1e8796daa6a5a665": "db1590f97df5074f"
+    "6efb4888c8c5f0ff1e8796daa6a5a665": "db1590f97df5074f",
+    "ef97215e8830ffa434394eee5c84560a": "6b6e33fc3c4d1b78"
   }
 }
