@@ -3089,6 +3089,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "45c025c0163f83bc",
+      "idempotency_key": "405d290a1139e30ba038e1da",
+      "media_id": "18005754435020600",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhgSSpElKnw",
+      "rubric": "good_news",
+      "title": "A common mineral may hold the key to shutting down gut inflammation",
+      "text": "🌍 Хорошие новости\n\nСелен помогает иммунной системе вовремя останавливать воспаление в кишечнике. Ученые выяснили, что этот микроэлемент активирует биологический переключатель, запускающий восстановление тканей.\n\nЛабораторные тесты на клеточных культурах показали заметное снижение воспалительных процессов.\n\nИсточник: https://sciencedaily.com/releases/2026/12/261222065119.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+      "source_name": "ScienceDaily — Health & Medicine",
+      "published_at": "2026-12-28T19:46:21+00:00",
+      "published_local_hour": 22,
+      "format_name": "fact_story",
+      "content_hash": "c26d2caa24948287d2e8a77c842f41f4",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3780,6 +3800,12 @@
       "media_id": "18107307386455512",
       "published_at": "2026-12-28T18:57:47+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "405d290a1139e30ba038e1da": {
+      "media_id": "18005754435020600",
+      "published_at": "2026-12-28T19:46:21+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
