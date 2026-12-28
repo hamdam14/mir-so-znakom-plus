@@ -2812,6 +2812,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "379c2ae95f2d5d5c",
+      "idempotency_key": "f5c5bb186118b4054ddc6fcf",
+      "media_id": "18119994821034171",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhfZpLGm9Xa",
+      "rubric": "innovations",
+      "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+      "text": "🚀 Инновации\n\nNASA вывозит укороченную версию ракеты SLS на стартовую площадку для проверки водородных систем. Инженеры соберут малый стек, чтобы заправить баки и выявить возможные утечки перед будущей миссией Artemis III.\n\nНаземные испытания на герметичность стартуют 28 декабря.\n\nИсточник: https://space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "source_url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "source_name": "Space.com",
+      "published_at": "2026-12-28T11:31:20+00:00",
+      "published_local_hour": 14,
+      "format_name": "future_shift",
+      "content_hash": "5e8d80a8ee7fad3f6a59653722da9d9f",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3443,6 +3463,12 @@
       "media_id": "17892600021491654",
       "published_at": "2026-12-28T10:46:21+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "f5c5bb186118b4054ddc6fcf": {
+      "media_id": "18119994821034171",
+      "published_at": "2026-12-28T11:31:20+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
