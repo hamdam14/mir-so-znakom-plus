@@ -69695,6 +69695,32 @@
       "published_at": "2026-12-28T06:18:02+00:00",
       "fetched_at": "2026-12-28T06:31:09+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "71e720fc18100f96": {
+      "id": "71e720fc18100f96",
+      "source_id": "hacker_news_api",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "canonical_url": "https://status.ansible.community/",
+      "content_hash": "36ffb390d35b3e9a6f0700f52a6f8fcb",
+      "simhash": 4620756273741731163,
+      "tokens": [
+        "ansible",
+        "galaxy",
+        "down",
+        "hours",
+        "eta",
+        "recover",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T00:46:43+00:00",
+      "fetched_at": "2026-12-28T06:46:07+00:00",
+      "status": "rejected:Технический сбой сервиса, не подходит под формат позитивных и практичных новостей."
     }
   },
   "url_index": {
@@ -71597,7 +71623,8 @@
     "https://habr.com/ru/articles/1125878": "39eb007dc81e3970",
     "https://habr.com/ru/companies/psb/articles/1125374": "ede89a795d455fa2",
     "https://habr.com/ru/articles/1125770": "d62a1df3ceca8c33",
-    "https://habr.com/ru/articles/1125664": "6ed9273c9432a84e"
+    "https://habr.com/ru/articles/1125664": "6ed9273c9432a84e",
+    "https://status.ansible.community/": "71e720fc18100f96"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -73500,6 +73527,7 @@
     "395b852d65aa8b249a3ce9c2704b5057": "39eb007dc81e3970",
     "0dacc47e3f1b64ca2518d25ff2d7e7d2": "ede89a795d455fa2",
     "aefd2e4820f33ee9801d8f9dcb5f8711": "d62a1df3ceca8c33",
-    "7189ebe1809c143604ec627c42a164ba": "6ed9273c9432a84e"
+    "7189ebe1809c143604ec627c42a164ba": "6ed9273c9432a84e",
+    "36ffb390d35b3e9a6f0700f52a6f8fcb": "71e720fc18100f96"
   }
 }
