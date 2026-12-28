@@ -68868,6 +68868,54 @@
       "published_at": "2026-12-28T04:16:00+00:00",
       "fetched_at": "2026-12-28T04:31:06+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "2cf476cdbbd1235c": {
+      "id": "2cf476cdbbd1235c",
+      "source_id": "mongabay",
+      "title": "Fungi show low-cost, eco-friendly potential to boost tigernut yields",
+      "canonical_url": "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields",
+      "content_hash": "e72c618f96607115a2cb0c69c183c991",
+      "simhash": 15589286361034340772,
+      "tokens": [
+        "fungi",
+        "show",
+        "low",
+        "cost",
+        "eco",
+        "friendl",
+        "potenti",
+        "boost",
+        "tigernu",
+        "yields",
+        "there",
+        "type",
+        "soil",
+        "well",
+        "known",
+        "smallho",
+        "farmers",
+        "many",
+        "humid",
+        "parts",
+        "west",
+        "africa",
+        "like",
+        "nigeria",
+        "cameroo",
+        "really",
+        "frustra",
+        "deep",
+        "accumul",
+        "geologi",
+        "epochs",
+        "vexingl",
+        "incapab",
+        "retaini"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-28T04:37:16+00:00",
+      "fetched_at": "2026-12-28T04:46:02+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -70750,7 +70798,8 @@
     "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia": "a2557706c9ca4d67",
     "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world": "e14513b79e77aead",
     "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics": "2cc7f7ec94c898a4",
-    "https://naked-science.ru/article/biology/bat-liver-clock": "77ea957fcd3fe1db"
+    "https://naked-science.ru/article/biology/bat-liver-clock": "77ea957fcd3fe1db",
+    "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields": "2cf476cdbbd1235c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -72633,6 +72682,7 @@
     "100f4719dc77e32e8af6f0c96c951102": "a2557706c9ca4d67",
     "526784f74d24da0c822dd11ee08a3a5e": "e14513b79e77aead",
     "f2d4eb2b4b856db1894e7527388905ba": "2cc7f7ec94c898a4",
-    "3a7cb7f87e3fb54c0fe2b626931f7095": "77ea957fcd3fe1db"
+    "3a7cb7f87e3fb54c0fe2b626931f7095": "77ea957fcd3fe1db",
+    "e72c618f96607115a2cb0c69c183c991": "2cf476cdbbd1235c"
   }
 }

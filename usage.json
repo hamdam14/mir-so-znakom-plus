@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380
-    },
     "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_requests": 259,
+      "llm_cache_hits": 12,
       "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
       "threads_read_calls": 100,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-28": {
-      "quota_pauses": 0,
-      "llm_requests": 17,
-      "threads_publish_calls": 2,
-      "llm_input_tokens": 16902,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 4,
-      "llm_output_tokens": 3386
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988
+      "quota_pauses": 466
     },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_requests": 151,
+      "llm_cache_hits": 50,
       "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
       "threads_read_calls": 38,
-      "llm_output_tokens": 38160
+      "quota_pauses": 33
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "quota_pauses": 129
     },
     "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_requests": 168,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 32,
       "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
       "threads_read_calls": 239,
-      "llm_output_tokens": 32054
+      "quota_pauses": 27
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "quota_pauses": 56
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 4,
+      "llm_input_tokens": 17687,
+      "llm_output_tokens": 3601,
+      "llm_requests": 18,
+      "threads_read_calls": 8,
+      "quota_pauses": 0
     },
     "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_requests": 164,
+      "llm_cache_hits": 4,
       "threads_publish_calls": 42,
       "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
       "threads_read_calls": 287,
-      "llm_output_tokens": 32989
+      "quota_pauses": 0
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -4641,12 +4641,16 @@
     "f397cb9c00abcbbd12e08c8b8571a233": {
       "value": "[\n  {\n    \"id\": \"2cc7f7ec94c898a4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 88,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"исследование на небольшой выборке участников\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d964ca8540c8943c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"обсуждение технических энтузиастов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"77ea957fcd3fe1db\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 74,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"фундаментальное исследование на животных\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-28T04:31:10+00:00"
+    },
+    "2c437b322fc0ce20025269b530b20fc8": {
+      "value": "[\n  {\n    \"id\": \"d964ca8540c8943c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Результаты зависят от конкретных условий тестирования и дистрибутива Linux\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2cf476cdbbd1235c\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Метод пока тестируется для локальных фермерских хозяйств\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T04:46:08+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 637,
-      "estimated_minutes": 637
+      "runs": 638,
+      "estimated_minutes": 638
     }
   }
 }
