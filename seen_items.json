@@ -71200,6 +71200,80 @@
       "published_at": "2026-12-28T08:44:51+00:00",
       "fetched_at": "2026-12-28T08:46:06+00:00",
       "status": "rejected:Слишком узкоспециализированная техническая информация (репозиторий на GitHub) для широкой аудитории."
+    },
+    "5500d29beb44de96": {
+      "id": "5500d29beb44de96",
+      "source_id": "habr_ai",
+      "title": "Аутентификация и авторизация ИИ-агентов",
+      "canonical_url": "https://habr.com/ru/articles/1126018",
+      "content_hash": "a19a97c15ba24885a9644f7316157243",
+      "simhash": 8423570929885025905,
+      "tokens": [
+        "аутенти",
+        "авториз",
+        "агентов",
+        "обзор",
+        "моделей",
+        "доступа",
+        "статиче",
+        "ключей",
+        "сервисн",
+        "учёток",
+        "workloa",
+        "identit",
+        "делегир",
+        "через",
+        "oauth",
+        "token",
+        "exchang",
+        "разреше",
+        "одну",
+        "операци",
+        "rich",
+        "authori",
+        "request",
+        "разбира",
+        "совмест",
+        "права",
+        "агента",
+        "пользов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T08:59:51+00:00",
+      "fetched_at": "2026-12-28T09:01:07+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "ad0109015a49f602": {
+      "id": "ad0109015a49f602",
+      "source_id": "happy_eco_news",
+      "title": "Why Insects Matter to All Vertebrate Life, According to a New Review",
+      "canonical_url": "https://happyeconews.com/why-insects-matter-to-all-vertebrate-life",
+      "content_hash": "bf15b5163550a7e822ae6c41afa0ce48",
+      "simhash": 14276412840740155508,
+      "tokens": [
+        "insects",
+        "matter",
+        "vertebr",
+        "life",
+        "accordi",
+        "review",
+        "happy",
+        "eco",
+        "explain",
+        "food",
+        "shelter",
+        "medicin",
+        "breedin",
+        "cues",
+        "insect",
+        "numbers",
+        "fall",
+        "post"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "fetched_at": "2026-12-28T09:01:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -73139,7 +73213,9 @@
     "https://habr.com/ru/articles/1125982": "a8d4f2e28f6228e1",
     "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia": "68788490a1b5747b",
     "https://habr.com/ru/companies/bothub/articles/1125884": "e67aa80e009bccab",
-    "https://github.com/trymirai/uzu": "05b874444b473ebd"
+    "https://github.com/trymirai/uzu": "05b874444b473ebd",
+    "https://habr.com/ru/articles/1126018": "5500d29beb44de96",
+    "https://happyeconews.com/why-insects-matter-to-all-vertebrate-life": "ad0109015a49f602"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -75079,6 +75155,8 @@
     "e748a564b941175a140f3a7c74c0ce78": "a8d4f2e28f6228e1",
     "bbe53afdf6ba742df008901c20d483b4": "68788490a1b5747b",
     "a7bcd04f9c382a982f3f6a6c698a4777": "e67aa80e009bccab",
-    "fe5584e31b1bb04178b46623e8db2575": "05b874444b473ebd"
+    "fe5584e31b1bb04178b46623e8db2575": "05b874444b473ebd",
+    "a19a97c15ba24885a9644f7316157243": "5500d29beb44de96",
+    "bf15b5163550a7e822ae6c41afa0ce48": "ad0109015a49f602"
   }
 }

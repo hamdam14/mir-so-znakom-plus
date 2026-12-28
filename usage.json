@@ -1,76 +1,76 @@
 {
   "daily": {
     "2026-12-25": {
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
       "llm_requests": 180,
-      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
       "quota_pauses": 56,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45
     },
     "2026-12-28": {
-      "threads_publish_calls": 14,
-      "threads_read_calls": 31,
-      "llm_cache_hits": 0,
-      "llm_requests": 57,
-      "llm_output_tokens": 13720,
+      "llm_requests": 60,
+      "llm_input_tokens": 69815,
       "quota_pauses": 0,
-      "llm_input_tokens": 66804
+      "llm_output_tokens": 14221,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 33,
+      "threads_publish_calls": 14
     },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
       "llm_requests": 151,
-      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
       "quota_pauses": 33,
-      "llm_input_tokens": 201798
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26
     }
   },
   "llm_cache": {
@@ -4801,12 +4801,24 @@
     "5dd077aa74ebe513bb21c2176c4843b0": {
       "value": "[\n  {\n    \"id\": \"e67aa80e009bccab\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективная статья-мнение, а не новость о значимом технологическом достижении.\"\n  },\n  {\n    \"id\": \"05b874444b473ebd\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная техническая информация (репозиторий на GitHub) для широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-28T08:46:10+00:00"
+    },
+    "9f8613f0e7c5c2499a4c0b84374e9538": {
+      "value": "[\n  {\n    \"id\": \"ad0109015a49f602\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5500d29beb44de96\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Технический материал для специалистов\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T09:01:13+00:00"
+    },
+    "2300a2439c621367f5d1f38224aae42f": {
+      "value": "{\"text\": \"Вышел разбор моделей безопасности и авторизации для ИИ-агентов. В фокусе — переход от статических ключей к динамическому делегированию прав через OAuth 2.0 Token Exchange и Rich Authorization Requests.\\n\\nМатериал детально описывает, как разграничивать права пользователя и самого агента при работе с субагентами и протоколом MCP. Статья ориентирована на практикующих архитекторов.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Материал слишком узкий и технический, оценка ниже порога 8\"}",
+      "cached_at": "2026-12-28T09:01:16+00:00"
+    },
+    "542d4b3f4f782be8d926281bbe542deb": {
+      "value": "{\"text\": \"Вышел новый научный обзор, доказывающий критическую важность насекомых для всех позвоночных животных.\\n\\nИсследование систематизирует данные о том, как насекомые служат базой питания, основой экосистем и источником природных лекарств.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Это чисто теоретический научный обзор о проблеме сокращения численности насекомых, здесь нет конкретного позитивного результата, спасения или успешного решения проблемы.\"}",
+      "cached_at": "2026-12-28T09:01:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 655,
-      "estimated_minutes": 655
+      "runs": 656,
+      "estimated_minutes": 656
     }
   }
 }
