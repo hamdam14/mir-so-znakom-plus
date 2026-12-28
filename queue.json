@@ -5399,6 +5399,36 @@
       "event_date": "2026-12-27",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "74381c4dc42e30b9",
+      "idempotency_key": "7e8b658fe6ddaeb7e6ebafd0",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nКоманда Telegram представила модель TinyASR для распознавания русской речи и выложила её в открытый доступ вместе с весами.\n\nВ тестах на процессоре новинка обошла Whisper и GigaAM на коротких записях, однако на полуторачасовой планёрке результаты изменились после подключения видеокарт.\n\nИсточник: https://habr.com/ru/articles/1125866",
+      "source_url": "https://habr.com/ru/articles/1125866/?utm_campaign=1125866&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "2ad73d8eb94f0425",
+      "title": "TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке",
+      "quality_score": 86.7,
+      "significance_score": 70.1,
+      "interest_score": 77.8,
+      "format_name": "workflow_change",
+      "created_at": "2026-12-28T00:01:19+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "a3467f012cff1761cc444c39395677e6",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-27",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }

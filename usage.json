@@ -1,66 +1,75 @@
 {
   "daily": {
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27
-    },
     "2026-12-27": {
-      "threads_publish_calls": 42,
       "llm_cache_hits": 4,
       "threads_read_calls": 287,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
       "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "quota_pauses": 0
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 3417,
+      "threads_read_calls": 0,
+      "threads_publish_calls": 0,
+      "llm_output_tokens": 414,
+      "llm_cache_hits": 0,
+      "llm_requests": 3,
       "quota_pauses": 0
     },
     "2026-12-22": {
-      "threads_publish_calls": 28,
       "llm_cache_hits": 274,
       "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
       "quota_pauses": 0
     },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "quota_pauses": 466
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "quota_pauses": 129
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "quota_pauses": 27
+    },
     "2026-12-21": {
-      "threads_publish_calls": 14,
       "llm_cache_hits": 50,
       "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
       "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
       "quota_pauses": 33
     },
     "2026-12-25": {
-      "threads_publish_calls": 45,
       "llm_cache_hits": 6,
       "threads_read_calls": 285,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
       "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
       "quota_pauses": 56
     }
   },
@@ -4564,12 +4573,24 @@
     "26f1938682a0ffcac17f3597c611f5c0": {
       "value": "[\n  {\n    \"id\": \"cc67d9f6d790b423\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о гибели людей, катастрофе и разливе нефти противоречит концепции позитивного медиа.\"\n  }\n]",
       "cached_at": "2026-12-27T23:46:10+00:00"
+    },
+    "e3097469128ec56fa654f9e54119cfc0": {
+      "value": "[\n  {\n    \"id\": \"2ad73d8eb94f0425\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T00:01:15+00:00"
+    },
+    "13a2d45f9de3eacd727682bbade02e21": {
+      "value": "{\"text\": \"Модель TinyASR от Telegram протестировали в распознавании русской речи на процессоре и сравнили с Whisper и GigaAM на видеокартах. На коротких записях новинка обошла конкурентов по скорости, но на длинной планёрке результаты изменились.\\n\\nИсходный код и веса модели опубликованы в открытом доступе для разработчиков.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T00:01:17+00:00"
+    },
+    "80855da9b6c96ccc758ec8e26ded2d33": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Команда Telegram представила модель TinyASR для распознавания русской речи и выложила её в открытый доступ вместе с весами.\\n\\nВ тестах на процессоре новинка обошла Whisper и GigaAM на коротких записях, однако на полуторачасовой планёрке результаты изменились после подключения видеокарт.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T00:01:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 618,
-      "estimated_minutes": 618
+      "runs": 619,
+      "estimated_minutes": 619
     }
   }
 }

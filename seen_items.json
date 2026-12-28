@@ -68303,6 +68303,54 @@
       "published_at": "2026-12-27T12:00:00+00:00",
       "fetched_at": "2026-12-27T23:46:07+00:00",
       "status": "rejected:Новость о гибели людей, катастрофе и разливе нефти противоречит концепции позитивного медиа."
+    },
+    "2ad73d8eb94f0425": {
+      "id": "2ad73d8eb94f0425",
+      "source_id": "habr_ai",
+      "title": "TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке",
+      "canonical_url": "https://habr.com/ru/articles/1125866",
+      "content_hash": "a3467f012cff1761cc444c39395677e6",
+      "simhash": 12106037128455112793,
+      "tokens": [
+        "tinyasr",
+        "telegra",
+        "против",
+        "whisper",
+        "gigaam",
+        "тест",
+        "015",
+        "русских",
+        "записях",
+        "одной",
+        "планёрк",
+        "сможет",
+        "крошечн",
+        "модель",
+        "обогнат",
+        "если",
+        "оставит",
+        "только",
+        "процесс",
+        "соперни",
+        "дать",
+        "видеока",
+        "775",
+        "коротки",
+        "справил",
+        "быстрее",
+        "обеих",
+        "моделей",
+        "дали",
+        "одну",
+        "длинную",
+        "порядок",
+        "финише",
+        "поменял"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T23:57:13+00:00",
+      "fetched_at": "2026-12-28T00:01:10+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -70172,7 +70220,8 @@
     "https://github.com/OskarGroth/ZeroKit": "a90d0c409de49377",
     "https://goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas": "c821c8172f67e59b",
     "https://github.com/paulrobello/parllama": "487c9636ced21514",
-    "https://news.un.org/feed/view/en/story/2026/12/1169077": "cc67d9f6d790b423"
+    "https://news.un.org/feed/view/en/story/2026/12/1169077": "cc67d9f6d790b423",
+    "https://habr.com/ru/articles/1125866": "2ad73d8eb94f0425"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -72042,6 +72091,7 @@
     "47e5dac970b70035d7c4c5d2f2f96e56": "a90d0c409de49377",
     "4817193a63260eddad4d557c8be9f822": "c821c8172f67e59b",
     "c8239025ac87d49fdeb21162c139dab9": "487c9636ced21514",
-    "aca840a7ddde2ecbd19b95aa3898a1f6": "cc67d9f6d790b423"
+    "aca840a7ddde2ecbd19b95aa3898a1f6": "cc67d9f6d790b423",
+    "a3467f012cff1761cc444c39395677e6": "2ad73d8eb94f0425"
   }
 }
