@@ -78041,6 +78041,57 @@
       "published_at": "2026-12-28T08:55:00+00:00",
       "fetched_at": "2026-12-28T21:01:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "a068fd6653d1a36b": {
+      "id": "a068fd6653d1a36b",
+      "source_id": "ars_science",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "canonical_url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
+      "content_hash": "bfc5c011b24e4ee5eb8408f02f39a42c",
+      "simhash": 7405519908471485781,
+      "tokens": [
+        "trump",
+        "attempt",
+        "prop",
+        "coal",
+        "aren",
+        "working",
+        "down",
+        "year",
+        "ago",
+        "wind",
+        "solar",
+        "still",
+        "expandi"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-28T21:06:04+00:00",
+      "fetched_at": "2026-12-28T21:16:04+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "84f82568d4c4266c": {
+      "id": "84f82568d4c4266c",
+      "source_id": "hacker_news_api",
+      "title": "What will enter the public domain in 2027?",
+      "canonical_url": "https://publicdomainreview.org/features/entering-the-public-domain/2027",
+      "content_hash": "fbc33390b03e5963e3b151aaaccd0794",
+      "simhash": 9953958369876792322,
+      "tokens": [
+        "enter",
+        "public",
+        "domain",
+        "2027",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T19:39:32+00:00",
+      "fetched_at": "2026-12-28T21:16:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -80157,7 +80208,9 @@
     "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan": "0680ea174dd24600",
     "https://medicalxpress.com/news/2026-12-prostate-cancer-mri-biopsy-stockholm.html": "9bc638fa252f1348",
     "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": "3ab6ce41de290545",
-    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": "1470ba68869dd8d6"
+    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": "1470ba68869dd8d6",
+    "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working": "a068fd6653d1a36b",
+    "https://publicdomainreview.org/features/entering-the-public-domain/2027": "84f82568d4c4266c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -82274,6 +82327,8 @@
     "67009162e36945d1a933b8a475b2082f": "0680ea174dd24600",
     "71de6159ad9fbf92b834bb75612292f7": "9bc638fa252f1348",
     "86b4062cad4d9588336f35724730a9ee": "3ab6ce41de290545",
-    "cd9fc53db2b84631e7c7af39267174dd": "1470ba68869dd8d6"
+    "cd9fc53db2b84631e7c7af39267174dd": "1470ba68869dd8d6",
+    "bfc5c011b24e4ee5eb8408f02f39a42c": "a068fd6653d1a36b",
+    "fbc33390b03e5963e3b151aaaccd0794": "84f82568d4c4266c"
   }
 }
