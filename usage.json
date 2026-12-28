@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380
-    },
     "2026-12-25": {
+      "threads_publish_calls": 45,
       "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
       "quota_pauses": 56,
       "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180
     },
     "2026-12-28": {
-      "llm_input_tokens": 161868,
-      "llm_requests": 129,
-      "threads_read_calls": 181,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 164772,
       "quota_pauses": 0,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 35554
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
+      "threads_read_calls": 181,
+      "llm_output_tokens": 36736,
+      "llm_requests": 131
     },
     "2026-12-27": {
+      "threads_publish_calls": 42,
       "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
       "quota_pauses": 0,
       "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164
     },
     "2026-12-21": {
+      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
       "quota_pauses": 33,
       "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -5089,12 +5089,20 @@
     "32df0b7d8a40e23b79b99e7d2eb9ed33": {
       "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Астрономическое исследование на основе данных телескопа Джеймса Уэбба\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"532f77f2c25e9ffe\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это итоговая дайджест-подборка за год, а не отдельная новость о прорыве или событии\"\n  },\n  {\n    \"id\": \"7b9b1378062b0680\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c46fb1a984b8f710\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная техническая заметка/кейс по разработке, не подходит для широкой аудитории Threads\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"69a7375c52fd4dea\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о киберинциденте и сбое у издателя несет негативный оттенок и не подходит под концепцию позитивного медиа\"\n  }\n]",
       "cached_at": "2026-12-28T15:31:12+00:00"
+    },
+    "836e1800e08254c815b5875560e08900": {
+      "value": "[\n  {\n    \"id\": \"ed2ff176e05f5c83\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"493985abea66c578\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная бюрократическая новость о внутренних процессах оценки данных.\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7b9b1378062b0680\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"393ea9bff673d6c6\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Корпоративные планы и спекуляции вокруг финансового состояния компании, мало реальных инноваций для широкой аудитории.\"\n  },\n  {\n    \"id\": \"770db9992325e97d\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a978639e653b3a72\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка и ретроспектива старых новостей за год, а не свежий факт.\"\n  },\n  {\n    \"id\": \"8da559456894c71e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока концепт/тизер будущей модели\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0c21c63c66b0977a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычный технический релиз репозитория на GitHub без прорывного инфоповода для широкого читателя.\"\n  }\n]",
+      "cached_at": "2026-12-28T15:46:23+00:00"
+    },
+    "ddff3818690e3b5c43e3ffbb0b9501d6": {
+      "value": "{\"text\": \"Раньше психологи долго спорили, в каком возрасте мышление детей становится взрослым. Теперь эксперимент с угадыванием шагов звезды на экране показал точный рубеж.\\n\\nК семи годам дети начинают прогнозировать сложные паттерны так же системно, как и взрослые, опираясь на логику, а не на интуицию.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное психологическое исследование без конкретного позитивного результата (спасение, улучшение жизни и т.д.), не подходит для рубрики хороших новостей.\"}",
+      "cached_at": "2026-12-28T15:46:26+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 682,
-      "estimated_minutes": 682
+      "runs": 683,
+      "estimated_minutes": 683
     }
   }
 }
