@@ -72357,6 +72357,28 @@
       "published_at": "2026-12-28T10:19:58+00:00",
       "fetched_at": "2026-12-28T10:31:08+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "80836225ae7383e2": {
+      "id": "80836225ae7383e2",
+      "source_id": "hacker_news_api",
+      "title": "US Has Attacked Cuba",
+      "canonical_url": "https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "content_hash": "fdd33af38b0f902f28edd9683e96ff32",
+      "simhash": 730943568948532234,
+      "tokens": [
+        "attacke",
+        "cuba",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "168",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T09:09:05+00:00",
+      "fetched_at": "2026-12-28T10:46:09+00:00",
+      "status": "rejected:Политический негатив, военная тематика"
     }
   },
   "url_index": {
@@ -74323,7 +74345,8 @@
     "https://technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer": "7d77b62338ca843f",
     "https://habr.com/ru/specials/1125200": "f18deb1a1d09a1c5",
     "https://fastcompany.com/91661647/everything-you-need-to-build-your-personal-brand-starting-now": "21b7fa004de8d757",
-    "https://naked-science.ru/article/biology/smena-pola-vymiraniya": "b8988ec65ed01ec5"
+    "https://naked-science.ru/article/biology/smena-pola-vymiraniya": "b8988ec65ed01ec5",
+    "https://nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military": "80836225ae7383e2"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -76290,6 +76313,7 @@
     "2a9716c2269af1929ea741546de89aa1": "7d77b62338ca843f",
     "7b5c7a33f5d8a0642e636b324081d9ca": "f18deb1a1d09a1c5",
     "38b4c962e4ea855316976ed251ef7068": "21b7fa004de8d757",
-    "faa3e58bb71af4f98af376cf13ef16ae": "b8988ec65ed01ec5"
+    "faa3e58bb71af4f98af376cf13ef16ae": "b8988ec65ed01ec5",
+    "fdd33af38b0f902f28edd9683e96ff32": "80836225ae7383e2"
   }
 }

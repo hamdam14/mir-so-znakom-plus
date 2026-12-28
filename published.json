@@ -2792,6 +2792,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "9c1cdd1b09ea8b3d",
+      "idempotency_key": "da3993346acc0ee27fb89c09",
+      "media_id": "17892600021491654",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhfUfrTHEgu",
+      "rubric": "ai_news",
+      "title": "Open-source проект mixelpixx/KiCAD-MCP-Server: KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to dire",
+      "text": "🤖 Новости ИИ\n\nВышел open-source проект KiCAD MCP Server. Это мост по протоколу MCP, который позволяет языковым моделям вроде Claude напрямую управлять средой проектирования плат KiCAD.\n\nИнструмент дает возможность нейросетям собирать электронные схемы и разводить печатные платы по текстовому запросу. Проект опубликован на GitHub под лицензией MIT.\n\nИсточник: https://github.com/mixelpixx/KiCAD-MCP-Server",
+      "source_url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-28T10:46:21+00:00",
+      "published_local_hour": 13,
+      "format_name": "workflow_change",
+      "content_hash": "7a1dad39b49f0fb74ffd940e0935ee9e",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3417,6 +3437,12 @@
       "media_id": "18035020079730804",
       "published_at": "2026-12-28T10:02:16+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "da3993346acc0ee27fb89c09": {
+      "media_id": "17892600021491654",
+      "published_at": "2026-12-28T10:46:21+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
