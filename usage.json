@@ -1,76 +1,76 @@
 {
   "daily": {
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33
+    },
     "2026-12-27": {
       "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
       "llm_cache_hits": 4,
-      "threads_read_calls": 287
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0
     },
     "2026-12-26": {
       "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
       "llm_cache_hits": 0,
-      "threads_read_calls": 239
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27
     },
     "2026-12-24": {
       "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
       "llm_cache_hits": 0,
-      "threads_read_calls": 177
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466
     },
     "2026-12-28": {
-      "llm_requests": 161,
-      "quota_pauses": 0,
-      "llm_output_tokens": 46085,
-      "llm_input_tokens": 206857,
-      "threads_publish_calls": 38,
+      "llm_requests": 164,
       "llm_cache_hits": 0,
-      "threads_read_calls": 194
+      "llm_input_tokens": 211477,
+      "threads_read_calls": 194,
+      "threads_publish_calls": 38,
+      "llm_output_tokens": 47215,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56
     }
   },
   "llm_cache": {
@@ -5217,12 +5217,24 @@
     "4d84bc4be2da51f1aa3726eec5be9527": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел новый open-source инструмент для оптимизации конвейеров обработки данных перед передачей в нейросети. Программа анализирует задачи и пропускает лишние шаги вроде повторной нарезки видео или транскрипции аудио, экономя вычислительные ресурсы.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T17:31:28+00:00"
+    },
+    "c27b6a57f7579af6384d063c718355c4": {
+      "value": "[\n  {\n    \"id\": \"ed2ff176e05f5c83\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2c49b82548f03d37\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока только лабораторные исследования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"71023c30d74ceffb\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"лабораторный прототип\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"add244472e521b45\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слухи и шпионские фото, отсутствие официальных данных\"\n  },\n  {\n    \"id\": \"7b9b1378062b0680\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"21520a508ef82a95\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"фундаментальное исследование\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T17:46:28+00:00"
+    },
+    "d16e6d076d54b6bb7a8c827073081d08": {
+      "value": "{\n  \"text\": \"Ученые нашли способ сделать терапию рака безопаснее. Исследователи из Калифорнийского университета обнаружили, что модифицированные клетки CAR-NKT умеют распознавать и устранять гиперактивные иммунные клетки, вызывающие опасные воспалительные реакции.\\n\\nЭтот механизм предотвращает серьезные осложнения, сохраняя эффективность лечения. Результаты опубликованы в Nature Progress Oncology.\",\n  \"format\": \"fact_story\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-28T17:46:39+00:00"
+    },
+    "75cfe209232bfa0b33b8cd1346b5e149": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Ученые открыли естественный защитный механизм у клеток CAR-NKT, применяемых в иммунотерапии рака.\\n\\nИсследователи из Калифорнийского университета выяснили, что такие клетки способны распознавать и уничтожать гиперактивные макрофаги, провоцирующие опасные воспаления. Это позволяет предотвратить тяжелые осложнения лечения.\\n\\nРезультаты опубликованы в Nature Progress Oncology.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:46:45+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 690,
-      "estimated_minutes": 690
+      "runs": 691,
+      "estimated_minutes": 691
     }
   }
 }
