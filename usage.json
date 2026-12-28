@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "quota_pauses": 0
-    },
     "2026-12-23": {
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
       "threads_read_calls": 100,
-      "quota_pauses": 466
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "quota_pauses": 33
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "quota_pauses": 56
-    },
-    "2026-12-28": {
-      "llm_requests": 111,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 135886,
-      "llm_output_tokens": 28475,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 61,
-      "quota_pauses": 0
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "quota_pauses": 0
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12
     },
     "2026-12-26": {
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
       "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
       "threads_read_calls": 239,
-      "quota_pauses": 27
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 145833,
+      "threads_publish_calls": 28,
+      "llm_requests": 118,
+      "threads_read_calls": 61,
+      "quota_pauses": 0,
+      "llm_output_tokens": 30086,
+      "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6
     },
     "2026-12-24": {
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
       "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
       "threads_read_calls": 177,
-      "quota_pauses": 129
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274
     }
   },
   "llm_cache": {
@@ -5017,12 +5017,40 @@
     "90a6fdbcd6b0b681e84ad0f7e2ed875e": {
       "value": "[\n  {\n    \"id\": \"28461e4f5d6d3b06\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока строится прототип, первый полёт запланирован на 2027 год.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2857a3d15d37f4d8\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о вырубке лесов и критике брендов относится к экологическому негативу.\"\n  },\n  {\n    \"id\": \"bb82b59d4daf14eb\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личные размышления автора, художественный отрывок книги, а не новость об ИИ.\"\n  },\n  {\n    \"id\": \"69ddf5eaeac49c8a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзорный развлекательный пост, не привязанный к конкретному научному или технологическому прорыву.\"\n  }\n]",
       "cached_at": "2026-12-28T13:46:13+00:00"
+    },
+    "1dd62329f1d365376441e1ac477e861e": {
+      "value": "[\n  {\n    \"id\": \"7b9b1378062b0680\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"55f09f6b03b5c51a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 78,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"предсерийный прототип\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"83826df0de66457a\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7b19ef6d990fcb9d\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 78,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d5d140c53db7fd20\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"подборка художественных фильмов, не новость науки или технологий\"\n  },\n  {\n    \"id\": \"febe0b15df5ca653\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 76,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"open-source проект\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T14:01:36+00:00"
+    },
+    "15bb3c3aee912515904478733b3f195a": {
+      "value": "{\"text\": \"Ученые выяснили, каких именно питательных веществ не хватало пчелам для выживания в условиях сокращения диких цветов. Разработанная специалистами новая минеральная добавка помогла увеличить численность и выживаемость пчелиных семей в пятнадцать раз.\\n\\nПервые масштабные полевые тесты показали, что подкормка полностью восстанавливает ослабленные колонии насекомых уже за один сезон.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T14:01:37+00:00"
+    },
+    "9fe6dc0502aad2b2e063a802a39cb7d0": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Ученые определили ключевые питательные вещества, которых не хватает пчелам в условиях сокращения диких цветов. Новая минеральная добавка помогла увеличить численность и выживаемость семей в пятнадцать раз.\\n\\nМасштабные полевые тесты показали, что подкормка восстанавливает ослабленные колонии насекомых за один сезон.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T14:01:40+00:00"
+    },
+    "0e8199e5e5d98dc9e5df6c814e65ef40": {
+      "value": "{\"text\": \"Вышел локальный движок для запуска языковых моделей oy-ai/konyok, написанный на Rust специально под чипы Apple Silicon. Проект работает с форматом GGUF и поддерживает непрерывный батчинг.\\n\\nНа тестах при 64 параллельных запросах инструмент демонстрирует скорость выше llama.cpp более чем в два раза. Код доступен на GitHub под лицензией Apache-2.0.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T14:02:19+00:00"
+    },
+    "a855d0a0165733e3741d36690d279410": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел локальный движок для запуска языковых моделей oy-ai/konyok, написанный на Rust специально под чипы Apple Silicon. Инструмент поддерживает формат GGUF и непрерывный батчинг.\\n\\nНа тестах при 64 параллельных запросах движок демонстрирует скорость выше llama.cpp более чем в два раза. Код открыт на GitHub под лицензией Apache-2.0.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T14:02:20+00:00"
+    },
+    "a11269e2c2772755f153c2b30a2b409a": {
+      "value": "{\"text\": \"Женщины-фермеры в индийских Гималаях начали выращивать редкие лекарственные травы, исчезающие в дикой природе.\\n\\nВ штате Уттаракханд местные жители культивируют виды вроде кутки, восстанавливая высокогорную экосистему и сохраняя популяцию уязвимых растений на высоте от двух тысяч метров.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T14:02:26+00:00"
+    },
+    "2853a93cf577636777df3a6bfe4408ad": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-28\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"Женщины-фермеры в индийских Гималаях начали выращивать редкие лекарственные травы, исчезающие в дикой природе.\\n\\nВ штате Уттаракханд местные жители культивируют виды вроде кутки на высоте от двух тысяч метров, восстанавливая уязвимую экосистему.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-28T14:02:38+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 675,
-      "estimated_minutes": 675
+      "runs": 676,
+      "estimated_minutes": 676
     }
   }
 }
