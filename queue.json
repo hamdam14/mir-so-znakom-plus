@@ -5489,6 +5489,36 @@
       "event_date": "2026-12-28",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "342b05e203b694e4",
+      "idempotency_key": "91daa5d2a0f4676f25840be6",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nКитайские вузы начали массово исключать гуманитарные специальности, включая иностранные языки и дизайн, перестраивая учебные планы под запросы индустрии искусственного интеллекта. Министерство образования страны перераспределяет бюджеты в пользу программ, отвечающих национальным стратегическим задачам.\n\nИзменения затронули тысячи университетских направлений.\n\nИсточник: https://habr.com/ru/articles/1125888",
+      "source_url": "https://habr.com/ru/articles/1125888/?utm_campaign=1125888&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "5ce832ceeaf76340",
+      "title": "Китай исключит тысячи специальностей в вузах ради ИИ",
+      "quality_score": 90.0,
+      "significance_score": 70.1,
+      "interest_score": 81.3,
+      "format_name": "practical_takeaway",
+      "created_at": "2026-12-28T05:46:13+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "c1fd308c9682d9c2e737862aed2ab516",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-28",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
