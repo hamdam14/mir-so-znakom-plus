@@ -75118,6 +75118,101 @@
       "published_at": "2026-12-28T14:38:00+00:00",
       "fetched_at": "2026-12-28T14:46:18+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "0614420bd75c95a2": {
+      "id": "0614420bd75c95a2",
+      "source_id": "cleantechnica",
+      "title": "New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test",
+      "canonical_url": "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance",
+      "content_hash": "bb6c39d1cddebfe26f11289d9c42a172",
+      "simhash": 5281579481305410083,
+      "tokens": [
+        "england",
+        "day",
+        "freeze",
+        "put",
+        "grid",
+        "flexibi",
+        "enduran",
+        "test",
+        "cold",
+        "spell",
+        "shows",
+        "reliabi",
+        "depends",
+        "energy",
+        "invento",
+        "repleni",
+        "dependa",
+        "reserve",
+        "alongsi",
+        "fast",
+        "post",
+        "appeare",
+        "cleante"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-28T14:46:24+00:00",
+      "fetched_at": "2026-12-28T15:01:08+00:00",
+      "status": "rejected:Слишком узкая региональная тема энергосистемы"
+    },
+    "a51b2412666109c9": {
+      "id": "a51b2412666109c9",
+      "source_id": "electrek_ev",
+      "title": "Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
+      "canonical_url": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions",
+      "content_hash": "43f3df37ba36fd384b8484c8bc9763c4",
+      "simhash": 17990025666433537941,
+      "tokens": [
+        "elon",
+        "musk",
+        "2026",
+        "scoreca",
+        "tesla",
+        "predict",
+        "came",
+        "true",
+        "ending",
+        "hit",
+        "rate",
+        "his",
+        "scored",
+        "claims",
+        "made",
+        "last",
+        "two",
+        "years",
+        "deadlin",
+        "decembe",
+        "earlier",
+        "seven",
+        "only",
+        "2025",
+        "everyth"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-28T15:00:05+00:00",
+      "fetched_at": "2026-12-28T15:01:10+00:00",
+      "status": "rejected:Негативный или скептический уклон в отношении прогнозов"
+    },
+    "68d043474fb6f542": {
+      "id": "68d043474fb6f542",
+      "source_id": "nplus1",
+      "title": "Зоологи подтвердили избирательность улиток-коллекционеров",
+      "canonical_url": "https://nplus1.ru/news/2026/12/28/onustus-caribaeus",
+      "content_hash": "f3e0ae08b92df5cd872aeefb0024fb77",
+      "simhash": 6012630503135085622,
+      "tokens": [
+        "зоологи",
+        "подтвер",
+        "избират",
+        "улиток",
+        "коллекц"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-28T14:38:00+00:00",
+      "fetched_at": "2026-12-28T15:01:08+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -77155,7 +77250,10 @@
     "https://habr.com/ru/articles/1126254": "b34e3bc8b9c91143",
     "https://somebodygpt.com/": "acfa254a981cf29b",
     "https://habr.com/ru/companies/agima/articles/1126250": "7c8510df8a1f918e",
-    "https://habr.com/ru/articles/1126256": "f1ef335ff54359c9"
+    "https://habr.com/ru/articles/1126256": "f1ef335ff54359c9",
+    "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance": "0614420bd75c95a2",
+    "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions": "a51b2412666109c9",
+    "https://nplus1.ru/news/2026/12/28/onustus-caribaeus": "68d043474fb6f542"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -79193,6 +79291,9 @@
     "92220f10d4995d026cfdbac76ab683d4": "b34e3bc8b9c91143",
     "820adbc963f4fe2b2a169629cb9863ee": "acfa254a981cf29b",
     "3c9c573a51c99b7f2397785dce4d236b": "7c8510df8a1f918e",
-    "375b483ad7c867947bd3d0790243818d": "f1ef335ff54359c9"
+    "375b483ad7c867947bd3d0790243818d": "f1ef335ff54359c9",
+    "bb6c39d1cddebfe26f11289d9c42a172": "0614420bd75c95a2",
+    "43f3df37ba36fd384b8484c8bc9763c4": "a51b2412666109c9",
+    "f3e0ae08b92df5cd872aeefb0024fb77": "68d043474fb6f542"
   }
 }
