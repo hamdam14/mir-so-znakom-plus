@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14
-    },
-    "2026-12-28": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 5532,
-      "llm_requests": 27,
-      "llm_input_tokens": 27459,
-      "threads_read_calls": 11,
-      "threads_publish_calls": 6
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42
-    },
     "2026-12-27": {
       "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
       "llm_cache_hits": 4,
       "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
       "threads_read_calls": 287,
-      "threads_publish_calls": 42
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26
+      "llm_input_tokens": 184652
     },
     "2026-12-26": {
       "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
       "llm_cache_hits": 0,
       "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
       "threads_read_calls": 239,
-      "threads_publish_calls": 32
+      "llm_input_tokens": 196063
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-28": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 6,
+      "llm_requests": 28,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 5874,
+      "threads_read_calls": 11,
+      "llm_input_tokens": 28452
     }
   },
   "llm_cache": {
@@ -4681,12 +4681,16 @@
     "f82541052531478a1df31c50ff6eaef1": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Китайские вузы начали массово исключать гуманитарные специальности, включая иностранные языки и дизайн, перестраивая учебные планы под запросы индустрии искусственного интеллекта. Министерство образования страны перераспределяет бюджеты в пользу программ, отвечающих национальным стратегическим задачам.\\n\\nИзменения затронули тысячи университетских направлений.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T05:46:13+00:00"
+    },
+    "20b1044d2495cd98aea85f0228d62294": {
+      "value": "[\n  {\n    \"id\": \"c11dcf6ff387ade9\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Инструкция по удалению личных данных — это полезный гайд, но формат не подходит под основные рубрики позитивного и технологического медиа.\"\n  },\n  {\n    \"id\": \"ba2cf03cc575aed7\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личный негативный опыт и токсичные отношения не соответствуют формату позитивного медиа.\"\n  },\n  {\n    \"id\": \"9ed90b08fbf8fe65\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактное обсуждение без конкретного технологического инфоповода или научного открытия.\"\n  }\n]",
+      "cached_at": "2026-12-28T06:01:27+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 642,
-      "estimated_minutes": 642
+      "runs": 643,
+      "estimated_minutes": 643
     }
   }
 }
