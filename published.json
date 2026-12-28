@@ -2752,6 +2752,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "88607271de09fd14",
+      "idempotency_key": "342642cc2166977c0703f6e7",
+      "media_id": "18050421476833229",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhfBoMEFvQy",
+      "rubric": "business_idea",
+      "title": "Интеграция ИИ в legacy-системы",
+      "text": "💡 Бизнес-идея дня\n\nВыход официальных ИИ-компонентов для экосистемы Symfony открывает нишу для интеграции нейросетей в корпоративные веб-проекты на PHP.\n\nБизнес-модель: создание микроагентства по внедрению готовых ИИ-модулей в легаси-код. Целевая аудитория — средний e-commerce и компании с кастомными CRM.\n\nДоход формируется за счет проектной разработки и ежемесячной техподдержки.\n\nИсточник: https://github.com/symfony/ai",
+      "source_url": "https://github.com/symfony/ai",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-28T08:01:34+00:00",
+      "published_local_hour": 11,
+      "format_name": "trend_hypothesis",
+      "content_hash": "0824c1dc545b881d72e06857dce34250",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3365,6 +3385,12 @@
       "media_id": "18133855201914306",
       "published_at": "2026-12-28T07:01:34+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "342642cc2166977c0703f6e7": {
+      "media_id": "18050421476833229",
+      "published_at": "2026-12-28T08:01:34+00:00",
+      "rubric": "business_idea",
       "dry_run": false
     }
   }

@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 48736,
-      "threads_publish_calls": 12,
-      "quota_pauses": 0,
-      "llm_requests": 44,
-      "llm_output_tokens": 9956,
-      "threads_read_calls": 25,
-      "llm_cache_hits": 0
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6
-    },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
       "quota_pauses": 0,
       "llm_requests": 81,
       "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
       "threads_read_calls": 85,
-      "llm_cache_hits": 274
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275
     },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
       "quota_pauses": 33,
       "llm_requests": 151,
       "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
       "threads_read_calls": 38,
-      "llm_cache_hits": 50
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798
     },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
       "quota_pauses": 129,
       "llm_requests": 180,
       "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
       "threads_read_calls": 177,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310
     },
     "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
       "quota_pauses": 0,
       "llm_requests": 164,
       "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
       "threads_read_calls": 287,
-      "llm_cache_hits": 4
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-28": {
+      "quota_pauses": 0,
+      "llm_requests": 49,
+      "llm_output_tokens": 11332,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 29,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 55915
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685
     }
   },
   "llm_cache": {
@@ -4749,12 +4749,32 @@
     "7ef093ab7d28ecc004bf97cb8e4da383": {
       "value": "[\n  {\n    \"id\": \"ab2d755e867f896a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это анонс подкаста и реклама стороннего контента, а не самостоятельная новость.\"\n  },\n  {\n    \"id\": \"eab950abb9d646bd\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 15,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это обсуждение на форуме (дискуссия), не содержащее конкретного научного или технологического прорыва.\"\n  },\n  {\n    \"id\": \"6ddf580b9f77fed7\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это учебное пособие / руководство для начинающих, а не прорывная новость.\"\n  },\n  {\n    \"id\": \"a8b5817027b49a48\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это агрегатор/подборка научных статей за неделю, а не отдельный новостной факт.\"\n  },\n  {\n    \"id\": \"05b874444b473ebd\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект находится на стадии открытого репозитория на GitHub.\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-28T07:46:13+00:00"
+    },
+    "6640053025e4ebdff13614b70af801ee": {
+      "value": "[\n  {\n    \"id\": \"c1f9dffaa5d85593\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"74bcdcfbe1642e42\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6f69606fc59be909\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"230c397e6344c603\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективная колонкая-рассуждение, а не конкретная технологическая новость или прорыв.\"\n  },\n  {\n    \"id\": \"ebee006b8b95e790\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Промо-анонс мобильного приложения без масштабного инфоповода.\"\n  },\n  {\n    \"id\": \"dfbbf9aacd27b18c\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Сугубо технический релиз открытого репозитория для узких специалистов, малоинтересный широкой аудитории.\"\n  },\n  {\n    \"id\": \"41be2a2cf042e5df\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Техническая новость об обновлении фреймворка для разработчиков, не подходит для широкого медиа.\"\n  }\n]",
+      "cached_at": "2026-12-28T08:01:14+00:00"
+    },
+    "cae9def5883ba2a9b5879e356086e6d7": {
+      "value": "{\"text\": \"Анализ 900 запусков в бенчмарке MergeReady-Bench показал неожиданную экономику ИИ-разработки. На генерацию кода ушло 182 доллара, а на его автоматическую проверку и поиск скрытых багов — 801 доллар.\\n\\nДаже после прохождения всех тестов в коде обнаружились логические ошибки, которые удалось выявить только при ручном сравнении HTML-версий.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T08:01:16+00:00"
+    },
+    "2c75a3a8c72c0a3846acd274ddd5cb07": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Анализ 900 запусков в бенчмарке MergeReady-Bench показал неожиданную экономику ИИ-разработки. На генерацию кода ушло 182 доллара, а на его автоматическую проверку и поиск багов — 801 доллар.\\n\\nДаже после прохождения всех проверок в коде обнаружились логические ошибки, которые удалось выявить только при сравнении HTML-версий.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T08:01:17+00:00"
+    },
+    "498e4e99e5d9fdafdd2545468cb8b83e": {
+      "value": "{\"text\": \"Ученые впервые проложили маршруты миграции беременных акул-молотов в восточной части Тихого океана. Исследование показало, где именно редкие хищники уязвимы, что позволит властям закрыть бреши в охранных зонах.\\n\\nКарты путей переданы экологам для защиты видов к концу года.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T08:01:20+00:00"
+    },
+    "124f6cc0e6b02b0ea960faed530ba119": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 9, \"credibility\": 6, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"В черновике есть недостоверные детали, которых нет в источнике: утверждение про 'передачу карт экологам для защиты к концу года' и выводы о действиях властей додуманы автором поста.\"}",
+      "cached_at": "2026-12-28T08:01:21+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 650,
-      "estimated_minutes": 650
+      "runs": 651,
+      "estimated_minutes": 651
     }
   }
 }
