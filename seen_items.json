@@ -77429,6 +77429,68 @@
       "published_at": "2026-12-28T18:00:06+00:00",
       "fetched_at": "2026-12-28T18:31:24+00:00",
       "status": "queued"
+    },
+    "3e2a2c814610a443": {
+      "id": "3e2a2c814610a443",
+      "source_id": "entrepreneur",
+      "title": "How I Learned to See Opportunity Where Others See a Problem",
+      "canonical_url": "https://entrepreneur.com/starting-a-business/how-i-learned-to-see-opportunity-where-others-see-a-problem/505651",
+      "content_hash": "8eed8c684b984108d924c6aad9a46c21",
+      "simhash": 317275392860234673,
+      "tokens": [
+        "learned",
+        "see",
+        "opportu",
+        "others",
+        "problem",
+        "learnin",
+        "recogni",
+        "hidden",
+        "value",
+        "evaluat",
+        "risk",
+        "disting",
+        "fixable",
+        "fundame",
+        "flaws",
+        "help",
+        "entrepr",
+        "uncover",
+        "overloo"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-28T18:00:00+00:00",
+      "fetched_at": "2026-12-28T18:46:08+00:00",
+      "status": "rejected:Общие рассуждения, нет конкретной новости или технологии"
+    },
+    "7db6c98950e56a78": {
+      "id": "7db6c98950e56a78",
+      "source_id": "entrepreneur",
+      "title": "A New Year Doesn’t Require New Goals. Here’s Where to Put Your Focus Instead.",
+      "canonical_url": "https://entrepreneur.com/entrepreneurs/a-new-year-doesnt-require-new-goals-heres-where-to-put-your-focus-instead",
+      "content_hash": "a8228d684e0e1764989d4c2c5c30d1ae",
+      "simhash": 1503860385664818535,
+      "tokens": [
+        "year",
+        "doesn",
+        "require",
+        "goals",
+        "here",
+        "put",
+        "focus",
+        "instead",
+        "worked",
+        "pour",
+        "grass",
+        "fire",
+        "next",
+        "amazing",
+        "results"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-28T18:00:00+00:00",
+      "fetched_at": "2026-12-28T18:46:08+00:00",
+      "status": "rejected:Мотивационная колонка без технологического или событийного факта"
     }
   },
   "url_index": {
@@ -79528,7 +79590,9 @@
     "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html": "24dd6d9098d1f724",
     "https://nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light": "ed2ff176e05f5c83",
     "https://phys.org/news/2026-12-trna-modification-atlas-reveals-stress.html": "bb88b92d7d2ebf21",
-    "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html": "c959afaa3e3b9f1e"
+    "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html": "c959afaa3e3b9f1e",
+    "https://entrepreneur.com/starting-a-business/how-i-learned-to-see-opportunity-where-others-see-a-problem/505651": "3e2a2c814610a443",
+    "https://entrepreneur.com/entrepreneurs/a-new-year-doesnt-require-new-goals-heres-where-to-put-your-focus-instead": "7db6c98950e56a78"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -81628,6 +81692,8 @@
     "506236739eba38b055d1dc863c286f4c": "24dd6d9098d1f724",
     "805207847ea01751e663aefee9a7715a": "ed2ff176e05f5c83",
     "3313a114b25307e08b5c23842b0b1962": "bb88b92d7d2ebf21",
-    "f94366bda990b5f5747564ebf715939a": "c959afaa3e3b9f1e"
+    "f94366bda990b5f5747564ebf715939a": "c959afaa3e3b9f1e",
+    "8eed8c684b984108d924c6aad9a46c21": "3e2a2c814610a443",
+    "a8228d684e0e1764989d4c2c5c30d1ae": "7db6c98950e56a78"
   }
 }

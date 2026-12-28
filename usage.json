@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_requests": 164
-    },
     "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
       "llm_cache_hits": 6,
       "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_requests": 180
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 51242,
-      "llm_input_tokens": 231676,
-      "threads_read_calls": 198,
-      "quota_pauses": 0,
-      "llm_requests": 179
-    },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_requests": 168
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_requests": 81
+      "threads_read_calls": 285
     },
     "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
       "llm_cache_hits": 12,
       "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_requests": 259
+      "threads_read_calls": 100
     },
     "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
       "llm_cache_hits": 50,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_requests": 151
+      "threads_read_calls": 38
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85
     },
     "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
       "llm_cache_hits": 0,
       "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_requests": 180
+      "threads_read_calls": 177
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 198
     }
   },
   "llm_cache": {
@@ -5289,12 +5289,16 @@
     "3337140cea678e5a51feb70784c7acbd": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Телескоп «Джеймс Уэбб» впервые зафиксировал в космосе инфракрасный след углеродных молекул, которые раньше не удавалось заметить в этом спектре.\\n\\nИсследователи из Чепменского университета использовали новые данные обсерватории в диапазоне от 5 до 28 микрометров для изучения химических процессов в зонах формирования звезд.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T18:32:40+00:00"
+    },
+    "def2c2ce2ebc4690c6af8bf5eadd4e96": {
+      "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Опубликовано в научном журнале\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"943468132f3cd365\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторная разработка\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"620b10e253bbd107\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7b9b1378062b0680\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3e2a2c814610a443\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие рассуждения, нет конкретной новости или технологии\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7db6c98950e56a78\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мотивационная колонка без технологического или событийного факта\"\n  }\n]",
+      "cached_at": "2026-12-28T18:46:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 694,
-      "estimated_minutes": 694
+      "runs": 695,
+      "estimated_minutes": 695
     }
   }
 }
