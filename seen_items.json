@@ -78674,6 +78674,48 @@
       "published_at": "2026-12-28T23:20:02+00:00",
       "fetched_at": "2026-12-28T23:31:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "5c697cbef0a1e310": {
+      "id": "5c697cbef0a1e310",
+      "source_id": "mongabay",
+      "title": "Conservation storytelling: lessons from the field",
+      "canonical_url": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field",
+      "content_hash": "aa2e629e7c3ea074003c9cfe21f02628",
+      "simhash": 14126332491201721001,
+      "tokens": [
+        "conserv",
+        "storyte",
+        "lessons",
+        "field",
+        "does",
+        "take",
+        "tell",
+        "stories",
+        "past",
+        "two",
+        "years",
+        "reporte",
+        "izzy",
+        "sasada",
+        "been",
+        "reporti",
+        "mongaba",
+        "documen",
+        "people",
+        "places",
+        "challen",
+        "shaping",
+        "across",
+        "southea",
+        "asia",
+        "her",
+        "work",
+        "taken"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-28T10:20:19+00:00",
+      "fetched_at": "2026-12-28T23:46:06+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -80808,7 +80850,8 @@
     "https://news.un.org/feed/view/en/story/2026/12/1169081": "c7d052da804c3951",
     "https://edison-land.github.io/fraude?lang=en": "debe0d7bf55e7988",
     "https://github.com/bytedance/deer-flow": "33d90653f27de34c",
-    "https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html": "ee2685543858d1d8"
+    "https://medicalxpress.com/news/2026-12-vision-problems-popular-masks.html": "ee2685543858d1d8",
+    "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field": "5c697cbef0a1e310"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -82943,6 +82986,7 @@
     "9da361ada6d4ea07bbdfe05e91f6a9ad": "c7d052da804c3951",
     "350ce56be82dd29c496e6ab38290cfbf": "debe0d7bf55e7988",
     "1a2009d89c749972406f391a80fec883": "33d90653f27de34c",
-    "9c40a7b3353686fcfdb83ef6065369eb": "ee2685543858d1d8"
+    "9c40a7b3353686fcfdb83ef6065369eb": "ee2685543858d1d8",
+    "aa2e629e7c3ea074003c9cfe21f02628": "5c697cbef0a1e310"
   }
 }
