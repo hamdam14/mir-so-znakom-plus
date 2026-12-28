@@ -1,75 +1,75 @@
 {
   "daily": {
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14
+    },
     "2026-12-25": {
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
       "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
       "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
       "threads_publish_calls": 45
     },
     "2026-12-28": {
-      "llm_requests": 60,
-      "llm_input_tokens": 69815,
+      "llm_output_tokens": 14870,
+      "llm_input_tokens": 72239,
+      "llm_requests": 62,
+      "threads_read_calls": 36,
       "quota_pauses": 0,
-      "llm_output_tokens": 14221,
       "llm_cache_hits": 0,
-      "threads_read_calls": 33,
-      "threads_publish_calls": 14
+      "threads_publish_calls": 16
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42
     },
     "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
       "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
       "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
       "threads_publish_calls": 28
     },
     "2026-12-27": {
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
       "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
       "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
       "threads_publish_calls": 42
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14
     },
     "2026-12-23": {
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
       "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
       "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
       "threads_publish_calls": 26
     }
   },
@@ -4813,12 +4813,20 @@
     "542d4b3f4f782be8d926281bbe542deb": {
       "value": "{\"text\": \"Вышел новый научный обзор, доказывающий критическую важность насекомых для всех позвоночных животных.\\n\\nИсследование систематизирует данные о том, как насекомые служат базой питания, основой экосистем и источником природных лекарств.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Это чисто теоретический научный обзор о проблеме сокращения численности насекомых, здесь нет конкретного позитивного результата, спасения или успешного решения проблемы.\"}",
       "cached_at": "2026-12-28T09:01:19+00:00"
+    },
+    "2e7af1eb66153e85e04eb4ad8e423788": {
+      "value": "[\n  {\n    \"id\": \"03d20666d18c7694\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Несоответствие содержания заголовку, тяжелая социальная тематика (рабство), не подходит для позитивного медиа\"\n  },\n  {\n    \"id\": \"83a6a446a61bc8e0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический материал (бенчмарки локального запуска модели), неинтересно широкой аудитории\"\n  },\n  {\n    \"id\": \"abda661965ba84d6\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Субъективное мнение автора об изменении процессов разработки\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"88f0dc73d654c8de\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная экологическая новость (угроза вымирания птиц паразитами), не подходит по критерию позитива\"\n  }\n]",
+      "cached_at": "2026-12-28T09:16:18+00:00"
+    },
+    "be17947bf6c1e5747c7209e55f8c925c": {
+      "value": "{\"text\": \"Агентская разработка за год перешла из разряда экспериментов в реальную практику команд. Инструменты меняют не столько написание кода, сколько рутинные процессы внутри компаний: безопасность, распределение бюджетов и управление инфраструктурой.\\n\\nИзменения затронули устройство рынка и привычные рабочие схемы. Переход на работу с ИИ-агентами как новыми пользователями облаков потребовал пересмотра стандартов разработки у крупных провайдеров.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 6, \"credibility\": 7, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Статья является субъективной колонкой-размышлением автора об итогах года, а не релизом конкретного инструмента, модели или технологии.\"}",
+      "cached_at": "2026-12-28T09:16:20+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 656,
-      "estimated_minutes": 656
+      "runs": 657,
+      "estimated_minutes": 657
     }
   }
 }
