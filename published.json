@@ -2852,6 +2852,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "2d857d42244aeb4f",
+      "idempotency_key": "276c48ea3175e486dac45a77",
+      "media_id": "17916458298305572",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhfkFCtmy3z",
+      "rubric": "good_news",
+      "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+      "text": "🌍 Хорошие новости\n\nВ Лондоне решили вернуть на поверхность скрытые под землей реки. Успешный опыт восстановления 500-ярдного притока Пиммес-Брук показал пользу таких проектов для природы.\n\nТеперь мэрия представила масштабный план по выходу на свет других упрятанных в трубы водоемов столицы.\n\nИсточник: https://goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again",
+      "source_url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-28T13:02:35+00:00",
+      "published_local_hour": 16,
+      "format_name": "contrast_progress",
+      "content_hash": "0675a64d7d95e51c9cc6de1ce2cfe6c0",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3495,6 +3515,12 @@
       "media_id": "18173570770482746",
       "published_at": "2026-12-28T12:16:31+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "276c48ea3175e486dac45a77": {
+      "media_id": "17916458298305572",
+      "published_at": "2026-12-28T13:02:35+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }

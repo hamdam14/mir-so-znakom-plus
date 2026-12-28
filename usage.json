@@ -1,76 +1,76 @@
 {
   "daily": {
     "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
       "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "quota_pauses": 466,
+      "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
-      "threads_read_calls": 100
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239
-    },
-    "2026-12-28": {
-      "threads_publish_calls": 24,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 25116,
-      "llm_requests": 97,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118557,
-      "threads_read_calls": 54
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_cache_hits": 12
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
       "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "quota_pauses": 33,
+      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "threads_read_calls": 38
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_cache_hits": 50
     },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
+    "2026-12-28": {
+      "llm_output_tokens": 25561,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 121702,
       "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85
+      "threads_read_calls": 58,
+      "llm_requests": 100,
+      "llm_cache_hits": 0
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "llm_cache_hits": 4
     },
     "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
       "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "quota_pauses": 56,
+      "threads_publish_calls": 45,
       "llm_input_tokens": 238960,
-      "threads_read_calls": 285
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "llm_cache_hits": 6
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_cache_hits": 274
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "llm_cache_hits": 0
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -4961,12 +4961,24 @@
     "314e5db93b440648e00ee51d2b25649d": {
       "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-28\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Искусственный интеллект\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 5,\n    \"credibility\": 7,\n    \"interest\": 6,\n    \"usefulness\": 6,\n    \"naturalness\": 7,\n    \"grammar\": 8\n  },\n  \"reject_reason\": \"Материал является обзорной статьей/разбором архитектурных подходов (авторской колонкой) с Хабра, а не конкретным свежим релизом продукта, запуском или измеримым прикладным результатом с подтвержденным успехом. Рубрика требует новость о событии, а не рассуждения о проблемах агентных циклов.\"\n}",
       "cached_at": "2026-12-28T12:46:22+00:00"
+    },
+    "c3eba01d93147dac172a2e573bacd68a": {
+      "value": "[\n  {\n    \"id\": \"1beed870bcc62407\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T13:01:27+00:00"
+    },
+    "621e0e1a81d66605cc7b4c907aad16d8": {
+      "value": "{\"text\": \"Шесть радиолокационных спутников Nimbus пополнили итальянскую орбитальную группировку IRIDE для наблюдения за Землей в любую погоду.\\n\\nАппараты вывели на орбиту с космодрома во Французской Гвиане с помощью ракеты-носителя Vega-C.\\n\\nМасса каждого нового спутника составляет около 100 килограммов.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T13:01:55+00:00"
+    },
+    "8d38611740ffc1b00c666a173e01067d": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-28\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Космос\",\n  \"corrected_text\": \"Шесть радиолокационных спутников Nimbus пополнили итальянскую орбитальную группировку IRIDE для наблюдения за Землей в любую погоду. Аппараты вывели на орбиту с космодрома во Французской Гвиане с помощью ракеты-носителя Vega-C.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-28T13:02:24+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 671,
-      "estimated_minutes": 671
+      "runs": 672,
+      "estimated_minutes": 672
     }
   }
 }

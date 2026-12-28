@@ -73820,6 +73820,36 @@
       "published_at": "2026-12-28T12:31:23+00:00",
       "fetched_at": "2026-12-28T12:46:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "1beed870bcc62407": {
+      "id": "1beed870bcc62407",
+      "source_id": "esa_top",
+      "title": "Six radar satellites join Italy’s IRIDE",
+      "canonical_url": "https://esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+      "content_hash": "20d42ab5e9b05c31baf5a3325ca077ca",
+      "simhash": 3607834571897667633,
+      "tokens": [
+        "six",
+        "radar",
+        "satelli",
+        "join",
+        "italy",
+        "iride",
+        "nimbus",
+        "sar",
+        "joined",
+        "constel",
+        "launche",
+        "vega",
+        "europe",
+        "spacepo",
+        "french",
+        "guiana"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-28T12:30:00+00:00",
+      "fetched_at": "2026-12-28T13:01:19+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -75823,7 +75853,8 @@
     "https://habr.com/ru/companies/yandex_praktikum/articles/1126084": "1eb634e9972081f8",
     "https://habr.com/ru/companies/pgkdigital/articles/1126136": "4f9630e49113ef86",
     "https://goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again": "1cd77ffdca1ad1e4",
-    "https://habr.com/ru/companies/bothub/articles/1126186": "8d8e91a38e353d17"
+    "https://habr.com/ru/companies/bothub/articles/1126186": "8d8e91a38e353d17",
+    "https://esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride": "1beed870bcc62407"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -77827,6 +77858,7 @@
     "0470f7bfa883cf0969114db34de0698d": "1eb634e9972081f8",
     "c8a01c2240a235860b5803ccc4ed1f66": "4f9630e49113ef86",
     "0675a64d7d95e51c9cc6de1ce2cfe6c0": "1cd77ffdca1ad1e4",
-    "4674112ff6cdd10375a60238cf51d8a7": "8d8e91a38e353d17"
+    "4674112ff6cdd10375a60238cf51d8a7": "8d8e91a38e353d17",
+    "20d42ab5e9b05c31baf5a3325ca077ca": "1beed870bcc62407"
   }
 }
