@@ -3069,6 +3069,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "0fc148a4787e4fdd",
+      "idempotency_key": "312672b9f907cf91677ed141",
+      "media_id": "18107307386455512",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhgMu1rlo1a",
+      "rubric": "ai_news",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "text": "🤖 Новости ИИ\n\nПопулярный веб-фреймворк FastAPI получил нативную поддержку протокола MCP с помощью библиотеки FastMCP. Теперь разработчики могут быстро превращать любые эндпоинты в готовые инструменты для контекстного взаимодействия с языковыми моделями.\n\nИнтеграция избавляет от ручного написания схем и парсеров при создании ИИ-агентов. Обновление уже доступно для проектов на Python.\n\nИсточник: https://fastapi.tiangolo.com/tutorial/mcp",
+      "source_url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "source_name": "Hacker News (Official Firebase API)",
+      "published_at": "2026-12-28T18:57:47+00:00",
+      "published_local_hour": 21,
+      "format_name": "workflow_change",
+      "content_hash": "56671160c1602d1840e78667564b6d03",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3754,6 +3774,12 @@
       "media_id": "18130591586296354",
       "published_at": "2026-12-28T18:16:42+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "312672b9f907cf91677ed141": {
+      "media_id": "18107307386455512",
+      "published_at": "2026-12-28T18:57:47+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
