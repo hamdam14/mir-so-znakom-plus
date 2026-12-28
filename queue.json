@@ -5999,6 +5999,36 @@
       "event_date": "2026-12-28",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "c715bd25fa225feb",
+      "idempotency_key": "decb424aeaed4ed6bbbf4de7",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nИнженеры из Гонконга впервые разогнали передачу данных до 77,6 терабит в секунду по кабелю с пустотелой сердцевиной. Свет в таком волокне идет по воздуху, опережая обычные лучи на треть и сокращая задержки.\n\nИспытания прошли на реальной линии с использованием полностью коммерческого оборудования. Это открывает дорогу к созданию сверхбыстрых сетей для дата-центров и облачных систем.\n\nИсточник: https://techxplore.com/news/2026-12-world-fully-cl-band-hollow.html",
+      "source_url": "https://techxplore.com/news/2026-12-world-fully-cl-band-hollow.html",
+      "source_name": "Tech Xplore",
+      "source_item_id": "b8c81b9ddbff00d0",
+      "title": "World's first fully loaded C+L-band hollow-core fiber field transmission using fully commercial equipment",
+      "quality_score": 90.0,
+      "significance_score": 81.8,
+      "interest_score": 76.0,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-28T17:01:54+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "f93e93a649e36136b59fc7a7c23f57c7",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Технологии",
+      "event_date": "2026-12-28",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

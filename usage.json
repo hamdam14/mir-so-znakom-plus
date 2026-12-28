@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 182996,
-      "llm_requests": 144,
-      "quota_pauses": 0,
-      "llm_output_tokens": 41121,
-      "threads_publish_calls": 36,
-      "threads_read_calls": 191
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285
-    },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
       "quota_pauses": 33,
       "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
-      "threads_read_calls": 38
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960
     },
     "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
       "quota_pauses": 466,
       "llm_output_tokens": 79590,
       "threads_publish_calls": 26,
-      "threads_read_calls": 100
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-28": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 42972,
+      "threads_publish_calls": 36,
+      "llm_requests": 150,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 191,
+      "llm_input_tokens": 191600
     }
   },
   "llm_cache": {
@@ -5149,12 +5149,36 @@
     "a29e7ec0427cae4cc8fc2dac52e2a3f8": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Общество\", \"corrected_text\": \"В США зафиксирован рекорд волонтерства: в 2025 году через организации помогали 83,8 миллиона человек. Это почти треть населения страны.\\n\\nДобровольцы поддержали продовольственные банки, школы, больницы и приюты. Масштабное двухлетнее исследование подтвердило самый высокий показатель за всю историю наблюдений.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T16:46:28+00:00"
+    },
+    "b91a101b3b3b4bb022e7d09c912f2747": {
+      "value": "[\n  {\n    \"id\": \"b8c81b9ddbff00d0\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f20133c34e357daf\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока тестировалось только на мышах\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"441bfdc48eef098f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"fc4af97ccd6e503a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал носит скорее спекулятивный и новостной характер о патентах, без прорывного практического внедрения прямо сейчас.\"\n  },\n  {\n    \"id\": \"7b9b1378062b0680\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"df27e6dffe61c252\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это обсуждение взлома оборудования на стороннем форуме, не несет позитивной научно-технологической ценности для широкой аудитории.\"\n  },\n  {\n    \"id\": \"553f6e638166c52e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рутинный технический релиз обновления ПО (OpenSSH), слишком узкоспециализированно.\"\n  },\n  {\n    \"id\": \"8da559456894c71e\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 60,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычный тизер автомобильной новинки, мало конкретных технологий или практической пользы.\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T17:01:25+00:00"
+    },
+    "3b6778325efcd7401530066230c51b6d": {
+      "value": "{\"text\": \"Meta открыла исходный код дизайн-системы Astryx, созданной с учетом опыта разработки интерфейсов как людьми, так и ИИ-агентами.\\n\\nПлатформа ориентирована на кастомизацию и открытый вклад сообщества. Проект доступен на GitHub для всех разработчиков.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:01:29+00:00"
+    },
+    "858eb1ceaa66e8ad7c403f2097d671e1": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-06-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Meta открыла исходный код дизайн-системы Astryx на базе восьмилетнего опыта создания интерфейсов для людей и ИИ-агентов. Платформа ориентирована на глубокую кастомизацию и совместную доработку с сообществом.\\n\\nПроект уже доступен разработчикам на GitHub.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:01:38+00:00"
+    },
+    "0fab48cacadc846cad640f1137a1d7a9": {
+      "value": "{\"text\": \"Ученые научили кишечные бактерии записывать изменения в рационе прямо в свою ДНК. В экспериментах на мышах это позволило по обычным анализам точно восстановить прошлые события в организме. Метод уже помог отследить реакцию микробиома на еду.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7}, \"reject_reason\": \"Это раннее исследование на мышах без готового применения для человека, а также абстрактное научное достижение без немедленного улучшения качества жизни. Для рубрики оценка ниже порога.\"}",
+      "cached_at": "2026-12-28T17:01:43+00:00"
+    },
+    "18183fd605f6aae2efd8542a9131c370": {
+      "value": "{\"text\": \"Инженеры из Гонконга впервые разогнали интернет до 77,6 терабит в секунду по кабелю с пустотелой сердцевиной вместо стекла. Свет в таком волокне идет по воздуху, опережая обычные лучи на треть и убирая задержки сигнала.\\n\\nПока это полевые испытания: исследователи использовали полностью коммерческое оборудование китайских операторов связи, объединив два диапазона частот.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:01:45+00:00"
+    },
+    "a1985423ca9c5d07d3bdbd9060e981f8": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"Инженеры из Гонконга впервые разогнали передачу данных до 77,6 терабит в секунду по кабелю с пустотелой сердцевиной. Свет в таком волокне идет по воздуху, опережая обычные лучи на треть и сокращая задержки.\\n\\nИспытания прошли на реальной линии с использованием полностью коммерческого оборудования. Это открывает дорогу к созданию сверхбыстрых сетей для дата-центров и облачных систем.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:01:54+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 687,
-      "estimated_minutes": 687
+      "runs": 688,
+      "estimated_minutes": 688
     }
   }
 }
