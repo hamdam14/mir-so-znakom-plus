@@ -68392,6 +68392,54 @@
       "published_at": "2026-12-28T00:03:00+00:00",
       "fetched_at": "2026-12-28T00:16:04+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "ed7d7052df7ea7fa": {
+      "id": "ed7d7052df7ea7fa",
+      "source_id": "fast_company",
+      "title": "Maybe the enterprise AI laggards are onto something",
+      "canonical_url": "https://fastcompany.com/91660789/maybe-the-enterprise-ai-laggards-are-onto-something",
+      "content_hash": "03918f8f10c02b7a3741ad0399a17856",
+      "simhash": 6067618928509697842,
+      "tokens": [
+        "maybe",
+        "enterpr",
+        "laggard",
+        "onto",
+        "somethi",
+        "troy",
+        "rice",
+        "seen",
+        "few",
+        "technol",
+        "waves",
+        "spent",
+        "years",
+        "home",
+        "depot",
+        "ran",
+        "total",
+        "wine",
+        "ceo",
+        "leads",
+        "pga",
+        "tour",
+        "superst",
+        "guest",
+        "lecture",
+        "recentl",
+        "columbi",
+        "executi",
+        "educati",
+        "class",
+        "leading",
+        "strateg",
+        "growth",
+        "change"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-27T09:30:00+00:00",
+      "fetched_at": "2026-12-28T01:00:06+00:00",
+      "status": "rejected:Мнение руководителя о медленном внедрении ИИ не является конкретной новостью или прорывом, скорее дискуссионная колонка."
     }
   },
   "url_index": {
@@ -70263,7 +70311,8 @@
     "https://github.com/paulrobello/parllama": "487c9636ced21514",
     "https://news.un.org/feed/view/en/story/2026/12/1169077": "cc67d9f6d790b423",
     "https://habr.com/ru/articles/1125866": "2ad73d8eb94f0425",
-    "https://newatlas.com/energy/new-electrodes-halide-ion-batteries": "a4e60274c39ae318"
+    "https://newatlas.com/energy/new-electrodes-halide-ion-batteries": "a4e60274c39ae318",
+    "https://fastcompany.com/91660789/maybe-the-enterprise-ai-laggards-are-onto-something": "ed7d7052df7ea7fa"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -72135,6 +72184,7 @@
     "c8239025ac87d49fdeb21162c139dab9": "487c9636ced21514",
     "aca840a7ddde2ecbd19b95aa3898a1f6": "cc67d9f6d790b423",
     "a3467f012cff1761cc444c39395677e6": "2ad73d8eb94f0425",
-    "76497182d0fe4a62ae03fd079a637870": "a4e60274c39ae318"
+    "76497182d0fe4a62ae03fd079a637870": "a4e60274c39ae318",
+    "03918f8f10c02b7a3741ad0399a17856": "ed7d7052df7ea7fa"
   }
 }
