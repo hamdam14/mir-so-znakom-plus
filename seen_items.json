@@ -77638,6 +77638,53 @@
       "published_at": "2026-12-28T19:13:16+00:00",
       "fetched_at": "2026-12-28T19:16:16+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "4e8d13f4ab59a16a": {
+      "id": "4e8d13f4ab59a16a",
+      "source_id": "phys_biology",
+      "title": "New bioink balances printing stability and cellular dynamics",
+      "canonical_url": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
+      "content_hash": "8c9eff2a4f532d1f0b643857e2276b92",
+      "simhash": 17484022415902021037,
+      "tokens": [
+        "bioink",
+        "balance",
+        "printin",
+        "stabili",
+        "cellula",
+        "dynamic",
+        "extrusi",
+        "bioprin",
+        "offers",
+        "promisi",
+        "approac",
+        "constru",
+        "tissue",
+        "like",
+        "structu",
+        "deposit",
+        "living",
+        "cells",
+        "within",
+        "hydroge",
+        "based",
+        "bioinks",
+        "however",
+        "major",
+        "challen",
+        "must",
+        "mechani",
+        "stable",
+        "enough",
+        "maintai",
+        "printed",
+        "shapes",
+        "while"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-28T19:20:01+00:00",
+      "fetched_at": "2026-12-28T19:31:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -79743,7 +79790,8 @@
     "https://github.com/agentgateway/agentgateway": "64689fd9cb04969f",
     "https://github.com/cocofhu/grasp": "1d78dc227e525b58",
     "https://lava.security/blog/ansible-galaxy-compromise": "1a9015e90f3dfc91",
-    "https://github.com/Fission-AI/OpenSpec": "698ad1e0d82eb29c"
+    "https://github.com/Fission-AI/OpenSpec": "698ad1e0d82eb29c",
+    "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html": "4e8d13f4ab59a16a"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -81849,6 +81897,7 @@
     "de6f97329a6e1c16f74b88994344355f": "64689fd9cb04969f",
     "cc1e1fe032d73b6402bb365b900330a1": "1d78dc227e525b58",
     "3d9d3ccd8161692fcb927135f676861a": "1a9015e90f3dfc91",
-    "9c0eb62de9595a17765e1a2cac2fad91": "698ad1e0d82eb29c"
+    "9c0eb62de9595a17765e1a2cac2fad91": "698ad1e0d82eb29c",
+    "8c9eff2a4f532d1f0b643857e2276b92": "4e8d13f4ab59a16a"
   }
 }
