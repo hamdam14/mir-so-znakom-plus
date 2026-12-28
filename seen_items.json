@@ -68351,6 +68351,47 @@
       "published_at": "2026-12-27T23:57:13+00:00",
       "fetched_at": "2026-12-28T00:01:10+00:00",
       "status": "queued"
+    },
+    "a4e60274c39ae318": {
+      "id": "a4e60274c39ae318",
+      "source_id": "new_atlas",
+      "title": "New electrode could allow halide-ion batteries to overthrow lithium-ion",
+      "canonical_url": "https://newatlas.com/energy/new-electrodes-halide-ion-batteries",
+      "content_hash": "76497182d0fe4a62ae03fd079a637870",
+      "simhash": 13070800572369110940,
+      "tokens": [
+        "electro",
+        "allow",
+        "halide",
+        "ion",
+        "batteri",
+        "overthr",
+        "lithium",
+        "conside",
+        "potenti",
+        "success",
+        "due",
+        "abundan",
+        "raw",
+        "materia",
+        "high",
+        "theoret",
+        "energy",
+        "densiti",
+        "however",
+        "one",
+        "critica",
+        "flaw",
+        "hindere",
+        "ascensi",
+        "battery",
+        "throne",
+        "tend"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-28T00:03:00+00:00",
+      "fetched_at": "2026-12-28T00:16:04+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -70221,7 +70262,8 @@
     "https://goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas": "c821c8172f67e59b",
     "https://github.com/paulrobello/parllama": "487c9636ced21514",
     "https://news.un.org/feed/view/en/story/2026/12/1169077": "cc67d9f6d790b423",
-    "https://habr.com/ru/articles/1125866": "2ad73d8eb94f0425"
+    "https://habr.com/ru/articles/1125866": "2ad73d8eb94f0425",
+    "https://newatlas.com/energy/new-electrodes-halide-ion-batteries": "a4e60274c39ae318"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -72092,6 +72134,7 @@
     "4817193a63260eddad4d557c8be9f822": "c821c8172f67e59b",
     "c8239025ac87d49fdeb21162c139dab9": "487c9636ced21514",
     "aca840a7ddde2ecbd19b95aa3898a1f6": "cc67d9f6d790b423",
-    "a3467f012cff1761cc444c39395677e6": "2ad73d8eb94f0425"
+    "a3467f012cff1761cc444c39395677e6": "2ad73d8eb94f0425",
+    "76497182d0fe4a62ae03fd079a637870": "a4e60274c39ae318"
   }
 }
