@@ -5669,6 +5669,36 @@
       "event_date": "2026-12-28",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "806c366c29020142",
+      "idempotency_key": "896473e9909d7055830f157d",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nВышел инструмент Repomix с открытым исходным кодом, который упаковывает весь репозиторий в один текстовый файл для быстрой передачи языковым моделям.\n\nПрограмма собирает структуру проекта и файлы с учетом настроек безопасности, помогая нейросетям точнее анализировать кодовую базу целиком.\n\nИсточник: https://github.com/yamadashy/repomix",
+      "source_url": "https://github.com/yamadashy/repomix",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "source_item_id": "17527e0f042f9561",
+      "title": "Open-source проект yamadashy/repomix: 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you nee",
+      "quality_score": 90.0,
+      "significance_score": 62.8,
+      "interest_score": 75.4,
+      "format_name": "practical_takeaway",
+      "created_at": "2026-12-28T12:01:39+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "ccd134a904228329ad0e77fceab87b7c",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-28",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

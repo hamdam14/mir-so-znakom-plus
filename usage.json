@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960
-    },
     "2026-12-21": {
-      "llm_requests": 151,
-      "threads_read_calls": 38,
       "threads_publish_calls": 14,
       "quota_pauses": 33,
       "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
       "llm_cache_hits": 50,
       "llm_input_tokens": 201798
     },
+    "2026-12-28": {
+      "threads_publish_calls": 22,
+      "quota_pauses": 0,
+      "llm_output_tokens": 22677,
+      "threads_read_calls": 50,
+      "llm_requests": 89,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 107661
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685
+    },
     "2026-12-22": {
-      "llm_requests": 81,
-      "threads_read_calls": 85,
       "threads_publish_calls": 28,
       "quota_pauses": 0,
       "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
       "llm_cache_hits": 274,
       "llm_input_tokens": 118275
     },
-    "2026-12-28": {
-      "llm_requests": 84,
-      "threads_read_calls": 50,
-      "threads_publish_calls": 22,
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
       "quota_pauses": 0,
-      "llm_output_tokens": 21270,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 100222
+      "llm_input_tokens": 233310
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063
     }
   },
   "llm_cache": {
@@ -4909,12 +4909,32 @@
     "b4833dd4018543e40b1490b3862ef9c6": {
       "value": "[\n  {\n    \"id\": \"65a92dd4175e67d4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 25,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка-рейтинг приложений (список), что не подходит под формат точечной новости о реальном технологическом прорыве.\"\n  },\n  {\n    \"id\": \"a4031eacfb75be01\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал носит аналитический или проблемный характер с вопросами и спорами вокруг лития, что не соответствует формату чисто позитивной и вдохновляющей новости.\"\n  },\n  {\n    \"id\": \"7612a872eefe59d5\",\n    \"accept\": false,\n    \"rubric\": \"business_idea\",\n    \"significance\": 35,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это экспертная колонка с советами для бизнеса на будущий год, а не конкретный факт или новостное событие.\"\n  },\n  {\n    \"id\": \"d707fa7c900abb2e\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личная история автора о тяжелой болезни и карьере не является масштабным научно-технологическим открытием или позитивной новостью общего характера.\"\n  }\n]",
       "cached_at": "2026-12-28T11:46:08+00:00"
+    },
+    "29f2680f82edd5592389805f37f6d90c": {
+      "value": "[\n  {\n    \"id\": \"a4751ee4af2111ee\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективная колонка/мнение, а не позитивное новостное событие или научное достижение.\"\n  },\n  {\n    \"id\": \"c2c717871cd22ec4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Дискуссионная статья/размышления об архитектуре, нет конкретного практического прорыва или новости.\"\n  },\n  {\n    \"id\": \"23c74a007d569772\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практический кейс интеграции ИИ без программирования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c423a2b8647679b5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость имеет оттенок расследования/скандала вокруг скрытых модулей в ПО, что не подходит под позитивный формат медиа.\"\n  },\n  {\n    \"id\": \"fbbd107e0ba22d8b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика зомби-грибка связана с постапокалиптическими сериалами и триллерами, не несет позитивной практической пользы.\"\n  },\n  {\n    \"id\": \"17527e0f042f9561\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source инструмент для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9d02fe0cd5a0c40b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Крупный open-source проект в области RAG и инфраструктуры ИИ\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T12:01:14+00:00"
+    },
+    "0cd5ff0f4ee635ef035d169f06cbf493": {
+      "value": "{\"text\": \"Популярный open-source движок RAGFlow переродился в агентную базу данных. Инструмент под лицензией Apache-2.0 превратился в полноценную контекстную инфраструктуру для работы с поиском и агентами.\\n\\nПроект написан на Go и набрал более 96 тысяч звезд на GitHub. Он объединяет возможности генерации с контекстом и агентные сценарии поиска.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T12:01:15+00:00"
+    },
+    "d1d4051e0a168e3c2292bd8097658bee": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Отсутствует конкретное свежее событие (релиз, обновление или запуск): в источнике приведено лишь общее описание существующего репозитория на GitHub с накопительными метриками звёзд.\"}",
+      "cached_at": "2026-12-28T12:01:17+00:00"
+    },
+    "ecaf1a7b3755ff4ac78b7dce7a9636a5": {
+      "value": "{\"text\": \"Вышел инструмент Repomix с открытым исходным кодом, который упаковывает весь репозиторий кода в один текстовый файл для удобной передачи языковым моделям.\\n\\nПрограмма собирает структуру проекта и файлы с учетом настроек безопасности, помогая нейросетям точнее анализировать кодовую базу целиком.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T12:01:34+00:00"
+    },
+    "69ecec226b8d1b341ad89c70fbef1cc7": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел инструмент Repomix с открытым исходным кодом, который упаковывает весь репозиторий в один текстовый файл для быстрой передачи языковым моделям.\\n\\nПрограмма собирает структуру проекта и файлы с учетом настроек безопасности, помогая нейросетям точнее анализировать кодовую базу целиком.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T12:01:39+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 667,
-      "estimated_minutes": 667
+      "runs": 668,
+      "estimated_minutes": 668
     }
   }
 }
