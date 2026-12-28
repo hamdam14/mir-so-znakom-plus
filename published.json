@@ -3029,6 +3029,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "681dda6b161896c1",
+      "idempotency_key": "9279cd6ed94c0ccd428cdd9a",
+      "media_id": "18123410084088620",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhgC3wiIZf7",
+      "rubric": "ai_news",
+      "title": "Open-source tool helps AI pipelines skip unnecessary processing",
+      "text": "🤖 Новости ИИ\n\nВышел новый open-source инструмент для оптимизации конвейеров обработки данных перед передачей в нейросети. Программа анализирует задачи и пропускает лишние шаги вроде повторной нарезки видео или транскрипции аудио, экономя вычислительные ресурсы.\n\nИсточник: https://techxplore.com/news/2026-12-source-tool-ai-pipelines-unnecessary.html",
+      "source_url": "https://techxplore.com/news/2026-12-source-tool-ai-pipelines-unnecessary.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-28T17:31:35+00:00",
+      "published_local_hour": 20,
+      "format_name": "release_brief",
+      "content_hash": "e08f49dbdd911521a530d9147254b605",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3702,6 +3722,12 @@
       "media_id": "17952213639384690",
       "published_at": "2026-12-28T16:46:39+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "9279cd6ed94c0ccd428cdd9a": {
+      "media_id": "18123410084088620",
+      "published_at": "2026-12-28T17:31:35+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

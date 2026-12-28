@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930
-    },
     "2026-12-27": {
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
       "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
       "quota_pauses": 0,
-      "llm_requests": 158,
-      "threads_publish_calls": 36,
-      "threads_read_calls": 191,
-      "llm_input_tokens": 202590,
-      "llm_output_tokens": 44967
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287
     },
     "2026-12-25": {
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
       "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
       "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177
+    },
+    "2026-12-28": {
+      "llm_requests": 161,
+      "quota_pauses": 0,
+      "llm_output_tokens": 46085,
+      "llm_input_tokens": 206857,
+      "threads_publish_calls": 38,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 194
     }
   },
   "llm_cache": {
@@ -5205,12 +5205,24 @@
     "645a2ec88ad2288eb4da6f7fe2422030": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Всего 20 минут медитации в день помогают мозгу точнее распознавать собственные промахи. К такому выводу пришли исследователи, изучившие активность нервной системы у практикующих осознанность.\\n\\nРегулярные короткие сессии укрепляют нейронные связи, отвечающие за концентрацию внимания. Это снижает количество мелких ошибок в повседневных делах.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T17:16:47+00:00"
+    },
+    "1ed5d3e6721f9e11705ed71a09e7753f": {
+      "value": "[\n  {\n    \"id\": \"ed2ff176e05f5c83\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ad2f228cd02850a7\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 79,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c8ce7d7090c94c4f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 88,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Коммерческий выпуск запланирован на 2027 год, технология находится на стадии внедрения.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"28461e4f5d6d3b06\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 90,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока строится прототип, первый полёт намечен на конец 2027 года.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8aedce35e93b7e07\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это служебное объявление о приеме заявок на конференцию, не новость для широкой аудитории.\"\n  },\n  {\n    \"id\": \"7a7a53fc8f158375\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная научная статья о клеточных мембранах без готового прикладного продукта для широкой аудитории.\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T17:31:14+00:00"
+    },
+    "aa27ffbd772e2b0f81489f8c63cd6d99": {
+      "value": "{\"text\": \"Вышел новый open-source инструмент для оптимизации конвейеров обработки данных перед передачей в нейросети.\\n\\nПрограмма анализирует задачи и пропускает лишние шаги вроде повторной нарезки видео или транскрипции аудио, экономя вычислительные ресурсы.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:31:27+00:00"
+    },
+    "4d84bc4be2da51f1aa3726eec5be9527": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел новый open-source инструмент для оптимизации конвейеров обработки данных перед передачей в нейросети. Программа анализирует задачи и пропускает лишние шаги вроде повторной нарезки видео или транскрипции аудио, экономя вычислительные ресурсы.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T17:31:28+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 689,
-      "estimated_minutes": 689
+      "runs": 690,
+      "estimated_minutes": 690
     }
   }
 }
