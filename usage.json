@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-28": {
-      "quota_pauses": 0,
-      "llm_requests": 137,
-      "llm_output_tokens": 39137,
-      "threads_publish_calls": 34,
-      "threads_read_calls": 187,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 173547
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798
-    },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
       "threads_read_calls": 85,
       "llm_cache_hits": 274,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_requests": 81
     },
     "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
       "threads_read_calls": 100,
       "llm_cache_hits": 12,
-      "llm_input_tokens": 305685
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_requests": 259
     },
     "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
       "threads_read_calls": 287,
       "llm_cache_hits": 4,
-      "llm_input_tokens": 184652
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
+      "llm_requests": 164
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_requests": 151
     },
     "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
       "threads_read_calls": 177,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 233310
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_requests": 180
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 178577,
+      "threads_read_calls": 187,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 40213,
+      "threads_publish_calls": 34,
+      "quota_pauses": 0,
+      "llm_requests": 141
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_requests": 180
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_requests": 168
     }
   },
   "llm_cache": {
@@ -5121,12 +5121,28 @@
     "61560c645984f08406c839c82caf5b97": {
       "value": "{\"text\": \"В 2026 году масштабное исследование генома африканских слонов раскрыло тайны их древней миграции и помогло точнее оценить современные угрозы.\\n\\nУченые сопоставили ДНК саванных и лесных гигантов, чтобы понять пути их исторического расселения. Полученные данные уже используют для защиты миграционных коридоров.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Обзорная статья за год с упором на вызовы и конфликты, а не конкретный позитивный результат прямо сейчас\"}",
       "cached_at": "2026-12-28T16:16:38+00:00"
+    },
+    "3d8484d91bba19bb222126607a54c5ab": {
+      "value": "[\n  {\n    \"id\": \"a3516dfd38ed3fd8\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторные исследования на этапе разработки.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"На основе данных телескопа Джеймса Уэбба.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ab181ce361144e4a\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 60,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Эксперимент проведен на биологических образцах животных.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"cd1919f8f3aef326\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная техническая инструкция по использованию облачного сервиса.\"\n  },\n  {\n    \"id\": \"35b9bbfc8a746ab3\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 78,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Фундаментальное исследование в области нейробиологии.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T16:31:23+00:00"
+    },
+    "ed0925dcc1eb452034ead8df6a32c26c": {
+      "value": "{\"text\": \"Ученые из Сингапура создали наночастицы, которые помогают иммунитету точнее находить и атаковать опухоли.\\n\\nНовый метод обходит защитные механизмы раковых клеток, заставляя организм эффективнее бороться с болезнью. Разработка уже прошла первые лабораторные тесты.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T16:31:28+00:00"
+    },
+    "c421612d1e4d4e5da759fe3e91354ead": {
+      "value": "{\"text\": \"Мозг человека и животных научился быстрее включать внутренние тормоза нервной системы. Ученые из Японии и Германии выяснили, что особый липид в клеточных мембранах помогает тормозным рецепторам быстрее реагировать на сигналы. \\n\\nЭто открытие объясняет тонкие механизмы защиты нейронов от перевозбуждения на клеточном уровне. Работа опубликована в журнале Nature Communications.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное фундаментальное исследование биологических механизмов без конкретного прикладного результата, улучшения качества жизни или спасения. Не подходит под жесткие критерии рубрики хороших новостей.\"}",
+      "cached_at": "2026-12-28T16:31:31+00:00"
+    },
+    "59f9e289c8c51ad572cb264ce91be54a": {
+      "value": "{\"text\": \"Ученые выяснили, как гамма-линоленовая кислота из масла примулы вечерней влияет на ткани.\\n\\nВ ходе экспериментов вещество снизило сократимость гладких мышц кишечника на биологических образцах.\\n\\nПолученные данные помогут в разработке новых средств.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Раннее лабораторное исследование на животных, нет конкретного измеримого результата для человека, низкая ценность для широкой аудитории.\"}",
+      "cached_at": "2026-12-28T16:31:33+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 685,
-      "estimated_minutes": 685
+      "runs": 686,
+      "estimated_minutes": 686
     }
   }
 }
