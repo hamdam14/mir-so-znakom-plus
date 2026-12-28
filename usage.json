@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466
     },
     "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
       "llm_input_tokens": 238960,
-      "llm_requests": 180,
       "llm_cache_hits": 6,
-      "threads_read_calls": 285
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
       "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177
+      "threads_publish_calls": 45,
+      "quota_pauses": 56
     },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0
     },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "llm_requests": 151,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0
     },
     "2026-12-28": {
-      "llm_output_tokens": 27357,
-      "quota_pauses": 0,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 130710,
-      "llm_requests": 107,
+      "llm_input_tokens": 134744,
       "llm_cache_hits": 0,
-      "threads_read_calls": 58
+      "threads_read_calls": 58,
+      "llm_output_tokens": 28023,
+      "llm_requests": 110,
+      "threads_publish_calls": 26,
+      "quota_pauses": 0
     },
     "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
       "llm_input_tokens": 196063,
-      "llm_requests": 168,
       "llm_cache_hits": 0,
-      "threads_read_calls": 239
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129
     }
   },
   "llm_cache": {
@@ -5001,12 +5001,24 @@
     "c179a8b99aa2f1951414f75f73fac0f1": {
       "value": "{\"text\": \"ИИ-агенты умеют читать исходники, править код и запускать тесты, но заменять ими профильные знания рано. Без понимания архитектуры агент может добросовестно написать лишние модули и усложнить задачу там, где хватало одной команды.\\n\\nИнструмент ускоряет рутину, но контроль и постановка точных задач остаются за человеком. Опыт незрячего разработчика показывает, что ИИ эффективен лишь в паре с инженерной логикой.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Это личное эссе и рассуждение разработчика, а не конкретный релиз, инструмент или новость ИИ, требуемые редакционной политикой.\"}",
       "cached_at": "2026-12-28T13:16:30+00:00"
+    },
+    "9f5b902eb3d1029bea2c6a64553ef26e": {
+      "value": "[\n  {\n    \"id\": \"98421c3e8deed4c2\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"904ff65e5e068dab\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический пост о личной ошибке в метриках, не подходит для широкой аудитории Threads\"\n  },\n  {\n    \"id\": \"4a0d4b22434faf37\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Юридические разбирательства и судебные иски не подходят под формат позитивных и созидательных новостей\"\n  }\n]",
+      "cached_at": "2026-12-28T13:31:16+00:00"
+    },
+    "d4e4db4d58441e1ff2d8d2b3869d2437": {
+      "value": "{\"text\": \"99-летний ветеран ВМС США Эд Черни получил диплом Университета Центральной Флориды, став самым возрастным выпускником в истории вуза.\\n\\nВ 13 лет будущий бакалавр бросил школу из-за бедности, прошел Вторую мировую войну, вырастил детей и спустя десятилетия вернулся к учебе ради детской мечты.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 10, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T13:31:18+00:00"
+    },
+    "20c79d6832f519d8eeb2a17599816028": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Образование\", \"corrected_text\": \"99-летний ветеран ВМС США Эд Черни получил диплом Университета Центральной Флориды, став самым возрастным выпускником в истории вуза.\\n\\nВ 13 лет он бросил школу из-за бедности, прошел Вторую мировую войну, а спустя десятилетия вернулся к учебе ради своей давней мечты.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T13:31:22+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 673,
-      "estimated_minutes": 673
+      "runs": 674,
+      "estimated_minutes": 674
     }
   }
 }
