@@ -77771,6 +77771,27 @@
       "published_at": "2026-12-28T19:38:02+00:00",
       "fetched_at": "2026-12-28T19:46:10+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "a17b4549f5f61411": {
+      "id": "a17b4549f5f61411",
+      "source_id": "hacker_news_api",
+      "title": "QBasically",
+      "canonical_url": "https://qbasically.com/",
+      "content_hash": "6f204c75fc08755df830152531851ecb",
+      "simhash": 730028770962464258,
+      "tokens": [
+        "qbasica",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "140",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T15:40:59+00:00",
+      "fetched_at": "2026-12-28T20:16:29+00:00",
+      "status": "rejected:title_too_short"
     }
   },
   "url_index": {
@@ -79879,7 +79900,8 @@
     "https://github.com/Fission-AI/OpenSpec": "698ad1e0d82eb29c",
     "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html": "4e8d13f4ab59a16a",
     "https://github.com/bpwhelan/GameSentenceMiner": "7e7f8bcf8e323b35",
-    "https://habr.com/ru/articles/1126352": "6a2a6bab873a4513"
+    "https://habr.com/ru/articles/1126352": "6a2a6bab873a4513",
+    "https://qbasically.com/": "a17b4549f5f61411"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -81988,6 +82010,7 @@
     "9c0eb62de9595a17765e1a2cac2fad91": "698ad1e0d82eb29c",
     "8c9eff2a4f532d1f0b643857e2276b92": "4e8d13f4ab59a16a",
     "bbf1f6539bc1add28479c57ef541ef0f": "7e7f8bcf8e323b35",
-    "0ba7f50098b59290dda16f35733e6cc0": "6a2a6bab873a4513"
+    "0ba7f50098b59290dda16f35733e6cc0": "6a2a6bab873a4513",
+    "6f204c75fc08755df830152531851ecb": "a17b4549f5f61411"
   }
 }
