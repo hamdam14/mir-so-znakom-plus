@@ -77599,6 +77599,45 @@
       "published_at": "2026-12-28T17:00:54+00:00",
       "fetched_at": "2026-12-28T18:57:34+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "698ad1e0d82eb29c": {
+      "id": "698ad1e0d82eb29c",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Fission-AI/OpenSpec: Spec-driven development (SDD) for AI coding assistants.",
+      "canonical_url": "https://github.com/Fission-AI/OpenSpec",
+      "content_hash": "9c0eb62de9595a17765e1a2cac2fad91",
+      "simhash": 2615126229895112010,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "fission",
+        "openspe",
+        "spec",
+        "driven",
+        "develop",
+        "sdd",
+        "coding",
+        "assista",
+        "репозит",
+        "github",
+        "77989",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "context",
+        "enginee",
+        "plannin",
+        "prd"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T19:13:16+00:00",
+      "fetched_at": "2026-12-28T19:16:16+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -79703,7 +79742,8 @@
     "https://entrepreneur.com/entrepreneurs/a-new-year-doesnt-require-new-goals-heres-where-to-put-your-focus-instead": "7db6c98950e56a78",
     "https://github.com/agentgateway/agentgateway": "64689fd9cb04969f",
     "https://github.com/cocofhu/grasp": "1d78dc227e525b58",
-    "https://lava.security/blog/ansible-galaxy-compromise": "1a9015e90f3dfc91"
+    "https://lava.security/blog/ansible-galaxy-compromise": "1a9015e90f3dfc91",
+    "https://github.com/Fission-AI/OpenSpec": "698ad1e0d82eb29c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -81808,6 +81848,7 @@
     "a8228d684e0e1764989d4c2c5c30d1ae": "7db6c98950e56a78",
     "de6f97329a6e1c16f74b88994344355f": "64689fd9cb04969f",
     "cc1e1fe032d73b6402bb365b900330a1": "1d78dc227e525b58",
-    "3d9d3ccd8161692fcb927135f676861a": "1a9015e90f3dfc91"
+    "3d9d3ccd8161692fcb927135f676861a": "1a9015e90f3dfc91",
+    "9c0eb62de9595a17765e1a2cac2fad91": "698ad1e0d82eb29c"
   }
 }
