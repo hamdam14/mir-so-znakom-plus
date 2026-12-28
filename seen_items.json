@@ -68995,6 +68995,50 @@
       "published_at": "2026-12-28T00:56:44+00:00",
       "fetched_at": "2026-12-28T05:01:05+00:00",
       "status": "queued"
+    },
+    "4ca9e5ce3d94879b": {
+      "id": "4ca9e5ce3d94879b",
+      "source_id": "habr_ai",
+      "title": "Победители и проигравшие 2026 года",
+      "canonical_url": "https://habr.com/ru/companies/onlinepatent/articles/1125848",
+      "content_hash": "33be47a9298335dfcd15b7813bfd6785",
+      "simhash": 4665818441316703755,
+      "tokens": [
+        "победит",
+        "проигра",
+        "2026",
+        "года",
+        "нашей",
+        "старой",
+        "традици",
+        "решили",
+        "подвест",
+        "итоги",
+        "уходяще",
+        "который",
+        "выдался",
+        "непрост",
+        "всех",
+        "нас",
+        "революц",
+        "продолж",
+        "подарив",
+        "бизнесу",
+        "эффекти",
+        "инструм",
+        "массовы",
+        "сокраще",
+        "персона",
+        "киберат",
+        "больше",
+        "тут",
+        "тоже",
+        "обошлос"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T05:03:35+00:00",
+      "fetched_at": "2026-12-28T05:16:05+00:00",
+      "status": "rejected:Материал содержит фокус на негативе (сокращения, скандалы, кибератаки), что противоречит концепции позитивного медиа."
     }
   },
   "url_index": {
@@ -70880,7 +70924,8 @@
     "https://naked-science.ru/article/biology/bat-liver-clock": "77ea957fcd3fe1db",
     "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields": "2cf476cdbbd1235c",
     "https://habr.com/ru/articles/1125486": "908842d6ca11f44a",
-    "https://axxzywastaken.github.io/aurora-feed": "d964ca8540c8943c"
+    "https://axxzywastaken.github.io/aurora-feed": "d964ca8540c8943c",
+    "https://habr.com/ru/companies/onlinepatent/articles/1125848": "4ca9e5ce3d94879b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -72766,6 +72811,7 @@
     "3a7cb7f87e3fb54c0fe2b626931f7095": "77ea957fcd3fe1db",
     "e72c618f96607115a2cb0c69c183c991": "2cf476cdbbd1235c",
     "ccc6d89ba00894e2f434677be897ee2d": "908842d6ca11f44a",
-    "dd32d8df038637d02a27a166fbd89872": "d964ca8540c8943c"
+    "dd32d8df038637d02a27a166fbd89872": "d964ca8540c8943c",
+    "33be47a9298335dfcd15b7813bfd6785": "4ca9e5ce3d94879b"
   }
 }
