@@ -68610,6 +68610,83 @@
       "published_at": "2026-12-28T02:32:15+00:00",
       "fetched_at": "2026-12-28T03:31:02+00:00",
       "status": "rejected:Негативный контекст (троян, кибербезопасность/скандал) не подходит для позитивного медиа."
+    },
+    "43379b7c9b069af7": {
+      "id": "43379b7c9b069af7",
+      "source_id": "cleantechnica",
+      "title": "More Reasons to Buy (& Not Buy) Rivian Stock",
+      "canonical_url": "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock",
+      "content_hash": "1f230f834981807446f8335722a7842f",
+      "simhash": 4551413138197118726,
+      "tokens": [
+        "reasons",
+        "buy",
+        "rivian",
+        "stock",
+        "short",
+        "series",
+        "whether",
+        "continu",
+        "quick",
+        "recap",
+        "writing",
+        "few",
+        "stories",
+        "point",
+        "softwar",
+        "package",
+        "approac",
+        "autonom",
+        "better",
+        "tesla",
+        "pretty",
+        "hot",
+        "debate"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-28T03:58:12+00:00",
+      "fetched_at": "2026-12-28T04:01:05+00:00",
+      "status": "rejected:Реклама/обзор акций компании, не подходит под тематику позитивных технологий"
+    },
+    "4bd0d581ac459fca": {
+      "id": "4bd0d581ac459fca",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект puppyone-ai/puppyone-cloud: The cloud infrastructure behind puppyone. Hosts projects as Git repositories for your team and agents.",
+      "canonical_url": "https://github.com/puppyone-ai/puppyone-cloud",
+      "content_hash": "191d4164a7ce38c360599258b047f841",
+      "simhash": 3281521486568125293,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "puppyon",
+        "cloud",
+        "infrast",
+        "behind",
+        "hosts",
+        "project",
+        "git",
+        "reposit",
+        "team",
+        "agents",
+        "репозит",
+        "github",
+        "1268",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "agent",
+        "agentic",
+        "context"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T03:58:59+00:00",
+      "fetched_at": "2026-12-28T04:01:07+00:00",
+      "status": "rejected:Слишком узкоспециализированный технический релиз репозитория для широкой аудитории"
     }
   },
   "url_index": {
@@ -70486,7 +70563,9 @@
     "https://optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2": "ab11e1a9be1fd6c1",
     "https://github.com/EverMind-AI/Raven": "e0f7effb4f22a393",
     "https://habr.com/ru/articles/1125870": "d7f869bb60c93c7f",
-    "https://twitter.com/addyosmani/status/2137276318526148657": "1c3d80293cde5ef6"
+    "https://twitter.com/addyosmani/status/2137276318526148657": "1c3d80293cde5ef6",
+    "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock": "43379b7c9b069af7",
+    "https://github.com/puppyone-ai/puppyone-cloud": "4bd0d581ac459fca"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -72363,6 +72442,8 @@
     "7d9c60eac5e8a57adbd992d901eb706e": "ab11e1a9be1fd6c1",
     "14bf78ea6082d6cecfd527ec8464609a": "e0f7effb4f22a393",
     "39de1745e049dca47a8896ff132fa8d8": "d7f869bb60c93c7f",
-    "78cef45692c4c9c795afe90308779520": "1c3d80293cde5ef6"
+    "78cef45692c4c9c795afe90308779520": "1c3d80293cde5ef6",
+    "1f230f834981807446f8335722a7842f": "43379b7c9b069af7",
+    "191d4164a7ce38c360599258b047f841": "4bd0d581ac459fca"
   }
 }

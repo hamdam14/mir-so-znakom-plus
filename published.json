@@ -2672,6 +2672,26 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-27T23:40:51+00:00"
+    },
+    {
+      "id": "944fecad3dd83f95",
+      "idempotency_key": "91fcca87317787e6241d883d",
+      "media_id": "18292470046295925",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhemJBGjvDV",
+      "rubric": "good_news",
+      "title": "The Great Bubble Barrier: bubble curtains are intercepting 86 percent of river plastic",
+      "text": "🌍 Хорошие новости\n\nТехнология пузырьковых завес перехватывает 86% пластикового мусора в реках до его попадания в океан. Специальный поток воздуха поднимает отходы со дна к поверхности, откуда их удобно собирать, не мешая судам и рыбе.\n\nСистема уже очищает водные артерии в Европе.\n\nИсточник: https://optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2",
+      "source_url": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/",
+      "source_name": "The Optimist Daily",
+      "published_at": "2026-12-28T04:01:23+00:00",
+      "published_local_hour": 7,
+      "format_name": "fact_story",
+      "content_hash": "7d9c60eac5e8a57adbd992d901eb706e",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3260,6 +3280,12 @@
     "0329cb6706f8cbd8b4275ddf": {
       "media_id": "18084228812571320",
       "published_at": "2026-12-27T19:46:35+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "91fcca87317787e6241d883d": {
+      "media_id": "18292470046295925",
+      "published_at": "2026-12-28T04:01:23+00:00",
       "rubric": "good_news",
       "dry_run": false
     }
