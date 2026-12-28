@@ -74875,6 +74875,57 @@
       "published_at": "2026-12-28T14:00:34+00:00",
       "fetched_at": "2026-12-28T14:16:22+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "95e8710b26c9c3d3": {
+      "id": "95e8710b26c9c3d3",
+      "source_id": "nplus1",
+      "title": "Ядро HVC зебровых амадин повело себя как пленочный магнитофон",
+      "canonical_url": "https://nplus1.ru/news/2026/12/28/hvc-neural-clock",
+      "content_hash": "e18ff4b7c715687106849f3b4e8630bd",
+      "simhash": 14450659671895451713,
+      "tokens": [
+        "ядро",
+        "hvc",
+        "зебровы",
+        "амадин",
+        "повело",
+        "себя",
+        "пленочн",
+        "магнито"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-28T14:16:00+00:00",
+      "fetched_at": "2026-12-28T14:31:09+00:00",
+      "status": "rejected:Слишком узкоспециализированная и малопонятная для широкой аудитории научная новость."
+    },
+    "25fef7c9beb8775b": {
+      "id": "25fef7c9beb8775b",
+      "source_id": "bbc_science_env",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "canonical_url": "https://bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_campaign=rss&at_medium=RSS",
+      "content_hash": "22e65a326a94959f304007cf0f29ee89",
+      "simhash": 2693924850182396174,
+      "tokens": [
+        "firebal",
+        "meteor",
+        "shower",
+        "end",
+        "year",
+        "start",
+        "2027",
+        "quadran",
+        "active",
+        "until",
+        "january",
+        "peak",
+        "viewing",
+        "expecte",
+        "between"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-28T14:16:14+00:00",
+      "fetched_at": "2026-12-28T14:31:10+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -76905,7 +76956,9 @@
     "https://habr.com/ru/articles/1125780": "c68ec7ba2f787818",
     "https://fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours": "68fd5dc2a5807f04",
     "https://nplus1.ru/news/2026/12/28/pandax-neutrino-electron-scattering": "9d34dd3e8e115ff7",
-    "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts": "ebad785657ab419b"
+    "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts": "ebad785657ab419b",
+    "https://nplus1.ru/news/2026/12/28/hvc-neural-clock": "95e8710b26c9c3d3",
+    "https://bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_campaign=rss&at_medium=RSS": "25fef7c9beb8775b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -78936,6 +78989,8 @@
     "e36050364cf76f31752c970a96cfc340": "c68ec7ba2f787818",
     "5e8321b94b200b1198f00f157438871a": "68fd5dc2a5807f04",
     "24d9d27d8647f96deaf401b94370187b": "9d34dd3e8e115ff7",
-    "cca5189c6845dc6fff746a21d5a7e9ae": "ebad785657ab419b"
+    "cca5189c6845dc6fff746a21d5a7e9ae": "ebad785657ab419b",
+    "e18ff4b7c715687106849f3b4e8630bd": "95e8710b26c9c3d3",
+    "22e65a326a94959f304007cf0f29ee89": "25fef7c9beb8775b"
   }
 }

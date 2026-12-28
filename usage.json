@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4
-    },
-    "2026-12-28": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 31183,
-      "llm_requests": 119,
-      "llm_input_tokens": 147812,
-      "threads_read_calls": 171,
-      "llm_cache_hits": 0
-    },
     "2026-12-22": {
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
       "quota_pauses": 0,
       "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
       "llm_input_tokens": 118275,
       "threads_read_calls": 85,
       "llm_cache_hits": 274
     },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0
-    },
     "2026-12-25": {
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
       "quota_pauses": 56,
       "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
       "llm_input_tokens": 238960,
       "threads_read_calls": 285,
       "llm_cache_hits": 6
     },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12
+    },
     "2026-12-21": {
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
       "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
       "llm_input_tokens": 201798,
       "threads_read_calls": 38,
       "llm_cache_hits": 50
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "llm_cache_hits": 4
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0
+    },
+    "2026-12-28": {
+      "llm_requests": 121,
+      "llm_output_tokens": 31766,
+      "quota_pauses": 0,
+      "threads_publish_calls": 30,
+      "llm_input_tokens": 149997,
+      "threads_read_calls": 174,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -5049,12 +5049,20 @@
     "b690b09ffba3fe09ffc1cf329ad94dc3": {
       "value": "[\n  {\n    \"id\": \"d64326571e98e9f0\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Нападение койотов — это потенциальная трагедия и негатив, несмотря на спасение.\"\n  },\n  {\n    \"id\": \"151a2e10a3881fa1\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о преследовании и дискриминации — это негатив и социальная напряженность.\"\n  },\n  {\n    \"id\": \"7fd0694162d29775\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика детей в зонах вооруженных конфликтов и войны противоречит позитивной концепции медиа.\"\n  },\n  {\n    \"id\": \"7c1c91bf0b6d199c\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Чистая бизнес-статистика поставок и рыночные прогнозы акций, малоинтересно широкой аудитории.\"\n  },\n  {\n    \"id\": \"28461e4f5d6d3b06\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока строится прототип, первый полёт запланирован на конец 2027 года\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7b9b1378062b0680\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c68ec7ba2f787818\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 25,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальный шуточный pet-project одного разработчика, слишком узкая тема для общего медиа.\"\n  },\n  {\n    \"id\": \"68fd5dc2a5807f04\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Инструкция по трендам TikTok, кликбейт и развлекательный контент без практической или научной ценности.\"\n  },\n  {\n    \"id\": \"9d34dd3e8e115ff7\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 65,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Требуется дальнейшая верификация наблюдений научным сообществом\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ebad785657ab419b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Экспериментальное этологическое исследование\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-28T14:16:36+00:00"
+    },
+    "bc5d53d9490f3c8be046cd1fd1519d3a": {
+      "value": "[\n  {\n    \"id\": \"28461e4f5d6d3b06\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Прототип находится в разработке, первый полёт запланирован на 2027 год.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"25fef7c9beb8775b\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"95e8710b26c9c3d3\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная и малопонятная для широкой аудитории научная новость.\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T14:31:14+00:00"
+    },
+    "b59a8dae4e6dc9f371dae2dd8dbbf447": {
+      "value": "{\"text\": \"В первые дни января ночное небо украсит один из самых ярких потоков года — Квадрантиды. Ожидается до 120 «падающих звезд» в час.\\n\\nМетеоры будут пролетать на высокой скорости вплоть до 12 января, а пик видимости придется на ночь с 3 на 4 января.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Событие носит нейтральный астрономический характер и не имеет конкретного измеримого результата или пользы для людей в рамках рубрики хороших новостей.\"}",
+      "cached_at": "2026-12-28T14:31:16+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 677,
-      "estimated_minutes": 677
+      "runs": 678,
+      "estimated_minutes": 678
     }
   }
 }
