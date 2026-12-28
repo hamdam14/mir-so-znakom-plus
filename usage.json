@@ -1,76 +1,76 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26
-    },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
       "llm_cache_hits": 0,
       "llm_requests": 180,
       "quota_pauses": 129,
       "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42
+      "llm_input_tokens": 233310
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
       "llm_cache_hits": 6,
       "llm_requests": 180,
       "quota_pauses": 56,
       "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45
+      "llm_input_tokens": 238960
     },
     "2026-12-28": {
-      "llm_input_tokens": 13580,
-      "llm_cache_hits": 0,
-      "llm_requests": 14,
-      "quota_pauses": 0,
-      "llm_output_tokens": 2530,
       "threads_read_calls": 4,
-      "threads_publish_calls": 2
+      "threads_publish_calls": 2,
+      "llm_cache_hits": 0,
+      "llm_requests": 16,
+      "quota_pauses": 0,
+      "llm_output_tokens": 3087,
+      "llm_input_tokens": 15945
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685
     }
   },
   "llm_cache": {
@@ -4629,12 +4629,20 @@
     "e016997a782fbfdd8179741558c53168": {
       "value": "[\n  {\n    \"id\": \"43379b7c9b069af7\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Реклама/обзор акций компании, не подходит под тематику позитивных технологий\"\n  },\n  {\n    \"id\": \"a2557706c9ca4d67\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d964ca8540c8943c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока данные энтузиастов и обсуждение в сети\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4bd0d581ac459fca\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический релиз репозитория для широкой аудитории\"\n  }\n]",
       "cached_at": "2026-12-28T04:01:10+00:00"
+    },
+    "2cced7816712185afedb63d843fd26d8": {
+      "value": "[\n  {\n    \"id\": \"2cc7f7ec94c898a4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока исследование проводилось на небольшой выборке участников\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e14513b79e77aead\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a2557706c9ca4d67\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальная рутинная закупка транспорта, малоинтересная широкой аудитории\"\n  },\n  {\n    \"id\": \"d964ca8540c8943c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Результаты зависят от конкретных сценариев использования Linux\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T04:16:14+00:00"
+    },
+    "0948d75250c817ca0e25c90c0570626d": {
+      "value": "{\"text\": \"Переход на электротранспорт создает тысячи новых рабочих мест по всему миру. В Кении развивают производство электромотоциклов, в Индии запускают электробусы, а в США перепрофилируют автозаводы.\\n\\nПрограммы переобучения помогают сотрудникам освоить зеленые профессии на производстве электрокаров.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Слишком общая рассужденческая статья без конкретного единичного события, цифр или измеримого результата\"}",
+      "cached_at": "2026-12-28T04:16:15+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 635,
-      "estimated_minutes": 635
+      "runs": 636,
+      "estimated_minutes": 636
     }
   }
 }
