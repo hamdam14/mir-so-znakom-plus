@@ -71441,6 +71441,52 @@
       "published_at": "2026-12-28T09:05:12+00:00",
       "fetched_at": "2026-12-28T09:16:08+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "0635809f281cd78a": {
+      "id": "0635809f281cd78a",
+      "source_id": "fast_company",
+      "title": "Caregiver Creep: It’s the workplace issue no one sees coming",
+      "canonical_url": "https://fastcompany.com/91660242/caregiver-creep-workplace-issue-no-one-sees-coming",
+      "content_hash": "cd7086798e4f9e15631ccb4efbfc145a",
+      "simhash": 14883688116045826838,
+      "tokens": [
+        "caregiv",
+        "creep",
+        "workpla",
+        "issue",
+        "one",
+        "sees",
+        "coming",
+        "most",
+        "workers",
+        "don",
+        "put",
+        "become",
+        "five",
+        "year",
+        "career",
+        "plan",
+        "doesn",
+        "come",
+        "formal",
+        "announc",
+        "officia",
+        "start",
+        "date",
+        "simply",
+        "job",
+        "wake",
+        "day",
+        "realize",
+        "acquire",
+        "unpredi",
+        "emotion",
+        "drainin"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "fetched_at": "2026-12-28T09:31:19+00:00",
+      "status": "rejected:Тема эмоционально тяжелая, нет конкретного позитивного решения или технологической новости."
     }
   },
   "url_index": {
@@ -73386,7 +73432,8 @@
     "https://habr.com/ru/companies/ruvds/articles/1123560": "03d20666d18c7694",
     "https://habr.com/ru/articles/1126028": "83a6a446a61bc8e0",
     "https://nplus1.ru/news/2026/12/28/genetic-structure-vampire-fly-galapagos": "88f0dc73d654c8de",
-    "https://habr.com/ru/companies/timeweb/articles/1125794": "abda661965ba84d6"
+    "https://habr.com/ru/companies/timeweb/articles/1125794": "abda661965ba84d6",
+    "https://fastcompany.com/91660242/caregiver-creep-workplace-issue-no-one-sees-coming": "0635809f281cd78a"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -75332,6 +75379,7 @@
     "d8bfea56adbf00e655fd9f1374520b7f": "03d20666d18c7694",
     "5d7b3c512b716e145bdbde33801244ed": "83a6a446a61bc8e0",
     "aafefb2c7030a33449434859525d2d14": "88f0dc73d654c8de",
-    "0b058a5d2464b7b25bb8b55b44e7a800": "abda661965ba84d6"
+    "0b058a5d2464b7b25bb8b55b44e7a800": "abda661965ba84d6",
+    "cd7086798e4f9e15631ccb4efbfc145a": "0635809f281cd78a"
   }
 }
