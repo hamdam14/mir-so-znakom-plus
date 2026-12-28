@@ -1,76 +1,76 @@
 {
   "daily": {
     "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
       "llm_cache_hits": 12,
       "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_requests": 259
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_requests": 151
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 32359,
-      "llm_output_tokens": 6512,
-      "threads_read_calls": 14,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 8,
-      "quota_pauses": 0,
-      "llm_requests": 31
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "quota_pauses": 466
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
       "llm_cache_hits": 274,
       "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_requests": 81
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_requests": 168
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "quota_pauses": 0
     },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
       "llm_cache_hits": 0,
       "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_requests": 180
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "quota_pauses": 129
     },
     "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
       "llm_cache_hits": 4,
       "threads_publish_calls": 42,
-      "quota_pauses": 0,
-      "llm_requests": 164
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "quota_pauses": 0
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 8,
+      "llm_output_tokens": 7456,
+      "llm_input_tokens": 36843,
+      "threads_read_calls": 16,
+      "llm_requests": 34,
+      "quota_pauses": 0
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "quota_pauses": 33
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "quota_pauses": 27
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
       "llm_cache_hits": 6,
       "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_requests": 180
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "quota_pauses": 56
     }
   },
   "llm_cache": {
@@ -4697,12 +4697,24 @@
     "67df2e0434875f70433e212331a9411f": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Румынские педиатры проверили метод самоприкорма, при котором младенцы сами берут кусочки еды руками вместо кормления с ложки. \\n\\nВ испытаниях с участием детей от шести месяцев до года не нашлось разницы в риске подавиться между двумя способами при правильной подготовке еды родителями.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-28T06:16:17+00:00"
+    },
+    "f6b4a3ca14d935144baa90d5a2276cef": {
+      "value": "[\n  {\n    \"id\": \"05e20138927d6a42\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная тема о проблемах со здоровьем и нехватке денег на еду\"\n  },\n  {\n    \"id\": \"39eb007dc81e3970\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 25,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Частная жалоба на работу конкретной нейросети в дизайне\"\n  },\n  {\n    \"id\": \"ede89a795d455fa2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальный отчет о прошедшей региональной конференции\"\n  },\n  {\n    \"id\": \"d62a1df3ceca8c33\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Эмоциональный фельетон и жалоба на засилье сгенерированного контента\"\n  },\n  {\n    \"id\": \"6ed9273c9432a84e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c14e6b158caec0e1\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект с открытым исходным кодом\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-28T06:31:20+00:00"
+    },
+    "c99ba82e30b927666d4b429bd5b4a831": {
+      "value": "{\"text\": \"Появился новый подход к оптимизации: разработчики создают сайты, предназначенные исключительно для поисковых нейросетей, а не для людей. \\n\\nЦепочка проста: пользователь запрашивает услугу, ИИ находит данные на таком сайте, обрабатывает их и выдает готовый ответ клиенту. Модель монетизации строится на том, что компании платят за присутствие в таких рекомендациях.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-28T06:31:26+00:00"
+    },
+    "a2a973c0edea25648b5247238e8c5001": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исходный материал представляет собой авторскую статью-опыт на Хабре, а не новость о реальном масштабном событии, релизе или подтвержденном рыночном стандарте. Рубрика требует жесткой фактической новизны, а не описания частного эксперимента.\"}",
+      "cached_at": "2026-12-28T06:31:28+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 644,
-      "estimated_minutes": 644
+      "runs": 645,
+      "estimated_minutes": 645
     }
   }
 }
