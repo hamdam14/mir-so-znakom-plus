@@ -68916,6 +68916,85 @@
       "published_at": "2026-12-28T04:37:16+00:00",
       "fetched_at": "2026-12-28T04:46:02+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "908842d6ca11f44a": {
+      "id": "908842d6ca11f44a",
+      "source_id": "habr_ai",
+      "title": "AI-агент как ненадёжная программа: чему нас научили полторы тысячи запусков в своём Kubernetes",
+      "canonical_url": "https://habr.com/ru/articles/1125486",
+      "content_hash": "ccc6d89ba00894e2f434677be897ee2d",
+      "simhash": 1290478599097535757,
+      "tokens": [
+        "агент",
+        "ненадёж",
+        "програм",
+        "чему",
+        "нас",
+        "научили",
+        "полторы",
+        "тысячи",
+        "запуско",
+        "своём",
+        "kuberne",
+        "три",
+        "недели",
+        "наш",
+        "канал",
+        "ошибкам",
+        "sentry",
+        "пришло",
+        "больше",
+        "тысяч",
+        "сообщен",
+        "разных",
+        "ошибках",
+        "люди",
+        "ответил",
+        "них",
+        "целым",
+        "одним",
+        "двумя",
+        "реакция",
+        "сейчас",
+        "новой",
+        "ошибки",
+        "задачи",
+        "ответст",
+        "проходи",
+        "около",
+        "трёх",
+        "минут",
+        "делает"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T04:55:53+00:00",
+      "fetched_at": "2026-12-28T05:01:06+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "d964ca8540c8943c": {
+      "id": "d964ca8540c8943c",
+      "source_id": "hacker_news_api",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "canonical_url": "https://axxzywastaken.github.io/aurora-feed",
+      "content_hash": "dd32d8df038637d02a27a166fbd89872",
+      "simhash": 11674633357878631552,
+      "tokens": [
+        "max",
+        "linux",
+        "battery",
+        "life",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "292",
+        "коммент",
+        "139",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T00:56:44+00:00",
+      "fetched_at": "2026-12-28T05:01:05+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -70799,7 +70878,9 @@
     "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world": "e14513b79e77aead",
     "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics": "2cc7f7ec94c898a4",
     "https://naked-science.ru/article/biology/bat-liver-clock": "77ea957fcd3fe1db",
-    "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields": "2cf476cdbbd1235c"
+    "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields": "2cf476cdbbd1235c",
+    "https://habr.com/ru/articles/1125486": "908842d6ca11f44a",
+    "https://axxzywastaken.github.io/aurora-feed": "d964ca8540c8943c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -72683,6 +72764,8 @@
     "526784f74d24da0c822dd11ee08a3a5e": "e14513b79e77aead",
     "f2d4eb2b4b856db1894e7527388905ba": "2cc7f7ec94c898a4",
     "3a7cb7f87e3fb54c0fe2b626931f7095": "77ea957fcd3fe1db",
-    "e72c618f96607115a2cb0c69c183c991": "2cf476cdbbd1235c"
+    "e72c618f96607115a2cb0c69c183c991": "2cf476cdbbd1235c",
+    "ccc6d89ba00894e2f434677be897ee2d": "908842d6ca11f44a",
+    "dd32d8df038637d02a27a166fbd89872": "d964ca8540c8943c"
   }
 }

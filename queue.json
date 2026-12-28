@@ -5459,6 +5459,36 @@
       "event_date": "2026-12-28",
       "editorial_score": 9.17,
       "editorial_notes": ""
+    },
+    {
+      "id": "0777d40bbfa4c6ba",
+      "idempotency_key": "410eec4ea6c0b7f1a87414c2",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nЗапуск Linux на чипах Apple Silicon долгое время ограничивался слабым временем автономной работы из-за драйверов питания.\n\nПроект Asahi Linux добился прогресса: на чипе M4 Max автономность в тестах выросла до 2,8 раза. Инженеры доработали управление питанием ядер процессора.\n\nПоддержка периферии в ядре Linux продолжается.\n\nИсточник: https://axxzywastaken.github.io/aurora-feed",
+      "source_url": "https://axxzywastaken.github.io/aurora-feed/",
+      "source_name": "Hacker News (Official Firebase API)",
+      "source_item_id": "d964ca8540c8943c",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "quality_score": 86.7,
+      "significance_score": 72.5,
+      "interest_score": 75.7,
+      "format_name": "problem_solution",
+      "created_at": "2026-12-28T05:01:19+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "dd32d8df038637d02a27a166fbd89872",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Технологии",
+      "event_date": "2026-12-28",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }
