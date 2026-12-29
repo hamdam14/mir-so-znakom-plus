@@ -3198,6 +3198,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "3e8d053a6da0d9f3",
+      "idempotency_key": "491822e5a2e2f4082eb42e01",
+      "media_id": "18127892264604365",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhhW9QAHisS",
+      "rubric": "good_news",
+      "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+      "text": "🌍 Хорошие новости\n\nВ США зафиксирован рекорд волонтерства: в 2025 году через организации помогали 83,8 миллиона человек. Это почти треть населения страны.\n\nДобровольцы поддержали продовольственные банки, школы, больницы и приюты. Масштабное двухлетнее исследование подтвердило самый высокий показатель за всю историю наблюдений.\n\nИсточник: https://goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3",
+      "source_url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-29T05:46:24+00:00",
+      "published_local_hour": 8,
+      "format_name": "fact_story",
+      "content_hash": "66a6af8281a8d036130d17ee06e18c6e",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3907,6 +3927,12 @@
       "media_id": "18143269492640858",
       "published_at": "2026-12-29T05:01:19+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "491822e5a2e2f4082eb42e01": {
+      "media_id": "18127892264604365",
+      "published_at": "2026-12-29T05:46:24+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }

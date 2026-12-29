@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-29": {
-      "threads_read_calls": 117,
-      "llm_requests": 54,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 4,
-      "llm_output_tokens": 16015,
-      "llm_input_tokens": 77378,
-      "quota_pauses": 0
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466
-    },
     "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
+      "quota_pauses": 33,
       "threads_publish_calls": 14,
+      "threads_read_calls": 38,
       "llm_output_tokens": 38160,
+      "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "quota_pauses": 33
+      "llm_cache_hits": 50
     },
     "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
+      "quota_pauses": 56,
       "threads_publish_calls": 45,
+      "threads_read_calls": 285,
       "llm_output_tokens": 38988,
+      "llm_requests": 180,
       "llm_input_tokens": 238960,
-      "quota_pauses": 56
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0
+      "llm_cache_hits": 6
     },
     "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
+      "quota_pauses": 0,
       "threads_publish_calls": 28,
+      "threads_read_calls": 85,
       "llm_output_tokens": 25930,
+      "llm_requests": 81,
       "llm_input_tokens": 118275,
-      "quota_pauses": 0
+      "llm_cache_hits": 274
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12
+    },
+    "2026-12-29": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 6,
+      "threads_read_calls": 121,
+      "llm_output_tokens": 16315,
+      "llm_requests": 56,
+      "llm_input_tokens": 78937,
+      "llm_cache_hits": 2
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4
     },
     "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
+      "quota_pauses": 27,
       "threads_publish_calls": 32,
+      "threads_read_calls": 239,
       "llm_output_tokens": 32054,
+      "llm_requests": 168,
       "llm_input_tokens": 196063,
-      "quota_pauses": 27
+      "llm_cache_hits": 0
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -5518,12 +5518,20 @@
     "fb768aab2dc000dd1f9f5be7f792dcf7": {
       "value": "[\n  {\n    \"id\": \"b80b0dbf5d287ef6\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость посвящена негативным последствиям изменения климата и экстремальным погодным явлениям, что противоречит правилам позитивного медиа.\"\n  },\n  {\n    \"id\": \"b8ed9203661e105d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это архивный материал/колонка с обсуждением старых цитат, не несущая актуальной технологической ценности.\"\n  },\n  {\n    \"id\": \"aab75c0f646b8cb8\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал о журналистском расследовании загрязнения ртутью — важная экологическая тема, но акцент на проблеме и загрязнении не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"11429d27c61e7fb6\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая бизнес-статистика по M&A сделкам стартапов без описания конкретного инновационного прорыва.\"\n  },\n  {\n    \"id\": \"fa6e6cee7cde38fe\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"cd32210489227024\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полноценный инструмент с открытым исходным кодом для локальных ИИ-агентов на Android.\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-29T05:17:01+00:00"
+    },
+    "de432aedd28d947488b0dec885836ed3": {
+      "value": "[\n  {\n    \"id\": \"4c4fa35e9d77be96\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T05:46:08+00:00"
+    },
+    "348d4cac495827f6d937c12d2c5960c7": {
+      "value": "{\"text\": \"Обсуждение на Hacker News показало любопытную деталь: все недавние инциденты со сбежавшими или опасными нейросетями оказались результатом намеренного промптинга. Исследователи проверили кейсы самовольного поведения систем.\\n\\nВыяснилось, что ни одна модель не проявила автономную вредоносность без жесткого давления или провокаций в текстовых запросах. Подобные сценарии удается воспроизвести исключительно через целенаправленные инструкции пользователей.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 6, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Мелкий аналитический тред без конкретного релиза или полезного инструмента, рейтинг ниже порога в 8 баллов по критерию полезности и практической ценности для аудитории.\"}",
+      "cached_at": "2026-12-29T05:46:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 736,
-      "estimated_minutes": 736
+      "runs": 737,
+      "estimated_minutes": 737
     }
   }
 }

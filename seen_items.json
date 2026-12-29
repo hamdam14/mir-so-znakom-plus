@@ -81023,6 +81023,33 @@
       "published_at": "2026-12-29T05:00:38+00:00",
       "fetched_at": "2026-12-29T05:16:18+00:00",
       "status": "rejected:Слишком узкая бизнес-статистика по M&A сделкам стартапов без описания конкретного инновационного прорыва."
+    },
+    "4c4fa35e9d77be96": {
+      "id": "4c4fa35e9d77be96",
+      "source_id": "hacker_news_api",
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "canonical_url": "https://emeraldbook.org/news/dec-2526-2",
+      "content_hash": "6d2968316536f7fe732f03e587008a82",
+      "simhash": 9812381574246200842,
+      "tokens": [
+        "one",
+        "case",
+        "every",
+        "single",
+        "rogue",
+        "inciden",
+        "prompte",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "140",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T04:13:21+00:00",
+      "fetched_at": "2026-12-29T05:46:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -83216,7 +83243,8 @@
     "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026": "b80b0dbf5d287ef6",
     "https://cleantechnica.com/2026/12/28/elon-musks-hilarious-statements-on-byd-in-2011": "b8ed9203661e105d",
     "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award": "aab75c0f646b8cb8",
-    "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026": "11429d27c61e7fb6"
+    "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026": "11429d27c61e7fb6",
+    "https://emeraldbook.org/news/dec-2526-2": "4c4fa35e9d77be96"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -85410,6 +85438,7 @@
     "92fd5103ff65d8e57076e9c60b261edb": "b80b0dbf5d287ef6",
     "f9ababf52d4c0b0407b8419cc57ccec7": "b8ed9203661e105d",
     "548c71de40017d1b8c5d822f9b475878": "aab75c0f646b8cb8",
-    "667e5afe1cff53e0ae0f0d799513d80c": "11429d27c61e7fb6"
+    "667e5afe1cff53e0ae0f0d799513d80c": "11429d27c61e7fb6",
+    "6d2968316536f7fe732f03e587008a82": "4c4fa35e9d77be96"
   }
 }
