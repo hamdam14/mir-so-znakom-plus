@@ -90403,6 +90403,78 @@
       "published_at": "2026-12-29T20:41:00+00:00",
       "fetched_at": "2026-12-29T20:46:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "3bf8935eca06fbc4": {
+      "id": "3bf8935eca06fbc4",
+      "source_id": "ars_science",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "canonical_url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants",
+      "content_hash": "8fd1baa3567ac8878b250de4bc18f00b",
+      "simhash": 14611993212851361420,
+      "tokens": [
+        "politic",
+        "overrul",
+        "persona",
+        "experie",
+        "partisa",
+        "antidep",
+        "reading",
+        "people",
+        "info",
+        "rfk",
+        "stateme",
+        "makes",
+        "existin",
+        "polariz",
+        "worse"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-29T20:41:40+00:00",
+      "fetched_at": "2026-12-29T21:01:02+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "523a86e8bb6d4c95": {
+      "id": "523a86e8bb6d4c95",
+      "source_id": "medicalxpress",
+      "title": "Still tired after 10 hours of sleep? Here's what could be behind it",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-hours.html",
+      "content_hash": "ec8b9bf0352ad9546fa66f7f279c7e56",
+      "simhash": 9782155797744592699,
+      "tokens": [
+        "still",
+        "tired",
+        "hours",
+        "sleep",
+        "here",
+        "behind",
+        "eyes",
+        "close",
+        "mind",
+        "shuts",
+        "down",
+        "second",
+        "head",
+        "hits",
+        "pillow",
+        "wake",
+        "later",
+        "feeling",
+        "many",
+        "people",
+        "complai",
+        "sleepin",
+        "too",
+        "little",
+        "some",
+        "struggl",
+        "opposit",
+        "problem",
+        "oversle"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T21:00:01+00:00",
+      "fetched_at": "2026-12-29T21:01:02+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -92827,7 +92899,9 @@
     "https://goodgoodgood.co/articles/big-joy-project-citizen-science-project": "099db0d2ad71725b",
     "https://github.com/headroomlabs-ai/headroom": "76661fadd5d79948",
     "https://github.com/emonney/QuickApp": "4eb593a25b47e605",
-    "https://goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts": "cb0cd8058a1219a8"
+    "https://goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts": "cb0cd8058a1219a8",
+    "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants": "3bf8935eca06fbc4",
+    "https://medicalxpress.com/news/2026-12-hours.html": "523a86e8bb6d4c95"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -95252,6 +95326,8 @@
     "9aa1a74729df4ab6e9b593e535a69cc6": "099db0d2ad71725b",
     "038e2c69c72ed5c7132b105f901b850d": "76661fadd5d79948",
     "6f7790a06f2471609c5824960c7f7e3b": "4eb593a25b47e605",
-    "d569997a246027dda4c957cd803783ac": "cb0cd8058a1219a8"
+    "d569997a246027dda4c957cd803783ac": "cb0cd8058a1219a8",
+    "8fd1baa3567ac8878b250de4bc18f00b": "3bf8935eca06fbc4",
+    "ec8b9bf0352ad9546fa66f7f279c7e56": "523a86e8bb6d4c95"
   }
 }
