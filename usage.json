@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12
-    },
     "2026-12-29": {
-      "quota_pauses": 0,
+      "llm_output_tokens": 5555,
+      "llm_input_tokens": 32265,
       "threads_publish_calls": 0,
-      "llm_input_tokens": 27671,
-      "llm_requests": 16,
-      "llm_output_tokens": 4506,
-      "threads_read_calls": 0,
-      "llm_cache_hits": 0
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0
-    },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0
-    },
-    "2026-12-27": {
+      "llm_cache_hits": 0,
       "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50
+      "llm_requests": 19,
+      "threads_read_calls": 0
     },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
       "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "threads_read_calls": 85
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "threads_read_calls": 285
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "threads_read_calls": 38
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "llm_requests": 180,
+      "threads_read_calls": 206
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "threads_read_calls": 100
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_requests": 180,
+      "threads_read_calls": 177
     },
     "2026-12-26": {
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
       "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "threads_read_calls": 239
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_requests": 164,
+      "threads_read_calls": 287
     }
   },
   "llm_cache": {
@@ -5366,12 +5366,24 @@
     "25670c4d6a566bdea92f1f67da9b6932": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"\\u041caterial is an analytical opinion piece and business commentary based on a discussion about AI in medicine, not a confirmed business idea with validated demand or a fresh product launch.\"}",
       "cached_at": "2026-12-29T00:16:34+00:00"
+    },
+    "092c4e64dcb3cc7cba67875780b27c74": {
+      "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"На основе данных телескопа Джеймса Уэбба\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"943468132f3cd365\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторная разработка\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1c10e561bb6bab02\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Маркетинговая колонка, нет конкретного научного или технологического прорыва.\"\n  },\n  {\n    \"id\": \"e6743f215f8e7f6a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Юридические и регуляторные новости о возрастных ограничениях не подходят под позитивную научно-технологическую тематику.\"\n  },\n  {\n    \"id\": \"ba4c2aeafc732c33\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мнения топ-менеджеров о будущем медицины и ИИ — это дискуссия, а не конкретный факт или технологическое достижение.\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Подготовка к миссии Artemis III\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T00:40:40+00:00"
+    },
+    "79554879e8e904e81a61ae6fd8f5ca6c": {
+      "value": "{\"title\": \"Оптическая защита товаров\", \"text\": \"Инженеры из POSTECH создали защитные голограммы с двухфакторной аутентификацией: публичный ключ виден сразу, а пароль проявляется лишь под определенным цветом света.\\n\\nМожно запустить нишевое ателье по производству таких защитных меток для брендов премиальной одежды и косметики. Модель дохода основана на продаже тиражей уникальных стикеров с физическим шифрованием.\\n\\nГлавный риск заключается в высокой стоимости начального оборудования для нанопечати, поэтому стоит начать с партнерства с действующими лабораториями.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T00:40:42+00:00"
+    },
+    "41600761fb6a877a31d082bdaea25b2f": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"Инженеры из POSTECH создали защитные голограммы с двухфакторной аутентификацией: публичный ключ виден сразу, а пароль проявляется лишь под определенным цветом света.\\n\\nИдея для бизнеса: производство таких меток для защиты премиальных брендов одежды и косметики от подделок. Доход идет от продажи тиражей уникальных стикеров с нанопечатью.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T00:40:44+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 717,
-      "estimated_minutes": 717
+      "runs": 718,
+      "estimated_minutes": 718
     }
   }
 }
