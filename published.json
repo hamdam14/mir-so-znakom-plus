@@ -3238,6 +3238,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "a3c66e276c77b9c2",
+      "idempotency_key": "5d91f558403295c81a417d85",
+      "media_id": "17950527522398600",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhhhSxAFhXJ",
+      "rubric": "innovations",
+      "title": "«Росатом» приступил к физическому пуску первого энергоблока турецкой АЭС «Аккую»",
+      "text": "🚀 Инновации\n\nНа первой турецкой АЭС «Аккую» начали физический пуск: специалисты проверили топливные сборки перед загрузкой в реактор. Инженеры «Росатома» поместили их в защитные контейнеры.\n\nСаму загрузку топлива планируют провести в первом квартале 2027 года. Первую электроэнергию в сеть рассчитывают подать на рубеже марта и апреля.\n\nИсточник: https://naked-science.ru/article/hi-tech/akkuyu-start",
+      "source_url": "https://naked-science.ru/article/hi-tech/akkuyu-start",
+      "source_name": "Naked Science",
+      "published_at": "2026-12-29T07:16:51+00:00",
+      "published_local_hour": 10,
+      "format_name": "how_it_works",
+      "content_hash": "7438df5bb1e8b8b4c8742cd5ca6ca208",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3958,6 +3978,12 @@
     "1181a1e510c4076be55bd6e6": {
       "media_id": "18094035848322217",
       "published_at": "2026-12-29T06:31:25+00:00",
+      "rubric": "innovations",
+      "dry_run": false
+    },
+    "5d91f558403295c81a417d85": {
+      "media_id": "17950527522398600",
+      "published_at": "2026-12-29T07:16:51+00:00",
       "rubric": "innovations",
       "dry_run": false
     }
