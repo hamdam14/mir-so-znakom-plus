@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44
-    },
     "2026-12-22": {
+      "quota_pauses": 0,
       "llm_input_tokens": 118275,
       "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "quota_pauses": 0,
       "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
       "threads_publish_calls": 28
     },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26
-    },
-    "2026-12-29": {
-      "llm_input_tokens": 165238,
-      "threads_read_calls": 151,
-      "llm_cache_hits": 2,
-      "llm_requests": 125,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32775,
-      "threads_publish_calls": 20
-    },
     "2026-12-25": {
+      "quota_pauses": 56,
       "llm_input_tokens": 238960,
       "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "quota_pauses": 56,
       "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
       "threads_publish_calls": 45
     },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44
+    },
     "2026-12-24": {
+      "quota_pauses": 129,
       "llm_input_tokens": 233310,
       "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 129,
       "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 42
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14
+    },
+    "2026-12-29": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 173323,
+      "threads_read_calls": 153,
+      "llm_output_tokens": 33978,
+      "llm_requests": 131,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 20
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32
     }
   },
   "llm_cache": {
@@ -5802,12 +5802,36 @@
     "5d1280733b99806db16c4a0254615fdb": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Физика\", \"corrected_text\": \"Физики научились использовать дефекты в структуре жидких кристаллов для хранения данных на нескольких уровнях одновременно. В лабораторном эксперименте исследователи заставили нитевидные соединения между микроскопическими изъянами перенастраиваться, создавая стабильные конфигурации.\\n\\nТакой подход открывает путь к сверхплотным накопителям нового типа.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-29T11:46:43+00:00"
+    },
+    "79f3e9f6469243cece009bc72745f0bc": {
+      "value": "[\n  {\n    \"id\": \"53a73e611d8c63f2\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент разработан исследователями, внедрение пока точечное.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d45d1f34e95d867f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d946f807db5244f1\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный технический отчет о самописных скриптах и багах настройки, малоинтересный широкой аудитории.\"\n  },\n  {\n    \"id\": \"0ca42c27a725035a\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Личный опыт автора.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T12:01:15+00:00"
+    },
+    "4467c8fb31f111f7f12a18cffc1c198f": {
+      "value": "{\"text\": \"Длинные переписки с нейросетями часто теряют качество: модель начинает путать вводные и забывать договорённости. Инженеры называют это гниением контекста.\\n\\nЧтобы сохранить наработки при переносе задачи в новый чат, полезно заранее выгружать промежуточные итоги и фиксировать правила отдельно.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T12:01:19+00:00"
+    },
+    "7519c4783fb1c80008aeba8fd1ef5c8d": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является переводной статьей с советами и наблюдениями (обзор явления context rot), а не конкретным свежим событием, релизом или измеримым результатом в области ИИ, что не соответствует жестким критериям свежего события для публикации.\"}",
+      "cached_at": "2026-12-29T12:01:28+00:00"
+    },
+    "fd957f4080192fe61374c1a6e9449158": {
+      "value": "{\"text\": \"С возрастом мышцы слабеют, а потребность в белке только растет, из-за чего возрастают риски при операциях.\\n\\nУченые из Коннектикута создали простой инструмент для оценки уровня белка в рационе пожилых людей перед плановой заменой суставов. Это помогает точнее подготовить пациентов к хирургическому вмешательству.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T12:01:37+00:00"
+    },
+    "017e8b0c2a3ca096521c838a29e7ff1f": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"С возрастом мышечная масса уменьшается, а потребность в белке растет, что повышает риски травм. Исследователи из Университета Коннектикута разработали простой инструмент для оценки уровня белка в рационе пожилых людей перед плановой заменой суставов.\\n\\nНовинка позволяет оценить достаточность питания перед хирургическим вмешательством и снизить возможные осложнения у пациентов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T12:01:40+00:00"
+    },
+    "51667ed9158cb69d7caa46dfbbcf7c99": {
+      "value": "{\"text\": \"Автор перевел книгу на 400 страниц, распределив задачи между ChatGPT, DeepSeek и Qwen. Нейросети помогли с текстом, таблицами и графикой, сэкономив до трех месяцев рутинной работы.\\n\\nГлавный вывод практики: ИИ ускоряет процесс, но требует постоянной проверки каждого факта и редактуры человеком.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Личный опыт автора без конкретного нового релиза ИИ-модели или инструмента\"}",
+      "cached_at": "2026-12-29T12:01:45+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 761,
-      "estimated_minutes": 761
+      "runs": 762,
+      "estimated_minutes": 762
     }
   }
 }
