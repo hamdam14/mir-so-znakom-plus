@@ -6839,6 +6839,36 @@
       "event_date": "2026-12-28",
       "editorial_score": 9.33,
       "editorial_notes": ""
+    },
+    {
+      "id": "f01ed2ec41090adc",
+      "idempotency_key": "cdebbcaa0fdf98fe9be430a3",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nКитайская компания Moore Threads выпустила новые ускорители: модель S6000 разработана для обучения нейросетей, а T1000 — для их запуска. Производитель протестировал железо на локальных моделях и заявил о производительности, которая местами превосходит решения Nvidia.\n\nУстройства уже поступили на внутренний рынок Китая для работы с местными языковыми моделями.\n\nИсточник: https://habr.com/ru/companies/selectel/articles/1126726",
+      "source_url": "https://habr.com/ru/companies/selectel/articles/1126726/?utm_campaign=1126726&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "91e5e750c850e0e9",
+      "title": "Чем Китай заменяет Nvidia: обзор новых GPU Moore Threads на примере Kimi, DeepSeek и MiniMax",
+      "quality_score": 90.0,
+      "significance_score": 58.8,
+      "interest_score": 72.6,
+      "format_name": "release_brief",
+      "created_at": "2026-12-29T15:01:28+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "a101e2a3b1a2a18542426f47c6a8f076",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-29",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

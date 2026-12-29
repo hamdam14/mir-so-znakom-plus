@@ -1,85 +1,85 @@
 {
   "daily": {
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206,
+      "llm_requests": 180
+    },
     "2026-12-24": {
       "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_requests": 180,
       "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
       "llm_input_tokens": 233310,
-      "llm_cache_hits": 0
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12
-    },
-    "2026-12-29": {
-      "quota_pauses": 0,
-      "threads_read_calls": 170,
-      "llm_requests": 171,
-      "llm_output_tokens": 47178,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 229356,
-      "llm_cache_hits": 2
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_requests": 180
     },
     "2026-12-27": {
       "quota_pauses": 0,
-      "threads_read_calls": 287,
-      "llm_requests": 164,
       "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
       "llm_input_tokens": 184652,
-      "llm_cache_hits": 4
-    },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "llm_requests": 164
     },
     "2026-12-25": {
       "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "llm_requests": 180,
       "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
       "llm_input_tokens": 238960,
-      "llm_cache_hits": 6
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_requests": 180
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_requests": 151
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "llm_requests": 168
+    },
+    "2026-12-29": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 49009,
+      "llm_input_tokens": 238004,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 170,
+      "llm_requests": 177
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_requests": 259
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -5986,12 +5986,36 @@
     "9a21350a82e3d7a149609c64577c1321": {
       "value": "[\n  {\n    \"id\": \"e2d2fa567658753e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока только лабораторный прототип\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2cd53e0a7fa105dc\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"тема травмы и психологического восстановления не соответствует формату позитивного научно-технологического медиа\"\n  },\n  {\n    \"id\": \"f856ff8c585441d5\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"технология на стадии исследований\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2812d3bb170212d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"теоретическое исследование для будущих миссий\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9c532c30f6aa9469\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ee416f614b5fe36a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e41c015d541dc2fa\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"34643188848bb355\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"тема кибербезопасности и утечек данных носит негативный характер\"\n  },\n  {\n    \"id\": \"8c59db01a004ccf4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"пессимистичный взгляд на индустрию, не соответствует позитивной повестке\"\n  },\n  {\n    \"id\": \"f138e761dd6b3f13\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"тема политики и дефорестации слишком тяжелая и политизированная для нашего формата\"\n  }\n]",
       "cached_at": "2026-12-29T14:46:24+00:00"
+    },
+    "5808338a2617192e29e7544735e8f1f5": {
+      "value": "[\n  {\n    \"id\": \"af915a14e731f762\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о способах смерти в прошлом не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"19705e1f7916402d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e2d2fa567658753e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторная разработка и научная публикация\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f856ff8c585441d5\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 72,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Концепция оптимизации твердотельных батарей\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2812d3bb170212d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 78,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Теоретические исследования и моделирование для будущей обсерватории\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9c532c30f6aa9469\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Материал находится на стадии лабораторных испытаний\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"adc7d252dbe65b1e\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Подборки стартапов и списки питчей не подходят под формат практичных научно-технологических новостей.\"\n  },\n  {\n    \"id\": \"26d7f25340a6c7f3\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Юридические и коммерческие ограничения вокруг продукта, больше похоже на околополитический/рыночный скандал.\"\n  },\n  {\n    \"id\": \"952dd71ee4fe21d8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Анонс будущей модели электромобиля\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ee416f614b5fe36a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T15:01:18+00:00"
+    },
+    "414e1df38b04f2c399e01e15c14d2969": {
+      "value": "{\"text\": \"Китайская Moore Threads представила новые графические ускорители: модель S6000 создана для обучения нейросетей, а T1000 — для их запуска. Производитель протестировал новинки на локальных моделях и заявляет о высокой производительности, сравнимой с решениями Nvidia.\\n\\nУскорители уже доступны на внутреннем рынке Китая для работы с местными языковыми моделями.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T15:01:20+00:00"
+    },
+    "571e1c17d1874104e0c28e3f04028a3d": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Китайская компания Moore Threads выпустила новые ускорители: модель S6000 разработана для обучения нейросетей, а T1000 — для их запуска. Производитель протестировал железо на локальных моделях и заявил о производительности, которая местами превосходит решения Nvidia.\\n\\nУстройства уже поступили на внутренний рынок Китая для работы с местными языковыми моделями.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T15:01:28+00:00"
+    },
+    "02472456712e79f7f7f9ce2f4dc5176c": {
+      "value": "{\"text\": \"Раньше ученые не могли точно отследить, как мозг ориентируется в пространстве. Теперь нейробиологи использовали видеоигру и создали первую полную карту зон мозга, которые отвечают за навигацию.\\n\\nЭто поможет понять работу нервной системы и улучшить системы автопилота для машин.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное научное исследование без конкретного позитивного результата (исцеления, спасения или улучшения качества жизни прямо сейчас).\"}",
+      "cached_at": "2026-12-29T15:01:30+00:00"
+    },
+    "ee50c5054a45fecdc85146762d644f55": {
+      "value": "{\"text\": \"Энтузиаст запустил локального ИИ-агента прямо на домашнем роутере под управлением OpenWrt и настроил управление устройством через Telegram-бота.\\n\\nСистема позволяет отправлять текстовые запросы роутеру, запрашивать статус памяти, температуру процессора и проверять стабильность сети в реальном времени.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T15:01:35+00:00"
+    },
+    "6e8aabc819d248c756b4f515228e5243": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал является авторской статьей-инструкцией (личным опытом) на Хабре, а не новостью о релизе продукта, технологии или официальном запуске. Событие не подходит под формат новостной ленты.\"}",
+      "cached_at": "2026-12-29T15:01:38+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 773,
-      "estimated_minutes": 773
+      "runs": 774,
+      "estimated_minutes": 774
     }
   }
 }
