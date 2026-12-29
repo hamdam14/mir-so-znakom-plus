@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "llm_requests": 180
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_requests": 180
-    },
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_requests": 164
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_requests": 180
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_requests": 151
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_requests": 168
-    },
     "2026-12-29": {
-      "quota_pauses": 0,
-      "llm_output_tokens": 49009,
-      "llm_input_tokens": 238004,
+      "llm_output_tokens": 50188,
       "llm_cache_hits": 2,
       "threads_publish_calls": 28,
       "threads_read_calls": 170,
-      "llm_requests": 177
+      "llm_requests": 179,
+      "llm_input_tokens": 241447,
+      "quota_pauses": 0
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27
     },
     "2026-12-23": {
-      "quota_pauses": 466,
       "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
       "llm_cache_hits": 12,
       "threads_publish_calls": 26,
       "threads_read_calls": 100,
-      "llm_requests": 259
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466
     },
     "2026-12-22": {
-      "quota_pauses": 0,
       "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
       "llm_cache_hits": 274,
       "threads_publish_calls": 28,
       "threads_read_calls": 85,
-      "llm_requests": 81
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56
     }
   },
   "llm_cache": {
@@ -6010,12 +6010,20 @@
     "6e8aabc819d248c756b4f515228e5243": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал является авторской статьей-инструкцией (личным опытом) на Хабре, а не новостью о релизе продукта, технологии или официальном запуске. Событие не подходит под формат новостной ленты.\"}",
       "cached_at": "2026-12-29T15:01:38+00:00"
+    },
+    "4a2ff92138ffd185af0f32b41238d240": {
+      "value": "[\n  {\n    \"id\": \"19705e1f7916402d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_evidence\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e2d2fa567658753e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока продемонстрировано на уровне исследовательской разработки\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f856ff8c585441d5\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторная концепция\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2812d3bb170212d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 74,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Долгосрочные теоретические исследования и планирование миссий\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9c532c30f6aa9469\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 74,\n    \"interest\": 68,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Материал находится на стадии исследований\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c8ce7d7090c94c4f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Ожидается выход на рынок в ближайшие годы\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ee416f614b5fe36a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 79,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b96b6fbc100940c7\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная кейс-стади статья по веб-разработке для конкретной платформы\"\n  },\n  {\n    \"id\": \"e625112f426bc6f5\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 76,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6811691b4b11af64\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал затрагивает потенциальные конфликты фермеров с проектом нового рудника, что противоречит позитивной повестке\"\n  }\n]",
+      "cached_at": "2026-12-29T15:16:22+00:00"
+    },
+    "b2fd72355faa8cc374f496072e68f0cf": {
+      "value": "{\"text\": \"Раньше благотворительность и бизнес жили отдельно друг от друга. Теперь новые IT-миллионеры меняют подход и инвестируют в социальные проекты как в стартапы.\\n\\nКапитал направляют на ранних стадиях, чтобы проверить идеи в деле, а затем масштабировать через рынок.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 6, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Это колонка с мнениями и рассуждениями авторов о том, как нужно инвестировать, а не конкретное событие с уже достигнутым позитивным результатом.\"}",
+      "cached_at": "2026-12-29T15:16:23+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 774,
-      "estimated_minutes": 774
+      "runs": 775,
+      "estimated_minutes": 775
     }
   }
 }
