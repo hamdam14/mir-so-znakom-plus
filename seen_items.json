@@ -79622,6 +79622,34 @@
       "published_at": "2026-12-28T23:00:00+00:00",
       "fetched_at": "2026-12-29T00:46:07+00:00",
       "status": "rejected:Типичный материал из категории бизнес-советов, нет уникального события или технологии"
+    },
+    "aba01f1068de61cb": {
+      "id": "aba01f1068de61cb",
+      "source_id": "hacker_news_api",
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "canonical_url": "https://petervijeh.com/projects/cuba-strike",
+      "content_hash": "5680a5f845709ba41dd3fef0d29ecac0",
+      "simhash": 12249862511151059850,
+      "tokens": [
+        "polymar",
+        "account",
+        "tripled",
+        "yes",
+        "buyers",
+        "before",
+        "cuba",
+        "strike",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "128",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T22:35:04+00:00",
+      "fetched_at": "2026-12-29T01:01:21+00:00",
+      "status": "rejected:Связано с политическими событиями/ударами и рынками прогнозов, не подходит под позитивный формат."
     }
   },
   "url_index": {
@@ -81780,7 +81808,8 @@
     "https://techxplore.com/news/2026-12-coded-hologram-factor-authentication-anti.html": "943468132f3cd365",
     "https://entrepreneur.com/building-a-business/the-blind-spots-costing-ceos-their-next-stage-of-growth": "07d733dc9947120e",
     "https://entrepreneur.com/business-news/5-ways-to-cut-the-clutter-slowing-down-your-business": "f2f9a77269d60591",
-    "https://entrepreneur.com/building-a-business/is-every-problem-landing-on-your-desk-build-these-3-traits-in-your-team": "0cc1789ded9885fe"
+    "https://entrepreneur.com/building-a-business/is-every-problem-landing-on-your-desk-build-these-3-traits-in-your-team": "0cc1789ded9885fe",
+    "https://petervijeh.com/projects/cuba-strike": "aba01f1068de61cb"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -83939,6 +83968,7 @@
     "11b20e6f36d036d3715b5dc7e881f4b5": "943468132f3cd365",
     "d27087b950fb35c56104916d1b1ae826": "07d733dc9947120e",
     "a45509fa1f6d0276c4b6ea67076a2c80": "f2f9a77269d60591",
-    "e7364ebfb0e3a776b353d27eddc04748": "0cc1789ded9885fe"
+    "e7364ebfb0e3a776b353d27eddc04748": "0cc1789ded9885fe",
+    "5680a5f845709ba41dd3fef0d29ecac0": "aba01f1068de61cb"
   }
 }
