@@ -90213,6 +90213,78 @@
       "published_at": "2026-12-29T20:11:35+00:00",
       "fetched_at": "2026-12-29T20:16:06+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "24eb870a239fbcb1": {
+      "id": "24eb870a239fbcb1",
+      "source_id": "simon_willison",
+      "title": "Datasette video advent calendar retrospective",
+      "canonical_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "content_hash": "8e603faba2c3ae7ac41a5796165ae660",
+      "simhash": 17945537898853022715,
+      "tokens": [
+        "dataset",
+        "video",
+        "advent",
+        "calenda",
+        "retrosp",
+        "decembe",
+        "1st",
+        "25th",
+        "publish",
+        "short",
+        "daily",
+        "illustr",
+        "one",
+        "feature",
+        "added",
+        "ecosyst",
+        "tools",
+        "course",
+        "2026",
+        "recorde",
+        "these",
+        "videos",
+        "alex",
+        "garcia",
+        "made",
+        "other",
+        "here"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T20:24:35+00:00",
+      "fetched_at": "2026-12-29T20:31:09+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "099db0d2ad71725b": {
+      "id": "099db0d2ad71725b",
+      "source_id": "goodgoodgood",
+      "title": "Over 120K people have spread joy through the world’s largest happiness project",
+      "canonical_url": "https://goodgoodgood.co/articles/big-joy-project-citizen-science-project",
+      "content_hash": "9aa1a74729df4ab6e9b593e535a69cc6",
+      "simhash": 5384440101720023912,
+      "tokens": [
+        "120k",
+        "people",
+        "spread",
+        "joy",
+        "through",
+        "world",
+        "largest",
+        "happine",
+        "project",
+        "since",
+        "2021",
+        "big",
+        "encoura",
+        "find",
+        "day",
+        "minute",
+        "spurts"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T20:21:00+00:00",
+      "fetched_at": "2026-12-29T20:31:07+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -92632,7 +92704,9 @@
     "https://habr.com/ru/articles/1126830": "af59172882949ae8",
     "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027": "59c35c0b20dd77d0",
     "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments": "8c2081d10d13ef2a",
-    "https://space.com/space-exploration/on-this-day-in-space-december-29-2026": "6e470cf6e16b976b"
+    "https://space.com/space-exploration/on-this-day-in-space-december-29-2026": "6e470cf6e16b976b",
+    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": "24eb870a239fbcb1",
+    "https://goodgoodgood.co/articles/big-joy-project-citizen-science-project": "099db0d2ad71725b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -95052,6 +95126,8 @@
     "cbe8897167672e84128e72e5a31c8032": "af59172882949ae8",
     "5b5e5c66be3464fd806704c53b181ec8": "59c35c0b20dd77d0",
     "a509444cdfe1859943019d65aa53afd1": "8c2081d10d13ef2a",
-    "1ccff0d6aebabea99f1e5def8f3ba9ac": "6e470cf6e16b976b"
+    "1ccff0d6aebabea99f1e5def8f3ba9ac": "6e470cf6e16b976b",
+    "8e603faba2c3ae7ac41a5796165ae660": "24eb870a239fbcb1",
+    "9aa1a74729df4ab6e9b593e535a69cc6": "099db0d2ad71725b"
   }
 }
