@@ -82404,6 +82404,73 @@
       "published_at": "2026-12-29T08:25:34+00:00",
       "fetched_at": "2026-12-29T08:31:09+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "85daffb4b3ac8ef0": {
+      "id": "85daffb4b3ac8ef0",
+      "source_id": "product_hunt",
+      "title": "Dinghy Chat",
+      "canonical_url": "https://producthunt.com/products/dinghy-2",
+      "content_hash": "59cb060f587244a63cf33eb9f6b092ef",
+      "simhash": 3206820713675645260,
+      "tokens": [
+        "dinghy",
+        "chat",
+        "simple",
+        "open",
+        "source",
+        "alterna",
+        "crisp",
+        "interco",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-27T13:27:04+00:00",
+      "fetched_at": "2026-12-29T08:46:08+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "ca09bfe361f3adf3": {
+      "id": "ca09bfe361f3adf3",
+      "source_id": "mongabay",
+      "title": "Watch Mongabay’s top videos of 2026",
+      "canonical_url": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026",
+      "content_hash": "6d25d5896e3a67f168b0a177f3f27456",
+      "simhash": 15710744038188845728,
+      "tokens": [
+        "watch",
+        "mongaba",
+        "top",
+        "videos",
+        "2026",
+        "west",
+        "african",
+        "deity",
+        "protect",
+        "mangrov",
+        "british",
+        "island",
+        "rebuild",
+        "wildlif",
+        "video",
+        "team",
+        "travele",
+        "world",
+        "year",
+        "tell",
+        "stories",
+        "people",
+        "communi",
+        "working",
+        "togethe",
+        "nature",
+        "standou",
+        "took",
+        "viewers"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T08:30:31+00:00",
+      "fetched_at": "2026-12-29T08:46:06+00:00",
+      "status": "rejected:Это промо-подборка видеоматериалов за прошедший год, а не самостоятельная новость с законченным практическим событием."
     }
   },
   "url_index": {
@@ -84632,7 +84699,9 @@
     "https://producthunt.com/products/nvidia": "5d7faa26d3f9741c",
     "https://habr.com/ru/articles/1126468": "1aee166de230c161",
     "https://habr.com/ru/companies/alfa/articles/1120778": "78e1d46e32c4d7bd",
-    "https://habr.com/ru/articles/1126490": "ad53a4d86268d2c8"
+    "https://habr.com/ru/articles/1126490": "ad53a4d86268d2c8",
+    "https://producthunt.com/products/dinghy-2": "85daffb4b3ac8ef0",
+    "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026": "ca09bfe361f3adf3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -86861,6 +86930,8 @@
     "92afb609bb469241363597ea505b53e9": "5d7faa26d3f9741c",
     "93a4a22a46336b10d76d853bbb10f9e7": "1aee166de230c161",
     "0444dc1cfb596e3997ada60f606182ae": "78e1d46e32c4d7bd",
-    "b797ec68c8f447be0ca848959521ae3f": "ad53a4d86268d2c8"
+    "b797ec68c8f447be0ca848959521ae3f": "ad53a4d86268d2c8",
+    "59cb060f587244a63cf33eb9f6b092ef": "85daffb4b3ac8ef0",
+    "6d25d5896e3a67f168b0a177f3f27456": "ca09bfe361f3adf3"
   }
 }
