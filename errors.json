@@ -1,13 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-27T12:01:18+00:00",
-      "component": "threads_api",
-      "severity": "error",
-      "message": "Ошибка публикации 34939d6bb34e7ae0: Threads API HTTP 400 (code=-1): Fatal",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-27T12:16:02+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2091,13 @@
       "component": "collector",
       "severity": "warning",
       "message": "Источник nature_news (Nature Journal) недоступен 243 раз(а) подряд: HTTP 503",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-29T06:31:08+00:00",
+      "component": "collector",
+      "severity": "warning",
+      "message": "Источник nature_news (Nature Journal) недоступен 244 раз(а) подряд: HTTP 503",
       "details": {}
     }
   ]
