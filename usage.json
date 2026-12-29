@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924
-    },
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "quota_pauses": 0,
-      "llm_input_tokens": 206955,
-      "threads_publish_calls": 24,
-      "llm_requests": 156,
-      "threads_read_calls": 162,
-      "llm_output_tokens": 41461
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590
-    },
     "2026-12-24": {
       "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
       "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
       "llm_output_tokens": 52380
     },
     "2026-12-25": {
       "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
       "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
       "llm_output_tokens": 38988
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930
     },
     "2026-12-21": {
       "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
       "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
       "llm_output_tokens": 38160
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "threads_read_calls": 165,
+      "llm_input_tokens": 213968,
+      "llm_requests": 161,
+      "threads_publish_calls": 26,
+      "quota_pauses": 0,
+      "llm_output_tokens": 43077
     }
   },
   "llm_cache": {
@@ -5926,12 +5926,32 @@
     "6c9a6d5f6997a739482ce54c2ae3edc3": {
       "value": "{\"text\": \"В метро токийского Синдзюку начали тестировать перемещающиеся по станции роботизированные мусорные контейнеры. Яркие баки самостоятельно забирают отходы у пассажиров в подземных переходах.\\n\\nТехнология помогает удерживать порядок в потоке из 2,7 миллиона человек в сутки.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 7, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Это новость про робототехнику и городскую среду, а не про практические релизы инструментов искусственного интеллекта для читателей.\"}",
       "cached_at": "2026-12-29T13:47:12+00:00"
+    },
+    "edba52e0509c0cb3878c7f2828a4ca32": {
+      "value": "[\n  {\n    \"id\": \"17f205a20d1ac32e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока исследование на ранней стадии\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"22d683aec06d7c69\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f856ff8c585441d5\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 72,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"лабораторная разработка\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2812d3bb170212d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"теоретические расчеты и проект обсерватории\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9c532c30f6aa9469\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"материал на стадии исследований\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8dbf18bc303783c2\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"рекламный материал и маркетинг бренда\"\n  },\n  {\n    \"id\": \"eb1d3c9dcdcf532a\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"77d3a6b1f3a7c205\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"новость связана с изменением политики конфиденциальности и утечкой данных, негатив\"\n  },\n  {\n    \"id\": \"c7c79b85f9b07076\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"инцидент безопасности и утечка данных\"\n  },\n  {\n    \"id\": \"1179b6c5a994ef01\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T14:01:24+00:00"
+    },
+    "7292f9d3ba33fa2c29cb80c5d9784592": {
+      "value": "{\"text\": \"ИИ-модель от KAIST научилась автономному вождению по видеозаписям реальных водителей. Система проанализировала 300 тысяч роликов и провела 30 тысяч виртуальных заездов в симуляторе для отработки ошибок.\\n\\nРазработка получила инновационную премию на международном конкурсе.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T14:01:31+00:00"
+    },
+    "2aca443ab99677ec5c96cc84cd1f1dd1": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Робототехника\", \"corrected_text\": \"ИИ-система из KAIST научилась автономному вождению по видеозаписям реальных водителей. Алгоритм проанализировал 300 тысяч роликов и совершил 30 тысяч виртуальных заездов в симуляторе для отработки ошибок.\\n\\nРазработка получила инновационную премию на международном конкурсе.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T14:01:32+00:00"
+    },
+    "edd018057a914c1812f411d96745be41": {
+      "value": "{\"text\": \"Биологическое старение сердца можно замедлить и даже повернуть вспять.\\n\\nУченые изучили клеточные механизмы старения и выяснили, как снизить возрастные риски сердечных заболеваний.\\n\\nНовые данные открывают путь к реальному продлению активного долголетия.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7}, \"reject_reason\": \"Обзорная теоретическая статья без конкретного нового события и измеримого результата\"}",
+      "cached_at": "2026-12-29T14:01:42+00:00"
+    },
+    "e8b209d61adffb12d2ea82e5a3d867b4": {
+      "value": "{\"text\": \"Бактерии Burkholderia устойчивы почти ко всем антибиотикам, из-за чего тяжелые легочные инфекции годами не поддавались стандартному лечению.\\n\\nУченые из Бостона нашли способ подавлять токсичность микробов с помощью малых молекул без антибиотиков. Ранний тест показал снижение вреда для клеток.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Исследование на очень ранней стадии, нет реального вылеченного пациента или готового результата, только лабораторный потенциал малых молекул.\"}",
+      "cached_at": "2026-12-29T14:01:52+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 769,
-      "estimated_minutes": 769
+      "runs": 770,
+      "estimated_minutes": 770
     }
   }
 }
