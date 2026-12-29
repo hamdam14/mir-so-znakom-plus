@@ -3338,6 +3338,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "b752cdaca50d0ac5",
+      "idempotency_key": "cfbc29277bf5bf24c3c28b84",
+      "media_id": "18659063305005009",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhiFUH2ESio",
+      "rubric": "ai_news",
+      "title": "AI measures fat around the heart to uncover signs of cardiovascular risk",
+      "text": "🤖 Новости ИИ\n\nИсследователи представили алгоритм для автоматического измерения жировой ткани вокруг сердца и его артерий по данным сканирования. Метод точнее оценивает кардиометаболические риски, с которыми стандартные скрининги справляются не всегда. Раньше врачам приходилось рассчитывать этот показатель вручную, тратя много времени. Новая система автоматизирует анализ снимков и ускоряет диагностику.\n\nИсточник: https://medicalxpress.com/news/2026-12-ai-fat-heart-uncover-cardiovascular.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-ai-fat-heart-uncover-cardiovascular.html",
+      "source_name": "Medical Xpress",
+      "published_at": "2026-12-29T12:31:31+00:00",
+      "published_local_hour": 15,
+      "format_name": "workflow_change",
+      "content_hash": "0c42da2a0e630164c2ae6caf3b166ef3",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4089,6 +4109,12 @@
       "media_id": "17886751536651888",
       "published_at": "2026-12-29T11:01:37+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "cfbc29277bf5bf24c3c28b84": {
+      "media_id": "18659063305005009",
+      "published_at": "2026-12-29T12:31:31+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

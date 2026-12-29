@@ -1,85 +1,85 @@
 {
   "daily": {
     "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
       "quota_pauses": 129,
-      "llm_cache_hits": 0,
       "llm_requests": 180,
       "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 42
     },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
+    "2026-12-22": {
       "quota_pauses": 0,
-      "llm_cache_hits": 4,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
       "llm_requests": 164,
       "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
       "threads_publish_calls": 42
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
       "quota_pauses": 33,
-      "llm_cache_hits": 50,
       "llm_requests": 151,
       "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
       "threads_publish_calls": 14
     },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26
-    },
     "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
       "quota_pauses": 27,
-      "llm_cache_hits": 0,
       "llm_requests": 168,
       "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 32
     },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28
-    },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
       "quota_pauses": 56,
-      "llm_cache_hits": 6,
       "llm_requests": 180,
       "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
       "threads_publish_calls": 45
     },
+    "2026-12-29": {
+      "quota_pauses": 0,
+      "llm_requests": 139,
+      "threads_read_calls": 159,
+      "llm_input_tokens": 183776,
+      "llm_output_tokens": 35809,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 22
+    },
     "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
       "quota_pauses": 74,
-      "llm_cache_hits": 0,
       "llm_requests": 180,
       "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 44
     },
-    "2026-12-29": {
-      "llm_input_tokens": 178693,
-      "llm_output_tokens": 34761,
-      "quota_pauses": 0,
-      "llm_cache_hits": 2,
-      "llm_requests": 135,
-      "threads_read_calls": 155,
-      "threads_publish_calls": 20
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26
     }
   },
   "llm_cache": {
@@ -5842,12 +5842,28 @@
     "5f05f373f9e422249206adf7b4e722fb": {
       "value": "{\"text\": \"Вышел практический разбор того, как написать минимального ИИ-агента своими руками без сложных библиотек. Проект объясняет внутреннее устройство таких систем и работает как с внешним API, так и с локальными моделями через Ollama.\\n\\nИнструкция подходит для самостоятельной сборки и помогает разобраться в базовой логике агентов.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Лонгрид-туториал без конкретного готового софта или нового прорывного релиза модели\"}",
       "cached_at": "2026-12-29T12:16:15+00:00"
+    },
+    "6faba2f6f1e9af11b8b00561b4e4e070": {
+      "value": "[\n  {\n    \"id\": \"d51b48c2a67e2097\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Исследование на мышах\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5cd2cb93512ac89e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективная колонка/личный опыт, нет масштабного практического события\"\n  },\n  {\n    \"id\": \"2d5d06f8c926efcd\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Разработка алгоритма для клинических исследований\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c1a84b339ac2b812\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мнение автора, рассуждения без конкретного инфоповода или релиза\"\n  },\n  {\n    \"id\": \"187ce4e3599b0f12\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный инструмент (GitHub-репозиторий для конкретной утилиты)\"\n  }\n]",
+      "cached_at": "2026-12-29T12:31:12+00:00"
+    },
+    "ae8c291bfd9bf7e28e166f2766238f2f": {
+      "value": "{\"text\": \"Исследователи разработали алгоритм для автоматического измерения жировой ткани вокруг сердца и его артерий по данным сканирования. Метод помогает точнее оценивать кардиометаболические риски, с которыми обычные скрининги справляются не всегда.\\n\\nРаньше врачам приходилось рассчитывать этот показатель вручную, что занимало много времени. Новая система ускоряет процесс анализа снимков и упрощает диагностику для клиник.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T12:31:14+00:00"
+    },
+    "ac47ce683d104fc0af7175c072890095": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Исследователи представили алгоритм для автоматического измерения жировой ткани вокруг сердца и его артерий по данным сканирования. Метод точнее оценивает кардиометаболические риски, с которыми стандартные скрининги справляются не всегда.\\n\\nРаньше врачам приходилось рассчитывать этот показатель вручную, тратя много времени. Новая система автоматизирует анализ снимков и ускоряет диагностику.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T12:31:16+00:00"
+    },
+    "1d4d120a1c2d4fded42083ef4bd6cab6": {
+      "value": "{\"text\": \"Раньше нейробиологи не могли точно проследить связи между специализированными зонами мозга, а теперь создана детальная карта нейронных цепей на модели мышей.\\n\\nЭто поможет понять механизмы движения и принятия решений, заложив основу для новых методов лечения неврологических болезней в будущем.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5}, \"reject_reason\": \"Это базовое научное исследование на мышах без конкретного измеримого положительного результата для людей на данный момент. Не подходит под критерии хороших новостей рубрики.\"}",
+      "cached_at": "2026-12-29T12:31:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 763,
-      "estimated_minutes": 763
+      "runs": 764,
+      "estimated_minutes": 764
     }
   }
 }
