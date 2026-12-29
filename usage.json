@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 27021,
+      "llm_input_tokens": 137467,
+      "threads_publish_calls": 16,
+      "llm_requests": 104,
+      "threads_read_calls": 144,
+      "quota_pauses": 0
     },
     "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
       "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
       "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063
+      "quota_pauses": 33
     },
     "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
       "threads_publish_calls": 42,
       "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
       "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098
+      "quota_pauses": 129
     },
     "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
       "threads_publish_calls": 28,
       "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
       "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-29": {
-      "threads_publish_calls": 14,
-      "llm_requests": 101,
-      "llm_output_tokens": 26077,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 140,
-      "quota_pauses": 0,
-      "llm_input_tokens": 133726
+      "quota_pauses": 0
     },
     "2026-12-27": {
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
       "threads_publish_calls": 42,
       "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
       "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652
+      "quota_pauses": 0
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "quota_pauses": 27
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "quota_pauses": 466
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "quota_pauses": 74
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "quota_pauses": 56
     }
   },
   "llm_cache": {
@@ -5706,12 +5706,24 @@
     "70be9a3c88e691c1f6a2a32b63676bf1": {
       "value": "[\n  {\n    \"id\": \"09b634e5414ee757\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект с открытым исходным кодом, требует настройки и проверки в реальных условиях\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-29T09:46:12+00:00"
+    },
+    "bd70325c821d5a0c02e59cebcc2abbc4": {
+      "value": "[\n  {\n    \"id\": \"b439cd9865ad38a4\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 60,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока только лабораторный метод\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3732286640ada789\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"негативная/пугающая тематика, не соответствует позитивному формату\"\n  },\n  {\n    \"id\": \"0ce77048553a7006\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"публицистическое рассуждение, отсутствие конкретного новостного события\"\n  },\n  {\n    \"id\": \"093ce76958dd6c8d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"рекламный материал/промо-интервью\"\n  },\n  {\n    \"id\": \"47dd80c86c7d46df\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"личный опыт, субъективный кейс без широкой значимости\"\n  },\n  {\n    \"id\": \"1d25bec0d5e4d302\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T10:16:38+00:00"
+    },
+    "fa6bac22096cd5132b0cd9d5d8f1b3fa": {
+      "value": "{\"text\": \"Системы видеоаналитики начали массово следить за выкладкой товаров в магазинах и вовремя находить пустые полки. Алгоритмы обрабатывают видеопоток в реальном времени и сразу передают сотрудникам сигнал о необходимости пополнить ассортимент.\\n\\nТехнологию уже внедрили более чем в 300 торговых точках для автоматизации рутинных проверок мерчандайзеров.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Статья описывает давно применяемую технологию видеоаналитики в ретейле без конкретного нового прорывного релиза модели.\"}",
+      "cached_at": "2026-12-29T10:16:40+00:00"
+    },
+    "8c2311920d1530737c8d4e7c7fc41de3": {
+      "value": "{\"text\": \"Японские биологи разработали метод картирования клеток, который связывает форму митохондрий с активностью генов.\\n\\nТехнология уже позволяет точнее фиксировать изменения в нейронах при клеточном стрессе. Метод протестирован на образцах человека в лабораторных условиях.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Раннее лабораторное исследование без конкретного позитивного результата для улучшения качества жизни на текущий момент. Нарушение правила рубрики о наличии уже достигнутого полезного результата.\"}",
+      "cached_at": "2026-12-29T10:16:42+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 754,
-      "estimated_minutes": 754
+      "runs": 755,
+      "estimated_minutes": 755
     }
   }
 }

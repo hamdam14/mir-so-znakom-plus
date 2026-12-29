@@ -3298,6 +3298,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "6c4c742544300454",
+      "idempotency_key": "05b6a891e62114727dab8538",
+      "media_id": "18140027209782261",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhh16QKmzoc",
+      "rubric": "good_news",
+      "title": "Open global sound library captures the buzz of 53 mosquito species",
+      "text": "🌍 Хорошие новости\n\nУченые собрали первую в мире глобальную аудиобиблиотеку, записав жужжание 53 видов опасных комаров. Массив звуков нужен для обучения нейросетей, которые смогут распознавать насекомых-переносчиков по звуку полета.\n\nБаза уже опубликована в открытом доступе для исследователей со всего мира.\n\nИсточник: https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
+      "source_url": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
+      "source_name": "Phys.org — Biology & Nature",
+      "published_at": "2026-12-29T10:16:52+00:00",
+      "published_local_hour": 13,
+      "format_name": "fact_story",
+      "content_hash": "506236739eba38b055d1dc863c286f4c",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4037,6 +4057,12 @@
       "media_id": "18073580450527939",
       "published_at": "2026-12-29T08:46:26+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "05b6a891e62114727dab8538": {
+      "media_id": "18140027209782261",
+      "published_at": "2026-12-29T10:16:52+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
