@@ -81973,6 +81973,45 @@
       "published_at": "2026-12-29T07:29:31+00:00",
       "fetched_at": "2026-12-29T07:46:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "f2cb775882110404": {
+      "id": "f2cb775882110404",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект rohitg00/agentmemory: #1 Persistent memory for AI coding agents based on real-world benchmarks",
+      "canonical_url": "https://github.com/rohitg00/agentmemory",
+      "content_hash": "cab30eee6065552adb336d1537cb5776",
+      "simhash": 12027943022746428746,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "rohitg0",
+        "agentme",
+        "persist",
+        "memory",
+        "coding",
+        "agents",
+        "based",
+        "real",
+        "world",
+        "benchma",
+        "репозит",
+        "github",
+        "31174",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "claude",
+        "claudec"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T07:58:09+00:00",
+      "fetched_at": "2026-12-29T08:01:05+00:00",
+      "status": "rejected:Это технический релиз опенсорс-репозитория для узких специалистов, малоинтересный широкой аудитории Threads"
     }
   },
   "url_index": {
@@ -84189,7 +84228,8 @@
     "https://habr.com/ru/articles/1126454": "7ad241a905437441",
     "https://naked-science.ru/article/astronomy/yepun-mirror": "f2ac71607817aa56",
     "https://naked-science.ru/article/astronomy/solar-snowflake": "a9dc25e11ea1d20d",
-    "https://habr.com/ru/articles/1126462": "9a18950354233643"
+    "https://habr.com/ru/articles/1126462": "9a18950354233643",
+    "https://github.com/rohitg00/agentmemory": "f2cb775882110404"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -86406,6 +86446,7 @@
     "fc6aa8d47d71a0004cbf8f7fb12a04c0": "7ad241a905437441",
     "8b44109609a0eadaa044918883e82784": "f2ac71607817aa56",
     "615a8b80449fa016f279100adfb1f56a": "a9dc25e11ea1d20d",
-    "3c92dfcf0d4f922eadac039d85676b3f": "9a18950354233643"
+    "3c92dfcf0d4f922eadac039d85676b3f": "9a18950354233643",
+    "cab30eee6065552adb336d1537cb5776": "f2cb775882110404"
   }
 }

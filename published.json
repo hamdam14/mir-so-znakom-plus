@@ -3258,6 +3258,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "c341345c0700ff31",
+      "idempotency_key": "a1697623fca35a490889d57a",
+      "media_id": "17989072140136257",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhhmZjElYih",
+      "rubric": "business_idea",
+      "title": "Оптическая защита товаров",
+      "text": "💡 Бизнес-идея дня\n\nИнженеры из POSTECH создали защитные голограммы с двухфакторной аутентификацией: публичный ключ виден сразу, а пароль проявляется лишь под определенным цветом света.\n\nИдея для бизнеса: производство таких меток для защиты премиальных брендов одежды и косметики от подделок. Доход идет от продажи тиражей уникальных стикеров с нанопечатью.\n\nИсточник: https://techxplore.com/news/2026-12-coded-hologram-factor-authentication-anti.html",
+      "source_url": "https://techxplore.com/news/2026-12-coded-hologram-factor-authentication-anti.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-29T08:01:19+00:00",
+      "published_local_hour": 11,
+      "format_name": "trend_hypothesis",
+      "content_hash": "685e2e10560236e1e94eb63a000bf82a",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3985,6 +4005,12 @@
       "media_id": "17950527522398600",
       "published_at": "2026-12-29T07:16:51+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "a1697623fca35a490889d57a": {
+      "media_id": "17989072140136257",
+      "published_at": "2026-12-29T08:01:19+00:00",
+      "rubric": "business_idea",
       "dry_run": false
     }
   }
