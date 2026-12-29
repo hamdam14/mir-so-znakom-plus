@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32
-    },
     "2026-12-25": {
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
       "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45
-    },
-    "2026-12-24": {
+      "llm_input_tokens": 238960,
       "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42
-    },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26
-    },
-    "2026-12-29": {
-      "llm_requests": 113,
-      "quota_pauses": 0,
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 148688,
-      "llm_output_tokens": 29243,
-      "threads_read_calls": 148,
-      "threads_publish_calls": 18
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "threads_read_calls": 285
     },
     "2026-12-21": {
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_read_calls": 38
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "threads_read_calls": 177
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "threads_read_calls": 100
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "threads_read_calls": 287
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "threads_read_calls": 239
+    },
+    "2026-12-29": {
+      "llm_output_tokens": 29827,
+      "llm_input_tokens": 150619,
+      "llm_requests": 115,
+      "threads_publish_calls": 18,
+      "llm_cache_hits": 2,
+      "quota_pauses": 0,
+      "threads_read_calls": 148
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "threads_read_calls": 206
     },
     "2026-12-22": {
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
       "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_read_calls": 85
     }
   },
   "llm_cache": {
@@ -5754,12 +5754,20 @@
     "ad7dce8cf5c9ab4310d812ae03790a04": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исходный материал представляет собой переводное эссе/размышления о вкусе и код-ревью, а не конкретное свежее событие (релиз, запуск, измеримый результат). Не подходит под строгие критерии свежего события.\"}",
       "cached_at": "2026-12-29T11:01:25+00:00"
+    },
+    "7f6a2cf3859dfb76f9768ea1a1308af9": {
+      "value": "[\n  {\n    \"id\": \"19812d982252fa91\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5d6d3c8782046ee3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком узкий технический кейс для корпоративных ИТ-архитекторов\"\n  },\n  {\n    \"id\": \"c4a357ec80ff7bfd\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"рутинная техническая починка на МКС, не является крупной научной инновацией\"\n  },\n  {\n    \"id\": \"077482d7a9a977c3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"обычный запуск продукта на Product Hunt без значимого прорыва\"\n  }\n]",
+      "cached_at": "2026-12-29T11:16:16+00:00"
+    },
+    "b826a1693f338dacaefeb82cfd48ed39": {
+      "value": "{\"text\": \"В бразильском Пантанале запускают акустическую сеть на базе ИИ. Она будет круглосуточно анализировать звуки природы, чтобы отслеживать реакцию редких видов животных на климатический кризис.\\n\\nСистема распознает голоса птиц и млекопитающих в режиме реального времени, фиксируя миграции и изменения популяций из-за наводнений.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Маленький охват широкой аудитории по сравнению с ИИ-инструментами общего назначения\"}",
+      "cached_at": "2026-12-29T11:16:17+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 758,
-      "estimated_minutes": 758
+      "runs": 759,
+      "estimated_minutes": 759
     }
   }
 }
