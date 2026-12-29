@@ -6449,6 +6449,36 @@
       "event_date": "2026-12-28",
       "editorial_score": 9.33,
       "editorial_notes": ""
+    },
+    {
+      "id": "d11f6243b1c6170c",
+      "idempotency_key": "b6d8d117edde57c3ed17aacd",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nК 2027 году к соглашениям NASA о принципах исследования Луны присоединилось 40% стран мира. Это затронуло две трети участников Договора по космосу 1967 года.\n\nМеждународные правила разработали для безопасного освоения спутника Земли и распределения зон ответственности. К концу года число подписавших документ государств достигло рекордных сорока.\n\nИсточник: https://nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+      "source_url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "source_name": "NASA News Releases",
+      "source_item_id": "9db693e81b626d2e",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "quality_score": 88.3,
+      "significance_score": 79.4,
+      "interest_score": 76.7,
+      "format_name": "problem_solution",
+      "created_at": "2026-12-29T06:01:14+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "3085f715d494ee202257f6e2f16b08e3",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Космос",
+      "event_date": "2026-12-28",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

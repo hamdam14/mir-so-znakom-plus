@@ -81050,6 +81050,67 @@
       "published_at": "2026-12-29T04:13:21+00:00",
       "fetched_at": "2026-12-29T05:46:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "4658ec4ee5c5ed8f": {
+      "id": "4658ec4ee5c5ed8f",
+      "source_id": "hacker_news_api",
+      "title": "Humane",
+      "canonical_url": "https://yanirnulman.com/humane",
+      "content_hash": "ba09e6930d7421f701f46de3fb70b595",
+      "simhash": 14461292896559355400,
+      "tokens": [
+        "humane",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "132",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T01:13:50+00:00",
+      "fetched_at": "2026-12-29T06:01:05+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "9db693e81b626d2e": {
+      "id": "9db693e81b626d2e",
+      "source_id": "nasa_news",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "canonical_url": "https://nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+      "content_hash": "3085f715d494ee202257f6e2f16b08e3",
+      "simhash": 12774600674852866752,
+      "tokens": [
+        "nasa",
+        "artemis",
+        "accords",
+        "partner",
+        "build",
+        "momentu",
+        "lunar",
+        "explora",
+        "head",
+        "2027",
+        "world",
+        "nations",
+        "working",
+        "agency",
+        "through",
+        "advance",
+        "transpa",
+        "peacefu",
+        "respons",
+        "safe",
+        "space",
+        "growth",
+        "two",
+        "thirds",
+        "countri",
+        "parties"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-28T20:58:44+00:00",
+      "fetched_at": "2026-12-29T06:01:04+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -83244,7 +83305,9 @@
     "https://cleantechnica.com/2026/12/28/elon-musks-hilarious-statements-on-byd-in-2011": "b8ed9203661e105d",
     "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award": "aab75c0f646b8cb8",
     "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026": "11429d27c61e7fb6",
-    "https://emeraldbook.org/news/dec-2526-2": "4c4fa35e9d77be96"
+    "https://emeraldbook.org/news/dec-2526-2": "4c4fa35e9d77be96",
+    "https://yanirnulman.com/humane": "4658ec4ee5c5ed8f",
+    "https://nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration": "9db693e81b626d2e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -85439,6 +85502,8 @@
     "f9ababf52d4c0b0407b8419cc57ccec7": "b8ed9203661e105d",
     "548c71de40017d1b8c5d822f9b475878": "aab75c0f646b8cb8",
     "667e5afe1cff53e0ae0f0d799513d80c": "11429d27c61e7fb6",
-    "6d2968316536f7fe732f03e587008a82": "4c4fa35e9d77be96"
+    "6d2968316536f7fe732f03e587008a82": "4c4fa35e9d77be96",
+    "ba09e6930d7421f701f46de3fb70b595": "4658ec4ee5c5ed8f",
+    "3085f715d494ee202257f6e2f16b08e3": "9db693e81b626d2e"
   }
 }

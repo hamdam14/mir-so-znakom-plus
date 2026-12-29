@@ -1,85 +1,85 @@
 {
   "daily": {
+    "2026-12-29": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 6,
+      "llm_output_tokens": 16861,
+      "llm_input_tokens": 82426,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 121,
+      "llm_requests": 59
+    },
     "2026-12-21": {
       "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "threads_read_calls": 38,
       "llm_output_tokens": 38160,
-      "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "llm_cache_hits": 50
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_requests": 151
     },
     "2026-12-23": {
       "quota_pauses": 466,
       "threads_publish_calls": 26,
-      "threads_read_calls": 100,
       "llm_output_tokens": 79590,
-      "llm_requests": 259,
       "llm_input_tokens": 305685,
-      "llm_cache_hits": 12
-    },
-    "2026-12-29": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 6,
-      "threads_read_calls": 121,
-      "llm_output_tokens": 16315,
-      "llm_requests": 56,
-      "llm_input_tokens": 78937,
-      "llm_cache_hits": 2
-    },
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_requests": 259
     },
     "2026-12-26": {
       "quota_pauses": 27,
       "threads_publish_calls": 32,
-      "threads_read_calls": 239,
       "llm_output_tokens": 32054,
-      "llm_requests": 168,
       "llm_input_tokens": 196063,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_requests": 168
     },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_requests": 180
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_requests": 164
     },
     "2026-12-24": {
       "quota_pauses": 129,
       "threads_publish_calls": 42,
-      "threads_read_calls": 177,
       "llm_output_tokens": 52380,
-      "llm_requests": 180,
       "llm_input_tokens": 233310,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_requests": 180
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_requests": 81
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206,
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -5526,12 +5526,24 @@
     "348d4cac495827f6d937c12d2c5960c7": {
       "value": "{\"text\": \"Обсуждение на Hacker News показало любопытную деталь: все недавние инциденты со сбежавшими или опасными нейросетями оказались результатом намеренного промптинга. Исследователи проверили кейсы самовольного поведения систем.\\n\\nВыяснилось, что ни одна модель не проявила автономную вредоносность без жесткого давления или провокаций в текстовых запросах. Подобные сценарии удается воспроизвести исключительно через целенаправленные инструкции пользователей.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 6, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Мелкий аналитический тред без конкретного релиза или полезного инструмента, рейтинг ниже порога в 8 баллов по критерию полезности и практической ценности для аудитории.\"}",
       "cached_at": "2026-12-29T05:46:13+00:00"
+    },
+    "6b778d20b8e095b96a2d8b02993b7132": {
+      "value": "[\n  {\n    \"id\": \"9db693e81b626d2e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1fbfe691c11416ed\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Неофициальное комьюнити-расширение\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T06:01:10+00:00"
+    },
+    "cb7f85813853f83835d8b2752423c842": {
+      "value": "{\"text\": \"К 2027 году к соглашениям NASA о принципах исследования Луны присоединилось 40% стран мира. Это затронуло две трети участников Договора по космосу 1967 года.\\n\\nМеждународные правила разработали для безопасного освоения спутника Земли и распределения зон ответственности. К концу года число подписавших документ государств достигло рекордных сорока.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T06:01:13+00:00"
+    },
+    "88491e048fbbeb7767753ca86cc58062": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"К 2027 году к соглашениям NASA о принципах исследования Луны присоединилось 40% стран мира. Это затронуло две трети участников Договора по космосу 1967 года.\\n\\nМеждународные правила разработали для безопасного освоения спутника Земли и распределения зон ответственности. К концу года число подписавших документ государств достигло рекордных сорока.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T06:01:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 737,
-      "estimated_minutes": 737
+      "runs": 738,
+      "estimated_minutes": 738
     }
   }
 }
