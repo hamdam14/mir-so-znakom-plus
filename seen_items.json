@@ -82012,6 +82012,73 @@
       "published_at": "2026-12-29T07:58:09+00:00",
       "fetched_at": "2026-12-29T08:01:05+00:00",
       "status": "rejected:Это технический релиз опенсорс-репозитория для узких специалистов, малоинтересный широкой аудитории Threads"
+    },
+    "a41e1c112bbecaf0": {
+      "id": "a41e1c112bbecaf0",
+      "source_id": "product_hunt",
+      "title": "Stint Browser",
+      "canonical_url": "https://producthunt.com/products/stint",
+      "content_hash": "36f0131a470a652ce46634453d6545e3",
+      "simhash": 14898206307069884365,
+      "tokens": [
+        "stint",
+        "browser",
+        "headles",
+        "rust",
+        "scripts",
+        "crawler",
+        "agents",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T19:52:43+00:00",
+      "fetched_at": "2026-12-29T08:16:08+00:00",
+      "status": "rejected:Слишком узкоспециализированный инструмент для разработчиков, не подходит для широкой аудитории Threads"
+    },
+    "10314b9b6a9170b3": {
+      "id": "10314b9b6a9170b3",
+      "source_id": "product_hunt",
+      "title": "TinyASR by Telegram",
+      "canonical_url": "https://producthunt.com/products/telegram-messenger",
+      "content_hash": "663baf919e717c1e7b94d6bbe0114caf",
+      "simhash": 3071466444707265997,
+      "tokens": [
+        "tinyasr",
+        "telegra",
+        "offline",
+        "speech",
+        "text",
+        "languag",
+        "model",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-28T12:18:27+00:00",
+      "fetched_at": "2026-12-29T08:16:08+00:00",
+      "status": "queued"
+    },
+    "5c1f8020a020735b": {
+      "id": "5c1f8020a020735b",
+      "source_id": "nplus1",
+      "title": "Опустевшие коконы бабочек-слизневидок стали убежищем для разнообразных беспозвоночных",
+      "canonical_url": "https://nplus1.ru/news/2026/12/29/parasa-lepida",
+      "content_hash": "dfd881309291fb0126a66784091880a8",
+      "simhash": 16053295164765841265,
+      "tokens": [
+        "опустев",
+        "коконы",
+        "бабочек",
+        "слизнев",
+        "убежище",
+        "разнооб",
+        "беспозв"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-29T08:03:00+00:00",
+      "fetched_at": "2026-12-29T08:16:07+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -84229,7 +84296,10 @@
     "https://naked-science.ru/article/astronomy/yepun-mirror": "f2ac71607817aa56",
     "https://naked-science.ru/article/astronomy/solar-snowflake": "a9dc25e11ea1d20d",
     "https://habr.com/ru/articles/1126462": "9a18950354233643",
-    "https://github.com/rohitg00/agentmemory": "f2cb775882110404"
+    "https://github.com/rohitg00/agentmemory": "f2cb775882110404",
+    "https://producthunt.com/products/stint": "a41e1c112bbecaf0",
+    "https://producthunt.com/products/telegram-messenger": "10314b9b6a9170b3",
+    "https://nplus1.ru/news/2026/12/29/parasa-lepida": "5c1f8020a020735b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -86447,6 +86517,9 @@
     "8b44109609a0eadaa044918883e82784": "f2ac71607817aa56",
     "615a8b80449fa016f279100adfb1f56a": "a9dc25e11ea1d20d",
     "3c92dfcf0d4f922eadac039d85676b3f": "9a18950354233643",
-    "cab30eee6065552adb336d1537cb5776": "f2cb775882110404"
+    "cab30eee6065552adb336d1537cb5776": "f2cb775882110404",
+    "36f0131a470a652ce46634453d6545e3": "a41e1c112bbecaf0",
+    "663baf919e717c1e7b94d6bbe0114caf": "10314b9b6a9170b3",
+    "dfd881309291fb0126a66784091880a8": "5c1f8020a020735b"
   }
 }

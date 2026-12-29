@@ -6539,6 +6539,36 @@
       "event_date": "2026-12-29",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "20b0919f5ffe0998",
+      "idempotency_key": "d9b347d10bdd251e402ed501",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nTelegram представил TinyASR — компактный офлайн-инструмент для распознавания речи с поддержкой 75 языков.\n\nКаждая языковая модель весит около 35 мегабайт, благодаря чему транскрипция работает прямо на устройстве без отправки данных в сеть.\n\nИсточник: https://producthunt.com/products/telegram-messenger",
+      "source_url": "https://www.producthunt.com/products/telegram-messenger",
+      "source_name": "Product Hunt",
+      "source_item_id": "10314b9b6a9170b3",
+      "title": "TinyASR by Telegram",
+      "quality_score": 91.7,
+      "significance_score": 76.1,
+      "interest_score": 82.0,
+      "format_name": "release_brief",
+      "created_at": "2026-12-29T08:16:16+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "663baf919e717c1e7b94d6bbe0114caf",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-28",
+      "editorial_score": 9.17,
+      "editorial_notes": ""
     }
   ]
 }
