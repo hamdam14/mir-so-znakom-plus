@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_output_tokens": 51924
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-29": {
-      "threads_read_calls": 133,
-      "quota_pauses": 0,
-      "llm_input_tokens": 113525,
-      "threads_publish_calls": 12,
-      "llm_cache_hits": 2,
-      "llm_requests": 85,
-      "llm_output_tokens": 22653
-    },
     "2026-12-21": {
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
       "llm_cache_hits": 50,
       "llm_requests": 151,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_read_calls": 38
     },
     "2026-12-26": {
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
       "threads_publish_calls": 32,
       "llm_cache_hits": 0,
       "llm_requests": 168,
-      "llm_output_tokens": 32054
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "threads_read_calls": 239
     },
     "2026-12-25": {
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
       "threads_publish_calls": 45,
       "llm_cache_hits": 6,
       "llm_requests": 180,
-      "llm_output_tokens": 38988
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_read_calls": 285
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 12,
+      "llm_cache_hits": 2,
+      "llm_requests": 93,
+      "llm_input_tokens": 125363,
+      "llm_output_tokens": 24476,
+      "quota_pauses": 0,
+      "threads_read_calls": 133
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_read_calls": 177
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "threads_read_calls": 287
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "threads_read_calls": 85
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_read_calls": 100
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "threads_read_calls": 206
     }
   },
   "llm_cache": {
@@ -5642,12 +5642,44 @@
     "b8fa77e7ff7457aec1e006104f8292fb": {
       "value": "{\"text\": \"Биологи выяснили, что пустые коконы бабочек-слизневидок превращаются в многоэтажные убежища для десятков видов мелких беспозвоночных.\\n\\nПрочные шелковые капсулы защищают лесных обитателей от хищников и непогоды лучше обычной лесной подстилки, создавая мини-экосистемы на стволах деревьев.\\n\\nВнутри одного такого укрытия исследователи находили до пяти разных видов клещей и нематод одновременно.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 6, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Тема относится к биологии и экологии, а не к инженерным инновациям или технологиям нашей рубрики.\"}",
       "cached_at": "2026-12-29T08:16:18+00:00"
+    },
+    "65a4c6dd3b9b7a0175dfc14d236fbca7": {
+      "value": "[\n  {\n    \"id\": \"ad53a4d86268d2c8\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практический кейс для разработчиков\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1aee166de230c161\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Любительский эксперимент по обучению компактной модели\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2386265ae3c7898e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие рассуждения и прогнозы о правовых вопросах ИИ без конкретной новости или прорывного факта\"\n  },\n  {\n    \"id\": \"5f8104e647203b65\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Статья про использование Git, не имеет прямого отношения к искусственному интеллекту\"\n  },\n  {\n    \"id\": \"d6dc03cb7b68c444\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о скандале/сборе данных, что противоречит позитивной направленности медиа\"\n  },\n  {\n    \"id\": \"78e1d46e32c4d7bd\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 76,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Корпоративный кейс внедрения RAG\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5d7faa26d3f9741c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Open-source релиз от NVIDIA\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T08:31:15+00:00"
+    },
+    "de64ed138cf56b5110d0fa1df5f91340": {
+      "value": "{\"text\": \"NVIDIA выпустила Open Computer Agent — открытый инструмент для безопасной автоматизации действий на компьютере с помощью ИИ.\\n\\nАгент берет на себя рутинные задачи в интерфейсе операционной системы, снижая риск ошибок при выполнении повторяющихся сценариев.\\n\\nПроект распространяется по модели open-source на GitHub.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T08:31:17+00:00"
+    },
+    "3b9cd16747f529882b154cd5791cb960": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"NVIDIA выпустила Open Computer Agent — открытый инструмент для безопасной автоматизации действий на компьютере с помощью ИИ. Агент берет на себя рутинные задачи в интерфейсе операционной системы, снижая риск ошибок при выполнении повторяющихся сценариев. Проект доступен на GitHub.\\n\\nИсходный код распространяется по модели open-source, что позволяет разработчикам адаптировать его под свои задачи.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T08:31:20+00:00"
+    },
+    "e79eeaeecd77228f6aa76d2bf20fe04a": {
+      "value": "{\"text\": \"Вышла языковая модель dpp-gpt 2.25 Pro на 260 млн параметров, обученная дома на RTX 4060 и бесплатных TPU.\\n\\nАвтор исправил баги обучения, увеличил словарь до 32k токенов и довел базу до 43,7 млрд токенов. На собственных тестах модель обошла Gemma 3 270M, набрав 41,72% против 36,89% после GRPO-дообучения.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T08:31:22+00:00"
+    },
+    "d34b9378c956658c00c28e2089b55602": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Любительский эксперимент энтузиаста и сравнение на собственных закрытых бенчмарках не имеют достаточной объективности для широкой аудитории медиа.\"}",
+      "cached_at": "2026-12-29T08:31:24+00:00"
+    },
+    "9cba24fd1de077f4eda8329e8dd63dfe": {
+      "value": "{\"text\": \"Банк внедрил внутренний RAG-сервис для сотрудников, который объединяет локальные файлы, Confluence и Jira в едином окне. Система ищет информацию по документам и выдает готовые ответы со ссылками на первоисточники вместо ручного чтения регламентов.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Мелкий технический кейс без интереса для широкой аудитории, рейтинг ниже порога в 8 баллов\"}",
+      "cached_at": "2026-12-29T08:31:28+00:00"
+    },
+    "09bbc515878e3a0132c468d13d57da81": {
+      "value": "{\"text\": \"Разработчики показали, как подружить ИИ-агента с огромной старой базой данных на 6,4 тысячи объектов MSSQL без прямых указаний на имена сущностей.\\n\\nСистема помогает нейросети самостоятельно искать нужные процедуры и разбираться в запутанной бизнес-логике legacy-кода.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T08:31:29+00:00"
+    },
+    "10cd6221d4e32e859c33ec99465c739e": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является авторской статьей-опытом (how-to) разработчиков, а не конкретным свежим релизом продукта, новостью или измеримым достижением. Не подходит для новостной рубрики.\"}",
+      "cached_at": "2026-12-29T08:31:36+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 747,
-      "estimated_minutes": 747
+      "runs": 748,
+      "estimated_minutes": 748
     }
   }
 }
