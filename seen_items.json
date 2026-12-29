@@ -90898,6 +90898,54 @@
       "published_at": "2026-12-29T22:19:22+00:00",
       "fetched_at": "2026-12-29T22:31:28+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "b80e207753604ab3": {
+      "id": "b80e207753604ab3",
+      "source_id": "theverge_ai",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "canonical_url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "content_hash": "1e5563225b7edc2da7eaad4ac0e6a365",
+      "simhash": 14097275251216836765,
+      "tokens": [
+        "meta",
+        "chief",
+        "called",
+        "humans",
+        "stupid",
+        "predict",
+        "post",
+        "society",
+        "don",
+        "work",
+        "alexand",
+        "wang",
+        "year",
+        "old",
+        "told",
+        "room",
+        "startup",
+        "founder",
+        "private",
+        "event",
+        "his",
+        "company",
+        "others",
+        "develop",
+        "obvious",
+        "outrun",
+        "capabil",
+        "some",
+        "point",
+        "reports",
+        "york",
+        "times",
+        "recordi",
+        "obt"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T22:44:41+00:00",
+      "fetched_at": "2026-12-29T22:57:20+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -93336,7 +93384,8 @@
     "https://github.com/luongnv89/asm": "dd69a788f75988ef",
     "https://cleantechnica.com/2026/12/29/stella-li-just-called-washingtons-bluff-on-building-cars-in-america": "20afcc822577ccff",
     "https://entrepreneur.com/leadership/would-you-give-up-your-first-class-seat-your-answer-says-a-lot-about-how-you-lead": "180cb305390e9638",
-    "https://therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026": "87298d869127d168"
+    "https://therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026": "87298d869127d168",
+    "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": "b80e207753604ab3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -95775,6 +95824,7 @@
     "47f7dfaf144743072a39a93f9909a8e3": "dd69a788f75988ef",
     "106df1ca26e0cb12eae595c6803885e6": "20afcc822577ccff",
     "32ccfbab3135b8b0d3c83bf97776c84b": "180cb305390e9638",
-    "af15cfc0d86bd56ea47867003c7431ac": "87298d869127d168"
+    "af15cfc0d86bd56ea47867003c7431ac": "87298d869127d168",
+    "1e5563225b7edc2da7eaad4ac0e6a365": "b80e207753604ab3"
   }
 }
