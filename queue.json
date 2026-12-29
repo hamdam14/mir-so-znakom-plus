@@ -6479,6 +6479,36 @@
       "event_date": "2026-12-28",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "a3c66e276c77b9c2",
+      "idempotency_key": "5d91f558403295c81a417d85",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nНа первой турецкой АЭС «Аккую» начали физический пуск: специалисты проверили топливные сборки перед загрузкой в реактор. Инженеры «Росатома» поместили их в защитные контейнеры.\n\nСаму загрузку топлива планируют провести в первом квартале 2027 года. Первую электроэнергию в сеть рассчитывают подать на рубеже марта и апреля.\n\nИсточник: https://naked-science.ru/article/hi-tech/akkuyu-start",
+      "source_url": "https://naked-science.ru/article/hi-tech/akkuyu-start",
+      "source_name": "Naked Science",
+      "source_item_id": "568d280199dcc8fa",
+      "title": "«Росатом» приступил к физическому пуску первого энергоблока турецкой АЭС «Аккую»",
+      "quality_score": 96.7,
+      "significance_score": 77.1,
+      "interest_score": 74.3,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-29T06:46:20+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "7438df5bb1e8b8b4c8742cd5ca6ca208",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Энергетика",
+      "event_date": "2026-12-29",
+      "editorial_score": 9.67,
+      "editorial_notes": ""
     }
   ]
 }

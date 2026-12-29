@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
-    },
     "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "quota_pauses": 27,
+      "llm_cache_hits": 0,
       "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239
-    },
-    "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27
     },
     "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
       "llm_cache_hits": 6,
-      "threads_read_calls": 285
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0
     },
     "2026-12-29": {
-      "threads_publish_calls": 8,
-      "llm_input_tokens": 86259,
-      "llm_requests": 62,
-      "quota_pauses": 0,
-      "llm_output_tokens": 17594,
       "llm_cache_hits": 2,
-      "threads_read_calls": 125
+      "llm_output_tokens": 18168,
+      "llm_requests": 65,
+      "llm_input_tokens": 89750,
+      "threads_read_calls": 125,
+      "threads_publish_calls": 8,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "quota_pauses": 74
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -5550,12 +5550,24 @@
     "b34790eb7b29e94ab09680d1c1561115": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Психологические исследования работы памяти и движений глаз не содержат конкретного практического результата, релиза или запуска, это фундаментальная наука в рамках описания процесса, что не подходит для рубрики инноваций с положительным прикладным результатом.\"}",
       "cached_at": "2026-12-29T06:31:14+00:00"
+    },
+    "89c1998b7df252ca474a0847998e2d92": {
+      "value": "[\n  {\n    \"id\": \"568d280199dcc8fa\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c732e74f39c8a548\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это технический релиз репозитория (исходный код), а не готовая новость для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-29T06:46:11+00:00"
+    },
+    "a5e4e87d00fd4236e9f0792d943c08dd": {
+      "value": "{\"text\": \"На первой турецкой АЭС «Аккую» начали физический пуск: специалисты проверили топливные сборки перед загрузкой в реактор.\\n\\nИнженеры «Росатома» поместили сборки в защитные контейнеры. Саму загрузку топлива планируют провести в первом квартале 2027 года.\\n\\nПервую электроэнергию в сеть рассчитывают подать на рубеже марта и апреля.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T06:46:13+00:00"
+    },
+    "3677109449194d173bc5f30657df1081": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"На первой турецкой АЭС «Аккую» начали физический пуск: специалисты проверили топливные сборки перед загрузкой в реактор. Инженеры «Росатома» поместили их в защитные контейнеры.\\n\\nСаму загрузку топлива планируют провести в первом квартале 2027 года. Первую электроэнергию в сеть рассчитывают подать на рубеже марта и апреля.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 10, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T06:46:20+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 740,
-      "estimated_minutes": 740
+      "runs": 741,
+      "estimated_minutes": 741
     }
   }
 }
