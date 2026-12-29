@@ -6299,6 +6299,36 @@
       "event_date": "2026-12-28",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "97cc5d7f6628c3ea",
+      "idempotency_key": "c5aaf83055ba05c132dc97d3",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nПодростки от 13 до 19 лет могут побороться за призовой фонд в 100 тысяч долларов на международном конкурсе экологических проектов.\n\nЗаявки на участие в The Earth Prize 2027 принимаются до 10 января.\n\nИсточник: https://happyeconews.com/the-earth-prize-2027-invites-teenagers-worldwide",
+      "source_url": "https://happyeconews.com/the-earth-prize-2027-invites-teenagers-worldwide/",
+      "source_name": "Happy Eco News",
+      "source_item_id": "5abb38223dd6e06a",
+      "title": "The Earth Prize 2027 Invites Teenagers Worldwide to Solve Environmental Problems",
+      "quality_score": 88.3,
+      "significance_score": 58.8,
+      "interest_score": 72.6,
+      "format_name": "human_impact",
+      "created_at": "2026-12-29T02:01:16+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "5ffabca28867cadff0901893fb9995e5",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2027-01-10",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

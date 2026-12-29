@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
+    "2026-12-28": {
       "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
       "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310
+      "quota_pauses": 74
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
       "llm_cache_hits": 12,
-      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
       "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652
-    },
-    "2026-12-29": {
-      "threads_read_calls": 0,
-      "quota_pauses": 0,
-      "threads_publish_calls": 0,
-      "llm_cache_hits": 1,
-      "llm_requests": 25,
-      "llm_output_tokens": 7431,
-      "llm_input_tokens": 39449
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "quota_pauses": 466
     },
     "2026-12-26": {
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
       "llm_cache_hits": 0,
-      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
       "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "quota_pauses": 27
     },
     "2026-12-25": {
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
       "llm_cache_hits": 6,
-      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
       "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "quota_pauses": 56
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 1,
+      "llm_input_tokens": 44272,
+      "threads_publish_calls": 0,
+      "llm_output_tokens": 8744,
+      "threads_read_calls": 0,
+      "llm_requests": 28,
+      "quota_pauses": 0
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "quota_pauses": 0
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "quota_pauses": 0
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "quota_pauses": 33
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "quota_pauses": 129
     }
   },
   "llm_cache": {
@@ -5402,12 +5402,24 @@
     "b090d52c7f8ceb32a15c33209434e420": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Экология\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 6, \"grammar\": 6}, \"reject_reason\": \"Черновик содержит тавтологию («регионы региона»), слабую шаблонную концовку и подводит итоги года вместо конкретного единичного свежего события, что не подходит под формат динамичной рубрики.\"}",
       "cached_at": "2026-12-29T01:46:11+00:00"
+    },
+    "0843a9a68b6438fc9fb5f1d46aadcd24": {
+      "value": "[\n  {\n    \"id\": \"9db693e81b626d2e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Астрономическое наблюдение ранней Вселенной\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"843acbbfef1e5c97\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Заголовок содержит кликбейт 'но есть нюанс' (there's a catch), локальная новость\"\n  },\n  {\n    \"id\": \"65582eea30adaefe\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слухи и утечки патентов, не готовый продукт\"\n  },\n  {\n    \"id\": \"77b97235f3670353\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзор автомобильных характеристик, мало общенаучного интереса\"\n  },\n  {\n    \"id\": \"61dd3b9f138ec363\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Спекуляции о будущем модели электромобиля\"\n  },\n  {\n    \"id\": \"c2da9154965b14d9\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"de21b6ea88443920\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рекламная подборка скидок и товаров (Green Deals / продажи)\"\n  },\n  {\n    \"id\": \"620b10e253bbd107\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Ценовые новости авторынка, не формат медиа\"\n  },\n  {\n    \"id\": \"26b6f5dd73337a0e\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 25,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Внутренний отчет издания об итогах года и статистике просмотров\"\n  }\n]",
+      "cached_at": "2026-12-29T02:01:12+00:00"
+    },
+    "6e23c04a0fc9f66003fa14809c2dcb2c": {
+      "value": "{\"text\": \"Школьники со всего мира могут побороться за призовой фонд в 100 тысяч долларов за лучшие экопроекты.\\n\\nЗаявки на конкурс The Earth Prize 2027 принимаются от подростков 13-19 лет до 10 января.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T02:01:13+00:00"
+    },
+    "7f5cbeb69f0bc22719d3543bdf0d96e9": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-10\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Подростки от 13 до 19 лет могут побороться за призовой фонд в 100 тысяч долларов на международном конкурсе экологических проектов.\\n\\nЗаявки на участие в The Earth Prize 2027 принимаются до 10 января.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T02:01:16+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 723,
-      "estimated_minutes": 723
+      "runs": 724,
+      "estimated_minutes": 724
     }
   }
 }
