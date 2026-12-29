@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "threads_read_calls": 239
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_read_calls": 177
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "threads_read_calls": 287
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_read_calls": 285
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_read_calls": 85
-    },
     "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
       "quota_pauses": 466,
-      "threads_read_calls": 100
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12
     },
     "2026-12-29": {
-      "threads_publish_calls": 0,
-      "llm_output_tokens": 2074,
       "quota_pauses": 0,
-      "llm_requests": 7,
-      "llm_input_tokens": 12558,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 0
+      "threads_publish_calls": 0,
+      "llm_input_tokens": 27671,
+      "llm_requests": 16,
+      "llm_output_tokens": 4506,
+      "threads_read_calls": 0,
+      "llm_cache_hits": 0
     },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_read_calls": 38
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0
     },
     "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
       "quota_pauses": 74,
-      "threads_read_calls": 206
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "llm_cache_hits": 0
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_cache_hits": 4
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -5330,12 +5330,48 @@
     "8ee6b85daa65493150713e282b7d60bc": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исходный материал представляет собой аналитическую колонку с призывом к школам пересмотреть подход к борьбе с зависимостями, а не конкретный запуск продукта, инновацию или сделку. Событие как таковое отсутствует, а бизнес-идея построена на общих рассуждениях, что не соответствует строгим критериям рубрики.\"}",
       "cached_at": "2026-12-29T00:02:01+00:00"
+    },
+    "2675179cb2ed9219468891a585897922": {
+      "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Исследование опубликовано в научном журнале, основано на данных телескопа Джеймса Уэбба.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"943468132f3cd365\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторная разработка на стадии 3D-нанопечати.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"192ab9576ed3d696\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 78,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Раннее биологическое исследование свойств сердечной ткани.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b7e49c8b4179c9af\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Реализованный архитектурный проект.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e0b2b9904aaffaf1\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 76,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Концепт нового типа двигателя.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"838249ef7d9e0857\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая локальная новость о социальных выплатах в США.\"\n  },\n  {\n    \"id\": \"23363dcd11e84806\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Потенциально тревожная или не до конца подтвержденная тема безопасности ИИ (трояны), не подходит по тональности.\"\n  },\n  {\n    \"id\": \"a582c186f749d6f6\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политико-экономические ограничения экспорта чипов, много негатива и геополитики.\"\n  },\n  {\n    \"id\": \"b2407fe1284af4ef\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика зависимостей и школьного образования, слишком мрачно для рубрики.\"\n  },\n  {\n    \"id\": \"37e62ebc6eb3bcbb\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Налоговые дедлайны для американских пенсионеров — нерелевантно для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-29T00:16:14+00:00"
+    },
+    "b1ddda8eb6504b00768d4ba32429850c": {
+      "value": "{\"text\": \"На греческом острове Серифос завершили строительство пяти загородных домов, которые почти полностью сливаются со скалистым склоном.\\n\\nАрхитекторы укрыли постройки камнем и высадили на крышах живые растения. Такое решение защищает жилье от жары и сохраняет естественный ландшафт острова.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T00:16:16+00:00"
+    },
+    "01633b1dbf155662fbb7329ebbc04b69": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Архитектура\", \"corrected_text\": \"На греческом острове Серифос завершили строительство пяти загородных домов, которые почти полностью сливаются со скалистым склоном. Архитекторы облицевали постройки камнем и разбили на крышах зеленые зоны.\\n\\nТакой подход защищает жилье от жары и сохраняет естественный ландшафт острова.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T00:16:22+00:00"
+    },
+    "db17607a59ce34262314df3a4640b1c5": {
+      "value": "{\"title\": \"Монетизация товаров одноразового спроса\", \"text\": \"Для нишевых продуктов разового спроса критически важен органический захват точек первичного поиска аудитории, а не повторные продажи.\\n\\nРешением может стать запуск B2B-консалтинга по настройке локальной видимости для таких брендов с оплатой за аудит.\\n\\nГлавный риск заключается в высокой стоимости привлечения клиентов.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T00:16:24+00:00"
+    },
+    "e1614d5478ab1c5ae6f3086b8560efa6": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Исходный материал представляет собой авторскую колонку/эссе с общими рассуждениями о маркетинге, а не конкретное свежее событие или подтвержденную бизнес-модель с проверенным спросом.\"}",
+      "cached_at": "2026-12-29T00:16:26+00:00"
+    },
+    "159d58627796a3aec929127fdf7abae0": {
+      "value": "{\"title\": \"Сервис проверки возрастных меток\", \"text\": \"Новые законы обязывают платформы проверять возраст пользователей на системном уровне при настройке устройств.\\n\\nВозможная ниша: разработка плагинов для локальных интернет-магазинов, проверяющих возрастные категории покупателей через сторонние безопасные шлюзы. Доход идет от подписки сайтов на API-сервис.\\n\\nГлавный риск — изменение стандартов регуляторов.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T00:16:28+00:00"
+    },
+    "6c58c4225babcacce469c694242f07b9": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Черновик описывает абстрактную рыночную нишу и догадки автора (разработка плагинов), а не реальный подтвержденный бизнес-кейс или успешный стартап с клиентами, что нарушает требования рубрики business_idea.\"}",
+      "cached_at": "2026-12-29T00:16:30+00:00"
+    },
+    "786a05cd13d65f58dad0285862828204": {
+      "value": "{\n  \"title\": \"Аудит ограничений данных для бизнеса\",\n  \"text\": \"Фармацевтика признает: алгоритмы эффективны лишь там, где процессы изучены хотя бы частично. В бизнесе ситуация похожа — компании часто внедряют сложные модели, не понимая реального устройства собственных баз данных.\\n\\nМожно предложить услугу экспертного аудита корпоративных процессов на предмет «белых пятен». Целевая аудитория — средний бизнес, пытающийся автоматизировать хаотичные данные. Доход формируется за счет фиксированной оплаты за аналитический отчет.\\n\\nГлавный риск — скептицизм собственников к консалтингу. Проверить спрос можно, предложив бесплатный экспресс-тест одного бизнес-процесса.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-29T00:16:32+00:00"
+    },
+    "25670c4d6a566bdea92f1f67da9b6932": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"\\u041caterial is an analytical opinion piece and business commentary based on a discussion about AI in medicine, not a confirmed business idea with validated demand or a fresh product launch.\"}",
+      "cached_at": "2026-12-29T00:16:34+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 716,
-      "estimated_minutes": 716
+      "runs": 717,
+      "estimated_minutes": 717
     }
   }
 }

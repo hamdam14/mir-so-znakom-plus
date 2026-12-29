@@ -6239,6 +6239,36 @@
       "event_date": "2026-12-28",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "28dea4d367bdc33a",
+      "idempotency_key": "3adefe6eb4f8f9275a5c00b0",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nНа греческом острове Серифос завершили строительство пяти загородных домов, которые почти полностью сливаются со скалистым склоном. Архитекторы облицевали постройки камнем и разбили на крышах зеленые зоны.\n\nТакой подход защищает жилье от жары и сохраняет естественный ландшафт острова.\n\nИсточник: https://newatlas.com/architecture/mold-architects-perma-serifos",
+      "source_url": "https://newatlas.com/architecture/mold-architects-perma-serifos/",
+      "source_name": "New Atlas",
+      "source_item_id": "b7e49c8b4179c9af",
+      "title": "Five holiday homes vanish into Greek island hillside",
+      "quality_score": 90.0,
+      "significance_score": 64.2,
+      "interest_score": 79.8,
+      "format_name": "human_impact",
+      "created_at": "2026-12-29T00:16:22+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "69b0a91f0bcca0fc0ab95d79d5eac9f9",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Архитектура",
+      "event_date": "2026-12-29",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
