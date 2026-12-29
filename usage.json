@@ -1,85 +1,85 @@
 {
   "daily": {
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "quota_pauses": 56
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "quota_pauses": 27
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "quota_pauses": 466
+    },
     "2026-12-29": {
-      "llm_output_tokens": 50188,
+      "llm_output_tokens": 50886,
       "llm_cache_hits": 2,
+      "threads_publish_calls": 30,
+      "llm_input_tokens": 242923,
+      "threads_read_calls": 174,
+      "llm_requests": 180,
+      "quota_pauses": 1
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
       "threads_publish_calls": 28,
-      "threads_read_calls": 170,
-      "llm_requests": 179,
-      "llm_input_tokens": 241447,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
       "quota_pauses": 0
     },
     "2026-12-28": {
       "llm_output_tokens": 51924,
       "llm_cache_hits": 0,
       "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
       "threads_read_calls": 206,
       "llm_requests": 180,
-      "llm_input_tokens": 233098,
       "quota_pauses": 74
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0
     },
     "2026-12-21": {
       "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
       "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
       "threads_read_calls": 38,
       "llm_requests": 151,
-      "llm_input_tokens": 201798,
       "quota_pauses": 33
     },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
       "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56
+      "quota_pauses": 129
     }
   },
   "llm_cache": {
@@ -6018,12 +6018,16 @@
     "b2fd72355faa8cc374f496072e68f0cf": {
       "value": "{\"text\": \"Раньше благотворительность и бизнес жили отдельно друг от друга. Теперь новые IT-миллионеры меняют подход и инвестируют в социальные проекты как в стартапы.\\n\\nКапитал направляют на ранних стадиях, чтобы проверить идеи в деле, а затем масштабировать через рынок.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 6, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Это колонка с мнениями и рассуждениями авторов о том, как нужно инвестировать, а не конкретное событие с уже достигнутым позитивным результатом.\"}",
       "cached_at": "2026-12-29T15:16:23+00:00"
+    },
+    "7cce36f4138df938839b0a2ecbdddb75": {
+      "value": "[\n  {\n    \"id\": \"19705e1f7916402d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"46205a813b634ca3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторный прототип гибкого сенсора\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"763928140c622eed\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Исследование конструкции твердотельных аккумуляторов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2812d3bb170212d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком теоретическое исследование для далекой будущей миссии\"\n  },\n  {\n    \"id\": \"15203f587bcaca31\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 74,\n    \"interest\": 68,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Материал на стадии разработки\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ee416f614b5fe36a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практичная разработка для энергосетей\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f70329f863766f74\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 86,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Метод на стадии исследований\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T15:31:29+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 775,
-      "estimated_minutes": 775
+      "runs": 776,
+      "estimated_minutes": 776
     }
   }
 }

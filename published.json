@@ -3418,6 +3418,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "c368a5d2933bc2d1",
+      "idempotency_key": "b65ab5820b9909f0ed8a0646",
+      "media_id": "18083562452423861",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhiZ74OllQR",
+      "rubric": "good_news",
+      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+      "text": "🌍 Хорошие новости\n\nВсего 20 минут медитации в день помогают мозгу точнее распознавать собственные промахи. К такому выводу пришли исследователи, изучившие активность нервной системы у практикующих осознанность.\n\nРегулярные короткие сессии укрепляют нейронные связи, отвечающие за концентрацию внимания. Это снижает количество мелких ошибок в повседневных делах.\n\nИсточник: https://sciencedaily.com/releases/2026/12/261221234333.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "source_name": "ScienceDaily — Health & Medicine",
+      "published_at": "2026-12-29T15:31:39+00:00",
+      "published_local_hour": 18,
+      "format_name": "fact_story",
+      "content_hash": "4251b51a6793a9df496bf7fc4c16a0d9",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4193,6 +4213,12 @@
       "media_id": "18120365732131499",
       "published_at": "2026-12-29T14:46:34+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "b65ab5820b9909f0ed8a0646": {
+      "media_id": "18083562452423861",
+      "published_at": "2026-12-29T15:31:39+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
