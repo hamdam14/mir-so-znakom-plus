@@ -3358,6 +3358,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "7f9bfb56943cad1c",
+      "idempotency_key": "92802cc47b265a32a39ff3e5",
+      "media_id": "18006606738031680",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhiKeTCEWec",
+      "rubric": "ai_news",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "text": "🤖 Новости ИИ\n\nКомпания WEX совместно с AWS запустила шлюз Model Context Protocol на базе Amazon Bedrock AgentCore для 6500 сотрудников и ИИ-агентов.\n\nСистема дает авторизованный через Okta доступ к корпоративным сервисам Jira, GitHub и Splunk с привязкой каждого действия к конкретному имени.\n\nИсточник: https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "source_name": "AWS Machine Learning Blog",
+      "published_at": "2026-12-29T13:16:30+00:00",
+      "published_local_hour": 16,
+      "format_name": "workflow_change",
+      "content_hash": "6b035d6d4094f57cb3f3e35338020b2b",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4114,6 +4134,12 @@
     "cfbc29277bf5bf24c3c28b84": {
       "media_id": "18659063305005009",
       "published_at": "2026-12-29T12:31:31+00:00",
+      "rubric": "ai_news",
+      "dry_run": false
+    },
+    "92802cc47b265a32a39ff3e5": {
+      "media_id": "18006606738031680",
+      "published_at": "2026-12-29T13:16:30+00:00",
       "rubric": "ai_news",
       "dry_run": false
     }

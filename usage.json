@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0
-    },
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0
-    },
-    "2026-12-29": {
-      "threads_read_calls": 159,
-      "llm_input_tokens": 190560,
-      "quota_pauses": 0,
-      "llm_output_tokens": 37834,
-      "llm_requests": 144,
-      "threads_publish_calls": 22,
-      "llm_cache_hits": 2
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50
-    },
     "2026-12-28": {
-      "threads_read_calls": 206,
       "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
       "llm_requests": 180,
       "threads_publish_calls": 44,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160
     },
     "2026-12-27": {
-      "threads_read_calls": 287,
       "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
       "llm_requests": 164,
       "threads_publish_calls": 42,
-      "llm_cache_hits": 4
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989
     },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054
     },
     "2026-12-22": {
-      "threads_read_calls": 85,
       "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
       "llm_requests": 81,
       "threads_publish_calls": 28,
-      "llm_cache_hits": 274
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-29": {
+      "llm_input_tokens": 192101,
+      "llm_requests": 145,
+      "threads_publish_calls": 24,
+      "llm_cache_hits": 2,
+      "quota_pauses": 0,
+      "threads_read_calls": 162,
+      "llm_output_tokens": 38483
     }
   },
   "llm_cache": {
@@ -5878,12 +5878,16 @@
     "c4faf66cd35e99c729f89a7d99509e5b": {
       "value": "{\"text\": \"Раньше врачи знали лишь о возрастном росте инсулинорезистентности у женщин в зрелом возрасте. Теперь исследование UCLA Health показало, что этот процесс резко ускоряется именно во время перехода к менопаузе.\\n\\nПолученные данные помогут врачам точнее прогнозировать риски диабета второго типа и вовремя начинать профилактику.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 5, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное медицинское исследование без конкретного позитивного результата (нет спасения, лечения или улучшения качества жизни, только констатация факта ускорения риска). Рубрика требует строго положительных результатов.\"}",
       "cached_at": "2026-12-29T13:01:30+00:00"
+    },
+    "3b1fd1851cb2a798ba57d35e4a60b552": {
+      "value": "[\n  {\n    \"id\": \"c2812d3bb170212d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Теоретическое исследование и моделирование для будущей обсерватории.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"15203f587bcaca31\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторная разработка материала.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"915624fdcd83e001\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Прошли этап успешного тестирования в метро.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dcaa0f04ddc3c497\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Популяция находится в критическом состоянии, новость несет скорее тревожный характер, чем позитивный.\"\n  },\n  {\n    \"id\": \"7c093105c1ec6e73\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал является личным постом инвестора с разбором стороннего отчета, много саморекламы и формата блога.\"\n  },\n  {\n    \"id\": \"12ef33a83baadfcd\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 55,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это стандартная техническая карточка репозитория на GitHub, малоинтересная широкой аудитории медиа.\"\n  }\n]",
+      "cached_at": "2026-12-29T13:16:22+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 766,
-      "estimated_minutes": 766
+      "runs": 767,
+      "estimated_minutes": 767
     }
   }
 }
