@@ -89980,6 +89980,45 @@
       "published_at": "2026-12-29T19:37:48+00:00",
       "fetched_at": "2026-12-29T19:46:03+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "a09d07379158bf49": {
+      "id": "a09d07379158bf49",
+      "source_id": "phys_space",
+      "title": "Why E.T. might use galactic stellar beacons to attract attention",
+      "canonical_url": "https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html",
+      "content_hash": "e204dbf8215b48c93a3ad1ad71bea957",
+      "simhash": 13596991709572917825,
+      "tokens": [
+        "use",
+        "galacti",
+        "stellar",
+        "beacons",
+        "attract",
+        "attenti",
+        "idea",
+        "advance",
+        "technol",
+        "civiliz",
+        "deliber",
+        "pollute",
+        "own",
+        "stars",
+        "great",
+        "distanc",
+        "like",
+        "lost",
+        "souls",
+        "sending",
+        "smoke",
+        "signals",
+        "been",
+        "around",
+        "decades"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-29T20:00:02+00:00",
+      "fetched_at": "2026-12-29T20:01:06+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -92393,7 +92432,8 @@
     "https://goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards": "53fe929a3c07977f",
     "https://habr.com/ru/articles/1126820": "23efb66873fdf0fe",
     "https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html": "fea1ba3121e2cc68",
-    "https://cleantechnica.com/2026/12/29/fords-fathom-electric-pickup-lifestyle-truck": "d0faf7076e0ec8c6"
+    "https://cleantechnica.com/2026/12/29/fords-fathom-electric-pickup-lifestyle-truck": "d0faf7076e0ec8c6",
+    "https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html": "a09d07379158bf49"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -94807,6 +94847,7 @@
     "30d0d0021cb998a46b571e8c109125f2": "53fe929a3c07977f",
     "5f27e2bf889858d17a3dae347c6cda89": "23efb66873fdf0fe",
     "3a8a96a32d49b17b23b3ab35048790dc": "fea1ba3121e2cc68",
-    "287f6bbbdc3a9e78514b963e71c6abbb": "d0faf7076e0ec8c6"
+    "287f6bbbdc3a9e78514b963e71c6abbb": "d0faf7076e0ec8c6",
+    "e204dbf8215b48c93a3ad1ad71bea957": "a09d07379158bf49"
   }
 }
