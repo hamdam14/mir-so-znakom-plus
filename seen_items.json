@@ -90475,6 +90475,76 @@
       "published_at": "2026-12-29T21:00:01+00:00",
       "fetched_at": "2026-12-29T21:01:02+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "5453540eab8f80f8": {
+      "id": "5453540eab8f80f8",
+      "source_id": "hacker_news_api",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "canonical_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "content_hash": "006070b39e2425618d545956f6eab6b4",
+      "simhash": 10100663348506924562,
+      "tokens": [
+        "year",
+        "old",
+        "glibc",
+        "bug",
+        "gives",
+        "root",
+        "without",
+        "passwor",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "160",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T20:01:30+00:00",
+      "fetched_at": "2026-12-29T21:16:07+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "05642b8fbf9fc680": {
+      "id": "05642b8fbf9fc680",
+      "source_id": "nasa_news",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "canonical_url": "https://nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
+      "content_hash": "8641caa8cd11be0a4d89de207b7aeac6",
+      "simhash": 14074031326422123459,
+      "tokens": [
+        "nasa",
+        "awards",
+        "program",
+        "analysi",
+        "support",
+        "service",
+        "contrac",
+        "selecte",
+        "x3m",
+        "systems",
+        "llc",
+        "award",
+        "control",
+        "paac",
+        "indefin",
+        "deliver",
+        "quantit",
+        "basic",
+        "cost",
+        "plus",
+        "fixed",
+        "fee",
+        "task",
+        "orders",
+        "minimum",
+        "orderin",
+        "value",
+        "million"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-29T21:05:59+00:00",
+      "fetched_at": "2026-12-29T21:16:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -92901,7 +92971,9 @@
     "https://github.com/emonney/QuickApp": "4eb593a25b47e605",
     "https://goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts": "cb0cd8058a1219a8",
     "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants": "3bf8935eca06fbc4",
-    "https://medicalxpress.com/news/2026-12-hours.html": "523a86e8bb6d4c95"
+    "https://medicalxpress.com/news/2026-12-hours.html": "523a86e8bb6d4c95",
+    "https://wakefield.co/research/glibc-local-privilege-escalation": "5453540eab8f80f8",
+    "https://nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract": "05642b8fbf9fc680"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -95328,6 +95400,8 @@
     "6f7790a06f2471609c5824960c7f7e3b": "4eb593a25b47e605",
     "d569997a246027dda4c957cd803783ac": "cb0cd8058a1219a8",
     "8fd1baa3567ac8878b250de4bc18f00b": "3bf8935eca06fbc4",
-    "ec8b9bf0352ad9546fa66f7f279c7e56": "523a86e8bb6d4c95"
+    "ec8b9bf0352ad9546fa66f7f279c7e56": "523a86e8bb6d4c95",
+    "006070b39e2425618d545956f6eab6b4": "5453540eab8f80f8",
+    "8641caa8cd11be0a4d89de207b7aeac6": "05642b8fbf9fc680"
   }
 }
