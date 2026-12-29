@@ -3458,6 +3458,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "31d6a1b8ef0f0e16",
+      "idempotency_key": "8a5a1f04a370cf789a8d1ece",
+      "media_id": "18126958937094258",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhikM6JCX73",
+      "rubric": "good_news",
+      "title": "Free Online Courses for Conservation Professionals Train Thousands Across Africa and Elsewhere",
+      "text": "🌍 Хорошие новости\n\nБолее тысячи специалистов по охране природы в Африке и других регионах прошли бесплатное обучение благодаря платформе MOOC Conservation.\n\nПрограмма предлагает сертифицированные курсы по управлению заповедниками, мониторингу и развитию навыков рейнджеров.\n\nИсточник: https://happyeconews.com/free-online-courses-for-conservation-professionals",
+      "source_url": "https://happyeconews.com/free-online-courses-for-conservation-professionals/",
+      "source_name": "Happy Eco News",
+      "published_at": "2026-12-29T17:01:21+00:00",
+      "published_local_hour": 20,
+      "format_name": "human_impact",
+      "content_hash": "e452b494b89f51b486e1bba40ef8b79c",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4245,6 +4265,12 @@
       "media_id": "18062364770602552",
       "published_at": "2026-12-29T16:16:17+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "8a5a1f04a370cf789a8d1ece": {
+      "media_id": "18126958937094258",
+      "published_at": "2026-12-29T17:01:21+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
