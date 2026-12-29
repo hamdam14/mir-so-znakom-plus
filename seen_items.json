@@ -80850,6 +80850,32 @@
       "published_at": "2026-12-28T14:22:49+00:00",
       "fetched_at": "2026-12-29T04:31:28+00:00",
       "status": "queued"
+    },
+    "cceb4e430256eb55": {
+      "id": "cceb4e430256eb55",
+      "source_id": "hacker_news_api",
+      "title": "Removing a fraud prevention test from Claude",
+      "canonical_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "content_hash": "63d760f1c9592f74508a0390a1b77bcd",
+      "simhash": 9959505791994058520,
+      "tokens": [
+        "removin",
+        "fraud",
+        "prevent",
+        "test",
+        "claude",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "163",
+        "коммент",
+        "127",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T01:18:53+00:00",
+      "fetched_at": "2026-12-29T04:46:06+00:00",
+      "status": "rejected:Обсуждение внутренних тестов безопасности ИИ на Hacker News не является завершенным позитивным инфоповодом для широкой аудитории."
     }
   },
   "url_index": {
@@ -83038,7 +83064,8 @@
     "https://naked-science.ru/article/psy/kak-lyudi-osoznayut-chto-oni-vidyat-son": "55d6039c629d7743",
     "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html": "f5005ea51341393f",
     "https://stratosphereips.org/blog/2026/12/26/hunting-for-the-worm": "861cb8763d552877",
-    "https://space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026": "054c42590e8c9758"
+    "https://space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026": "054c42590e8c9758",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": "cceb4e430256eb55"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -85227,6 +85254,7 @@
     "780721bd216b3dda6bf3f8c1c2f6406b": "55d6039c629d7743",
     "6a8b025680895da05d2718747e1ea9a3": "f5005ea51341393f",
     "cc2fa860a25abf550084b2e9f9372b73": "861cb8763d552877",
-    "ef810cbfcd121963d9a42abfa931cdbf": "054c42590e8c9758"
+    "ef810cbfcd121963d9a42abfa931cdbf": "054c42590e8c9758",
+    "63d760f1c9592f74508a0390a1b77bcd": "cceb4e430256eb55"
   }
 }
