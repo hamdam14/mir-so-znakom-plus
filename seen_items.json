@@ -83250,6 +83250,37 @@
       "published_at": "2026-12-29T10:00:00+00:00",
       "fetched_at": "2026-12-29T10:31:01+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "c783e7c49528846c": {
+      "id": "c783e7c49528846c",
+      "source_id": "medicalxpress",
+      "title": "Can your body warn you before you start making more mistakes?",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-body.html",
+      "content_hash": "722e8493b70322ab95cd6f194986cf40",
+      "simhash": 6928866203013743641,
+      "tokens": [
+        "body",
+        "warn",
+        "before",
+        "start",
+        "making",
+        "mistake",
+        "one",
+        "digits",
+        "missing",
+        "read",
+        "line",
+        "once",
+        "cover",
+        "hand",
+        "try",
+        "name",
+        "digit"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T10:40:01+00:00",
+      "fetched_at": "2026-12-29T10:46:04+00:00",
+      "status": "rejected:Это простая загадка/тест, а не новость науки или технологий."
     }
   },
   "url_index": {
@@ -85499,7 +85530,8 @@
     "https://naked-science.ru/article/column/proish-vody-na-zemle": "fee3e5dedb73b31d",
     "https://technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027": "6ca1c382ea6348b6",
     "https://fastcompany.com/91661754/senior-exec-mom-survival-super-guide": "8f4589522b913bd8",
-    "https://technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth": "f7301fe900951d31"
+    "https://technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth": "f7301fe900951d31",
+    "https://medicalxpress.com/news/2026-12-body.html": "c783e7c49528846c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -87749,6 +87781,7 @@
     "b46ac6ebc2b662de1e37b61060a84857": "fee3e5dedb73b31d",
     "be7a00a62daa63c883e5e99fdc63fab8": "6ca1c382ea6348b6",
     "d05a1a5b7b3c182034cd376c1c364984": "8f4589522b913bd8",
-    "b2d195f4a311ad00a762fdf1c7fa87c6": "f7301fe900951d31"
+    "b2d195f4a311ad00a762fdf1c7fa87c6": "f7301fe900951d31",
+    "722e8493b70322ab95cd6f194986cf40": "c783e7c49528846c"
   }
 }
