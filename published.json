@@ -3158,6 +3158,26 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-29T02:54:01+00:00"
+    },
+    {
+      "id": "c5679a6ac9fae74c",
+      "idempotency_key": "778ef3a3ca383852022e57d1",
+      "media_id": "17963669031017470",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhhNEhxjoK3",
+      "rubric": "innovations",
+      "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+      "text": "🚀 Инновации\n\nТелескоп «Джеймс Уэбб» впервые зафиксировал в космосе инфракрасный след углеродных молекул, которые раньше не удавалось заметить в этом спектре.\n\nИсследователи из Чепменского университета использовали новые данные обсерватории в диапазоне от 5 до 28 микрометров для изучения химических процессов в зонах формирования звезд.\n\nИсточник: https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+      "source_url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+      "source_name": "Phys.org — Space",
+      "published_at": "2026-12-29T04:19:57+00:00",
+      "published_local_hour": 7,
+      "format_name": "future_shift",
+      "content_hash": "f94366bda990b5f5747564ebf715939a",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3855,6 +3875,12 @@
       "media_id": "18005754435020600",
       "published_at": "2026-12-28T19:46:21+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "778ef3a3ca383852022e57d1": {
+      "media_id": "17963669031017470",
+      "published_at": "2026-12-29T04:19:57+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

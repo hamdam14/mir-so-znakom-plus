@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-29": {
-      "llm_input_tokens": 55419,
-      "threads_read_calls": 111,
-      "llm_output_tokens": 11625,
-      "quota_pauses": 0,
-      "llm_requests": 37,
-      "threads_publish_calls": 0,
-      "llm_cache_hits": 2
-    },
     "2026-12-26": {
-      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
       "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
       "llm_output_tokens": 32054,
       "quota_pauses": 27,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4
+      "threads_publish_calls": 32
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
       "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
       "llm_output_tokens": 38988,
       "quota_pauses": 56,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6
+      "threads_publish_calls": 45
     },
     "2026-12-28": {
-      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
       "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
       "llm_output_tokens": 51924,
       "quota_pauses": 74,
-      "llm_requests": 180,
-      "threads_publish_calls": 44,
-      "llm_cache_hits": 0
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274
+      "threads_publish_calls": 44
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
       "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
       "llm_output_tokens": 38160,
       "quota_pauses": 33,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50
+      "threads_publish_calls": 14
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "threads_read_calls": 114,
+      "llm_input_tokens": 61037,
+      "llm_requests": 41,
+      "llm_output_tokens": 13033,
+      "quota_pauses": 0,
+      "threads_publish_calls": 2
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42
     }
   },
   "llm_cache": {
@@ -5450,12 +5450,28 @@
     "7eb1e631adbe708c2efffcbd2421a92d": {
       "value": "{\"text\": \"Руанда и Танзания разработали общую методику точного подсчета деревьев на фермах и в саваннах. Новый подход учитывает интересы местных общин и помогает эффективнее восстанавливать леса.\\n\\nПрограмма уже охватила тысячи гектаров земли, объединив усилия двух стран.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-29T03:16:19+00:00"
+    },
+    "a2a308fe0bb5fbfbdd536eeab16f5e7b": {
+      "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"861cb8763d552877\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"24b92f399aa6d749\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Конфликт вокруг терминала LNG, протесты и экологические споры — это локальный негатив и противостояние, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"eb1b238d625d60cd\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Технология на этапе тестирования исследователями MIT\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"cd22a2cbd21b0ddc\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e09d983ba1016a4c\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"55d6039c629d7743\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"57bfe8fca9f1578f\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4e89158eee1f255f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 74,\n    \"interest\": 83,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Сборник шаблонов и промптов от сообщества\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T04:19:42+00:00"
+    },
+    "b692d93d56d3f86b0816b8f03fc39823": {
+      "value": "{\"text\": \"Появился новый материал об опыте внедрения ИИ в крупной команде разработки. Автор разбирает психологические барьеры сотрудников, которые не спешат радоваться автоматизации рутины.\\n\\nПроблема сопротивления часто кроется в том, что людям предлагают отдать алгоритмам не скучные задачи, а творческую часть работы. Статья опубликована на Хабре.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Это субъективная колонка и эссе об опыте управления, а не конкретный релиз инструмента или модели ИИ.\"}",
+      "cached_at": "2026-12-29T04:19:44+00:00"
+    },
+    "9530b4c17087cc3a41b11be4d894fd1f": {
+      "value": "{\"text\": \"Немецкие ветеринары разработали удобную шкалу для раннего выявления кошачьей деменции.\\n\\nНовый инструмент помогает хозяевам вовремя заметить изменения в поведении питомца и облегчить жизнь стареющим животным.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нет конкретного позитивного результата, описана диагностика проблемы, а не её решение.\"}",
+      "cached_at": "2026-12-29T04:19:48+00:00"
+    },
+    "6ddfbbdb5d54e8bcc40c8aee9f4b7dee": {
+      "value": "{\"text\": \"Электрокары уже выгоднее обычных машин по общей стоимости владения с учетом расходов на заправку и ремонт. Эксперты подсчитали все затраты за годы поездок.\\n\\nТеперь главная цель автопрома — сравнять цены на электромобили и бензиновые авто на старте продаж.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 5, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Нет конкретного нового события или прорыва, это рассуждения об общей ситуации на рынке без привязки к свежему инфоповоду.\"}",
+      "cached_at": "2026-12-29T04:19:50+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 730,
-      "estimated_minutes": 730
+      "runs": 731,
+      "estimated_minutes": 731
     }
   }
 }
