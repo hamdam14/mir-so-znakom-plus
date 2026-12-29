@@ -1,85 +1,85 @@
 {
   "daily": {
     "2026-12-27": {
-      "llm_input_tokens": 184652,
       "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
+      "threads_read_calls": 287,
       "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
       "llm_output_tokens": 32989,
-      "threads_read_calls": 287
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206
-    },
-    "2026-12-29": {
-      "llm_input_tokens": 133014,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 14,
-      "llm_requests": 100,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25964,
-      "threads_read_calls": 138
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177
+      "llm_requests": 164
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
+      "threads_read_calls": 38,
       "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
-      "threads_read_calls": 38
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239
+      "llm_requests": 151
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
       "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
+      "threads_read_calls": 285,
       "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
       "llm_output_tokens": 38988,
-      "threads_read_calls": 285
+      "llm_requests": 180
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "threads_read_calls": 139,
+      "quota_pauses": 0,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 133726,
+      "llm_output_tokens": 26077,
+      "llm_requests": 101
     }
   },
   "llm_cache": {
@@ -5702,12 +5702,16 @@
     "7f591f4c7a925fce18c92c183eb798bd": {
       "value": "[\n  {\n    \"id\": \"8834a3648369301c\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал носит рефлексивный и отчасти тревожный характер (кризис идентичности), что не соответствует позитивному тону медиа.\"\n  },\n  {\n    \"id\": \"abef8584444b85bd\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о жалобах на систему чаевых в Starbucks — это потребительский негатив, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"fef82f02cc7340e0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективная колонка/блогпост о проблемах редакторской работы с ИИ, мало практической ценности для широкой аудитории.\"\n  },\n  {\n    \"id\": \"4e51d06ff6f666be\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-29T09:31:11+00:00"
+    },
+    "70be9a3c88e691c1f6a2a32b63676bf1": {
+      "value": "[\n  {\n    \"id\": \"09b634e5414ee757\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект с открытым исходным кодом, требует настройки и проверки в реальных условиях\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T09:46:12+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 752,
-      "estimated_minutes": 752
+      "runs": 753,
+      "estimated_minutes": 753
     }
   }
 }

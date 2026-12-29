@@ -82742,6 +82742,42 @@
       "published_at": "2026-12-29T09:17:01+00:00",
       "fetched_at": "2026-12-29T09:31:07+00:00",
       "status": "rejected:Субъективная колонка/блогпост о проблемах редакторской работы с ИИ, мало практической ценности для широкой аудитории."
+    },
+    "5d75d381092a9bc8": {
+      "id": "5d75d381092a9bc8",
+      "source_id": "naked_science",
+      "title": "Физики из МФТИ показали, как использовать рассеяние света и тепло для вычислений в нейросетях",
+      "canonical_url": "https://naked-science.ru/article/column/teplo-dlya-vychislenij",
+      "content_hash": "e8f79b2723f0c2f233cc74a805f89994",
+      "simhash": 7086502352674840699,
+      "tokens": [
+        "физики",
+        "мфти",
+        "показал",
+        "использ",
+        "рассеян",
+        "света",
+        "тепло",
+        "вычисле",
+        "нейросе",
+        "исследо",
+        "теорети",
+        "тепловы",
+        "колебан",
+        "системе",
+        "оптичес",
+        "резонат",
+        "можно",
+        "преврат",
+        "вычисли",
+        "ресурс",
+        "искусст",
+        "интелле"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-29T09:44:20+00:00",
+      "fetched_at": "2026-12-29T09:46:10+00:00",
+      "status": "rejected:opinion_or_qa_url"
     }
   },
   "url_index": {
@@ -84979,7 +85015,8 @@
     "https://producthunt.com/products/andromedus": "860dfdebc96b8812",
     "https://habr.com/ru/companies/oleg-bunin/articles/1126080": "8834a3648369301c",
     "https://fastcompany.com/91663625/starbucks-tipping-checkout-screen-backfiring": "abef8584444b85bd",
-    "https://habr.com/ru/articles/1126534": "fef82f02cc7340e0"
+    "https://habr.com/ru/articles/1126534": "fef82f02cc7340e0",
+    "https://naked-science.ru/article/column/teplo-dlya-vychislenij": "5d75d381092a9bc8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -87217,6 +87254,7 @@
     "d648a3ffc35b7f2bca2bf4e9f0e0995c": "860dfdebc96b8812",
     "a16e8667c58916adc9b45d3216788b32": "8834a3648369301c",
     "74c923a0a523405284e813ab809ae4ab": "abef8584444b85bd",
-    "2e7a644ba623115f4f6895969ffe5845": "fef82f02cc7340e0"
+    "2e7a644ba623115f4f6895969ffe5845": "fef82f02cc7340e0",
+    "e8f79b2723f0c2f233cc74a805f89994": "5d75d381092a9bc8"
   }
 }
