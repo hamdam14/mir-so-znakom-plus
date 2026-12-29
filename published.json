@@ -3178,6 +3178,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "cb3c94b231781fac",
+      "idempotency_key": "ee617bea61571cc20a9df32e",
+      "media_id": "18143269492640858",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhhRzU-Df2P",
+      "rubric": "ai_news",
+      "title": "AI models boost early warning of grasshopper plagues",
+      "text": "🤖 Новости ИИ\n\nУченые разработали две новые модели машинного обучения для прогнозирования нашествий саранчи.\n\nАлгоритмы учитывают биологические механизмы развития насекомых и уже повысили точность раннего предупреждения об угрозах для посевов.\n\nИсточник: https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "source_url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "source_name": "Phys.org — Biology & Nature",
+      "published_at": "2026-12-29T05:01:19+00:00",
+      "published_local_hour": 8,
+      "format_name": "practical_takeaway",
+      "content_hash": "1e3dd72ff183ea1a1f0414e1705dce70",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -3881,6 +3901,12 @@
       "media_id": "17963669031017470",
       "published_at": "2026-12-29T04:19:57+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "ee617bea61571cc20a9df32e": {
+      "media_id": "18143269492640858",
+      "published_at": "2026-12-29T05:01:19+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
