@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 27021,
-      "llm_input_tokens": 137467,
-      "threads_publish_calls": 16,
-      "llm_requests": 104,
-      "threads_read_calls": 144,
-      "quota_pauses": 0
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "quota_pauses": 33
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "quota_pauses": 129
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "quota_pauses": 0
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "quota_pauses": 0
-    },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "quota_pauses": 27
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "quota_pauses": 466
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "quota_pauses": 74
-    },
     "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
       "llm_input_tokens": 238960,
       "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
       "llm_requests": 180,
-      "threads_read_calls": 285,
-      "quota_pauses": 56
+      "threads_read_calls": 285
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "threads_read_calls": 38
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "threads_read_calls": 287
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "threads_read_calls": 239
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "threads_read_calls": 206
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "threads_read_calls": 177
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "threads_read_calls": 100
+    },
+    "2026-12-29": {
+      "llm_input_tokens": 139350,
+      "threads_publish_calls": 16,
+      "llm_cache_hits": 2,
+      "quota_pauses": 0,
+      "llm_output_tokens": 27543,
+      "llm_requests": 106,
+      "threads_read_calls": 144
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "threads_read_calls": 85
     }
   },
   "llm_cache": {
@@ -5718,12 +5718,20 @@
     "8c2311920d1530737c8d4e7c7fc41de3": {
       "value": "{\"text\": \"Японские биологи разработали метод картирования клеток, который связывает форму митохондрий с активностью генов.\\n\\nТехнология уже позволяет точнее фиксировать изменения в нейронах при клеточном стрессе. Метод протестирован на образцах человека в лабораторных условиях.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Раннее лабораторное исследование без конкретного позитивного результата для улучшения качества жизни на текущий момент. Нарушение правила рубрики о наличии уже достигнутого полезного результата.\"}",
       "cached_at": "2026-12-29T10:16:42+00:00"
+    },
+    "cd599522ae7308d4469fa314f3d3fc11": {
+      "value": "[\n  {\n    \"id\": \"f7301fe900951d31\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Обзорный научно-популярный материал\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6ca1c382ea6348b6\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Фокус на кибератаках, сбоях и уязвимостях (негатив)\"\n  },\n  {\n    \"id\": \"8f4589522b913bd8\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал о политических проблемах и кризисе работающих мам (политика и социальный негатив)\"\n  }\n]",
+      "cached_at": "2026-12-29T10:31:09+00:00"
+    },
+    "8f5c098d0163c75df74f33d833cac219": {
+      "value": "{\"text\": \"Поиск внеземной жизни переходит от фантастики к лабораторной практике: ученые готовят новые инструменты анализа грунта.\\n\\nПроблема в том, что старые датчики Viking не могли отличить следы реальных организмов от химических реакций минералов. Сейчас создают автономные спектрометры, способные фиксировать сложные аминокислоты без доставки образцов на Землю.\\n\\nПервые полевые испытания на Марсе запланированы на начало 2030-х годов.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Слишком общая тема про поиски жизни, нет конкретной свежей технологии или устройства в источнике.\"}",
+      "cached_at": "2026-12-29T10:31:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 755,
-      "estimated_minutes": 755
+      "runs": 756,
+      "estimated_minutes": 756
     }
   }
 }
