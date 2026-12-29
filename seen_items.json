@@ -90840,6 +90840,64 @@
       "published_at": "2026-12-29T21:51:40+00:00",
       "fetched_at": "2026-12-29T22:01:11+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "180cb305390e9638": {
+      "id": "180cb305390e9638",
+      "source_id": "entrepreneur",
+      "title": "Would You Give Up Your First-Class Seat? Your Answer Says a Lot About How You Lead.",
+      "canonical_url": "https://entrepreneur.com/leadership/would-you-give-up-your-first-class-seat-your-answer-says-a-lot-about-how-you-lead",
+      "content_hash": "32ccfbab3135b8b0d3c83bf97776c84b",
+      "simhash": 120254175428483131,
+      "tokens": [
+        "give",
+        "class",
+        "seat",
+        "answer",
+        "lot",
+        "lead",
+        "treat",
+        "people",
+        "closest",
+        "shows",
+        "custome",
+        "employe"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-29T22:00:00+00:00",
+      "fetched_at": "2026-12-29T22:31:28+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "87298d869127d168": {
+      "id": "87298d869127d168",
+      "source_id": "robot_report",
+      "title": "10 robotics funding deals worth more than $1B in 2026",
+      "canonical_url": "https://therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026",
+      "content_hash": "af15cfc0d86bd56ea47867003c7431ac",
+      "simhash": 9695212182238007495,
+      "tokens": [
+        "robotic",
+        "funding",
+        "deals",
+        "worth",
+        "2026",
+        "waymo",
+        "zipline",
+        "physica",
+        "intelli",
+        "neura",
+        "year",
+        "largest",
+        "each",
+        "exceede",
+        "billion",
+        "post",
+        "appeare",
+        "robot"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-29T22:19:22+00:00",
+      "fetched_at": "2026-12-29T22:31:28+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -93276,7 +93334,9 @@
     "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": "b10517b9b80763ca",
     "https://github.com/ruslanmv/BOT-MMORPG-AI": "7378c5b474a1250a",
     "https://github.com/luongnv89/asm": "dd69a788f75988ef",
-    "https://cleantechnica.com/2026/12/29/stella-li-just-called-washingtons-bluff-on-building-cars-in-america": "20afcc822577ccff"
+    "https://cleantechnica.com/2026/12/29/stella-li-just-called-washingtons-bluff-on-building-cars-in-america": "20afcc822577ccff",
+    "https://entrepreneur.com/leadership/would-you-give-up-your-first-class-seat-your-answer-says-a-lot-about-how-you-lead": "180cb305390e9638",
+    "https://therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026": "87298d869127d168"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -95713,6 +95773,8 @@
     "a38701fa51986989181c646f7b10557f": "b10517b9b80763ca",
     "4edf1dc4478f7cd4fe0d27f9c271e29b": "7378c5b474a1250a",
     "47f7dfaf144743072a39a93f9909a8e3": "dd69a788f75988ef",
-    "106df1ca26e0cb12eae595c6803885e6": "20afcc822577ccff"
+    "106df1ca26e0cb12eae595c6803885e6": "20afcc822577ccff",
+    "32ccfbab3135b8b0d3c83bf97776c84b": "180cb305390e9638",
+    "af15cfc0d86bd56ea47867003c7431ac": "87298d869127d168"
   }
 }
