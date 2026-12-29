@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28
-    },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
       "llm_output_tokens": 38160,
-      "quota_pauses": 33,
+      "llm_requests": 151,
       "threads_read_calls": 38,
-      "threads_publish_calls": 14
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50
     },
     "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
       "llm_output_tokens": 79590,
-      "quota_pauses": 466,
+      "llm_requests": 259,
       "threads_read_calls": 100,
-      "threads_publish_calls": 26
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12
     },
     "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
       "llm_output_tokens": 52380,
-      "quota_pauses": 129,
+      "llm_requests": 180,
       "threads_read_calls": 177,
-      "threads_publish_calls": 42
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6
     },
     "2026-12-29": {
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 227443,
-      "llm_requests": 170,
-      "llm_output_tokens": 46173,
+      "llm_output_tokens": 47178,
+      "llm_requests": 171,
+      "threads_read_calls": 168,
+      "llm_input_tokens": 229356,
       "quota_pauses": 0,
-      "threads_read_calls": 165,
-      "threads_publish_calls": 26
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 2
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4
     }
   },
   "llm_cache": {
@@ -5982,12 +5982,16 @@
     "c71a8ce05b52c5f91ebeb7d30c43da1b": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Обычные пластыри на влажной коже и во рту быстро отклеиваются из-за слюны и движения. Инженеры создали микроигольчатый пластырь, вдохновленный структурой корней деревьев.\\n\\nОн надежно держится на влажных тканях и доставляет лекарства прямо на слизистую. Разработку успешно протестировали в лаборатории.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-29T14:31:24+00:00"
+    },
+    "9a21350a82e3d7a149609c64577c1321": {
+      "value": "[\n  {\n    \"id\": \"e2d2fa567658753e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока только лабораторный прототип\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2cd53e0a7fa105dc\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"тема травмы и психологического восстановления не соответствует формату позитивного научно-технологического медиа\"\n  },\n  {\n    \"id\": \"f856ff8c585441d5\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"технология на стадии исследований\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2812d3bb170212d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"теоретическое исследование для будущих миссий\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9c532c30f6aa9469\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ee416f614b5fe36a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e41c015d541dc2fa\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"34643188848bb355\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"тема кибербезопасности и утечек данных носит негативный характер\"\n  },\n  {\n    \"id\": \"8c59db01a004ccf4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"пессимистичный взгляд на индустрию, не соответствует позитивной повестке\"\n  },\n  {\n    \"id\": \"f138e761dd6b3f13\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"тема политики и дефорестации слишком тяжелая и политизированная для нашего формата\"\n  }\n]",
+      "cached_at": "2026-12-29T14:46:24+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 772,
-      "estimated_minutes": 772
+      "runs": 773,
+      "estimated_minutes": 773
     }
   }
 }

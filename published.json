@@ -3398,6 +3398,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "a23f2153a63d51a5",
+      "idempotency_key": "3fa80b5e223f678c8dccb4c1",
+      "media_id": "18120365732131499",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhiUxo5kWph",
+      "rubric": "ai_news",
+      "title": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
+      "text": "🤖 Новости ИИ\n\nИИ-система из KAIST научилась автономному вождению по видеозаписям реальных водителей. Алгоритм проанализировал 300 тысяч роликов и совершил 30 тысяч виртуальных заездов в симуляторе для отработки ошибок.\n\nРазработка получила инновационную премию на международном конкурсе.\n\nИсточник: https://techxplore.com/news/2026-12-simulated-ai-prize-global.html",
+      "source_url": "https://techxplore.com/news/2026-12-simulated-ai-prize-global.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-29T14:46:34+00:00",
+      "published_local_hour": 17,
+      "format_name": "practical_takeaway",
+      "content_hash": "b1c8f2d3a07ad6e095eed323e068d480",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4167,6 +4187,12 @@
       "media_id": "17885839608543469",
       "published_at": "2026-12-29T14:02:00+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "3fa80b5e223f678c8dccb4c1": {
+      "media_id": "18120365732131499",
+      "published_at": "2026-12-29T14:46:34+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
