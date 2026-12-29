@@ -88598,6 +88598,82 @@
       "published_at": "2026-12-29T16:50:05+00:00",
       "fetched_at": "2026-12-29T17:01:09+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "134f6043a32657bc": {
+      "id": "134f6043a32657bc",
+      "source_id": "un_news",
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "canonical_url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+      "content_hash": "39df2196f1bee33156d48ec8588f6c04",
+      "simhash": 2050522824217305414,
+      "tokens": [
+        "sudan",
+        "wfp",
+        "reaches",
+        "fewer",
+        "people",
+        "funding",
+        "falls",
+        "short",
+        "shortfa",
+        "forced",
+        "world",
+        "food",
+        "program",
+        "slash",
+        "assista",
+        "900",
+        "000",
+        "wartorn",
+        "last",
+        "month",
+        "includi",
+        "areas",
+        "risk",
+        "famine",
+        "tuesday"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "fetched_at": "2026-12-29T17:16:09+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "e94c59336fef1df5": {
+      "id": "e94c59336fef1df5",
+      "source_id": "bbc_science_env",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "canonical_url": "https://bbc.co.uk/news/articles/cmeqqj05qlj4o?at_campaign=rss&at_medium=RSS",
+      "content_hash": "f113453a9a085c46d365eb97a6259830",
+      "simhash": 17495687765819369506,
+      "tokens": [
+        "three",
+        "dead",
+        "storms",
+        "northea",
+        "west",
+        "coast",
+        "braces",
+        "severe",
+        "weather",
+        "already",
+        "being",
+        "hit",
+        "last",
+        "week",
+        "parts",
+        "eastern",
+        "struggl",
+        "power",
+        "outages",
+        "flooded",
+        "roads",
+        "latest",
+        "bad"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T17:09:57+00:00",
+      "fetched_at": "2026-12-29T17:16:09+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -90974,7 +91050,9 @@
     "https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html": "db8c65b08ff24d8b",
     "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": "03de816fe1fb51b4",
     "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html": "356801b0f27586b8",
-    "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": "d29395337951a4c2"
+    "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": "d29395337951a4c2",
+    "https://news.un.org/feed/view/en/story/2026/12/1169086": "134f6043a32657bc",
+    "https://bbc.co.uk/news/articles/cmeqqj05qlj4o?at_campaign=rss&at_medium=RSS": "e94c59336fef1df5"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -93351,6 +93429,8 @@
     "619295dfc4308ab95ab7e4205d96252d": "db8c65b08ff24d8b",
     "afaccbcf19cabef81c839a26c27b8ea1": "03de816fe1fb51b4",
     "264484f3ff3d9ff423bcdeb9b9df3a62": "356801b0f27586b8",
-    "6c867b1892bf2a1d00aedf49bd0fca34": "d29395337951a4c2"
+    "6c867b1892bf2a1d00aedf49bd0fca34": "d29395337951a4c2",
+    "39df2196f1bee33156d48ec8588f6c04": "134f6043a32657bc",
+    "f113453a9a085c46d365eb97a6259830": "e94c59336fef1df5"
   }
 }
