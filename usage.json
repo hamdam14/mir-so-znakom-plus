@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_requests": 168
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "llm_requests": 164
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 6546,
-      "llm_input_tokens": 35106,
-      "threads_publish_calls": 0,
-      "threads_read_calls": 0,
-      "quota_pauses": 0,
-      "llm_cache_hits": 1,
-      "llm_requests": 22
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_requests": 180
-    },
     "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
       "threads_read_calls": 177,
       "quota_pauses": 129,
+      "threads_publish_calls": 42,
       "llm_cache_hits": 0,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685
     },
     "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
       "threads_read_calls": 206,
       "quota_pauses": 74,
+      "threads_publish_calls": 44,
       "llm_cache_hits": 0,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098
     },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
       "threads_read_calls": 38,
       "quota_pauses": 33,
+      "threads_publish_calls": 14,
       "llm_cache_hits": 50,
-      "llm_requests": 151
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-29": {
+      "threads_read_calls": 0,
+      "quota_pauses": 0,
+      "threads_publish_calls": 0,
+      "llm_cache_hits": 1,
+      "llm_requests": 25,
+      "llm_output_tokens": 7431,
+      "llm_input_tokens": 39449
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960
     }
   },
   "llm_cache": {
@@ -5390,12 +5390,24 @@
     "5b1ef2c410728ea0e7c6a16829b6c0ed": {
       "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-29T01:16:30+00:00"
+    },
+    "7b2b271b46c93acd5943b936745a2e1a": {
+      "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5a3f9686cf0047d7\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"df2439ab9e78cbd3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"концептуальное исследование моделей городской среды\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f50d682a5a7199dc\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"узкая корпоративная новость о логистике и партнерстве\"\n  },\n  {\n    \"id\": \"984e18efca444410\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"локальное обсуждение федерального законодательства США, малоинтересное широкой аудитории\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T01:46:08+00:00"
+    },
+    "1dcebab9ea05e9fd00275993e2d58d67": {
+      "value": "{\"text\": \"Бывшие браконьеры в Индонезии теперь защищают редких птиц, а рыбаки в Таиланде перешли на безопасные для дюгоней методы лова. Такие инициативы местных общин помогли сохранить природу Юго-Восточной Азии в уходящем году.\\n\\nПроекты охватили ключевые регионы региона за 2026 год.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T01:46:09+00:00"
+    },
+    "b090d52c7f8ceb32a15c33209434e420": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Экология\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 6, \"grammar\": 6}, \"reject_reason\": \"Черновик содержит тавтологию («регионы региона»), слабую шаблонную концовку и подводит итоги года вместо конкретного единичного свежего события, что не подходит под формат динамичной рубрики.\"}",
+      "cached_at": "2026-12-29T01:46:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 722,
-      "estimated_minutes": 722
+      "runs": 723,
+      "estimated_minutes": 723
     }
   }
 }
