@@ -89191,6 +89191,36 @@
       "published_at": "2026-12-29T17:48:22+00:00",
       "fetched_at": "2026-12-29T18:01:28+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "25e94d7f95bb3f10": {
+      "id": "25e94d7f95bb3f10",
+      "source_id": "bbc_science_env",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "canonical_url": "https://bbc.co.uk/news/videos/c3kgg1ygyq09o?at_campaign=rss&at_medium=RSS",
+      "content_hash": "8af705d770da70e95262388c5e085688",
+      "simhash": 6937104751080245413,
+      "tokens": [
+        "floodin",
+        "power",
+        "outages",
+        "storms",
+        "hit",
+        "coasts",
+        "powerfu",
+        "pelt",
+        "topplin",
+        "trees",
+        "lines",
+        "bringin",
+        "torrent",
+        "rain",
+        "disrupt",
+        "travel"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T18:15:14+00:00",
+      "fetched_at": "2026-12-29T18:16:11+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -91583,7 +91613,8 @@
     "https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html": "16e60c991ad70f19",
     "https://techxplore.com/news/2026-12-gold-electrodes-triple-length-resistance.html": "e205b599313098b0",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": "894f1aa6245bce14",
-    "https://habr.com/ru/articles/1126800": "1c117190dc3766c1"
+    "https://habr.com/ru/articles/1126800": "1c117190dc3766c1",
+    "https://bbc.co.uk/news/videos/c3kgg1ygyq09o?at_campaign=rss&at_medium=RSS": "25e94d7f95bb3f10"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -93976,6 +94007,7 @@
     "4cde77327373b5b6f31436d1bc09fd97": "16e60c991ad70f19",
     "e91fc40a3e73de6935a27a5d406b5b39": "e205b599313098b0",
     "5157ead70343f93209a922e050891009": "894f1aa6245bce14",
-    "0cfa51e460ed29a5ed304fc006429a17": "1c117190dc3766c1"
+    "0cfa51e460ed29a5ed304fc006429a17": "1c117190dc3766c1",
+    "8af705d770da70e95262388c5e085688": "25e94d7f95bb3f10"
   }
 }
