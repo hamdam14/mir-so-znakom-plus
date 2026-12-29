@@ -80217,6 +80217,44 @@
       "published_at": "2026-12-29T00:00:06+00:00",
       "fetched_at": "2026-12-29T02:16:07+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "a8bd48ac9ad86c44": {
+      "id": "a8bd48ac9ad86c44",
+      "source_id": "phys_biology",
+      "title": "AI models boost early warning of grasshopper plagues",
+      "canonical_url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "content_hash": "1e3dd72ff183ea1a1f0414e1705dce70",
+      "simhash": 10963118366359298253,
+      "tokens": [
+        "models",
+        "boost",
+        "early",
+        "warning",
+        "grassho",
+        "plagues",
+        "researc",
+        "develop",
+        "two",
+        "machine",
+        "learnin",
+        "framewo",
+        "integra",
+        "mechani",
+        "improve",
+        "outbrea",
+        "predict",
+        "accurac",
+        "practic",
+        "usabili",
+        "address",
+        "key",
+        "limitat",
+        "existin"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T02:20:01+00:00",
+      "fetched_at": "2026-12-29T02:21:55+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -82390,7 +82428,8 @@
     "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026": "26b6f5dd73337a0e",
     "https://happyeconews.com/the-earth-prize-2027-invites-teenagers-worldwide": "5abb38223dd6e06a",
     "https://optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2": "b70a13a879eb57b3",
-    "https://optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2": "f1b174c1fe0ef18e"
+    "https://optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2": "f1b174c1fe0ef18e",
+    "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html": "a8bd48ac9ad86c44"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -84564,6 +84603,7 @@
     "0111e40b23be560855861fa402a9829e": "26b6f5dd73337a0e",
     "5ffabca28867cadff0901893fb9995e5": "5abb38223dd6e06a",
     "e766ad4406d656ba9e544f105ba86781": "b70a13a879eb57b3",
-    "10399e6e926d9ffcecf9cc6b94a106e7": "f1b174c1fe0ef18e"
+    "10399e6e926d9ffcecf9cc6b94a106e7": "f1b174c1fe0ef18e",
+    "1e3dd72ff183ea1a1f0414e1705dce70": "a8bd48ac9ad86c44"
   }
 }

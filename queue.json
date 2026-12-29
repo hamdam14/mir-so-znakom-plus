@@ -6329,6 +6329,36 @@
       "event_date": "2027-01-10",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "cb3c94b231781fac",
+      "idempotency_key": "ee617bea61571cc20a9df32e",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nУченые разработали две новые модели машинного обучения для прогнозирования нашествий саранчи.\n\nАлгоритмы учитывают биологические механизмы развития насекомых и уже повысили точность раннего предупреждения об угрозах для посевов.\n\nИсточник: https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "source_url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "source_name": "Phys.org — Biology & Nature",
+      "source_item_id": "a8bd48ac9ad86c44",
+      "title": "AI models boost early warning of grasshopper plagues",
+      "quality_score": 88.3,
+      "significance_score": 74.6,
+      "interest_score": 79.2,
+      "format_name": "practical_takeaway",
+      "created_at": "2026-12-29T02:22:12+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "1e3dd72ff183ea1a1f0414e1705dce70",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-29",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
