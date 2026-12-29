@@ -87272,6 +87272,87 @@
       "published_at": "2026-12-29T15:20:01+00:00",
       "fetched_at": "2026-12-29T15:31:22+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "e5e014293bb35b63": {
+      "id": "e5e014293bb35b63",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект 3dneweraai/3d-new-era-ai: Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI ",
+      "canonical_url": "https://github.com/3dneweraai/3d-new-era-ai",
+      "content_hash": "d71da4474bfcad860a90a62caa074d3e",
+      "simhash": 4344301646976995835,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "3dnewer",
+        "era",
+        "home",
+        "design",
+        "floor",
+        "plan",
+        "editor",
+        "rust",
+        "sweet",
+        "alterna",
+        "built",
+        "mcp",
+        "server",
+        "репозит",
+        "github",
+        "446",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "apache",
+        "описани",
+        "agent",
+        "draws",
+        "walls",
+        "furnish",
+        "rooms"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T15:45:17+00:00",
+      "fetched_at": "2026-12-29T15:46:08+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "64bef6df6b5d891d": {
+      "id": "64bef6df6b5d891d",
+      "source_id": "un_news",
+      "title": "Security Council LIVE: US attack on Cuba",
+      "canonical_url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "content_hash": "f35f552659225c6add3778ebffb09812",
+      "simhash": 7264813299837456569,
+      "tokens": [
+        "securit",
+        "council",
+        "live",
+        "attack",
+        "cuba",
+        "emergen",
+        "meeting",
+        "underwa",
+        "york",
+        "discuss",
+        "missile",
+        "united",
+        "states",
+        "his",
+        "final",
+        "appeara",
+        "before",
+        "steppin",
+        "down",
+        "chief",
+        "force",
+        "law",
+        "must",
+        "prevail"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "fetched_at": "2026-12-29T15:46:09+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -89616,7 +89697,9 @@
     "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine": "6811691b4b11af64",
     "https://fastcompany.com/91662425/ai-is-creating-a-new-generation-of-would-be-philanthropists-heres-how-they-can-make-the-biggest-impact-ai-technology-philanthropy": "e625112f426bc6f5",
     "https://phys.org/news/2026-12-alien-brighter-planets.html": "c2812d3bb170212d",
-    "https://medicalxpress.com/news/2026-12-ai-link-brain-depression-classification.html": "f70329f863766f74"
+    "https://medicalxpress.com/news/2026-12-ai-link-brain-depression-classification.html": "f70329f863766f74",
+    "https://github.com/3dneweraai/3d-new-era-ai": "e5e014293bb35b63",
+    "https://news.un.org/feed/view/en/story/2026/12/1169085": "64bef6df6b5d891d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -91961,6 +92044,8 @@
     "fadded39e3c895cf29459069f8ddd553": "6811691b4b11af64",
     "9cddf3b10be945880524f3fba38afc95": "e625112f426bc6f5",
     "d983ed0c0bbf7b4ffe0f31f710df9330": "c2812d3bb170212d",
-    "cbbd4be43654dcdddd0400e6d4166172": "f70329f863766f74"
+    "cbbd4be43654dcdddd0400e6d4166172": "f70329f863766f74",
+    "d71da4474bfcad860a90a62caa074d3e": "e5e014293bb35b63",
+    "f35f552659225c6add3778ebffb09812": "64bef6df6b5d891d"
   }
 }
