@@ -79534,6 +79534,94 @@
       "published_at": "2026-12-28T17:40:02+00:00",
       "fetched_at": "2026-12-29T00:40:34+00:00",
       "status": "queued_business_idea"
+    },
+    "07d733dc9947120e": {
+      "id": "07d733dc9947120e",
+      "source_id": "entrepreneur",
+      "title": "The Blind Spots Costing CEOs Their Next Stage of Growth",
+      "canonical_url": "https://entrepreneur.com/building-a-business/the-blind-spots-costing-ceos-their-next-stage-of-growth",
+      "content_hash": "d27087b950fb35c56104916d1b1ae826",
+      "simhash": 5944786692769816874,
+      "tokens": [
+        "blind",
+        "spots",
+        "costing",
+        "ceos",
+        "next",
+        "stage",
+        "growth",
+        "most",
+        "useful",
+        "insight",
+        "busines",
+        "ones",
+        "other",
+        "people",
+        "see",
+        "don"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "fetched_at": "2026-12-29T00:46:07+00:00",
+      "status": "rejected:Общие рассуждения для бизнеса, нет конкретного практического или научного события"
+    },
+    "f2f9a77269d60591": {
+      "id": "f2f9a77269d60591",
+      "source_id": "entrepreneur",
+      "title": "5 Ways to Cut the Clutter Slowing Down Your Business",
+      "canonical_url": "https://entrepreneur.com/business-news/5-ways-to-cut-the-clutter-slowing-down-your-business",
+      "content_hash": "a45509fa1f6d0276c4b6ea67076a2c80",
+      "simhash": 17619628018568028671,
+      "tokens": [
+        "ways",
+        "cut",
+        "clutter",
+        "slowing",
+        "down",
+        "busines",
+        "five",
+        "drains",
+        "attenti",
+        "team",
+        "focus",
+        "actuall",
+        "moves"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "fetched_at": "2026-12-29T00:46:07+00:00",
+      "status": "rejected:Обычная подборка советов по менеджменту без новостного повода"
+    },
+    "0cc1789ded9885fe": {
+      "id": "0cc1789ded9885fe",
+      "source_id": "entrepreneur",
+      "title": "Is Every Problem Landing on Your Desk? Build These 3 Traits in Your Team.",
+      "canonical_url": "https://entrepreneur.com/building-a-business/is-every-problem-landing-on-your-desk-build-these-3-traits-in-your-team",
+      "content_hash": "e7364ebfb0e3a776b353d27eddc04748",
+      "simhash": 13098368466577361874,
+      "tokens": [
+        "every",
+        "problem",
+        "landing",
+        "desk",
+        "build",
+        "these",
+        "traits",
+        "team",
+        "three",
+        "separat",
+        "teams",
+        "solve",
+        "own",
+        "those",
+        "send",
+        "everyth",
+        "top"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-28T23:00:00+00:00",
+      "fetched_at": "2026-12-29T00:46:07+00:00",
+      "status": "rejected:Типичный материал из категории бизнес-советов, нет уникального события или технологии"
     }
   },
   "url_index": {
@@ -81689,7 +81777,10 @@
     "https://entrepreneur.com/building-a-business/marketing/my-customers-only-need-my-product-once-heres-how-i-keep-growing-anyway": "1c10e561bb6bab02",
     "https://fastcompany.com/91663741/your-phone-could-soon-be-asking-how-old-you-are-heres-why": "e6743f215f8e7f6a",
     "https://fastcompany.com/91662396/ai-will-not-cure-cancer-by-2036-business": "ba4c2aeafc732c33",
-    "https://techxplore.com/news/2026-12-coded-hologram-factor-authentication-anti.html": "943468132f3cd365"
+    "https://techxplore.com/news/2026-12-coded-hologram-factor-authentication-anti.html": "943468132f3cd365",
+    "https://entrepreneur.com/building-a-business/the-blind-spots-costing-ceos-their-next-stage-of-growth": "07d733dc9947120e",
+    "https://entrepreneur.com/business-news/5-ways-to-cut-the-clutter-slowing-down-your-business": "f2f9a77269d60591",
+    "https://entrepreneur.com/building-a-business/is-every-problem-landing-on-your-desk-build-these-3-traits-in-your-team": "0cc1789ded9885fe"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -83845,6 +83936,9 @@
     "98609060caa8381f90dfa307af0f7bc0": "1c10e561bb6bab02",
     "5c66d1dd0f4728a1ac7b95dcaf6a99e8": "e6743f215f8e7f6a",
     "d35f8ada244594e951936d648f21232e": "ba4c2aeafc732c33",
-    "11b20e6f36d036d3715b5dc7e881f4b5": "943468132f3cd365"
+    "11b20e6f36d036d3715b5dc7e881f4b5": "943468132f3cd365",
+    "d27087b950fb35c56104916d1b1ae826": "07d733dc9947120e",
+    "a45509fa1f6d0276c4b6ea67076a2c80": "f2f9a77269d60591",
+    "e7364ebfb0e3a776b353d27eddc04748": "0cc1789ded9885fe"
   }
 }
