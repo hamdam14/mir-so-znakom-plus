@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177
-    },
     "2026-12-22": {
-      "threads_publish_calls": 28,
       "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
       "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
       "llm_cache_hits": 274,
-      "threads_read_calls": 85
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
       "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
       "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160
     },
-    "2026-12-29": {
-      "threads_publish_calls": 0,
+    "2026-12-27": {
       "quota_pauses": 0,
-      "llm_output_tokens": 10284,
-      "llm_input_tokens": 50418,
-      "llm_requests": 33,
-      "llm_cache_hits": 1,
-      "threads_read_calls": 111
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989
     },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
       "llm_cache_hits": 0,
-      "threads_read_calls": 239
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380
     },
     "2026-12-28": {
-      "threads_publish_calls": 44,
       "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
       "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
       "llm_cache_hits": 0,
-      "threads_read_calls": 206
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-29": {
+      "quota_pauses": 0,
+      "llm_requests": 34,
+      "threads_publish_calls": 0,
+      "llm_input_tokens": 51361,
+      "llm_cache_hits": 1,
+      "threads_read_calls": 111,
+      "llm_output_tokens": 10558
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
     }
   },
   "llm_cache": {
@@ -5434,12 +5434,16 @@
     "4d4e386a066f9f7a9d6721793f1772dd": {
       "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4ec86173761d4141\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективные страхи автора, панические настроения и отсутствие полезных технологических фактов.\"\n  },\n  {\n    \"id\": \"57bfe8fca9f1578f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9003e11d8565ab04\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал слишком узкоспециализированный, сленговый, напоминает личный эксперимент на Хабре без широкой новостной ценности.\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-29T02:46:16+00:00"
+    },
+    "93c3830eb9b156d8a35a68e443a6e8a8": {
+      "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"861cb8763d552877\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T03:01:50+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 727,
-      "estimated_minutes": 727
+      "runs": 728,
+      "estimated_minutes": 728
     }
   }
 }
