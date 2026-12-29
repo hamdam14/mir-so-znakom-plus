@@ -81922,6 +81922,57 @@
       "published_at": "2026-12-29T07:13:17+00:00",
       "fetched_at": "2026-12-29T07:31:19+00:00",
       "status": "rejected_topic_saturation"
+    },
+    "9a18950354233643": {
+      "id": "9a18950354233643",
+      "source_id": "habr_ai",
+      "title": "Как я делаю 3D-игру с AI-агентами. От рисунка в блокноте до сборки в Unity",
+      "canonical_url": "https://habr.com/ru/articles/1126462",
+      "content_hash": "3c92dfcf0d4f922eadac039d85676b3f",
+      "simhash": 1378998623983917749,
+      "tokens": [
+        "делаю",
+        "игру",
+        "агентам",
+        "рисунка",
+        "блокнот",
+        "сборки",
+        "unity",
+        "мне",
+        "хотелос",
+        "дойти",
+        "последн",
+        "арки",
+        "этой",
+        "картинк",
+        "обернут",
+        "увидеть",
+        "откуда",
+        "пришёл",
+        "меня",
+        "были",
+        "три",
+        "мира",
+        "концепт",
+        "артах",
+        "фильм",
+        "котором",
+        "герои",
+        "бегали",
+        "прыгали",
+        "летали",
+        "планере",
+        "подойти",
+        "арке",
+        "прежнем",
+        "мог",
+        "расскаж",
+        "аге"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T07:29:31+00:00",
+      "fetched_at": "2026-12-29T07:46:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -84137,7 +84188,8 @@
     "https://habr.com/ru/articles/1126448": "dc2f7d2f0915fd53",
     "https://habr.com/ru/articles/1126454": "7ad241a905437441",
     "https://naked-science.ru/article/astronomy/yepun-mirror": "f2ac71607817aa56",
-    "https://naked-science.ru/article/astronomy/solar-snowflake": "a9dc25e11ea1d20d"
+    "https://naked-science.ru/article/astronomy/solar-snowflake": "a9dc25e11ea1d20d",
+    "https://habr.com/ru/articles/1126462": "9a18950354233643"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -86353,6 +86405,7 @@
     "3ca9f3ed9057e90ab427200b063ed5f9": "dc2f7d2f0915fd53",
     "fc6aa8d47d71a0004cbf8f7fb12a04c0": "7ad241a905437441",
     "8b44109609a0eadaa044918883e82784": "f2ac71607817aa56",
-    "615a8b80449fa016f279100adfb1f56a": "a9dc25e11ea1d20d"
+    "615a8b80449fa016f279100adfb1f56a": "a9dc25e11ea1d20d",
+    "3c92dfcf0d4f922eadac039d85676b3f": "9a18950354233643"
   }
 }

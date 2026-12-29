@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "threads_read_calls": 100
     },
     "2026-12-22": {
       "threads_publish_calls": 28,
       "llm_requests": 81,
-      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
       "llm_output_tokens": 25930,
       "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-29": {
-      "threads_publish_calls": 10,
-      "llm_requests": 78,
       "quota_pauses": 0,
-      "llm_output_tokens": 21467,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 129,
-      "llm_input_tokens": 106919
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685
+      "threads_read_calls": 85
     },
     "2026-12-27": {
       "threads_publish_calls": 42,
       "llm_requests": 164,
-      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
       "llm_output_tokens": 32989,
       "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652
+      "quota_pauses": 0,
+      "threads_read_calls": 287
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 10,
+      "llm_requests": 80,
+      "llm_input_tokens": 108682,
+      "llm_output_tokens": 21740,
+      "llm_cache_hits": 2,
+      "quota_pauses": 0,
+      "threads_read_calls": 129
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_read_calls": 38
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "threads_read_calls": 177
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "threads_read_calls": 239
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "threads_read_calls": 206
     },
     "2026-12-25": {
       "threads_publish_calls": 45,
       "llm_requests": 180,
-      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
       "llm_output_tokens": 38988,
       "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960
+      "quota_pauses": 56,
+      "threads_read_calls": 285
     }
   },
   "llm_cache": {
@@ -5614,12 +5614,20 @@
     "70cee585b0607f1d34405b86b7495807": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Астрономы ИКИ РАН опубликовали снимки солнечной короны, где линии магнитного поля сложились в узор, похожий на гигантскую снежинку.\\n\\nНовый метод обработки данных позволяет ученым по изгибам светящихся нитей и петель наглядно отслеживать невидимые потоки плазмы на расстоянии в сотни тысяч километров.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-29T07:31:37+00:00"
+    },
+    "ec3f434289f49b27e83c0b81f03ae12d": {
+      "value": "[\n  {\n    \"id\": \"9a18950354233643\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практический опыт разработчика с использованием ИИ\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T07:46:09+00:00"
+    },
+    "ed4f3003498d842b02df3754f6ecc1d1": {
+      "value": "{\"text\": \"Разработчик поделился опытом создания 3D-игры с помощью AI-агентов на базе Unity. Нейросети помогли пройти путь от концепт-артов в блокноте до сборки первого игрового эпизода и автоматического тестирования уровней.\\n\\nПроцесс включает генерацию окружения и автотесты для проверки игровой механики, хотя финальная проверка баланса по-прежнему остается за человеком.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Лчный опыт разработчика без конкретного публичного релиза инструмента, оцениваю ниже порога.\"}",
+      "cached_at": "2026-12-29T07:46:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 744,
-      "estimated_minutes": 744
+      "runs": 745,
+      "estimated_minutes": 745
     }
   }
 }
