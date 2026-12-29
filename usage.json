@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
-    },
     "2026-12-26": {
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
       "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
       "llm_cache_hits": 0,
-      "threads_read_calls": 239
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38
-    },
-    "2026-12-29": {
-      "llm_requests": 73,
-      "llm_output_tokens": 20209,
-      "llm_input_tokens": 100233,
-      "quota_pauses": 0,
-      "threads_publish_calls": 10,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 129
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063
     },
     "2026-12-28": {
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
       "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
       "llm_cache_hits": 0,
-      "threads_read_calls": 206
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 10,
+      "llm_requests": 78,
+      "quota_pauses": 0,
+      "llm_output_tokens": 21467,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 129,
+      "llm_input_tokens": 106919
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960
     }
   },
   "llm_cache": {
@@ -5594,12 +5594,32 @@
     "207fcd6f3326736641c6107886574de7": {
       "value": "[\n  {\n    \"id\": \"a9dc25e11ea1d20d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"96e425aa1c22b361\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективное рассуждение о качестве софта, нет конкретного позитивного научного или технологического прорыва.\"\n  },\n  {\n    \"id\": \"acc770058f9fa111\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Исторический лонгрид о проблемах экологии и автопрома прошлого, не новость о прорыве.\"\n  },\n  {\n    \"id\": \"f2ac71607817aa56\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-29T07:16:32+00:00"
+    },
+    "13d2a98fd16367fa65a6a8acf4de7fc9": {
+      "value": "[\n  {\n    \"id\": \"a9dc25e11ea1d20d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dc2f7d2f0915fd53\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая частная техническая проблема (баг с логированием копеечных расходов)\"\n  },\n  {\n    \"id\": \"f2ac71607817aa56\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7ad241a905437441\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативный контекст (изменение политики конфиденциальности без права отказа)\"\n  },\n  {\n    \"id\": \"ecf23b00115b979e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source инструмент для разработчиков агентов\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T07:31:23+00:00"
+    },
+    "1603bfbdaceeb2e90ae3227df0d88718": {
+      "value": "{\"text\": \"На зеркало Очень большого телескопа площадью 50 квадратных метров нанесли всего 12 граммов алюминия. \\n\\nИнженеры обсерватории Параналь обновили отражающий слой, потратив примерно по четверти грамма металла на квадратный метр стекла. Сам процесс напыления занимает около получаса, но перед этим восьмиметровое зеркало пришлось демонтировать и спустить с горы.\\n\\nТолщина такого покрытия составляет нанометры, что позволяет астрономам улавливать свет далеких звезд без искажений.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T07:31:28+00:00"
+    },
+    "9c13f7d4fedba63e844c4ecf4a39ddfa": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"В чилийской обсерватории Параналь обновили отражающий слой главного зеркала Очень большого телескопа площадью 50 квадратных метров. На напыление ушло всего 12 граммов алюминия — примерно по четверти грамма на каждый метр стекла.\\n\\nСам процесс занял около получаса, но перед этим восьмиметровое зеркало пришлось демонтировать и спустить с горы. Тончайшее покрытие позволяет астрономам улавливать свет далеких звезд без искажений.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T07:31:30+00:00"
+    },
+    "183c856d0d04c25e22c166f87c8a0b72": {
+      "value": "{\"text\": \"Астрономы ИКИ РАН получили детальные снимки солнечной короны, где линии магнитного поля сложились в узор, похожий на гигантскую снежинку.\\n\\nНовый метод обработки данных позволяет учёным по изгибам светящихся нитей и петель наглядно отслеживать движение невидимых потоков плазмы. Наблюдения охватывают всю область вокруг диска звезды на расстоянии до нескольких сотен тысяч километров.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T07:31:33+00:00"
+    },
+    "70cee585b0607f1d34405b86b7495807": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Астрономы ИКИ РАН опубликовали снимки солнечной короны, где линии магнитного поля сложились в узор, похожий на гигантскую снежинку.\\n\\nНовый метод обработки данных позволяет ученым по изгибам светящихся нитей и петель наглядно отслеживать невидимые потоки плазмы на расстоянии в сотни тысяч километров.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T07:31:37+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 743,
-      "estimated_minutes": 743
+      "runs": 744,
+      "estimated_minutes": 744
     }
   }
 }
