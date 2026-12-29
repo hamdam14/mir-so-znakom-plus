@@ -6509,6 +6509,36 @@
       "event_date": "2026-12-29",
       "editorial_score": 9.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "0238f080e5964152",
+      "idempotency_key": "1055a80f7734c85dad5c4fae",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nУченые проанализировали солому из штукатурки пещеры Могао в Китае, чтобы узнать точную дату сокрытия знаменитой библиотеки древних рукописей.\n\nИсследователи изучили растительные волокна в запечатанном входе. Анализ показал, что кладку возвели в начале XI века, что приближает историков к разгадке тайны Дуньхуана.\n\nИсточник: https://naked-science.ru/article/archeology/soloma-pomogla-vyyasnit",
+      "source_url": "https://naked-science.ru/article/archeology/soloma-pomogla-vyyasnit",
+      "source_name": "Naked Science",
+      "source_item_id": "86da848fad486048",
+      "title": "Солома опровергла гипотезу о том, почему замуровали китайскую «пещеру-библиотеку»",
+      "quality_score": 88.3,
+      "significance_score": 70.1,
+      "interest_score": 70.8,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-29T07:01:30+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "f70a8f9b92c2e72f17b0689a8457b5cb",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "История",
+      "event_date": "2026-12-29",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

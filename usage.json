@@ -1,85 +1,85 @@
 {
   "daily": {
     "2026-12-26": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
       "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
       "threads_publish_calls": 32,
-      "quota_pauses": 27
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0
     },
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
       "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
       "threads_publish_calls": 28,
-      "quota_pauses": 0
-    },
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 18168,
-      "llm_requests": 65,
-      "llm_input_tokens": 89750,
-      "threads_read_calls": 125,
-      "threads_publish_calls": 8,
-      "quota_pauses": 0
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274
     },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
-      "quota_pauses": 33
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12
+    },
+    "2026-12-29": {
+      "llm_input_tokens": 99077,
+      "llm_output_tokens": 19797,
+      "threads_publish_calls": 8,
+      "llm_requests": 72,
+      "threads_read_calls": 125,
+      "quota_pauses": 0,
+      "llm_cache_hits": 2
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -5562,12 +5562,40 @@
     "3677109449194d173bc5f30657df1081": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"На первой турецкой АЭС «Аккую» начали физический пуск: специалисты проверили топливные сборки перед загрузкой в реактор. Инженеры «Росатома» поместили их в защитные контейнеры.\\n\\nСаму загрузку топлива планируют провести в первом квартале 2027 года. Первую электроэнергию в сеть рассчитывают подать на рубеже марта и апреля.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 10, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-29T06:46:20+00:00"
+    },
+    "410cce0e7fb442e4260d15a59bbb8867": {
+      "value": "[\n  {\n    \"id\": \"a634b146540800c3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о вредоносном ПО и кибербезопасности, не подходит под позитивную концепцию медиа.\"\n  },\n  {\n    \"id\": \"8bec4a3666cf5c38\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"004e3ed2026d157d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективная рассужденческая статья (колонка) о страхах перед ИИ, а не конкретная новость или достижение.\"\n  },\n  {\n    \"id\": \"0eeb1ca8c1b8d125\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"86da848fad486048\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"cc37363ec3846892\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4ebd67624ed88bc3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкое обсуждение на форуме без оформленного практического или позитивного инфоповода.\"\n  }\n]",
+      "cached_at": "2026-12-29T07:01:12+00:00"
+    },
+    "68facfca8366573c1550968eb0587ed9": {
+      "value": "{\"text\":Ученые на Гавайях привлекли в 4–14 раз больше молодых рыб к искусственным рифам с помощью подводных динамиков. Они транслировали естественные звуки здоровой экосистемы.\\n\\nАкустические системы помогают заселять пустующие рифы молодняком быстрее, чем это происходит в естественных условиях.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T07:01:17+00:00"
+    },
+    "26872c4615f05533b686b13f253379c5": {
+      "value": "{\"text\": \"Инженеры создали настольный 3D-принтер для металла, который печатает детали без использования опасных лазеров.\\n\\nВместо плавления порошка мощным лучом устройство работает по принципу безопасного выдавливания металлической пасты с последующим запеканием в печи. Проект вышел на Kickstarter для запуска производства.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T07:01:19+00:00"
+    },
+    "03fb28494bf99dbc7990f5bee5e2fcc5": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Робототехника\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Недостаточно практической ценности для широкой аудитории (ранняя стадия краудфандинга без подтвержденных масштабных результатов применения)\"}",
+      "cached_at": "2026-12-29T07:01:24+00:00"
+    },
+    "9cd61c390c131126a990f431ca5aee7b": {
+      "value": "{\"text\": \"Девятнадцатилетний Ксавье Логан из Северной Ирландии присоединился к проекту по защите родного побережья в Кашендане от эрозии.\\n\\nДобровольцы укрепляют пляж мешками с песком и высаживают местную растительность, чтобы укрепить дюны и остановить разрушение береговой линии.\\n\\nРаботы завершатся к концу января.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Локальная инициатива одного человека без масштабного измеримого результата для мира, низкий уровень интереса\"}",
+      "cached_at": "2026-12-29T07:01:26+00:00"
+    },
+    "839e5db1eeda2fb902ed9099283d3e47": {
+      "value": "{\"text\": \"Ученые проанализировали солому из штукатурки пещеры Могао в Китае, чтобы узнать точную дату сокрытия знаменитой библиотеки древних рукописей. Исследователи изучили растительные волокна в запечатанном входе.\\n\\nАнализ показал, что кладку возвели в начале XI века.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T07:01:28+00:00"
+    },
+    "eaf6d83eea004c555905fdedd34d378c": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"История\", \"corrected_text\": \"Ученые проанализировали солому из штукатурки пещеры Могао в Китае, чтобы узнать точную дату сокрытия знаменитой библиотеки древних рукописей.\\n\\nИсследователи изучили растительные волокна в запечатанном входе. Анализ показал, что кладку возвели в начале XI века, что приближает историков к разгадке тайны Дуньхуана.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T07:01:30+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 741,
-      "estimated_minutes": 741
+      "runs": 742,
+      "estimated_minutes": 742
     }
   }
 }
