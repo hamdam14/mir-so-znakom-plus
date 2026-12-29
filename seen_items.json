@@ -82471,6 +82471,41 @@
       "published_at": "2026-12-29T08:30:31+00:00",
       "fetched_at": "2026-12-29T08:46:06+00:00",
       "status": "rejected:Это промо-подборка видеоматериалов за прошедший год, а не самостоятельная новость с законченным практическим событием."
+    },
+    "a73f358bbd27b797": {
+      "id": "a73f358bbd27b797",
+      "source_id": "happy_eco_news",
+      "title": "Free Online Courses for Conservation Professionals Train Thousands Across Africa and Elsewhere",
+      "canonical_url": "https://happyeconews.com/free-online-courses-for-conservation-professionals",
+      "content_hash": "e452b494b89f51b486e1bba40ef8b79c",
+      "simhash": 14156824598814066829,
+      "tokens": [
+        "free",
+        "online",
+        "courses",
+        "conserv",
+        "profess",
+        "train",
+        "thousan",
+        "across",
+        "africa",
+        "elsewhe",
+        "happy",
+        "eco",
+        "mooc",
+        "offers",
+        "includi",
+        "certifi",
+        "trainin",
+        "protect",
+        "area",
+        "managem",
+        "monitor"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "fetched_at": "2026-12-29T09:01:05+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -84701,7 +84736,8 @@
     "https://habr.com/ru/companies/alfa/articles/1120778": "78e1d46e32c4d7bd",
     "https://habr.com/ru/articles/1126490": "ad53a4d86268d2c8",
     "https://producthunt.com/products/dinghy-2": "85daffb4b3ac8ef0",
-    "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026": "ca09bfe361f3adf3"
+    "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026": "ca09bfe361f3adf3",
+    "https://happyeconews.com/free-online-courses-for-conservation-professionals": "a73f358bbd27b797"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -86932,6 +86968,7 @@
     "0444dc1cfb596e3997ada60f606182ae": "78e1d46e32c4d7bd",
     "b797ec68c8f447be0ca848959521ae3f": "ad53a4d86268d2c8",
     "59cb060f587244a63cf33eb9f6b092ef": "85daffb4b3ac8ef0",
-    "6d25d5896e3a67f168b0a177f3f27456": "ca09bfe361f3adf3"
+    "6d25d5896e3a67f168b0a177f3f27456": "ca09bfe361f3adf3",
+    "e452b494b89f51b486e1bba40ef8b79c": "a73f358bbd27b797"
   }
 }

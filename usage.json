@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-29": {
-      "llm_requests": 94,
-      "threads_read_calls": 137,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 24597,
-      "llm_input_tokens": 126016,
-      "quota_pauses": 0
-    },
     "2026-12-27": {
-      "llm_requests": 164,
       "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
       "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652
     },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0
+    "2026-12-29": {
+      "threads_read_calls": 137,
+      "llm_output_tokens": 25013,
+      "threads_publish_calls": 14,
+      "quota_pauses": 0,
+      "llm_cache_hits": 2,
+      "llm_requests": 97,
+      "llm_input_tokens": 129533
     },
     "2026-12-25": {
-      "llm_requests": 180,
       "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
       "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56
-    },
-    "2026-12-24": {
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
       "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129
-    },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33
+      "llm_input_tokens": 238960
     },
     "2026-12-23": {
-      "llm_requests": 259,
       "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
       "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098
     }
   },
   "llm_cache": {
@@ -5678,12 +5678,24 @@
     "8a0181a1473ba122325e14c94698a992": {
       "value": "[\n  {\n    \"id\": \"ca09bfe361f3adf3\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это промо-подборка видеоматериалов за прошедший год, а не самостоятельная новость с законченным практическим событием.\"\n  }\n]",
       "cached_at": "2026-12-29T08:46:16+00:00"
+    },
+    "3c63d2fc0996c94fcede78181191a87b": {
+      "value": "[\n  {\n    \"id\": \"a73f358bbd27b797\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T09:01:15+00:00"
+    },
+    "3b14192cc1f74fbaa57378e553c07d18": {
+      "value": "{\"text\": \"Более тысячи специалистов по охране природы в Африке и других регионах прошли бесплатное обучение благодаря онлайн-платформе MOOC Conservation.\\n\\nПрограмма предлагает сертифицированные курсы по управлению заповедниками, мониторингу и развитию навыков рейнджеров для защиты дикой природы.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 7, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T09:01:16+00:00"
+    },
+    "30a734c7dd05c01a6a142d0f0fa0a750": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-29\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"Более тысячи специалистов по охране природы в Африке и других регионах прошли бесплатное обучение благодаря платформе MOOC Conservation.\\n\\nПрограмма предлагает сертифицированные курсы по управлению заповедниками, мониторингу и развитию навыков рейнджеров.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-29T09:01:21+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 749,
-      "estimated_minutes": 749
+      "runs": 750,
+      "estimated_minutes": 750
     }
   }
 }
