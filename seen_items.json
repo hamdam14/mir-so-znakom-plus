@@ -90545,6 +90545,42 @@
       "published_at": "2026-12-29T21:05:59+00:00",
       "fetched_at": "2026-12-29T21:16:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "d5b6067071f0117a": {
+      "id": "d5b6067071f0117a",
+      "source_id": "electrek_ev",
+      "title": "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
+      "canonical_url": "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid",
+      "content_hash": "799252b0592a8668868e99034af68e93",
+      "simhash": 7507897612064324412,
+      "tokens": [
+        "bmw",
+        "raises",
+        "ix5",
+        "range",
+        "456",
+        "miles",
+        "putting",
+        "electri",
+        "suv",
+        "ahead",
+        "lucid",
+        "upcomin",
+        "got",
+        "even",
+        "impress",
+        "estimat",
+        "puts",
+        "one",
+        "biggest",
+        "luxury",
+        "rivals",
+        "gravity"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-29T21:16:37+00:00",
+      "fetched_at": "2026-12-29T21:31:11+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -92973,7 +93009,8 @@
     "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants": "3bf8935eca06fbc4",
     "https://medicalxpress.com/news/2026-12-hours.html": "523a86e8bb6d4c95",
     "https://wakefield.co/research/glibc-local-privilege-escalation": "5453540eab8f80f8",
-    "https://nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract": "05642b8fbf9fc680"
+    "https://nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract": "05642b8fbf9fc680",
+    "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid": "d5b6067071f0117a"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -95402,6 +95439,7 @@
     "8fd1baa3567ac8878b250de4bc18f00b": "3bf8935eca06fbc4",
     "ec8b9bf0352ad9546fa66f7f279c7e56": "523a86e8bb6d4c95",
     "006070b39e2425618d545956f6eab6b4": "5453540eab8f80f8",
-    "8641caa8cd11be0a4d89de207b7aeac6": "05642b8fbf9fc680"
+    "8641caa8cd11be0a4d89de207b7aeac6": "05642b8fbf9fc680",
+    "799252b0592a8668868e99034af68e93": "d5b6067071f0117a"
   }
 }
