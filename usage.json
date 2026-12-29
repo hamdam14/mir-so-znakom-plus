@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28
-    },
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14
-    },
     "2026-12-26": {
-      "quota_pauses": 27,
       "llm_requests": 168,
-      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
       "llm_input_tokens": 196063,
+      "quota_pauses": 27,
       "llm_output_tokens": 32054,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 32
+      "threads_read_calls": 239
     },
-    "2026-12-25": {
-      "quota_pauses": 56,
+    "2026-12-24": {
       "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45
-    },
-    "2026-12-29": {
-      "quota_pauses": 0,
-      "llm_requests": 139,
-      "threads_read_calls": 159,
-      "llm_input_tokens": 183776,
-      "llm_output_tokens": 35809,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 22
-    },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 44
+      "threads_read_calls": 177
     },
     "2026-12-23": {
-      "quota_pauses": 466,
       "llm_requests": 259,
-      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
+      "quota_pauses": 466,
       "llm_output_tokens": 79590,
       "llm_cache_hits": 12,
-      "threads_publish_calls": 26
+      "threads_read_calls": 100
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206
+    },
+    "2026-12-29": {
+      "llm_requests": 142,
+      "threads_publish_calls": 22,
+      "llm_input_tokens": 187725,
+      "quota_pauses": 0,
+      "llm_output_tokens": 36771,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 159
     }
   },
   "llm_cache": {
@@ -5858,12 +5858,24 @@
     "1d4d120a1c2d4fded42083ef4bd6cab6": {
       "value": "{\"text\": \"Раньше нейробиологи не могли точно проследить связи между специализированными зонами мозга, а теперь создана детальная карта нейронных цепей на модели мышей.\\n\\nЭто поможет понять механизмы движения и принятия решений, заложив основу для новых методов лечения неврологических болезней в будущем.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5}, \"reject_reason\": \"Это базовое научное исследование на мышах без конкретного измеримого положительного результата для людей на данный момент. Не подходит под критерии хороших новостей рубрики.\"}",
       "cached_at": "2026-12-29T12:31:18+00:00"
+    },
+    "2f517633f9afde8fc0402e03599adc4e": {
+      "value": "[\n  {\n    \"id\": \"d2b9714c0196d822\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 68,\n    \"interest\": 65,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока только доклиническое исследование на ранней стадии\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"74d8877c26bf1091\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обсуждение политики конфиденциальности и ограничений с оттенком негатива\"\n  },\n  {\n    \"id\": \"dce965ae47a94e02\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о критической уязвимости и угрозе безопасности (негатив)\"\n  },\n  {\n    \"id\": \"872f5f816641622b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 60,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Спекулятивная тема вокруг проблемы вагонетки и гипотетических рисков\"\n  },\n  {\n    \"id\": \"a46a1692c55523a2\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 58,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторное исследование регуляции роста растений\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b85765e1c3a0531e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычный релиз утилиты для субтитров, малоинтересно широкой аудитории\"\n  }\n]",
+      "cached_at": "2026-12-29T12:46:16+00:00"
+    },
+    "41517791ffb9a9512c011ec0b10d5591": {
+      "value": "{\"text\": \"Лишний вес часто провоцирует опасную аритмию сердца, но лекарств именно против этого механизма раньше не было. \\n\\nТеперь ученые нашли ключевую мишень в организме, воздействие на которую в ходе лабораторных тестов снизило риски осложнений.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Это раннее доклиническое исследование на лабораторных моделях без реального измеримого результата на людях, новость не подходит под критерий готовых хороших новостей.\"}",
+      "cached_at": "2026-12-29T12:46:17+00:00"
+    },
+    "b033c38496437f38a62c7a62ce1ad272": {
+      "value": "{\"text\": \"Растение ятрофа могло давать мало семян для биотоплива из-за лишней зелени и редких женских цветков.\\n\\nУченые выяснили роль регулятора JcmiR156, который помогает управлять формой куста и увеличивать урожайность перспективной масличной культуры в лаборатории.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Раннее лабораторное исследование без готового результата для улучшения качества жизни или спасения. Слишком ранний этап.\"}",
+      "cached_at": "2026-12-29T12:46:23+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 764,
-      "estimated_minutes": 764
+      "runs": 765,
+      "estimated_minutes": 765
     }
   }
 }
