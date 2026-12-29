@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063
     },
     "2026-12-27": {
-      "quota_pauses": 0,
+      "threads_publish_calls": 42,
       "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
       "threads_read_calls": 287,
-      "llm_output_tokens": 32989
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652
     },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798
     },
     "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_requests": 180,
       "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
       "threads_read_calls": 206,
-      "llm_output_tokens": 51924
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
       "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310
     },
     "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_requests": 180,
       "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
       "threads_read_calls": 285,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-29": {
-      "quota_pauses": 0,
-      "llm_requests": 34,
-      "threads_publish_calls": 0,
-      "llm_input_tokens": 51361,
-      "llm_cache_hits": 1,
-      "threads_read_calls": 111,
-      "llm_output_tokens": 10558
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960
     },
     "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_requests": 259,
       "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
       "threads_read_calls": 100,
-      "llm_output_tokens": 79590
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 0,
+      "llm_requests": 37,
+      "llm_output_tokens": 11625,
+      "threads_read_calls": 111,
+      "llm_cache_hits": 1,
+      "quota_pauses": 0,
+      "llm_input_tokens": 55419
     }
   },
   "llm_cache": {
@@ -5438,12 +5438,24 @@
     "93c3830eb9b156d8a35a68e443a6e8a8": {
       "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"861cb8763d552877\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-29T03:01:50+00:00"
+    },
+    "d0d5f124ec9af6a93fc495478121ffa9": {
+      "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"861cb8763d552877\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"badeadad58cdf998\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 68,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c77b9f7af89b0432\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1268be7fe2ccc173\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это новость о планах и слухах вокруг выхода компании на рынок, а не подтвержденное технологическое достижение или позитивная практика.\"\n  },\n  {\n    \"id\": \"57bfe8fca9f1578f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"cd32210489227024\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T03:16:16+00:00"
+    },
+    "b6f0b2552c65ab4cb666586b354a8b57": {
+      "value": "{\"text\": \"Одиночество и изоляция — это совсем не одно и то же. Ученые доказали: те, кто живет один, но сохраняет крепкие связи с близкими, не страдают от проблем со здоровьем.\\n\\nИсследователи проанализировали данные тысяч людей и выяснили, что именно нехватка эмоциональной близости бьет по организму. При этом физическое одиночество при богатом круге общения не повышает риски для здоровья.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 5}, \"reject_reason\": \"Нейтральное социологическое исследование без конкретного позитивного результата, спасения или улучшения жизни. Под критерии рубрики «Хорошие новости» не подходит.\"}",
+      "cached_at": "2026-12-29T03:16:18+00:00"
+    },
+    "7eb1e631adbe708c2efffcbd2421a92d": {
+      "value": "{\"text\": \"Руанда и Танзания разработали общую методику точного подсчета деревьев на фермах и в саваннах. Новый подход учитывает интересы местных общин и помогает эффективнее восстанавливать леса.\\n\\nПрограмма уже охватила тысячи гектаров земли, объединив усилия двух стран.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T03:16:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 728,
-      "estimated_minutes": 728
+      "runs": 729,
+      "estimated_minutes": 729
     }
   }
 }
