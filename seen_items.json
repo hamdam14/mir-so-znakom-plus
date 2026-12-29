@@ -87635,6 +87635,44 @@
       "published_at": "2026-12-29T16:00:01+00:00",
       "fetched_at": "2026-12-29T16:01:09+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "f89b52abd967f525": {
+      "id": "f89b52abd967f525",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект sepandhaghighi/pycm: Multi-class confusion matrix library in Python",
+      "canonical_url": "https://github.com/sepandhaghighi/pycm",
+      "content_hash": "d5af2a8d28b6833d5dcb501c7fa6121f",
+      "simhash": 2776131035396334680,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "sepandh",
+        "pycm",
+        "multi",
+        "class",
+        "confusi",
+        "matrix",
+        "library",
+        "python",
+        "репозит",
+        "github",
+        "1509",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "accurac",
+        "artific",
+        "intelli",
+        "classif"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T16:14:59+00:00",
+      "fetched_at": "2026-12-29T16:16:06+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -89988,7 +90026,8 @@
     "https://twitter.com/dennisivy11/status/2137618379943084101": "ee9e55adaa319585",
     "https://medicalxpress.com/news/2026-12-blood-stem-cell-discovery-insights.html": "a37904f160c53c0b",
     "https://medicalxpress.com/news/2026-12-age-macular-degeneration-linked-broader.html": "416f08ad14d1c305",
-    "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html": "af9b615401af9233"
+    "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html": "af9b615401af9233",
+    "https://github.com/sepandhaghighi/pycm": "f89b52abd967f525"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -92342,6 +92381,7 @@
     "3ad9f3daadc4e18120217f4fae46fef5": "ee9e55adaa319585",
     "6e130fa1abeb2ac360b324353a856c17": "a37904f160c53c0b",
     "afefdaca95ce77040c8e225707d408cb": "416f08ad14d1c305",
-    "d7e061ea4824ad0a7337329750c4f51f": "af9b615401af9233"
+    "d7e061ea4824ad0a7337329750c4f51f": "af9b615401af9233",
+    "d5af2a8d28b6833d5dcb501c7fa6121f": "f89b52abd967f525"
   }
 }

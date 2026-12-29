@@ -3438,6 +3438,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "d1e36dbf71708ab0",
+      "idempotency_key": "8384b497cf17d4e8e980a8b2",
+      "media_id": "18062364770602552",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhifCzekQkh",
+      "rubric": "innovations",
+      "title": "The UK’s largest offshore wind turbines just came online",
+      "text": "🚀 Инновации\n\nУ берегов Шотландии заработали самые мощные морские ветрогенераторы в Великобритании. Установки уже отправляют чистую энергию в общую сеть.\n\nКогда все 72 турбины выйдут на проектную мощность, они обеспечат электричеством половину шотландских домов.\n\nИсточник: https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+      "source_url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
+      "source_name": "Electrek (EV & Clean Energy)",
+      "published_at": "2026-12-29T16:16:17+00:00",
+      "published_local_hour": 19,
+      "format_name": "future_shift",
+      "content_hash": "351b0d7655da23e9939b6691506870bd",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4219,6 +4239,12 @@
       "media_id": "18083562452423861",
       "published_at": "2026-12-29T15:31:39+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "8384b497cf17d4e8e980a8b2": {
+      "media_id": "18062364770602552",
+      "published_at": "2026-12-29T16:16:17+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
