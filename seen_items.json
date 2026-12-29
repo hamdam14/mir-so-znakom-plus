@@ -89685,6 +89685,77 @@
       "published_at": "2026-12-29T19:02:01+00:00",
       "fetched_at": "2026-12-29T19:16:10+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "099eaf32d7e7a1a5": {
+      "id": "099eaf32d7e7a1a5",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект 0xShug0/audio.cpp: An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, mu",
+      "canonical_url": "https://github.com/0xShug0/audio.cpp",
+      "content_hash": "7fb3c0ae9a6118ae0bf8e54cf33879cd",
+      "simhash": 3839343599891730264,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "0xshug0",
+        "audio",
+        "cpp",
+        "one",
+        "pure",
+        "inferen",
+        "engine",
+        "models",
+        "powered",
+        "ggml",
+        "support",
+        "tts",
+        "stt",
+        "vad",
+        "voice",
+        "convers",
+        "репозит",
+        "github",
+        "5213",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "noasser",
+        "описани",
+        "music",
+        "generat",
+        "highly",
+        "opti"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T19:29:47+00:00",
+      "fetched_at": "2026-12-29T19:31:22+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "ec048109d01a5307": {
+      "id": "ec048109d01a5307",
+      "source_id": "hacker_news_api",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "canonical_url": "https://osano.ai/words/anthropic-is-evil",
+      "content_hash": "84a7b96dc5aee4ac378aec9e67f46650",
+      "simhash": 1738989246798665379,
+      "tokens": [
+        "anthrop",
+        "terribl",
+        "horribl",
+        "good",
+        "bad",
+        "company",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "124",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T18:35:08+00:00",
+      "fetched_at": "2026-12-29T19:31:22+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -92091,7 +92162,9 @@
     "https://github.com/JabRef/jabref": "7f1c70183fc45aef",
     "https://goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation": "9ca86e5ef63105b0",
     "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch": "3bb15bfd7b875b60",
-    "https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027": "765eea31b8c6d67d"
+    "https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027": "765eea31b8c6d67d",
+    "https://github.com/0xShug0/audio.cpp": "099eaf32d7e7a1a5",
+    "https://osano.ai/words/anthropic-is-evil": "ec048109d01a5307"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -94498,6 +94571,8 @@
     "d50380eb404d5e522878f457e1bceed9": "7f1c70183fc45aef",
     "abcad081d694f1e8a1297132c105feba": "9ca86e5ef63105b0",
     "f70851708255fd8242e2dc96005e4fd7": "3bb15bfd7b875b60",
-    "7aa3c9f84be1e5b8b9a7086c0a6254bd": "765eea31b8c6d67d"
+    "7aa3c9f84be1e5b8b9a7086c0a6254bd": "765eea31b8c6d67d",
+    "7fb3c0ae9a6118ae0bf8e54cf33879cd": "099eaf32d7e7a1a5",
+    "84a7b96dc5aee4ac378aec9e67f46650": "ec048109d01a5307"
   }
 }
