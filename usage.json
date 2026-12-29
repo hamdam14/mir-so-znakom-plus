@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-29": {
-      "llm_input_tokens": 75985,
-      "llm_output_tokens": 15324,
-      "llm_cache_hits": 2,
-      "quota_pauses": 0,
-      "threads_publish_calls": 4,
-      "llm_requests": 53,
-      "threads_read_calls": 117
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "llm_cache_hits": 0
     },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
       "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
       "quota_pauses": 466,
+      "threads_read_calls": 100,
       "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
       "llm_requests": 259,
-      "threads_read_calls": 100
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "threads_read_calls": 38
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "threads_read_calls": 206
+      "llm_cache_hits": 12
     },
     "2026-12-27": {
-      "llm_input_tokens": 184652,
       "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
       "quota_pauses": 0,
+      "threads_read_calls": 287,
       "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
       "llm_requests": 164,
-      "threads_read_calls": 287
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "threads_read_calls": 177
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "threads_read_calls": 285
+      "llm_cache_hits": 4
     },
     "2026-12-26": {
-      "llm_input_tokens": 196063,
       "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
       "quota_pauses": 27,
+      "threads_read_calls": 239,
       "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
       "llm_requests": 168,
-      "threads_read_calls": 239
+      "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_cache_hits": 6
+    },
+    "2026-12-29": {
+      "llm_output_tokens": 16015,
+      "quota_pauses": 0,
+      "threads_read_calls": 117,
+      "threads_publish_calls": 4,
+      "llm_input_tokens": 77378,
+      "llm_requests": 54,
+      "llm_cache_hits": 2
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
       "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
       "quota_pauses": 0,
+      "threads_read_calls": 85,
       "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
       "llm_requests": 81,
-      "threads_read_calls": 85
+      "llm_cache_hits": 274
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_cache_hits": 0
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_cache_hits": 50
     }
   },
   "llm_cache": {
@@ -5514,12 +5514,16 @@
     "60d1a831fde878ed68988f8faa985629": {
       "value": "[\n  {\n    \"id\": \"cceb4e430256eb55\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обсуждение внутренних тестов безопасности ИИ на Hacker News не является завершенным позитивным инфоповодом для широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-29T04:46:12+00:00"
+    },
+    "fb768aab2dc000dd1f9f5be7f792dcf7": {
+      "value": "[\n  {\n    \"id\": \"b80b0dbf5d287ef6\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость посвящена негативным последствиям изменения климата и экстремальным погодным явлениям, что противоречит правилам позитивного медиа.\"\n  },\n  {\n    \"id\": \"b8ed9203661e105d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это архивный материал/колонка с обсуждением старых цитат, не несущая актуальной технологической ценности.\"\n  },\n  {\n    \"id\": \"aab75c0f646b8cb8\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал о журналистском расследовании загрязнения ртутью — важная экологическая тема, но акцент на проблеме и загрязнении не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"11429d27c61e7fb6\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая бизнес-статистика по M&A сделкам стартапов без описания конкретного инновационного прорыва.\"\n  },\n  {\n    \"id\": \"fa6e6cee7cde38fe\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"cd32210489227024\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полноценный инструмент с открытым исходным кодом для локальных ИИ-агентов на Android.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T05:17:01+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 734,
-      "estimated_minutes": 734
+      "runs": 735,
+      "estimated_minutes": 735
     }
   }
 }
