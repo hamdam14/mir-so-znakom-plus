@@ -3478,6 +3478,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "ad45ee57cfa06ef2",
+      "idempotency_key": "b28e5fbd20866efea6ae22aa",
+      "media_id": "18141858187736924",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhipIcplLxO",
+      "rubric": "good_news",
+      "title": "Ученые выяснили, за сколько дней бабочка способна перелететь Сахару",
+      "text": "🌍 Хорошие новости\n\nУченые долго не могли понять, сколько времени хрупкие бабочки-репейницы тратят на опасные участки сезонных миграций. Теперь исследователи разработали метод определения возраста насекомых по изменениям в ДНК.\n\nАнализ показал, что на пересечение всей Сахары у бабочек уходит от двух до восьми дней.\n\nИсточник: https://naked-science.ru/article/biology/babochki-nad-saharoi",
+      "source_url": "https://naked-science.ru/article/biology/babochki-nad-saharoi",
+      "source_name": "Naked Science",
+      "published_at": "2026-12-29T17:44:35+00:00",
+      "published_local_hour": 20,
+      "format_name": "contrast_progress",
+      "content_hash": "e8744785832023c63ecf28568afddc9c",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4270,6 +4290,12 @@
     "8a5a1f04a370cf789a8d1ece": {
       "media_id": "18126958937094258",
       "published_at": "2026-12-29T17:01:21+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "b28e5fbd20866efea6ae22aa": {
+      "media_id": "18141858187736924",
+      "published_at": "2026-12-29T17:44:35+00:00",
       "rubric": "good_news",
       "dry_run": false
     }
