@@ -85569,6 +85569,86 @@
       "published_at": "2026-12-29T13:14:57+00:00",
       "fetched_at": "2026-12-29T13:16:14+00:00",
       "status": "rejected:Это стандартная техническая карточка репозитория на GitHub, малоинтересная широкой аудитории медиа."
+    },
+    "d27de8be7a945be2": {
+      "id": "d27de8be7a945be2",
+      "source_id": "habr_ai",
+      "title": "Как мы автоматизировали анализ конкурентов с помощью Claude Code",
+      "canonical_url": "https://habr.com/ru/companies/naumen/articles/1126688",
+      "content_hash": "ec15655f96038a5aadce8f338b499682",
+      "simhash": 14632925153476556625,
+      "tokens": [
+        "автомат",
+        "анализ",
+        "конкуре",
+        "помощью",
+        "claude",
+        "code",
+        "привет",
+        "хабр",
+        "меня",
+        "зовут",
+        "таня",
+        "продукт",
+        "аналити",
+        "команде",
+        "naumen",
+        "erudite",
+        "платфор",
+        "клиентс",
+        "сервиса",
+        "продаж",
+        "голосов",
+        "роботов",
+        "чат",
+        "ботов",
+        "агентов",
+        "раньше",
+        "подробн",
+        "одного",
+        "уходило"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T13:19:46+00:00",
+      "fetched_at": "2026-12-29T13:31:17+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "eea662d30367f755": {
+      "id": "eea662d30367f755",
+      "source_id": "medicalxpress",
+      "title": "Shoulder arthritis is often found on X-rays even in adults without pain",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-shoulder-arthritis-rays-adults-pain.html",
+      "content_hash": "a363086c02547ddd40a647f079470022",
+      "simhash": 3328981784249572979,
+      "tokens": [
+        "shoulde",
+        "arthrit",
+        "often",
+        "found",
+        "rays",
+        "even",
+        "adults",
+        "without",
+        "pain",
+        "populat",
+        "based",
+        "radiogr",
+        "glenohu",
+        "osteoar",
+        "common",
+        "among",
+        "middle",
+        "aged",
+        "older",
+        "most",
+        "conditi",
+        "researc",
+        "shoul"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-29T13:20:04+00:00",
+      "fetched_at": "2026-12-29T13:31:16+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -87872,7 +87952,9 @@
     "https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html": "5d02f419d99fad40",
     "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost": "dcaa0f04ddc3c497",
     "https://habr.com/ru/articles/1126698": "7c093105c1ec6e73",
-    "https://github.com/zhitongblog/solomd": "12ef33a83baadfcd"
+    "https://github.com/zhitongblog/solomd": "12ef33a83baadfcd",
+    "https://habr.com/ru/companies/naumen/articles/1126688": "d27de8be7a945be2",
+    "https://medicalxpress.com/news/2026-12-shoulder-arthritis-rays-adults-pain.html": "eea662d30367f755"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -90176,6 +90258,8 @@
     "14e1bd633d57b7628a2b5cf5bbf29001": "5d02f419d99fad40",
     "822d9f053423c9fe59fb3ac5bcfa481c": "dcaa0f04ddc3c497",
     "681410c52a0cfa9ff77c1c8e126dd973": "7c093105c1ec6e73",
-    "0bd3f4ce96b2841b3fb151f2ebac1a16": "12ef33a83baadfcd"
+    "0bd3f4ce96b2841b3fb151f2ebac1a16": "12ef33a83baadfcd",
+    "ec15655f96038a5aadce8f338b499682": "d27de8be7a945be2",
+    "a363086c02547ddd40a647f079470022": "eea662d30367f755"
   }
 }
