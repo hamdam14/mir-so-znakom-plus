@@ -3498,6 +3498,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "e0633ab816b796df",
+      "idempotency_key": "4d5224010a4ca5efd8816a97",
+      "media_id": "18109017428648792",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhiufApiRXe",
+      "rubric": "ai_news",
+      "title": "Open-source проект oy-ai/konyok: Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-c",
+      "text": "🤖 Новости ИИ\n\nВышел локальный движок для запуска языковых моделей oy-ai/konyok, написанный на Rust специально под чипы Apple Silicon. Инструмент поддерживает формат GGUF и непрерывный батчинг.\n\nНа тестах при 64 параллельных запросах движок демонстрирует скорость выше llama.cpp более чем в два раза. Код открыт на GitHub под лицензией Apache-2.0.\n\nИсточник: https://github.com/oy-ai/konyok",
+      "source_url": "https://github.com/oy-ai/konyok",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-29T18:31:11+00:00",
+      "published_local_hour": 21,
+      "format_name": "release_brief",
+      "content_hash": "e288526fbc8c14e9cb5f6329ee5ba486",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4297,6 +4317,12 @@
       "media_id": "18141858187736924",
       "published_at": "2026-12-29T17:44:35+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "4d5224010a4ca5efd8816a97": {
+      "media_id": "18109017428648792",
+      "published_at": "2026-12-29T18:31:11+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

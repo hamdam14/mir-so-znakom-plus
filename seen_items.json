@@ -89221,6 +89221,60 @@
       "published_at": "2026-12-29T18:15:14+00:00",
       "fetched_at": "2026-12-29T18:16:11+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "f312d9fc7e23e0be": {
+      "id": "f312d9fc7e23e0be",
+      "source_id": "ars_science",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "canonical_url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel",
+      "content_hash": "78f7173714ea64645dcc94e16f5b708d",
+      "simhash": 9157397611796287809,
+      "tokens": [
+        "eggs",
+        "survive",
+        "meter",
+        "drop",
+        "thanks",
+        "sponge",
+        "soaked",
+        "hydroge",
+        "five",
+        "six",
+        "times",
+        "egg",
+        "includi",
+        "yolk",
+        "still",
+        "intact",
+        "impact"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-29T18:10:01+00:00",
+      "fetched_at": "2026-12-29T18:31:01+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "bb18843a51198282": {
+      "id": "bb18843a51198282",
+      "source_id": "hacker_news_api",
+      "title": "Europe's Electricity, Live",
+      "canonical_url": "https://380kv.eu/",
+      "content_hash": "08a29d1efa69661da7a506d065d9aa33",
+      "simhash": 14993583827049043336,
+      "tokens": [
+        "europe",
+        "electri",
+        "live",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "139",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T16:56:17+00:00",
+      "fetched_at": "2026-12-29T18:31:02+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -91614,7 +91668,9 @@
     "https://techxplore.com/news/2026-12-gold-electrodes-triple-length-resistance.html": "e205b599313098b0",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": "894f1aa6245bce14",
     "https://habr.com/ru/articles/1126800": "1c117190dc3766c1",
-    "https://bbc.co.uk/news/videos/c3kgg1ygyq09o?at_campaign=rss&at_medium=RSS": "25e94d7f95bb3f10"
+    "https://bbc.co.uk/news/videos/c3kgg1ygyq09o?at_campaign=rss&at_medium=RSS": "25e94d7f95bb3f10",
+    "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel": "f312d9fc7e23e0be",
+    "https://380kv.eu/": "bb18843a51198282"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -94008,6 +94064,8 @@
     "e91fc40a3e73de6935a27a5d406b5b39": "e205b599313098b0",
     "5157ead70343f93209a922e050891009": "894f1aa6245bce14",
     "0cfa51e460ed29a5ed304fc006429a17": "1c117190dc3766c1",
-    "8af705d770da70e95262388c5e085688": "25e94d7f95bb3f10"
+    "8af705d770da70e95262388c5e085688": "25e94d7f95bb3f10",
+    "78f7173714ea64645dcc94e16f5b708d": "f312d9fc7e23e0be",
+    "08a29d1efa69661da7a506d065d9aa33": "bb18843a51198282"
   }
 }
