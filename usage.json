@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924
     },
     "2026-12-29": {
-      "threads_read_calls": 162,
-      "llm_input_tokens": 197683,
-      "quota_pauses": 0,
-      "llm_requests": 149,
       "llm_cache_hits": 2,
-      "llm_output_tokens": 39524,
-      "threads_publish_calls": 24
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45
-    },
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32
+      "quota_pauses": 0,
+      "llm_input_tokens": 206955,
+      "threads_publish_calls": 24,
+      "llm_requests": 156,
+      "threads_read_calls": 162,
+      "llm_output_tokens": 41461
     },
     "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_requests": 81,
       "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160
     }
   },
   "llm_cache": {
@@ -5898,12 +5898,40 @@
     "94a76dc323858d6ae44200281bc8c914": {
       "value": "{\"text\": \"Раньше врачи считали любые возрастные изменения в плечевом суставе на рентгене главной причиной боли и спешили с назначениями.\\n\\nНовое масштабное исследование показало: у 85 процентов людей с признаками артропатии на снимках суставы работают безболезненно. Теперь медики смогут точнее разделять возрастную норму и реальные патологии.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное медицинское наблюдение без конкретного позитивного результата (нет лечения, спасения или улучшения качества жизни), низкая релевантность для рубрики хороших новостей.\"}",
       "cached_at": "2026-12-29T13:31:30+00:00"
+    },
+    "62f40ec468e72e206479a5093d9bbb16": {
+      "value": "[\n  {\n    \"id\": \"763928140c622eed\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Лабораторные исследования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dee3493542184f41\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока только доклинические модели\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2812d3bb170212d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 78,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Теоретические исследования и планируемые миссии\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"15203f587bcaca31\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"552efb34446c5f6b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость связана с аварией и затоплением парома (негативный контекст / катастрофа)\"\n  },\n  {\n    \"id\": \"b56485fb7ae67eb6\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 78,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1bd8ab4b24d1d0af\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"915624fdcd83e001\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c9ae8e56bedb7af5\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Индивидуальный эксперимент разработчика\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"18281e7251e122e4\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Легковесный тренд из соцсетей, малозначимо для научно-технологического медиа\"\n  }\n]",
+      "cached_at": "2026-12-29T13:46:19+00:00"
+    },
+    "e808fd4f2d1a15a8dff2a57aea12e85a": {
+      "value": "{\"text\": \"SoftBank стал самой дорогой компанией Японии, обогнав Toyota, а его глава Масаёси Сон заявил о планах руководить бизнесом еще 15 лет ради создания масштабной инфраструктуры в сфере ИИ.\\n\\nКомпания концентрируется на венчурных инвестициях и технологических проектах, стремясь занять ключевые позиции в мировой индустрии искусственного интеллекта. Стоимость бизнеса планируют довести до квадриллиона иен.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Это аналитическая колонка о бизнесе SoftBank и Масаёси Соне, а не релиз новой модели, инструмента или практического ИИ-применения для пользователей.\"}",
+      "cached_at": "2026-12-29T13:46:27+00:00"
+    },
+    "3af62c8dbe8e067d30da0f134a9ff81e": {
+      "value": "{\"text\": \"Раньше рак груди со временем переставал реагировать на стандартную гормонотерапию. Ученые нашли способ преодолеть это сопротивление опухоли.\\n\\nВ лабораторных тестах исследователи выделили две генные сигнатуры, которые позволяют точно подбирать новую терапию для устойчивых форм болезни.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Доклиническое исследование на ранней стадии, нет измеримого результата для людей, высокий риск медицинских спекуляций.\"}",
+      "cached_at": "2026-12-29T13:46:33+00:00"
+    },
+    "d156bb1a4ca46ea37513917a7f11c01a": {
+      "value": "{\"text\": \"Разработчик собрал пошаговую стратегию Heirs of Rust силами ИИ-агентов за одну неделю. Игра создана по мотивам классики с ZX Spectrum, а сам автор за это время не написал ни строчки кода.\\n\\nАгенты автоматически генерируют для проекта новые карты и юниты каждую ночь. Сейчас в готовую стратегию играет только сам автор.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 8, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T13:46:38+00:00"
+    },
+    "26028695c9a007c2035eac7697e2579e": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Это индивидуальный эксперимент разработчика, личный проект, в который играет только он сам. Новость не представляет широкой практической ценности или значимого промышленного/научного прорыва для рубрики AI News.\"}",
+      "cached_at": "2026-12-29T13:46:46+00:00"
+    },
+    "4d94d3def359f55fbfa8e33245007963": {
+      "value": "{\"text\": \"Раньше механизмы развития аутизма изучали изолированно, фокусируясь только на генетике.\\n\\nТеперь ученые выяснили, что на формирование мозга влияет также работа иммунных клеток и клеточная энергия. Это открывает путь к новым методам поддержки пациентов уже к 2030 году.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Это обзорная научная статья о природе аутизма без конкретного позитивного результата, спасения или готового достижения.\"}",
+      "cached_at": "2026-12-29T13:46:54+00:00"
+    },
+    "6c9a6d5f6997a739482ce54c2ae3edc3": {
+      "value": "{\"text\": \"В метро токийского Синдзюку начали тестировать перемещающиеся по станции роботизированные мусорные контейнеры. Яркие баки самостоятельно забирают отходы у пассажиров в подземных переходах.\\n\\nТехнология помогает удерживать порядок в потоке из 2,7 миллиона человек в сутки.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 7, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Это новость про робототехнику и городскую среду, а не про практические релизы инструментов искусственного интеллекта для читателей.\"}",
+      "cached_at": "2026-12-29T13:47:12+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 768,
-      "estimated_minutes": 768
+      "runs": 769,
+      "estimated_minutes": 769
     }
   }
 }
