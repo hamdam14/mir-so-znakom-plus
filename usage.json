@@ -1,85 +1,85 @@
 {
   "daily": {
     "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
       "llm_requests": 168,
-      "quota_pauses": 27
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
       "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
       "llm_requests": 81,
-      "quota_pauses": 0
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "quota_pauses": 129
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "quota_pauses": 74
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "quota_pauses": 466
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "quota_pauses": 56
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "quota_pauses": 0
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
       "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
       "llm_requests": 151,
-      "quota_pauses": 33
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42
     },
     "2026-12-29": {
-      "llm_input_tokens": 221348,
-      "llm_output_tokens": 44730,
-      "threads_read_calls": 165,
       "llm_cache_hits": 2,
-      "threads_publish_calls": 26,
-      "llm_requests": 166,
-      "quota_pauses": 0
+      "llm_input_tokens": 227443,
+      "llm_requests": 170,
+      "llm_output_tokens": 46173,
+      "quota_pauses": 0,
+      "threads_read_calls": 165,
+      "threads_publish_calls": 26
     }
   },
   "llm_cache": {
@@ -5966,12 +5966,28 @@
     "0bafb0f3b45c671be29c2152ce232dbe": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"У берегов Шотландии заработали самые мощные морские ветрогенераторы в Великобритании. Установки уже отправляют чистую энергию в общую сеть.\\n\\nКогда все 72 турбины выйдут на проектную мощность, они обеспечат электричеством половину шотландских домов.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-29T14:16:27+00:00"
+    },
+    "20d4118150da53041d26b808fe085abb": {
+      "value": "[\n  {\n    \"id\": \"53f71972583bf9e3\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока только лабораторные испытания на биоматериалах.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e2d2fa567658753e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Прототип гибкого сенсора протестирован в лаборатории.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f856ff8c585441d5\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 76,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Лабораторная разработка дизайна батарей.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2812d3bb170212d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Теоретические расчеты и планируемая миссия обсерватории.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9c532c30f6aa9469\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 74,\n    \"interest\": 72,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Материал находится на стадии исследований.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1130dc6050787358\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 77,\n    \"interest\": 79,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4f3e434c5305dec5\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал носит скорее критический/психологический характер о трендах фитнеса, а не позитивную новость о прорыве.\"\n  },\n  {\n    \"id\": \"8725fd067e380c3d\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Статистика роста заболеваемости — это медицинский негатив, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"ecf23b00115b979e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект для разработчиков ИИ.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T14:31:16+00:00"
+    },
+    "4da6c28c1ac72ded208649d6d3767ad2": {
+      "value": "{\"text\": \"Раньше отходы кукурузных початков просто сжигали или выбрасывали, загрязняя речные воды в Нигерии.\\n\\nТеперь ученые научились перерабатывать этот мусор в ценные промышленные химикаты. Такой подход снижает вредные выбросы от сжигания и превращает миллионы тонн отходов в полезное сырье.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T14:31:17+00:00"
+    },
+    "19bb202af6cafc0fa9518c9cd804b439": {
+      "value": "{\"text\": \"Обычные пластыри во рту или на влажной коже сразу отклеиваются из-за слюны и постоянного движения.\\n\\nИнженеры создали микроигольчатый пластырь, вдохновленный структурой корней деревьев. Он надежно держится на влажных тканях и доставляет лекарства прямо на слизистую оболочку.\\n\\nРазработку уже протестировали в лаборатории.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T14:31:20+00:00"
+    },
+    "c71a8ce05b52c5f91ebeb7d30c43da1b": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Обычные пластыри на влажной коже и во рту быстро отклеиваются из-за слюны и движения. Инженеры создали микроигольчатый пластырь, вдохновленный структурой корней деревьев.\\n\\nОн надежно держится на влажных тканях и доставляет лекарства прямо на слизистую. Разработку успешно протестировали в лаборатории.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T14:31:24+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 771,
-      "estimated_minutes": 771
+      "runs": 772,
+      "estimated_minutes": 772
     }
   }
 }
