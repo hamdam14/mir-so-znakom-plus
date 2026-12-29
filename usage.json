@@ -1,85 +1,85 @@
 {
   "daily": {
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989
-    },
     "2026-12-26": {
-      "threads_publish_calls": 32,
       "llm_requests": 168,
-      "threads_read_calls": 239,
+      "quota_pauses": 27,
       "llm_cache_hits": 0,
       "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32
     },
     "2026-12-25": {
-      "threads_publish_calls": 45,
       "llm_requests": 180,
-      "threads_read_calls": 285,
+      "quota_pauses": 56,
       "llm_cache_hits": 6,
       "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45
     },
     "2026-12-24": {
-      "threads_publish_calls": 42,
       "llm_requests": 180,
-      "threads_read_calls": 177,
+      "quota_pauses": 129,
       "llm_cache_hits": 0,
       "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26
     },
     "2026-12-29": {
-      "threads_publish_calls": 16,
-      "llm_requests": 107,
-      "threads_read_calls": 144,
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 140144,
+      "llm_requests": 113,
       "quota_pauses": 0,
-      "llm_output_tokens": 27762
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 148688,
+      "llm_output_tokens": 29243,
+      "threads_read_calls": 148,
+      "threads_publish_calls": 18
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28
     }
   },
   "llm_cache": {
@@ -5730,12 +5730,36 @@
     "f7e6c88c846b905556e22f699c6802bd": {
       "value": "[\n  {\n    \"id\": \"c783e7c49528846c\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это простая загадка/тест, а не новость науки или технологий.\"\n  },\n  {\n    \"id\": \"2e167755451092c3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока открытый репозиторий на ранней стадии развития.\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-29T10:46:13+00:00"
+    },
+    "6a88732ffce3ed6dc477e5cf3c3af860": {
+      "value": "[\n  {\n    \"id\": \"e63c8def45714e65\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о гуманитарном кризисе, политических и силовых проблемах в Гаити не подходит под формат позитивного медиа.\"\n  },\n  {\n    \"id\": \"9b56fa11f3df3234\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пример реальных издержек на работу языковых моделей в реальном времени.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7611cd861304c5e0\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока больше концептуальный материал и рассуждение о трендах генерации миров.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f44bc1f5863f6eb3\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политическая тема и архитектурные споры вокруг проектов Дональда Трампа.\"\n  },\n  {\n    \"id\": \"3b417293bfb27d58\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Большой обзорный материал по трендам ИИ-индустрии.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"36943751d51fd6f6\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практические размышления о развитии вкуса и код-ревью у ИИ-агентов.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-29T11:01:15+00:00"
+    },
+    "4e695a70603ac1ac85413e7a51f331cb": {
+      "value": "{\"text\": \"ИИ-индустрия подвела итоги года: нейросети получили полноценный доступ к терминалу, а фокус разработчиков сместился на автономных агентов и математические вычисления.\\n\\nКитайские языковые модели заняли значительную долю рынка токенов благодаря низкой стоимости и высокой скорости работы.\\n\\nОбзор доступен на Хабре.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Обзорная статья без конкретного нового релиза инструмента\"}",
+      "cached_at": "2026-12-29T11:01:17+00:00"
+    },
+    "9dbe15926fec3971424fdf671c743a31": {
+      "value": "{\"text\": \"Игра Teach My Little Sister How To Drive показала реальную изнанку ИИ-фич: голосовая языковая модель в роли сестры-водителя за месяц подняла онлайн в 20 раз.\\n\\nПри одновременной игре всего 450 человек разработчики столкнулись с тратами на токены больше 1000 долларов в день и пошли за кредитом.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T11:01:19+00:00"
+    },
+    "bd5d17613a86eed0affb5b5dd7ae887f": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Игра Teach My Little Sister How To Drive показала изнанку ИИ-фич: голосовая языковая модель в роли сестры-водителя за месяц подняла онлайн в 20 раз.\\n\\nПри одновременной игре всего 450 человек разработчики столкнулись с тратами на токены свыше 1000 долларов в день и были вынуждены обратиться за кредитом.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T11:01:20+00:00"
+    },
+    "ed00ba087afc50b38a63245273be9fe1": {
+      "value": "{\"text\": \"Разработчики часто сталкиваются с тем, что ИИ пишет рабочий код, но добавляет лишние дублирующие функции вроде второго парсера дат. Ошибку пропускают тесты, но она усложняет проект в будущем.\\n\\nЭссе дизайнера Shopify предлагает переносить на ИИ не только логику, но и критерии кода. Опубликован перевод статьи с разбором того, как сформировать такие требования для агентов.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T11:01:23+00:00"
+    },
+    "ad7dce8cf5c9ab4310d812ae03790a04": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исходный материал представляет собой переводное эссе/размышления о вкусе и код-ревью, а не конкретное свежее событие (релиз, запуск, измеримый результат). Не подходит под строгие критерии свежего события.\"}",
+      "cached_at": "2026-12-29T11:01:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 757,
-      "estimated_minutes": 757
+      "runs": 758,
+      "estimated_minutes": 758
     }
   }
 }
