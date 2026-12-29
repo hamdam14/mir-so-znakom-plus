@@ -1,76 +1,85 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160
-    },
     "2026-12-26": {
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
       "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-28": {
+      "llm_output_tokens": 32054,
       "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "threads_read_calls": 239
     },
     "2026-12-24": {
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
       "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
       "llm_requests": 180,
+      "llm_input_tokens": 233310,
       "quota_pauses": 129,
-      "llm_output_tokens": 52380
+      "threads_read_calls": 177
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "threads_read_calls": 287
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "threads_read_calls": 285
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "threads_read_calls": 85
     },
     "2026-12-23": {
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
       "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
       "llm_requests": 259,
+      "llm_input_tokens": 305685,
       "quota_pauses": 466,
-      "llm_output_tokens": 79590
+      "threads_read_calls": 100
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 0,
+      "llm_output_tokens": 2074,
+      "quota_pauses": 0,
+      "llm_requests": 7,
+      "llm_input_tokens": 12558,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 0
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "threads_read_calls": 38
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74,
+      "threads_read_calls": 206
     }
   },
   "llm_cache": {
@@ -5293,12 +5302,40 @@
     "def2c2ce2ebc4690c6af8bf5eadd4e96": {
       "value": "[\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Опубликовано в научном журнале\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"943468132f3cd365\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторная разработка\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"620b10e253bbd107\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7b9b1378062b0680\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3e2a2c814610a443\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие рассуждения, нет конкретной новости или технологии\"\n  },\n  {\n    \"id\": \"054c42590e8c9758\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7db6c98950e56a78\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мотивационная колонка без технологического или событийного факта\"\n  }\n]",
       "cached_at": "2026-12-28T18:46:18+00:00"
+    },
+    "f4081e727c63990f6a142f37d94c7ea5": {
+      "value": "[\n  {\n    \"id\": \"9db693e81b626d2e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f5005ea51341393f\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"71d4a5475c94f14f\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком узкая научная новость, не имеющая практического применения\"\n  },\n  {\n    \"id\": \"586520ff2606ebbb\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"акцент на уязвимостях и конфликтах, что противоречит позитивной повестке\"\n  },\n  {\n    \"id\": \"46a131abccd7efca\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком узкая академическая тематика\"\n  },\n  {\n    \"id\": \"649b614349cb3790\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"негативная повестка, связанная с производственными рисками и здоровьем\"\n  },\n  {\n    \"id\": \"943468132f3cd365\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока только лабораторный прототип\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dfb8df85a3221f58\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком общая и малосодержательная заметка\"\n  },\n  {\n    \"id\": \"bb7d2a8a77748e29\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"кликбейт и личный опыт, не несущий системной пользы\"\n  },\n  {\n    \"id\": \"4b577b9a7993d9a6\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"военные действия и падение фондового рынка — это негатив\"\n  }\n]",
+      "cached_at": "2026-12-29T00:01:37+00:00"
+    },
+    "97f6edb66a30bdb09f6e78ec8132a93a": {
+      "value": "{\"title\": \"Консультации по оптимизации пенсионных расходов\", \"text\": \"Миллионы американцев получили досрочные социальные выплаты с индексацией на 3,6 процента, однако средняя прибавка составила всего 35-75 долларов на фоне роста цен.\\n\\nМожно запустить нишевое финансовое консультирование для пенсионеров по пересмотру регулярных бытовых расходов и подписок. Доход — фиксированная плата за аудит семейного бюджета.\\n\\nГлавный риск — высокая конкуренция со стороны бесплатных госпрограмм.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T00:01:45+00:00"
+    },
+    "7d317278ab1f60511552a799f60580ef": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 4, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Источник описывает государственные выплаты пенсионерам США (Social Security), а предложенная бизнес-идея финансового консалтинга для пенсионеров притянута искусственно и не вытекает напрямую из конкретного подтвержденного рыночного спроса, являясь лишь умозаключением.\"}",
+      "cached_at": "2026-12-29T00:01:50+00:00"
+    },
+    "6c9494f3b8681a86cc4d7ec9c8761136": {
+      "value": "{\"title\": \"Консультации по экспортному контролю чипов\", \"text\": \"Новые ограничения США на экспорт полупроводников и оборудования усиливают требования к соблюдению комплаенса глобальными поставщиками.\\n\\nБизнес-гипотеза: нишевое бюро юридического и технического аудита цепочек поставок для средних технологических компаний. Доход от разовых контрактов на проверку документации.\\n\\nРиск: высокая скорость изменения регуляторной базы.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T00:01:52+00:00"
+    },
+    "d2419ec6e80811f940d427287c593e93": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 5, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Бизнес-гипотеза построена на спекуляциях вокруг геополитических новостей, отсутствует подтвержденный рыночный спрос, текст сухой и неинтересный для широкой аудитории.\"}",
+      "cached_at": "2026-12-29T00:01:54+00:00"
+    },
+    "8c50b946f6ea4aa828249d3e72daf102": {
+      "value": "{\"title\": \"Программы помощи для студентов\", \"text\": \"Около 65% молодых людей 18-24 лет планируют бросить курить в новом году, а половина пользователей каннабиса ищет способы отказа от привычки.\\n\\nВозможна ниша для запуска B2B-сервиса поддержки для колледжей и вузов: продажа пакетов цифровых консультаций и трекеров отказа от вредных привычек для студентов.\\n\\nПроверить спрос можно через пилотные продажи учебным заведениям.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-29T00:01:59+00:00"
+    },
+    "8ee6b85daa65493150713e282b7d60bc": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-28\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Исходный материал представляет собой аналитическую колонку с призывом к школам пересмотреть подход к борьбе с зависимостями, а не конкретный запуск продукта, инновацию или сделку. Событие как таковое отсутствует, а бизнес-идея построена на общих рассуждениях, что не соответствует строгим критериям рубрики.\"}",
+      "cached_at": "2026-12-29T00:02:01+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 715,
-      "estimated_minutes": 715
+      "runs": 716,
+      "estimated_minutes": 716
     }
   }
 }
