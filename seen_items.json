@@ -89415,6 +89415,56 @@
       "published_at": "2026-12-29T11:58:22+00:00",
       "fetched_at": "2026-12-29T18:46:09+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "70d485b53bf8069c": {
+      "id": "70d485b53bf8069c",
+      "source_id": "electrek_ev",
+      "title": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
+      "canonical_url": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower",
+      "content_hash": "dcdc674ac7c503e3c14dbbcda8888f10",
+      "simhash": 1945892104477388232,
+      "tokens": [
+        "ego",
+        "inch",
+        "two",
+        "stage",
+        "cordles",
+        "snow",
+        "blower",
+        "hits",
+        "499",
+        "low",
+        "others",
+        "299",
+        "48v",
+        "greenwo",
+        "chainsa",
+        "kit",
+        "179",
+        "penulti",
+        "green",
+        "deals",
+        "edition",
+        "2026",
+        "focusin",
+        "tool",
+        "startin",
+        "roundup",
+        "clearin",
+        "solutio",
+        "200",
+        "savings",
+        "lows",
+        "like",
+        "heavy",
+        "duty",
+        "0ah",
+        "batteri"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "fetched_at": "2026-12-29T19:01:28+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -91814,7 +91864,8 @@
     "https://github.com/rollingSirius/equity-research-skill": "14065fd8a3b15a66",
     "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": "401b7e340396bed4",
     "https://github.com/simeronAI/marlin": "ef486e51c6470fd9",
-    "https://github.com/constantterm/gln": "4fb2f8c43f81786a"
+    "https://github.com/constantterm/gln": "4fb2f8c43f81786a",
+    "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower": "70d485b53bf8069c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -94214,6 +94265,7 @@
     "ae142f5ff8ccf45e0a17b96a8e7b0c99": "14065fd8a3b15a66",
     "beb910cac670524db80b5145c7ff0325": "401b7e340396bed4",
     "116c531f2cc24fcd75617320c97fd1c5": "ef486e51c6470fd9",
-    "8162dc103d69af7e33afad2ebf103f9e": "4fb2f8c43f81786a"
+    "8162dc103d69af7e33afad2ebf103f9e": "4fb2f8c43f81786a",
+    "dcdc674ac7c503e3c14dbbcda8888f10": "70d485b53bf8069c"
   }
 }
