@@ -3804,6 +3804,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "39dc264fb62c609b",
+      "idempotency_key": "7f15c6eea3c9c1f16ac388dd",
+      "media_id": "18132107390288212",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhktizSCCgf",
+      "rubric": "ai_news",
+      "title": "Дуров похвалил TinyASR. Мы сравнили её с Whisper, Parakeet и GigaAM на русской речи с английскими терминами",
+      "text": "🤖 Новости ИИ\n\nКоманда Telegram выпустила модель TinyASR для распознавания речи на устройствах на 75 языках. Инструмент доступен бесплатно для любых сторонних разработчиков.\n\nВ тестах на смешанной русской и английской речи модель обошла аналоги от OpenAI и NVIDIA по точности транскрипции.\n\nИсточник: https://habr.com/ru/articles/1126852",
+      "source_url": "https://habr.com/ru/articles/1126852/?utm_campaign=1126852&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "published_at": "2026-12-30T13:01:33+00:00",
+      "published_local_hour": 16,
+      "format_name": "practical_takeaway",
+      "content_hash": "890ef2c2d681d5025d013d29e19bb1f2",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4657,6 +4677,12 @@
       "media_id": "17984654151140542",
       "published_at": "2026-12-30T11:31:31+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "7f15c6eea3c9c1f16ac388dd": {
+      "media_id": "18132107390288212",
+      "published_at": "2026-12-30T13:01:33+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
