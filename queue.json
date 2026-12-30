@@ -7439,6 +7439,36 @@
       "event_date": "2026-12-30",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "044aee7f68b66b7a",
+      "idempotency_key": "2e2be0dd056baa649ac25e83",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nГуманоидный робот Unitree G1 научился уверенно кататься на скейтборде и выполнять трюки без использования камер и внешних датчиков зрения.\n\nИнженеры обучили механику балансировать на доске за счет алгоритмов слепого управления по датчикам в суставах, которые считывают положение тела.\n\nПрототип удерживает равновесие на движущейся доске за счет быстрых поправок шага каждые 20 миллисекунд.\n\nИсточник: https://nplus1.ru/news/2026/12/30/blind-skateboarder",
+      "source_url": "https://nplus1.ru/news/2026/12/30/blind-skateboarder",
+      "source_name": "N+1 (Наука и технологии)",
+      "source_item_id": "c30596daae4c2214",
+      "title": "Андроид Unitree G1 научился выполнять трюки на скейтборде вслепую",
+      "quality_score": 90.0,
+      "significance_score": 76.1,
+      "interest_score": 83.3,
+      "format_name": "problem_solution",
+      "created_at": "2026-12-30T14:46:25+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "fee6ef03a7e1e4c5189da5f056d48a94",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Робототехника",
+      "event_date": "2026-12-30",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

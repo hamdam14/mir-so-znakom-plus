@@ -99199,6 +99199,74 @@
       "published_at": "2026-12-30T14:23:29+00:00",
       "fetched_at": "2026-12-30T14:31:09+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "65560e4d15cc1430": {
+      "id": "65560e4d15cc1430",
+      "source_id": "medicalxpress",
+      "title": "Don't let New Year's Eve become an unsafe celebration",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-dont-year-eve-unsafe-celebration.html",
+      "content_hash": "ac0754ae196d657ef448f94daef4aca6",
+      "simhash": 6386115742289919277,
+      "tokens": [
+        "don",
+        "let",
+        "year",
+        "eve",
+        "become",
+        "unsafe",
+        "celebra",
+        "marks",
+        "last",
+        "burst",
+        "holiday",
+        "fun",
+        "marred",
+        "emergen",
+        "room",
+        "visit",
+        "experts",
+        "warn",
+        "there",
+        "some",
+        "easy",
+        "steps",
+        "people",
+        "take",
+        "keep",
+        "kids",
+        "familie",
+        "friends",
+        "safe",
+        "through",
+        "johns",
+        "hopkins",
+        "childre"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-30T14:40:02+00:00",
+      "fetched_at": "2026-12-30T14:46:05+00:00",
+      "status": "rejected:Банальные советы по безопасности и предупреждения об травмах"
+    },
+    "c30596daae4c2214": {
+      "id": "c30596daae4c2214",
+      "source_id": "nplus1",
+      "title": "Андроид Unitree G1 научился выполнять трюки на скейтборде вслепую",
+      "canonical_url": "https://nplus1.ru/news/2026/12/30/blind-skateboarder",
+      "content_hash": "fee6ef03a7e1e4c5189da5f056d48a94",
+      "simhash": 1548888179768382889,
+      "tokens": [
+        "андроид",
+        "unitree",
+        "научилс",
+        "выполня",
+        "трюки",
+        "скейтбо",
+        "вслепую"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-30T11:29:00+00:00",
+      "fetched_at": "2026-12-30T14:46:06+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -101845,7 +101913,9 @@
     "https://goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem": "32330c4eb4c175be",
     "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": "943ae84bb8e495a8",
     "https://arxiv.org/abs/2612.42643": "37b890ddbdbaea39",
-    "https://habr.com/ru/companies/cloud_ru/articles/1069026": "9a8d31672293456f"
+    "https://habr.com/ru/companies/cloud_ru/articles/1069026": "9a8d31672293456f",
+    "https://medicalxpress.com/news/2026-12-dont-year-eve-unsafe-celebration.html": "65560e4d15cc1430",
+    "https://nplus1.ru/news/2026/12/30/blind-skateboarder": "c30596daae4c2214"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -104492,6 +104562,8 @@
     "ff32235a80921bc114e7f35691d24ab6": "32330c4eb4c175be",
     "b7cb70dd724d33c9fdcad3256a976ec6": "943ae84bb8e495a8",
     "b9c4ded3d2397490ecf463412e0febae": "37b890ddbdbaea39",
-    "628c6a4e7636c3b594355919fb103712": "9a8d31672293456f"
+    "628c6a4e7636c3b594355919fb103712": "9a8d31672293456f",
+    "ac0754ae196d657ef448f94daef4aca6": "65560e4d15cc1430",
+    "fee6ef03a7e1e4c5189da5f056d48a94": "c30596daae4c2214"
   }
 }
