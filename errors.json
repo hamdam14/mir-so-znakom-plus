@@ -1,13 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-27T18:01:09+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник nature_news (Nature Journal) недоступен 98 раз(а) подряд: HTTP 503",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-27T18:16:06+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2091,13 @@
       "component": "threads_api",
       "severity": "error",
       "message": "Ошибка публикации f01ed2ec41090adc: Threads API HTTP 400 (code=-1): Fatal",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-30T07:16:29+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации f01ed2ec41090adc: Контейнер 18104387495139099 завершился со статусом ERROR: ERROR",
       "details": {}
     }
   ]

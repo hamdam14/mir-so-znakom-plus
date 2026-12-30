@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-30": {
-      "threads_publish_calls": 10,
-      "llm_requests": 76,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 15145,
-      "threads_read_calls": 134,
-      "quota_pauses": 0,
-      "llm_input_tokens": 93542
-    },
     "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
       "quota_pauses": 74,
-      "llm_input_tokens": 233098
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180
+    },
+    "2026-12-30": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 15818,
+      "threads_publish_calls": 10,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 136,
+      "llm_input_tokens": 97755,
+      "llm_requests": 79
     },
     "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
       "quota_pauses": 56,
-      "llm_input_tokens": 238960
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180
     },
     "2026-12-29": {
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193,
       "quota_pauses": 147,
-      "llm_input_tokens": 242923
+      "llm_output_tokens": 50886,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
       "quota_pauses": 33,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
     },
     "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
       "quota_pauses": 129,
-      "llm_input_tokens": 233310
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259
     }
   },
   "llm_cache": {
@@ -6335,12 +6335,24 @@
     "31b2b61b6f14733cf69470fae20af9fc": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"Физик Милован Шуваков рассчитал свыше 1,3 миллиона новых периодических орбит для задачи трех тел. В 15 тысячах найденных вариантов тела движутся след в след по единой кривой без столкновений.\\n\\nПолученные данные помогут астрономам точнее прогнозировать сложные траектории звездных систем, экзопланет и астероидов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-30T07:01:31+00:00"
+    },
+    "54a4d9d804bc1285b20f3c67bd0d5786": {
+      "value": "[\n  {\n    \"id\": \"c7de5edecc759fe4\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о загрязнении почв и токсичном мышьяке на старой шахте — это негатив и экологическая проблема, что противоречит формату позитивного медиа.\"\n  },\n  {\n    \"id\": \"9981dac298b08265\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ee657a9175e0409d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 15,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новогоднее поздравление и блог-пост без конкретных новостей, открытий или практической ценности.\"\n  }\n]",
+      "cached_at": "2026-12-30T07:16:13+00:00"
+    },
+    "f87063b4c95e0c9b6f093827dd8c62fb": {
+      "value": "{\"text\": \"Выпущен новый open-source инструмент с поддержкой MCP, который решает проблему бесконечных правок документов через чаты с ИИ. Он избавляет от ручного копирования текстов между нейросетью, Google Docs и мессенджерами, когда команда работает над общими отчетами и презентациями.\\n\\nПроект уже доступен в открытом доступе для всех, кто устал вручную переносить правки от нетехнических участников команды обратно в рабочие агенты.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T07:16:24+00:00"
+    },
+    "a96e93de94731d8bcc4f2f90343529a2": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Исходный материал является авторской колонкой-рассуждением о проблемах workflow с ИИ, а не конкретным релизом или презентацией готового продукта с измеримыми результатами. Название опенсорс-инструмента и детали его работы в тексте отсутствуют.\"}",
+      "cached_at": "2026-12-30T07:16:28+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 838,
-      "estimated_minutes": 838
+      "runs": 839,
+      "estimated_minutes": 839
     }
   }
 }
