@@ -103136,6 +103136,49 @@
       "published_at": "2026-12-30T22:01:56+00:00",
       "fetched_at": "2026-12-30T22:16:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "d8b4e4645c404a85": {
+      "id": "d8b4e4645c404a85",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект vinta/pangu.js: Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment",
+      "canonical_url": "https://github.com/vinta/pangu.js",
+      "content_hash": "cbe58152e1a8639fbf2b7bfb6120c479",
+      "simhash": 3804344625611040620,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "vinta",
+        "pangu",
+        "opinion",
+        "paranoi",
+        "text",
+        "spacing",
+        "javascr",
+        "device",
+        "semanti",
+        "judgmen",
+        "репозит",
+        "github",
+        "4884",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "chrome",
+        "extensi",
+        "gemini",
+        "nano",
+        "local",
+        "llm"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T22:30:15+00:00",
+      "fetched_at": "2026-12-30T22:31:08+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -105881,7 +105924,8 @@
     "https://therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai": "ad22af7b74833049",
     "https://github.com/strands-agents/strands-decider": "2af2895623efb75e",
     "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026": "a95249e2ca8ca9e8",
-    "https://cleantechnica.com/2026/12/30/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l": "5d57493fb497d34b"
+    "https://cleantechnica.com/2026/12/30/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l": "5d57493fb497d34b",
+    "https://github.com/vinta/pangu.js": "d8b4e4645c404a85"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -108627,6 +108671,7 @@
     "4e45f9fa6c6f5557ac08cc94635ce12a": "ad22af7b74833049",
     "5165499624b1d179d2bff6838d07e722": "2af2895623efb75e",
     "343fa34a374082c060d6a399405e0060": "a95249e2ca8ca9e8",
-    "09d9ad03b5705bfc48f744ef719b9164": "5d57493fb497d34b"
+    "09d9ad03b5705bfc48f744ef719b9164": "5d57493fb497d34b",
+    "cbe58152e1a8639fbf2b7bfb6120c479": "d8b4e4645c404a85"
   }
 }
