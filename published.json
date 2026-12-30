@@ -3784,6 +3784,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "7afc12bd295c6b38",
+      "idempotency_key": "6e348201c47e749d9694afde",
+      "media_id": "17984654151140542",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhkjO-NFYcM",
+      "rubric": "innovations",
+      "title": "Физик нашел более 1,3 миллиона новых периодических орбит в задаче трех тел",
+      "text": "🚀 Инновации\n\nФизик Милован Шуваков рассчитал свыше 1,3 миллиона новых периодических орбит для задачи трех тел. В 15 тысячах найденных вариантов тела движутся след в след по единой кривой без столкновений.\n\nПолученные данные помогут астрономам точнее прогнозировать сложные траектории звездных систем, экзопланет и астероидов.\n\nИсточник: https://naked-science.ru/article/physics/three-body-orbits",
+      "source_url": "https://naked-science.ru/article/physics/three-body-orbits",
+      "source_name": "Naked Science",
+      "published_at": "2026-12-30T11:31:31+00:00",
+      "published_local_hour": 14,
+      "format_name": "future_shift",
+      "content_hash": "b83046e621cffed4240f79c2516e7c67",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4631,6 +4651,12 @@
       "media_id": "18445337503146210",
       "published_at": "2026-12-30T10:01:30+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "6e348201c47e749d9694afde": {
+      "media_id": "17984654151140542",
+      "published_at": "2026-12-30T11:31:31+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
