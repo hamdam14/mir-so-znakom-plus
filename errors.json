@@ -1,13 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-27T19:01:23+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 102 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-27T19:01:25+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2095,6 +2088,13 @@
     },
     {
       "timestamp": "2026-12-30T11:01:19+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации d647aacbc7253ceb: Контейнер 18104424107139099 завершился со статусом ERROR: ERROR",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-30T11:15:35+00:00",
       "component": "threads_api",
       "severity": "error",
       "message": "Ошибка публикации d647aacbc7253ceb: Контейнер 18104424107139099 завершился со статусом ERROR: ERROR",

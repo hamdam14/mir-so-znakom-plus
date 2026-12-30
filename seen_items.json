@@ -96161,6 +96161,82 @@
       "published_at": "2026-12-30T11:00:04+00:00",
       "fetched_at": "2026-12-30T11:01:08+00:00",
       "status": "queued"
+    },
+    "f4eb1fa7a068ff2d": {
+      "id": "f4eb1fa7a068ff2d",
+      "source_id": "habr_ai",
+      "title": "В Dedicated Inference появилась Inkling 2 Mini — компактная открытая модель для ИИ-агентов и кода",
+      "canonical_url": "https://habr.com/ru/companies/selectel/articles/1126764",
+      "content_hash": "dc9f652fc47239d9acc3a7d5e3b0820f",
+      "simhash": 5065110956616056852,
+      "tokens": [
+        "dedicat",
+        "inferen",
+        "появила",
+        "inkling",
+        "mini",
+        "компакт",
+        "открыта",
+        "модель",
+        "агентов",
+        "кода",
+        "привет",
+        "хабр",
+        "каталог",
+        "сервиса",
+        "запуска",
+        "моделей",
+        "выделен",
+        "ресурса",
+        "selecte",
+        "можно",
+        "использ",
+        "качеств",
+        "помощни",
+        "мультиа",
+        "система",
+        "наприме",
+        "работы",
+        "кодом",
+        "поиска",
+        "информа"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T11:01:31+00:00",
+      "fetched_at": "2026-12-30T11:15:30+00:00",
+      "status": "rejected:Рекламный/промо-характер релиза конкретного облачного провайдера"
+    },
+    "d8606dd78580531c": {
+      "id": "d8606dd78580531c",
+      "source_id": "space_com",
+      "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
+      "canonical_url": "https://space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
+      "content_hash": "9783138072560701130dd0c32245f9d4",
+      "simhash": 10539838063874422980,
+      "tokens": [
+        "hubble",
+        "roman",
+        "webb",
+        "2026",
+        "year",
+        "space",
+        "telesco",
+        "failed",
+        "swift",
+        "reboost",
+        "mission",
+        "200",
+        "000th",
+        "orbit",
+        "spectac",
+        "photos",
+        "some",
+        "highlig"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "fetched_at": "2026-12-30T11:15:29+00:00",
+      "status": "rejected:Слишком общий ретроспективный/прогностический материал без единого прорывного факта"
     }
   },
   "url_index": {
@@ -98734,7 +98810,9 @@
     "https://nplus1.ru/news/2026/12/30/loneliness-collectivism": "565b1ffbdb6bee38",
     "https://medicalxpress.com/news/2026-12-doctor-prescription-drug-ads-airwaves.html": "feac4ea101900b1b",
     "https://github.com/openvinotoolkit/openvino": "24d5fb466dd372b8",
-    "https://phys.org/news/2026-12-jaguar-arizona-species.html": "08563118f7175c64"
+    "https://phys.org/news/2026-12-jaguar-arizona-species.html": "08563118f7175c64",
+    "https://habr.com/ru/companies/selectel/articles/1126764": "f4eb1fa7a068ff2d",
+    "https://space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope": "d8606dd78580531c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -101308,6 +101386,8 @@
     "8f9604246d03c582ac605a2211694898": "565b1ffbdb6bee38",
     "e263cc5e22f424a464f1be057a5a46ce": "feac4ea101900b1b",
     "ce6d9580c7b9091985a05dd5eb257692": "24d5fb466dd372b8",
-    "8791892d36a498ed18ba197cfeae05a5": "08563118f7175c64"
+    "8791892d36a498ed18ba197cfeae05a5": "08563118f7175c64",
+    "dc9f652fc47239d9acc3a7d5e3b0820f": "f4eb1fa7a068ff2d",
+    "9783138072560701130dd0c32245f9d4": "d8606dd78580531c"
   }
 }
