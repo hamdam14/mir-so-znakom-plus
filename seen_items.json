@@ -102835,6 +102835,77 @@
       "published_at": "2026-12-30T16:05:12+00:00",
       "fetched_at": "2026-12-30T21:01:06+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "eaabb1bbab960fb9": {
+      "id": "eaabb1bbab960fb9",
+      "source_id": "ars_science",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "canonical_url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
+      "content_hash": "d941affec4ddd89a0629d835bae4baad",
+      "simhash": 10861812031346858739,
+      "tokens": [
+        "drummer",
+        "face",
+        "higher",
+        "death",
+        "risk",
+        "analysi",
+        "spinal",
+        "tap",
+        "curse",
+        "dozens",
+        "people",
+        "spontan",
+        "combust",
+        "each",
+        "year",
+        "widely",
+        "reporte"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-30T21:07:58+00:00",
+      "fetched_at": "2026-12-30T21:16:10+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
+    },
+    "407adafd667616a0": {
+      "id": "407adafd667616a0",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект tickernelz/opencode-mem: OpenCode plugin that gives coding agents persistent memory using local vector database",
+      "canonical_url": "https://github.com/tickernelz/opencode-mem",
+      "content_hash": "9810a51248ab063de45ee2f5f3d4e860",
+      "simhash": 9136923381121307946,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "tickern",
+        "opencod",
+        "mem",
+        "plugin",
+        "gives",
+        "coding",
+        "agents",
+        "persist",
+        "memory",
+        "local",
+        "vector",
+        "databas",
+        "репозит",
+        "github",
+        "1990",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "libsql"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T21:15:36+00:00",
+      "fetched_at": "2026-12-30T21:16:12+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -105572,7 +105643,9 @@
     "https://github.com/zhongkaifu/TensorSharp": "aa60edd69d472f96",
     "https://cleantechnica.com/2026/12/30/tech-development-at-toyota-robotics-factory-automation": "f888e2b7032d4dd0",
     "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire": "fac33969244ced51",
-    "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly": "204cd1671ec5d4b2"
+    "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly": "204cd1671ec5d4b2",
+    "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse": "eaabb1bbab960fb9",
+    "https://github.com/tickernelz/opencode-mem": "407adafd667616a0"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -108310,6 +108383,8 @@
     "d916976bbffccae8b02ff40e51c41062": "aa60edd69d472f96",
     "3ff0c96f44e93634854e6ceb911ae345": "f888e2b7032d4dd0",
     "414e16b9a3b28b13e9b549e400454a8f": "fac33969244ced51",
-    "da5b8fd3d40665539405361e988fa89b": "204cd1671ec5d4b2"
+    "da5b8fd3d40665539405361e988fa89b": "204cd1671ec5d4b2",
+    "d941affec4ddd89a0629d835bae4baad": "eaabb1bbab960fb9",
+    "9810a51248ab063de45ee2f5f3d4e860": "407adafd667616a0"
   }
 }
