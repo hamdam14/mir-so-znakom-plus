@@ -92658,6 +92658,48 @@
       "published_at": "2026-12-30T04:12:21+00:00",
       "fetched_at": "2026-12-30T04:31:07+00:00",
       "status": "queued"
+    },
+    "4609468a06ed917b": {
+      "id": "4609468a06ed917b",
+      "source_id": "mongabay",
+      "title": "Giving our journalism a life beyond publication",
+      "canonical_url": "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication",
+      "content_hash": "83d65906e192e2f4b32d235836091b90",
+      "simhash": 18139751755215042034,
+      "tokens": [
+        "giving",
+        "journal",
+        "life",
+        "beyond",
+        "publica",
+        "founder",
+        "briefs",
+        "occasio",
+        "series",
+        "mongaba",
+        "rhett",
+        "ayers",
+        "butler",
+        "shares",
+        "analysi",
+        "perspec",
+        "story",
+        "summari",
+        "tend",
+        "talk",
+        "growth",
+        "terms",
+        "team",
+        "breadth",
+        "coverag",
+        "impact",
+        "output",
+        "2026"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-30T04:28:04+00:00",
+      "fetched_at": "2026-12-30T04:46:15+00:00",
+      "status": "rejected:Это внутренний отчет редакции о собственном росте и планах, не представляющий интереса для широкой аудитории."
     }
   },
   "url_index": {
@@ -95140,7 +95182,8 @@
     "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks": "be012deeae9bb383",
     "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html": "60f26b04140087fe",
     "https://cleantechnica.com/2026/12/29/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpengs-turing-ai-chip": "abe3f1c4f0471189",
-    "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally": "818ef8cf20a7287e"
+    "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally": "818ef8cf20a7287e",
+    "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication": "4609468a06ed917b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -97623,6 +97666,7 @@
     "beceabf596fa1aa4c56f65ae2066041a": "be012deeae9bb383",
     "fdcd616c7df25f8ed7d99846711bd8b0": "60f26b04140087fe",
     "28040e6514dd167688933bb3eab5df12": "abe3f1c4f0471189",
-    "431cc42a5eef77f4e2d518b83b901856": "818ef8cf20a7287e"
+    "431cc42a5eef77f4e2d518b83b901856": "818ef8cf20a7287e",
+    "83d65906e192e2f4b32d235836091b90": "4609468a06ed917b"
   }
 }
