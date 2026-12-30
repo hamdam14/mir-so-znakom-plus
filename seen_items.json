@@ -102546,6 +102546,30 @@
       "published_at": "2026-12-30T20:13:05+00:00",
       "fetched_at": "2026-12-30T20:16:14+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "d82b2ddc6b82b3f0": {
+      "id": "d82b2ddc6b82b3f0",
+      "source_id": "ars_science",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "canonical_url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
+      "content_hash": "d4d6804b48073f438b5860b7ef09e6e0",
+      "simhash": 16758970479273069616,
+      "tokens": [
+        "trump",
+        "adminis",
+        "doesn",
+        "science",
+        "policy",
+        "four",
+        "approac",
+        "even",
+        "confuse",
+        "needs"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-30T20:12:33+00:00",
+      "fetched_at": "2026-12-30T20:31:04+00:00",
+      "status": "rejected:below_threshold(q=61.9,s=58.8,i=65.6)"
     }
   },
   "url_index": {
@@ -105276,7 +105300,8 @@
     "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis": "17ec14a4e28c42ed",
     "https://goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026": "3a08a219182f1c23",
     "https://electrek.co/2026/12/30/ev-predictions-2027-china-90-percent-ford-fathom-rivian-r2": "014310f2bb59a597",
-    "https://electrek.co/2026/12/30/toyotas-next-yaris-affordable-ev": "ca02a166a3842587"
+    "https://electrek.co/2026/12/30/toyotas-next-yaris-affordable-ev": "ca02a166a3842587",
+    "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four": "d82b2ddc6b82b3f0"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -108007,6 +108032,7 @@
     "2c541cfb27fc2ac68c43275f2d8f356c": "17ec14a4e28c42ed",
     "1a2cc4eb2f972a73198a812aa7e58800": "3a08a219182f1c23",
     "70d5bb9eb3524e8741450400f2f53eb4": "014310f2bb59a597",
-    "34b2640873d455d9802d798f4cde8b35": "ca02a166a3842587"
+    "34b2640873d455d9802d798f4cde8b35": "ca02a166a3842587",
+    "d4d6804b48073f438b5860b7ef09e6e0": "d82b2ddc6b82b3f0"
   }
 }
