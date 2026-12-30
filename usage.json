@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193,
-      "llm_requests": 180,
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
+      "llm_requests": 180
     },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0
+    "2026-12-29": {
+      "llm_output_tokens": 50886,
+      "quota_pauses": 147,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "llm_requests": 180
     },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
       "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
       "quota_pauses": 466,
-      "llm_cache_hits": 12
-    },
-    "2026-12-30": {
-      "llm_input_tokens": 179064,
-      "threads_read_calls": 176,
-      "llm_requests": 138,
-      "llm_output_tokens": 36930,
+      "threads_read_calls": 100,
       "threads_publish_calls": 26,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74,
-      "llm_cache_hits": 0
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "llm_requests": 259
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
       "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
       "quota_pauses": 0,
-      "llm_cache_hits": 274
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_requests": 81
+    },
+    "2026-12-30": {
+      "llm_output_tokens": 38208,
+      "quota_pauses": 0,
+      "threads_read_calls": 180,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 182299,
+      "llm_cache_hits": 0,
+      "llm_requests": 140
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "llm_requests": 151
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "llm_requests": 180
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "llm_requests": 180
     },
     "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "llm_requests": 164,
       "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
       "quota_pauses": 0,
-      "llm_cache_hits": 4
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "llm_requests": 164
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "llm_requests": 168
     }
   },
   "llm_cache": {
@@ -6583,12 +6583,20 @@
     "a98b6ad9b7c192a3dca2de0b80bf1531": {
       "value": "{\"text\": \"Легендарного пятнистого зверя марози из Кении десятилетиями считали мифическим гибридом льва и леопарда или отдельным видом кошачьих.\\n\\nУченые исследовали ДНК музейного образца 1931 года и выяснили, что таинственный хищник с пятнами на лапах на самом деле был обычным львом.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное научное исследование без конкретного позитивного результата для качества жизни или природы.\"}",
       "cached_at": "2026-12-30T13:31:51+00:00"
+    },
+    "4e7c45d4239f02e7cb5fb03bd983b96b": {
+      "value": "[\n  {\n    \"id\": \"c3326bf8e70e2e9a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Завершение проекта и публикация отчета\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2d921501313983f\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком академичная и узконаучная тема об астрономии без практического выхода для широкой аудитории.\"\n  },\n  {\n    \"id\": \"a469da65ef2d4685\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 40,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Астрофизическое исследование эволюции квазаров, мало применимое в повседневной практической жизни.\"\n  },\n  {\n    \"id\": \"46cbc00013966886\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это книжный дайджест-обзор, а не самостоятельная новость или прорыв.\"\n  },\n  {\n    \"id\": \"cdf1703aa4f71194\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 35,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Размытые рассуждения об использовании смартфонов и настроении, нет четкого научного открытия или позитивного кейса.\"\n  },\n  {\n    \"id\": \"a7f6eb6a3543f3de\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политическая повестка и сворачивание программ DEI — это негатив и политика, что противоречит правилам медиа.\"\n  },\n  {\n    \"id\": \"05790b111d070ee0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Корпоративная колонка/мнение о внедрении ИИ, содержит элементы промо/саморекламы компании.\"\n  },\n  {\n    \"id\": \"02be3af27eeaeb29\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие рассуждения автора о физической экономике и логистике без конкретного новостного повода.\"\n  },\n  {\n    \"id\": \"720d9698371f1fde\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"92242b45a4638c67\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Маркетинговая колонка о создании бьюти-приложений с ИИ, слишком много фокуса на продвижении бренда.\"\n  }\n]",
+      "cached_at": "2026-12-30T13:46:23+00:00"
+    },
+    "748a4d9037e63ee716ce12a66ef4c674": {
+      "value": "{\"text\": \"ИИ помогает юристам брать больше клиентов, снижая стоимость рутинных задач. В США 92% граждан с низким доходом не могут позволить себе адвоката из-за высоких ставок по 500-800 долларов в час.\\n\\nТехнологии автоматизируют подготовку документов, закрывая дефицит доступной юридической помощи.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Статья носит общий колумнистический характер, это мнение автора о рынке, а не конкретный технический релиз или инструмент.\"}",
+      "cached_at": "2026-12-30T13:46:35+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 864,
-      "estimated_minutes": 864
+      "runs": 865,
+      "estimated_minutes": 865
     }
   }
 }
