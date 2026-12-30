@@ -103343,6 +103343,44 @@
       "published_at": "2026-12-30T23:13:41+00:00",
       "fetched_at": "2026-12-30T23:16:08+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "3ad371e59d54ebda": {
+      "id": "3ad371e59d54ebda",
+      "source_id": "aws_ml",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+      "content_hash": "41246368447eca8fefefa2cfd5b49e6c",
+      "simhash": 13119523974087767576,
+      "tokens": [
+        "amazon",
+        "sagemak",
+        "optimiz",
+        "generat",
+        "inferen",
+        "recomme",
+        "availab",
+        "hyperpo",
+        "cluster",
+        "run",
+        "job",
+        "benchma",
+        "candida",
+        "serving",
+        "configu",
+        "node",
+        "adds",
+        "against",
+        "own",
+        "traffic",
+        "returns",
+        "ranked",
+        "deploym",
+        "rea"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T23:30:18+00:00",
+      "fetched_at": "2026-12-30T23:31:06+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -106093,7 +106131,8 @@
     "https://github.com/NVIDIA/NeMo-Relay": "670a01834f8cf05a",
     "https://goodgoodgood.co/articles/new-years-eve-autism-certified": "3ef3d42e0d281097",
     "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028": "e05c2b8adfa0e647",
-    "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine": "98b84f2415b9345b"
+    "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine": "98b84f2415b9345b",
+    "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": "3ad371e59d54ebda"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -108844,6 +108883,7 @@
     "0494db387bdfe4a9630daad3c46be7c1": "670a01834f8cf05a",
     "936f7835555a2b7d284b4545aa567bae": "3ef3d42e0d281097",
     "792cdfa75799b7fb196c293a0d56e601": "e05c2b8adfa0e647",
-    "0aaed3463a3839ebccea9f6cbb92b372": "98b84f2415b9345b"
+    "0aaed3463a3839ebccea9f6cbb92b372": "98b84f2415b9345b",
+    "41246368447eca8fefefa2cfd5b49e6c": "3ad371e59d54ebda"
   }
 }
