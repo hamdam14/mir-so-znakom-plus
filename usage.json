@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-28": {
+    "2026-12-29": {
+      "llm_input_tokens": 242923,
+      "threads_read_calls": 193,
       "llm_requests": 180,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098,
+      "llm_output_tokens": 50886,
+      "threads_publish_calls": 40,
+      "quota_pauses": 147,
+      "llm_cache_hits": 2
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
       "llm_cache_hits": 0
     },
-    "2026-12-30": {
-      "llm_requests": 135,
-      "quota_pauses": 0,
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
       "threads_publish_calls": 26,
-      "llm_output_tokens": 35647,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12
+    },
+    "2026-12-30": {
+      "llm_input_tokens": 179064,
       "threads_read_calls": 176,
-      "llm_input_tokens": 174703,
+      "llm_requests": 138,
+      "llm_output_tokens": 36930,
+      "threads_publish_calls": 26,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
+      "quota_pauses": 74,
       "llm_cache_hits": 0
     },
     "2026-12-26": {
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
       "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
       "llm_cache_hits": 0
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6
     },
     "2026-12-22": {
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
       "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
       "llm_cache_hits": 274
     },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50
-    },
-    "2026-12-29": {
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4
     }
   },
   "llm_cache": {
@@ -6571,12 +6571,24 @@
     "17134319e466ad9df133c6cae0a67914": {
       "value": "{\"text\": \"Раньше считалось, что совы всегда были ночными хищниками. Но палеонтологи в Китае нашли остатки древнего филина с признаками дневного зрения.\\n\\nАнализ пыльцы рядом с находкой помог понять, почему птицы сменили режим: они подстроились под дневную активность потенциальной добычи. Это первый случай точного объяснения эволюционного сдвига у двух не связанных видов сов.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Научное исследование без конкретного практического позитивного результата для современного человека или экосистемы (нет спасения, лечения или восстановления природы).\"}",
       "cached_at": "2026-12-30T13:16:25+00:00"
+    },
+    "ee7f2dbe2a56c8d5ba7a01985a404454": {
+      "value": "[\n  {\n    \"id\": \"8f36134049cd95e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"bd6d76068ee7c880\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e3be68ab9f88793e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2b43d9d8c4f66ed6\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рекламный обзор конкретного коммерческого гаджета\"\n  },\n  {\n    \"id\": \"af66490956ae520d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d73bc9d013dc452a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рекламный обзор коммерческого товара (гаджета)\"\n  },\n  {\n    \"id\": \"b3a1ee2392c3ed01\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 74,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"da43b59b3cba8ba3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Художественный рассказ/проза, а не новость\"\n  },\n  {\n    \"id\": \"c30596daae4c2214\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Прототип робота в лабораторных условиях\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3fbc4033f358f3a8\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Подборка видеоигр (список/рейтинг)\"\n  }\n]",
+      "cached_at": "2026-12-30T13:31:37+00:00"
+    },
+    "cd4a05710ca89f97e9d4dcf512d734ed": {
+      "value": "{\"text\": \"Раньше качество колоноскопии зависло от интуиции врача, теперь медики опираются на показатель выявления полипов.\\n\\nПациенты специалистов с высокой точностью на 40% реже сталкиваются с раком кишечника в течение десяти лет после обследования.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 6, \"naturalness\": 7}, \"reject_reason\": \"Это ретроспективное исследование без конкретного нового прорыва или события, скорее научная закономерность, а не новость с позитивным результатом изменения мира здесь и сейчас.\"}",
+      "cached_at": "2026-12-30T13:31:44+00:00"
+    },
+    "a98b6ad9b7c192a3dca2de0b80bf1531": {
+      "value": "{\"text\": \"Легендарного пятнистого зверя марози из Кении десятилетиями считали мифическим гибридом льва и леопарда или отдельным видом кошачьих.\\n\\nУченые исследовали ДНК музейного образца 1931 года и выяснили, что таинственный хищник с пятнами на лапах на самом деле был обычным львом.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное научное исследование без конкретного позитивного результата для качества жизни или природы.\"}",
+      "cached_at": "2026-12-30T13:31:51+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 863,
-      "estimated_minutes": 863
+      "runs": 864,
+      "estimated_minutes": 864
     }
   }
 }
