@@ -3724,6 +3724,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "38920e83e66669ee",
+      "idempotency_key": "81f89052db9800067e2d800d",
+      "media_id": "18411607987200261",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhkJfgMEWo2",
+      "rubric": "good_news",
+      "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+      "text": "🌍 Хорошие новости\n\nБиологи обнаружили у берегов Канады крупнейший глубоководный «детский сад» морских скатов. В охраняемой зоне Тихого океана самки откладывают миллионы яиц прямо на гидротермальных источниках.\n\nТеплая вода ускоряет развитие эмбрионов. Уникальный участок получил официальную защиту от промышленного рыболовства.\n\nИсточник: https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada",
+      "source_url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
+      "source_name": "Mongabay Conservation News",
+      "published_at": "2026-12-30T07:46:27+00:00",
+      "published_local_hour": 10,
+      "format_name": "human_impact",
+      "content_hash": "a296077894bf89c61aa5b054ba068d83",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4553,6 +4573,12 @@
       "media_id": "18479281840136060",
       "published_at": "2026-12-30T06:17:46+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "81f89052db9800067e2d800d": {
+      "media_id": "18411607987200261",
+      "published_at": "2026-12-30T07:46:27+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
