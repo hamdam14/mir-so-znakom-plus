@@ -7169,6 +7169,36 @@
       "event_date": "2026-12-30",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "2000662ebb502ddc",
+      "idempotency_key": "8f69bb356c0b0d74e6112ba9",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nАудитория главных ИИ-артистов на Spotify за последние полгода сократилась на 66%. Проект Soulless зафиксировал падение во всех музыкальных жанрах.\n\nБольше всего слушателей потеряли проекты VAELORA и Red Village — падение составило от 81% до 87%. Если летом у топ-исполнителей было более миллиона ежемесячных прослушиваний, то сейчас показатели упали до 200–300 тысяч.\n\nИсточник: https://habr.com/ru/articles/1126968",
+      "source_url": "https://habr.com/ru/articles/1126968/?utm_campaign=1126968&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "4d92c7e573de1c4d",
+      "title": "Крупнейшие ИИ‑артисты на Spotify потеряли 66% слушателей за полгода",
+      "quality_score": 90.0,
+      "significance_score": 70.1,
+      "interest_score": 79.6,
+      "format_name": "workflow_change",
+      "created_at": "2026-12-30T09:01:43+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "9b18cad1ed4b04c436e9fcc01bd3de98",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-30",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310
-    },
     "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
       "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
       "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "quota_pauses": 147,
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 242923
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
       "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
       "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0
     },
     "2026-12-30": {
-      "threads_read_calls": 146,
-      "llm_output_tokens": 18571,
-      "quota_pauses": 0,
       "threads_publish_calls": 14,
-      "llm_requests": 86,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 105687
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
+      "threads_read_calls": 146,
       "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275
+      "llm_output_tokens": 20379,
+      "llm_requests": 92,
+      "llm_input_tokens": 114332,
+      "llm_cache_hits": 0
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2
     },
     "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "quota_pauses": 74,
       "threads_publish_calls": 44,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
       "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233098
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50
     }
   },
   "llm_cache": {
@@ -6375,12 +6375,36 @@
     "a207b7871c838369d1045ab15201a19d": {
       "value": "[\n  {\n    \"id\": \"77b06894ff74d0fe\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Итоги года, общая обзорная статья\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6993214ca9f1a80d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личный блог, рекламный подтекст и рассуждения автора, нет конкретной новости\"\n  },\n  {\n    \"id\": \"3e4f13456b64ba70\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f425781559f067ab\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Ссылка на обсуждение продукта, недостаточно новостного контекста\"\n  }\n]",
       "cached_at": "2026-12-30T08:46:09+00:00"
+    },
+    "4bb782fff81e04f9d6262aaaffe167e4": {
+      "value": "[\n  {\n    \"id\": \"4d92c7e573de1c4d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d99b065a567937c7\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"18a46f79ff9fcfb6\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3e4f13456b64ba70\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c75231846f42b254\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал слишком академический/маркетинговый, мало практической пользы для широкой аудитории.\"\n  },\n  {\n    \"id\": \"4edd496f705e105d\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о гибели редкого животного и проблемах с охраной природы — это негатив, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"6f7b885d6504d0ec\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это личные заметки автора с картой знаний, а не прорывное новостное событие.\"\n  },\n  {\n    \"id\": \"73b1fb1cffdd284f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Промо-запись нового софта/инструмента с Product Hunt без глубокого контекста.\"\n  },\n  {\n    \"id\": \"ca47c023d1d37d3f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Короткий анонс с Product Hunt без развернутого описания и подтвержденных результатов.\"\n  }\n]",
+      "cached_at": "2026-12-30T09:01:17+00:00"
+    },
+    "65c3c7e8cfd4ca9e562c7d204c091736": {
+      "value": "{\"text\": \"Разработчик собрал с нуля языковую модель на 62 миллиона параметров для работы прямо на смартфонах. Вес модели составляет всего 70 мегабайт, при этом она обучена отвечать на вопросы на основе поисковой выдачи.\\n\\nНа тестах из реальных поисковых запросов Google компактная система показала результаты на уровне крупной Qwen3-0.6B.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T09:01:27+00:00"
+    },
+    "138acf53e98b568180b2dfff5d7cb58c": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является личным экспериментом, авторской статьей (переводом) на Хабре, а не новостью о продукте или официальном релизе, поэтому отклонен по правилу свежих событий и формата.\"}",
+      "cached_at": "2026-12-30T09:01:28+00:00"
+    },
+    "565ba77e72fab6f79671fc088b853c19": {
+      "value": "{\"text\": \"Раньше уникальные внутренние мангровые леса Табаско оставались без внимания местных жителей, а теперь о них узнают через семейную настольную игру.\\n\\nПроект разработали вместе с университетскими исследователями, а перед релизом игру протестировали более 130 участников.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Событие носит локальный культурно-образовательный характер, конкретный измеримый результат для природы или экологии отсутствует (экосистемы не восстановлены, вид не спасен). Оценка по актуальности и пользе ниже порога.\"}",
+      "cached_at": "2026-12-30T09:01:35+00:00"
+    },
+    "a45873c0cd9374b6c66cde77e4082213": {
+      "value": "{\"text\": \"Аудитория главных чисто сгенерированных ИИ-артистов на Spotify за последние полгода сократилась на 66%. Проект Soulless зафиксировал падение во всех музыкальных жанрах.\\n\\nБольше всего слушателей потеряли проекты VAELORA и Red Village — падение составило от 81% до 87%. Если летом у топовых виртуальных исполнителей было более миллиона ежемесячных прослушиваний, то сейчас показатели упали до 200–300 тысяч.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T09:01:42+00:00"
+    },
+    "adc8cc81bd9e7e086cb043e7ff8df0df": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Аудитория главных ИИ-артистов на Spotify за последние полгода сократилась на 66%. Проект Soulless зафиксировал падение во всех музыкальных жанрах.\\n\\nБольше всего слушателей потеряли проекты VAELORA и Red Village — падение составило от 81% до 87%. Если летом у топ-исполнителей было более миллиона ежемесячных прослушиваний, то сейчас показатели упали до 200–300 тысяч.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T09:01:43+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 845,
-      "estimated_minutes": 845
+      "runs": 846,
+      "estimated_minutes": 846
     }
   }
 }
