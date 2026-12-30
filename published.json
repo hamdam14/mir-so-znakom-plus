@@ -3744,6 +3744,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "5736e6d6317d1007",
+      "idempotency_key": "87cc1e5ab2099bd00e7348f7",
+      "media_id": "18225372160357098",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhkOpTqnCAd",
+      "rubric": "business_idea",
+      "title": "Электрификация микромобильности в городе",
+      "text": "💡 Бизнес-идея дня\n\nАвтоконцерны возвращают формат компактных городских машин под электрические линейки, делая ставку на доступность в плотной застройке.\n\nМожно запустить сервис по брендированию и переоборудованию таких электрокаров под нужды локальной курьерской доставки или мобильных коворкингов.\n\nМодель монетизации строится на долгосрочной аренде и сервисном обслуживании парка для малого бизнеса.\n\nИсточник: https://cleantechnica.com/2026/12/29/id-every1-becomes-id-up",
+      "source_url": "https://cleantechnica.com/2026/12/29/id-every1-becomes-id-up/",
+      "source_name": "CleanTechnica",
+      "published_at": "2026-12-30T08:31:29+00:00",
+      "published_local_hour": 11,
+      "format_name": "trend_hypothesis",
+      "content_hash": "8b340fd40eba77bea9209d4f7f4eca59",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4579,6 +4599,12 @@
       "media_id": "18411607987200261",
       "published_at": "2026-12-30T07:46:27+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "87cc1e5ab2099bd00e7348f7": {
+      "media_id": "18225372160357098",
+      "published_at": "2026-12-30T08:31:29+00:00",
+      "rubric": "business_idea",
       "dry_run": false
     }
   }

@@ -1,9 +1,9 @@
 {
   "token_updated_at": null,
   "token_expires_at": null,
-  "last_publish_at": "2026-12-30T07:46:27+00:00",
+  "last_publish_at": "2026-12-30T08:31:29+00:00",
   "last_dry_run_publish_at": "2026-12-21T13:05:12+00:00",
-  "last_run_at": "2026-12-30T08:16:24+00:00",
+  "last_run_at": "2026-12-30T08:31:29+00:00",
   "alerts_sent": {},
   "monetization_revenue_count": 0,
   "monetization_revenue_refs": [],
@@ -16,11 +16,13 @@
     "Инфраструктура для терминальных агентов",
     "Поиск уникальности софта до релиза",
     "Интеграция ИИ в legacy-системы",
-    "Оптическая защита товаров"
+    "Оптическая защита товаров",
+    "Электрификация микромобильности в городе"
   ],
   "recent_formats": {
     "business_idea": [
       "structured_hypothesis",
+      "trend_hypothesis",
       "trend_hypothesis",
       "trend_hypothesis",
       "trend_hypothesis",
