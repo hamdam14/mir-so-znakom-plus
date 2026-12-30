@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4
-    },
-    "2026-12-24": {
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
       "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0
+      "threads_publish_calls": 45
     },
     "2026-12-30": {
-      "llm_requests": 157,
-      "llm_output_tokens": 46121,
-      "llm_input_tokens": 207920,
       "quota_pauses": 0,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 190,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 212869,
+      "llm_output_tokens": 47415,
+      "threads_read_calls": 193,
+      "llm_requests": 160,
+      "threads_publish_calls": 34
     },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "threads_publish_calls": 26
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "threads_publish_calls": 28
     },
     "2026-12-26": {
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
       "quota_pauses": 27,
-      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
       "threads_read_calls": 239,
-      "llm_cache_hits": 0
+      "llm_requests": 168,
+      "threads_publish_calls": 32
     },
     "2026-12-28": {
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
       "quota_pauses": 74,
-      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
       "threads_read_calls": 206,
-      "llm_cache_hits": 0
+      "llm_requests": 180,
+      "threads_publish_calls": 44
     },
     "2026-12-29": {
-      "llm_requests": 180,
-      "llm_output_tokens": 50886,
-      "llm_input_tokens": 242923,
       "quota_pauses": 147,
-      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
       "threads_read_calls": 193,
-      "llm_cache_hits": 2
+      "llm_requests": 180,
+      "threads_publish_calls": 40
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "threads_publish_calls": 42
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "threads_publish_calls": 14
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "threads_publish_calls": 42
     }
   },
   "llm_cache": {
@@ -6659,12 +6659,24 @@
     "6e5d9ddcc6b64fd037688ebe79ff7caf": {
       "value": "{\"text\": \"В ЮMoney внедрили ИИ-агентов для автоматического разбора банковских расхождений при обработке тысяч операций.\\n\\nСистема использует готовый harness для параллельных вычислений и позволяет бизнесу самостоятельно настраивать логику работы.\\n\\nРешение включает встроенную защиту от галлюцинаций LLM при работе с финансовыми данными.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Мало конкретных технических деталей новой модели или инструмента, это больше описание кейса внедрения\"}",
       "cached_at": "2026-12-30T15:46:23+00:00"
+    },
+    "411d04f8b16238ddbdfac22cf1d567c5": {
+      "value": "[\n  {\n    \"id\": \"8f36134049cd95e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7fae5ce52fc6cecc\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал связан с медицинскими рисками и предупреждениями, не подходит под позитивный формат добрых новостей.\"\n  },\n  {\n    \"id\": \"ee2dcbc82c03b7d0\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7336ae8b4e22e9c4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9c9480df14115741\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 68,\n    \"interest\": 74,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Теоретическое исследование планетных систем\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"379972bedf81ebf9\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость касается государственной субсидийной политики и рыночных регуляций, что ближе к экономическим новостям, а не к технологиям.\"\n  },\n  {\n    \"id\": \"4085bf1a1a9138b8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практическое тестирование коммерческого парка\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"af66490956ae520d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 76,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b3a1ee2392c3ed01\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dc48e80f8b50179d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 78,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Оценка на основе реального производственного опыта\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T16:01:23+00:00"
+    },
+    "679d3b713b93b89508730f1ddb4097e1": {
+      "value": "{\"text\": \"Китайские производители оценили экономику внедрения человекоподобных роботов на конвейер. Текущие модели пока работают вдвое медленнее людей, а для их обслуживания требуется постоянный надзор операторов.\\n\\nГлавным барьером для массового перехода на робототехнику остается высокая стоимость техобслуживания и частые простои. Окупаемость достигается только при круглосуточной нагрузке.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T16:01:32+00:00"
+    },
+    "e5b9247fd26f94d9b9fd5a8a1cc675fc": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Робототехника\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал основан на субъективных расчетах и авторской статье на Хабре, а не на конкретном официальном пресс-релизе или свежем событии. Событие несвежее и носит аналитический/мненевый характер.\"}",
+      "cached_at": "2026-12-30T16:01:41+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 873,
-      "estimated_minutes": 873
+      "runs": 874,
+      "estimated_minutes": 874
     }
   }
 }
