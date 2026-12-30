@@ -7319,6 +7319,36 @@
       "event_date": "2026-12-30",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "21b0367273c24451",
+      "idempotency_key": "70fd8f44bc67a0d934c323a6",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nКомпания AGIMA обучила компактную PII-модель для маскировки персональных данных на живом IT-трафике. Решение на базе mDeBERTa-v3 весит 399 МБ и тратит на обработку запроса 17,3 мс на CPU.\n\nГотовые модели часто принимают за персональные данные города или технические термины вроде названий фреймворков. Новая разработка справляется с этой проблемой благодаря дообучению на специфическом корпусе.\n\nИсточник: https://habr.com/ru/companies/agima/articles/1127056",
+      "source_url": "https://habr.com/ru/companies/agima/articles/1127056/?utm_campaign=1127056&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Хабр — Искусственный интеллект",
+      "source_item_id": "c4fb739ad228eb9c",
+      "title": "Как мы обучили PII-модель на 399 МБ для LLM-шлюза — и почему ruBERT проиграл на реальном трафике",
+      "quality_score": 88.3,
+      "significance_score": 68.0,
+      "interest_score": 76.4,
+      "format_name": "practical_takeaway",
+      "created_at": "2026-12-30T12:16:19+00:00",
+      "status": "container_created",
+      "creation_id": "18104443634139099",
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "1dbdc3546a57df15bfa546d1537e12f8",
+      "attempts": 1,
+      "last_error": "Threads API HTTP 400 (code=-1): Fatal",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-30",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
