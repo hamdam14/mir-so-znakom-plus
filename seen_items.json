@@ -92767,6 +92767,86 @@
       "published_at": "2026-12-30T04:59:45+00:00",
       "fetched_at": "2026-12-30T05:16:08+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "862ba2433f844693": {
+      "id": "862ba2433f844693",
+      "source_id": "hacker_news_api",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "canonical_url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601",
+      "content_hash": "34039bdd730b685ce014bc09c9441f18",
+      "simhash": 1343968541213421610,
+      "tokens": [
+        "radar",
+        "motion",
+        "sensor",
+        "detects",
+        "people",
+        "through",
+        "closed",
+        "door",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T03:36:59+00:00",
+      "fetched_at": "2026-12-30T05:31:25+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "8e7a61c315e2c9b1": {
+      "id": "8e7a61c315e2c9b1",
+      "source_id": "habr_ai",
+      "title": "Qwen4 написала Sega, но чтобы эмулятор нормально заработал, мне пришлось вспомнить ассемблер",
+      "canonical_url": "https://habr.com/ru/articles/1126870",
+      "content_hash": "b53e9ccf14a6d758dbd8191a3130c0fd",
+      "simhash": 6057381760021039455,
+      "tokens": [
+        "qwen4",
+        "написал",
+        "sega",
+        "чтобы",
+        "эмулято",
+        "нормаль",
+        "заработ",
+        "мне",
+        "пришлос",
+        "вспомни",
+        "ассембл",
+        "сейчас",
+        "игры",
+        "соника",
+        "нужно",
+        "открыть",
+        "chrome",
+        "локальн",
+        "index",
+        "html",
+        "выбрать",
+        "картрид",
+        "дойти",
+        "этого",
+        "состоян",
+        "ушло",
+        "несколь",
+        "дней",
+        "работы",
+        "два",
+        "интерпр",
+        "процесс",
+        "изрядно",
+        "количес",
+        "сообщен",
+        "продолж",
+        "opencod",
+        "ещё"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T05:17:17+00:00",
+      "fetched_at": "2026-12-30T05:31:25+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -95252,7 +95332,9 @@
     "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally": "818ef8cf20a7287e",
     "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication": "4609468a06ed917b",
     "https://nplus1.ru/news/2026/12/30/electrical-bug-zappers": "aacd6c094de06fcf",
-    "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers": "893ec35eb836d3f3"
+    "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers": "893ec35eb836d3f3",
+    "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601": "862ba2433f844693",
+    "https://habr.com/ru/articles/1126870": "8e7a61c315e2c9b1"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -97738,6 +97820,8 @@
     "431cc42a5eef77f4e2d518b83b901856": "818ef8cf20a7287e",
     "83d65906e192e2f4b32d235836091b90": "4609468a06ed917b",
     "90c29662f703211a7418f7b3ca9c2da0": "aacd6c094de06fcf",
-    "d7dec1a90ef1d88291f766fcaa4ca087": "893ec35eb836d3f3"
+    "d7dec1a90ef1d88291f766fcaa4ca087": "893ec35eb836d3f3",
+    "34039bdd730b685ce014bc09c9441f18": "862ba2433f844693",
+    "b53e9ccf14a6d758dbd8191a3130c0fd": "8e7a61c315e2c9b1"
   }
 }

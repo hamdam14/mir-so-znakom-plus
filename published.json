@@ -3684,6 +3684,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "78aa79d9dfb3c47d",
+      "idempotency_key": "d8ae3a6f720f851b02c82cec",
+      "media_id": "18111308864649516",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhj6FnYkSMD",
+      "rubric": "good_news",
+      "title": "EU antideforestation law goes into effect — finally",
+      "text": "🌍 Хорошие новости\n\nВ Евросоюзе официально вступил в силу закон против вырубки лесов для крупных и средних компаний. Документ требует доказывать, что импортируемые товары не связаны с уничтожением зелёных зон.\n\nНовые правила уже заставили ключевых поставщиков пересмотреть логистику и цепочки поставок в пользу экологичности.\n\nИсточник: https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally",
+      "source_url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/",
+      "source_name": "Mongabay Conservation News",
+      "published_at": "2026-12-30T05:31:54+00:00",
+      "published_local_hour": 8,
+      "format_name": "fact_story",
+      "content_hash": "431cc42a5eef77f4e2d518b83b901856",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4500,6 +4520,12 @@
     "6e53bb6412fa9a8257d129b2": {
       "media_id": "18122096132179298",
       "published_at": "2026-12-30T04:47:10+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "d8ae3a6f720f851b02c82cec": {
+      "media_id": "18111308864649516",
+      "published_at": "2026-12-30T05:31:54+00:00",
       "rubric": "good_news",
       "dry_run": false
     }
