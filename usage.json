@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590
-    },
     "2026-12-21": {
+      "llm_output_tokens": 38160,
       "llm_input_tokens": 201798,
       "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
       "llm_cache_hits": 50,
+      "llm_requests": 151,
       "threads_read_calls": 38,
-      "llm_output_tokens": 38160
+      "threads_publish_calls": 14
     },
     "2026-12-30": {
-      "llm_input_tokens": 50597,
+      "llm_output_tokens": 8639,
+      "llm_input_tokens": 55318,
       "quota_pauses": 0,
-      "threads_publish_calls": 2,
-      "llm_requests": 41,
       "llm_cache_hits": 0,
+      "llm_requests": 45,
       "threads_read_calls": 119,
-      "llm_output_tokens": 8004
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924
+      "threads_publish_calls": 2
     },
     "2026-12-29": {
+      "llm_output_tokens": 50886,
       "llm_input_tokens": 242923,
       "quota_pauses": 147,
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
       "llm_cache_hits": 2,
+      "llm_requests": 180,
       "threads_read_calls": 193,
-      "llm_output_tokens": 50886
+      "threads_publish_calls": 40
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45
     }
   },
   "llm_cache": {
@@ -6195,12 +6195,28 @@
     "fe37235dbaba1c1aa03e55ee72b267ca": {
       "value": "[\n  {\n    \"id\": \"abe3f1c4f0471189\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-30T04:01:10+00:00"
+    },
+    "1482cde08a3e1b284dfc87478922fa23": {
+      "value": "[\n  {\n    \"id\": \"818ef8cf20a7287e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"abe3f1c4f0471189\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T04:31:19+00:00"
+    },
+    "814e515348d368bf5705c0e3c90085aa": {
+      "value": "{\"text\": \"Подразделение чипов XPENG объединилось с Senior Auto и JOYNEXT для внедрения процессоров Turing AI в беспилотный грузовой транспорт и промышленность.\\n\\nПартнеры займутся созданием контроллеров для логистики.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Новость касается автопрома и логистики, а не ИИ-инструментов для работы, учебы или вайбкодинга.\"}",
+      "cached_at": "2026-12-30T04:31:23+00:00"
+    },
+    "dc2af37a1c8809d965d991b522eb355e": {
+      "value": "{\"text\": \"В Евросоюзе официально заработал закон против вырубки лесов для крупных и средних компаний. Документ требует подтверждать, что импортируемые товары не связаны с уничтожением зелёных зон.\\n\\nПервые ограничения уже заставили поставщиков изменить цепочки поставок в пользу экологичности.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T04:31:29+00:00"
+    },
+    "5c1f6e2e51cb4322769581d5cd6ac6a2": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"В Евросоюзе официально вступил в силу закон против вырубки лесов для крупных и средних компаний. Документ требует доказывать, что импортируемые товары не связаны с уничтожением зелёных зон.\\n\\nНовые правила уже заставили ключевых поставщиков пересмотреть логистику и цепочки поставок в пользу экологичности.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T04:31:30+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 827,
-      "estimated_minutes": 827
+      "runs": 828,
+      "estimated_minutes": 828
     }
   }
 }
