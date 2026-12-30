@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "llm_requests": 180,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32
-    },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
       "threads_read_calls": 38,
-      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
       "llm_input_tokens": 201798,
       "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "quota_pauses": 147,
+      "llm_cache_hits": 2
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
       "threads_read_calls": 100,
-      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
       "llm_input_tokens": 305685,
       "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0
     },
     "2026-12-30": {
-      "llm_output_tokens": 11976,
       "threads_read_calls": 131,
+      "llm_output_tokens": 12841,
+      "llm_input_tokens": 81611,
+      "llm_requests": 67,
+      "threads_publish_calls": 8,
       "quota_pauses": 0,
-      "llm_input_tokens": 76199,
-      "llm_requests": 63,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 8
+      "llm_cache_hits": 0
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6
     }
   },
   "llm_cache": {
@@ -6283,12 +6283,28 @@
     "8ec6b715b7dcffa3a6d30d3a250610e7": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Биологи обнаружили у берегов Канады крупнейший глубоководный «детский сад» морских скатов. В охраняемой зоне Тихого океана самки откладывают миллионы яиц прямо на гидротермальных источниках.\\n\\nТеплая вода ускоряет развитие эмбрионов. Уникальный участок получил официальную защиту от промышленного рыболовства.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-30T06:17:35+00:00"
+    },
+    "b803c74e8e1cfabf91c2d0ec4780f9da": {
+      "value": "[\n  {\n    \"id\": \"754be1ef8236fab0\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"bb44088245251303\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Личные размышления автора, слабый новостной повод и отсутствие конкретного практического открытия.\"\n  },\n  {\n    \"id\": \"c9171f597238174b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 55,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальный опыт конкретного разработчика (личный кейс/жалоба), не дотягивает до уровня широкого медиа.\"\n  },\n  {\n    \"id\": \"e6a6b9fc018c135d\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T06:31:29+00:00"
+    },
+    "0d72be53a936e9fa16d8a430ed09a122": {
+      "value": "{\"text\": \"Американская семья из четырех человек за десять лет сэкономила почти 30 тысяч долларов на страховке, топливе и автокредитах.\\n\\nОни отказались от второй машины в пользу электровелосипедов, общественного транспорта и каршеринга для коротких поездок по городу.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T06:31:35+00:00"
+    },
+    "be120718bcd6842bce9faa32b2524a86": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Это ретроспективный анализ и описание долгосрочного личного опыта (итоги 10 лет жизни), а не конкретное свежее точечное событие, что не подходит под требования рубрики.\"}",
+      "cached_at": "2026-12-30T06:31:36+00:00"
+    },
+    "3f30afc34c8d362d173b310a2f69f502": {
+      "value": "{\"text\": \"Астронавт Лука Пармитано готовится занять кресло пилота в новом артемидском полете NASA, запланированном на 2027 год.\\n\\nПодготовка включает сложные тренировки на симуляторах и проверку систем жизнеобеспечения для будущей лунной миссии.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Событие в будущем (2027 год), нет конкретного завершенного результата или пользы для людей прямо сейчас, оценка релевантности и интереса низкая для рубрики хороших новостей.\"}",
+      "cached_at": "2026-12-30T06:31:43+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 835,
-      "estimated_minutes": 835
+      "runs": 836,
+      "estimated_minutes": 836
     }
   }
 }
