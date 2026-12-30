@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "llm_requests": 164
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_requests": 180
+    "2026-12-28": {
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0
     },
     "2026-12-30": {
-      "threads_publish_calls": 26,
-      "threads_read_calls": 176,
-      "llm_output_tokens": 34275,
-      "llm_input_tokens": 169056,
+      "llm_requests": 135,
       "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_requests": 131
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 35647,
+      "threads_read_calls": 176,
+      "llm_input_tokens": 174703,
+      "llm_cache_hits": 0
     },
     "2026-12-26": {
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
+      "llm_requests": 168,
       "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_requests": 168
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0
     },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_requests": 151
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
+    "2026-12-27": {
+      "llm_requests": 164,
       "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4
     },
     "2026-12-24": {
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
+      "llm_requests": 180,
       "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_requests": 180
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50
     },
     "2026-12-29": {
-      "threads_publish_calls": 40,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_input_tokens": 242923,
+      "llm_requests": 180,
       "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "llm_requests": 180
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2
     },
-    "2026-12-28": {
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "llm_requests": 180
+    "2026-12-23": {
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12
     }
   },
   "llm_cache": {
@@ -6555,12 +6555,28 @@
     "7a7989a7694f2025c690ee21c2212cfa": {
       "value": "[\n  {\n    \"id\": \"8f36134049cd95e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1f0d3f1db222ad46\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тема торговли людьми и спасения беженцев связана с негативом и трагедиями, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"d71e70c52b63c4ac\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политическая новость о миротворцах и Ливане, слишком много геополитического контекста.\"\n  },\n  {\n    \"id\": \"67e803a1255598c5\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о перемещенных лицах, кризисах и тяжелых условиях в Газе и Йемене — чистый негатив.\"\n  },\n  {\n    \"id\": \"81862e65c4aced4d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обсуждение слухов об утечке весов модели Google и неопределенные обвинения.\"\n  },\n  {\n    \"id\": \"3c7140fb4a244526\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Судебный иск и инцидент с суицидом — тяжелый негатив, не подходит по правилам.\"\n  },\n  {\n    \"id\": \"8bd66544d5a09398\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Финансовые и рыночные риски стартапов, спекуляции вокруг индустрии чипов.\"\n  },\n  {\n    \"id\": \"e08ceba913cfaf26\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3e4f13456b64ba70\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c30596daae4c2214\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-30T13:01:17+00:00"
+    },
+    "552658e4cd5fcf5a5f42a87be5beab4c": {
+      "value": "[\n  {\n    \"id\": \"8f36134049cd95e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"af66490956ae520d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 79,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d73bc9d013dc452a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b3a1ee2392c3ed01\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"273b9ec5b8ecb702\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"eda73bb6781f0fd1\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это статья с общими бизнес-советами и мифами, а не конкретная научная или технологическая новость.\"\n  },\n  {\n    \"id\": \"2ddb494dc3bff940\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"95cac84911ebd947\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это большая обзорная статья-мнение, а не новость о конкретном практическом прорыве или факте.\"\n  },\n  {\n    \"id\": \"e08ceba913cfaf26\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3e4f13456b64ba70\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 83,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T13:16:15+00:00"
+    },
+    "9862d8c573f2d42e430a24a4ddbfd0e0": {
+      "value": "{\"text\": \"\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 3, \"credibility\": 5, \"interest\": 4, \"usefulness\": 2, \"naturalness\": 5}, \"reject_reason\": \"Личная колонка и опыт пользователя, а не релиз модели, инструмента или практический кейс индустрии\"}",
+      "cached_at": "2026-12-30T13:16:17+00:00"
+    },
+    "323d6662633a1b4cfa4923809425363a": {
+      "value": "{\"text\": \"Астрономы подтвердили точность измерения космических расстояний с помощью древней сверхновой, вспыхнувшей через два миллиарда лет после Большого взрыва.\\n\\nРаньше ученые сомневались, надежно ли эти взрывы звезд работают для ранней Вселенной. Теперь удалось доказать их точность и укрепить всю современную космологию.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Отсутствует конкретный позитивный результат для людей или природы, научное уточнение теории не подходит под критерий хороших новостей рубрики.\"}",
+      "cached_at": "2026-12-30T13:16:21+00:00"
+    },
+    "17134319e466ad9df133c6cae0a67914": {
+      "value": "{\"text\": \"Раньше считалось, что совы всегда были ночными хищниками. Но палеонтологи в Китае нашли остатки древнего филина с признаками дневного зрения.\\n\\nАнализ пыльцы рядом с находкой помог понять, почему птицы сменили режим: они подстроились под дневную активность потенциальной добычи. Это первый случай точного объяснения эволюционного сдвига у двух не связанных видов сов.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Научное исследование без конкретного практического позитивного результата для современного человека или экосистемы (нет спасения, лечения или восстановления природы).\"}",
+      "cached_at": "2026-12-30T13:16:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 862,
-      "estimated_minutes": 862
+      "runs": 863,
+      "estimated_minutes": 863
     }
   }
 }
