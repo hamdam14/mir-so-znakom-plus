@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "threads_publish_calls": 45
-    },
-    "2026-12-30": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 212869,
-      "llm_output_tokens": 47415,
-      "threads_read_calls": 193,
-      "llm_requests": 160,
-      "threads_publish_calls": 34
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "threads_publish_calls": 26
-    },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
       "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
       "threads_publish_calls": 28
     },
     "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
       "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
       "threads_publish_calls": 32
     },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
+    "2026-12-25": {
       "llm_requests": 180,
-      "threads_publish_calls": 44
-    },
-    "2026-12-29": {
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193,
-      "llm_requests": 180,
-      "threads_publish_calls": 40
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45
     },
     "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
       "llm_requests": 164,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
       "threads_publish_calls": 42
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "threads_publish_calls": 14
     },
     "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
       "llm_requests": 180,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
       "threads_publish_calls": 42
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "quota_pauses": 147,
+      "threads_publish_calls": 40
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14
+    },
+    "2026-12-30": {
+      "llm_requests": 168,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 49481,
+      "llm_input_tokens": 223834,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "threads_publish_calls": 34
     }
   },
   "llm_cache": {
@@ -6671,12 +6671,44 @@
     "e5b9247fd26f94d9b9fd5a8a1cc675fc": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Робототехника\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал основан на субъективных расчетах и авторской статье на Хабре, а не на конкретном официальном пресс-релизе или свежем событии. Событие несвежее и носит аналитический/мненевый характер.\"}",
       "cached_at": "2026-12-30T16:01:41+00:00"
+    },
+    "e5a933050a35c29a410c5f78c5ee8c63": {
+      "value": "[\n  {\n    \"id\": \"8f36134049cd95e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9004145d6a9517b1\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ee2dcbc82c03b7d0\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6068501d0878fd11\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка ссылок на блог, а не самостоятельная новость.\"\n  },\n  {\n    \"id\": \"7336ae8b4e22e9c4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a859bb414ca257d9\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9c9480df14115741\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 60,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"теоретическое моделирование\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6d778fd0cb0db9f6\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"107f0bbb4c5d34b7\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока только испытания на мышах\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"441b2791eaf48550\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T16:16:30+00:00"
+    },
+    "b9f678ad7aa4eb1735c8b6b4eda63261": {
+      "value": "{\"text\": \"Мы проанализировали свежие данные по оценке качества контента. Данная публикация представляет собой личное авторское размышление и не содержит конкретных релизов, обновлений или практических инструментов в сфере ИИ.\\n\\nВ соответствии с редакционной политикой рубрики новостей материал отклонен из-за отсутствия фактических технических новинок и преобладания субъективного мнения автора.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 2, \"credibility\": 5, \"interest\": 3, \"usefulness\": 1, \"naturalness\": 5}, \"reject_reason\": \"Личное эссе и рассуждения автора без конкретных новостей об ИИ, релизах или инструментах\"}",
+      "cached_at": "2026-12-30T16:16:32+00:00"
+    },
+    "d3acad5e75762d5bee1d051d54b35d58": {
+      "value": "{\"text\": \"Простой анализ крови помог исправить три четверти врачебных ошибок в диагностике болезни Альцгеймера. Тест точно определяет ключевой маркер патологии и уже получил одобрение регуляторов в США.\\n\\nЭто сокращает путь пациентов к точным результатам и позволяет вовремя начать необходимую терапию.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T16:16:34+00:00"
+    },
+    "d8c814dc5f3d99cd8c4e888c29b3e62e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Простой анализ крови помог исправить три четверти врачебных ошибок при диагностике болезни Альцгеймера. Тест точно определяет ключевой маркер патологии и уже получил одобрение регуляторов в США.\\n\\nНовый метод сокращает путь пациентов к точным результатам и позволяет вовремя начать необходимую терапию на ранней стадии.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T16:16:48+00:00"
+    },
+    "3df2e4865975eff500757f783c9fc4cb": {
+      "value": "{\"text\": \"Завершился трехлетний европейский проект HARMONY, инженеры которого отработали полный цикл возврата редких элементов из отслуживших магнитов.\\n\\nСпециалисты создали три специализированные установки и провели восемь испытаний на пилотных линиях для переработки неодим-железо-боровых сплавов.\\n\\nТехнология уже прошла стадию масштабных пилотных тестов.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T16:16:53+00:00"
+    },
+    "2f74d89231563f1c71ddc2f94e964441": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Завершился трехлетний европейский проект HARMONY, инженеры которого отработали полный цикл возврата редких элементов из отслуживших магнитов.\\n\\nСпециалисты создали три специализированные установки и провели восемь испытаний на пилотных линиях для переработки неодим-железо-боровых сплавов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T16:16:54+00:00"
+    },
+    "7bc4963a041e8505526efde5167bcfa9": {
+      "value": "{\"text\": \"Снижение верхнего давления ниже 120 мм рт. ст. помогает предотвратить больше инфарктов и инсультов. К такому выводу пришли исследователи, оценив пользу для здоровья населения.\\n\\nМасштабный анализ показал, что общая польза от такого целевого показателя значительно перевешивает возможные побочные эффекты лечения.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Это исследование и научная дискуссия о целевых показателях давления, а не конкретное свершившееся позитивное событие или запуск доступного лечения. По правилам рубрики нейтральные исследования без конкретного результата отклоняются.\"}",
+      "cached_at": "2026-12-30T16:17:04+00:00"
+    },
+    "050472e7a98c257f62688032621e996f": {
+      "value": "{\"text\": \"Обычные листья клубники содержат больше защитных антиоксидантов, чем сами ягоды, и могут помогать при болезни Паркинсона.\\n\\nУчёные выяснили, что экстракт из клубничных листьев улучшил координаку движений и защитил нервные клетки у лабораторных мышей.\\n\\nСейчас это ранние лабораторные тесты на животных.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T16:17:08+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 874,
-      "estimated_minutes": 874
+      "runs": 875,
+      "estimated_minutes": 875
     }
   }
 }
