@@ -6899,6 +6899,36 @@
       "event_date": "2026-12-30",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "779a834162cff4ee",
+      "idempotency_key": "169437d991ef55bf0e8a41a9",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nВ китайском угольном разрезе начали работать 300 тяжелых самосвалов без водителей и со сменными батареями. Роботизированная станция меняет аккумулятор всего за шесть минут.\n\nМашины рассчитаны на круглосуточную работу при экстремальных морозах до минус сорока градусов.\n\nИсточник: https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work",
+      "source_url": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
+      "source_name": "Electrek (EV & Clean Energy)",
+      "source_item_id": "75cf6cd4ef8abcd5",
+      "title": "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
+      "quality_score": 90.0,
+      "significance_score": 76.1,
+      "interest_score": 81.9,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-30T02:01:15+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "c82106725e567127f53caeca47b1b9cc",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Робототехника",
+      "event_date": "2026-12-30",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

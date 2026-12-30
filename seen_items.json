@@ -92214,6 +92214,52 @@
       "published_at": "2026-12-30T01:20:02+00:00",
       "fetched_at": "2026-12-30T01:31:02+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "75cf6cd4ef8abcd5": {
+      "id": "75cf6cd4ef8abcd5",
+      "source_id": "electrek_ev",
+      "title": "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
+      "canonical_url": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work",
+      "content_hash": "c82106725e567127f53caeca47b1b9cc",
+      "simhash": 5787082731619877672,
+      "tokens": [
+        "300",
+        "xcmg",
+        "autonom",
+        "battery",
+        "swappin",
+        "haul",
+        "trucks",
+        "get",
+        "work",
+        "driverl",
+        "electri",
+        "current",
+        "hard",
+        "china",
+        "yimin",
+        "open",
+        "pit",
+        "mine",
+        "automat",
+        "swaps",
+        "take",
+        "less",
+        "six",
+        "minutes",
+        "machine",
+        "built",
+        "keep",
+        "working",
+        "round",
+        "clock",
+        "tempera",
+        "low"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-30T01:47:41+00:00",
+      "fetched_at": "2026-12-30T02:01:09+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -94685,7 +94731,8 @@
     "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns": "b17610bb15b62e51",
     "https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge": "a3da9eb83c3cb73c",
     "https://simonwillison.net/2026/Dec/30/amos-wenger": "6aea4c605a613610",
-    "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html": "10244cb4b01da071"
+    "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html": "10244cb4b01da071",
+    "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work": "75cf6cd4ef8abcd5"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -97157,6 +97204,7 @@
     "c565bef5e71f3b696f560307eca6fd0f": "b17610bb15b62e51",
     "249722418f94623ed0d71b876c66ea5e": "a3da9eb83c3cb73c",
     "36ff63c91af05eeb1f3d819133b3036e": "6aea4c605a613610",
-    "88b863bb667a831971594d3471fa1fd9": "10244cb4b01da071"
+    "88b863bb667a831971594d3471fa1fd9": "10244cb4b01da071",
+    "c82106725e567127f53caeca47b1b9cc": "75cf6cd4ef8abcd5"
   }
 }
