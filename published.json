@@ -3904,6 +3904,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "f41b739eca844d19",
+      "idempotency_key": "857465e8830d6b5e1b399ad7",
+      "media_id": "18041279762885828",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhlHVHUFQ2m",
+      "rubric": "ai_news",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "text": "🤖 Новости ИИ\n\nDropbox автоматизировал запуск продуктов с помощью ИИ-платформы на базе AWS Quick. Вместо сорокачасовой ручной сборки документов из двадцати систем теперь работает конвейер, который сам объединяет релизные заметки, FAQ и инструкции.\n\nПлатформу полностью контролируют нетехнические команды без привлечения разработчиков.\n\nИсточник: https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source_name": "AWS Machine Learning Blog",
+      "published_at": "2026-12-30T16:46:50+00:00",
+      "published_local_hour": 19,
+      "format_name": "release_brief",
+      "content_hash": "064429486494fa7133ee0381f78aa800",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4787,6 +4807,12 @@
       "media_id": "18129182702286569",
       "published_at": "2026-12-30T16:01:49+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "857465e8830d6b5e1b399ad7": {
+      "media_id": "18041279762885828",
+      "published_at": "2026-12-30T16:46:50+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
