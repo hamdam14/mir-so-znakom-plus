@@ -1,93 +1,93 @@
 {
   "daily": {
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466
+    },
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
       "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
       "llm_requests": 81,
-      "quota_pauses": 0
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "quota_pauses": 74
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
       "quota_pauses": 0
     },
     "2026-12-30": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 15974,
-      "threads_read_calls": 0,
-      "llm_output_tokens": 2643,
+      "llm_output_tokens": 4116,
       "llm_cache_hits": 0,
-      "llm_requests": 11,
-      "threads_publish_calls": 0
+      "threads_publish_calls": 0,
+      "quota_pauses": 0,
+      "threads_read_calls": 0,
+      "llm_input_tokens": 24204,
+      "llm_requests": 17
     },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
+    "2026-12-29": {
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
       "llm_requests": 180,
-      "quota_pauses": 56
+      "threads_read_calls": 193,
+      "llm_input_tokens": 242923,
+      "quota_pauses": 147
     },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "quota_pauses": 466
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74
     },
     "2026-12-26": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
       "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
       "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
       "quota_pauses": 27
     },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
       "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
       "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
       "quota_pauses": 33
     },
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
       "llm_requests": 180,
-      "quota_pauses": 147
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56
     },
     "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
       "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
       "llm_requests": 180,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
       "quota_pauses": 129
     }
   },
@@ -6075,12 +6075,36 @@
     "16a259698b5e72ee6babec4fd2ec6ac3": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Первоисточник — обзор чужой книги и рассуждения о менеджменте, а не реальное свежее событие, запуск или подтвержденный рыночный кейс для рубрики business_idea.\"}",
       "cached_at": "2026-12-30T00:01:39+00:00"
+    },
+    "c84b3fe12f316599242b65f6b6d895dc": {
+      "value": "[\n  {\n    \"id\": \"4c7c5ee207ffc294\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2048e02733c4d8b0\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ab86d9ac3495096a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка старых материалов/хитов редакции, а не конкретная новая технологическая новость.\"\n  },\n  {\n    \"id\": \"3010ebe7d2e0ad7a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал с акцентом на околоинсайдерские драмы и критику, что не соответствует позитивной повестке медиа.\"\n  },\n  {\n    \"id\": \"c816218489899a9f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это старый образовательный репозиторий на GitHub, а не новостное событие.\"\n  }\n]",
+      "cached_at": "2026-12-30T00:16:07+00:00"
+    },
+    "f757ccee4088239b16ebaeca25583c8d": {
+      "value": "{\"text\": \"Датский математик потратил 20 лет, чтобы наконец посчитать точное число возможных комбинаций из шести стандартных деталей Lego 2x4. Оказалось, из них можно собрать ровно 915 103 765 уникальных трехмерных фигур.\\n\\nДолгое время задача считалась неразрешимой из-за астрономического числа вариантов соединения. Ученый создал специальный алгоритм, который перебрал все рабочие схемы сборки.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T00:16:09+00:00"
+    },
+    "4699d39a2032d96025bb46f976076494": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"Датский математик потратил 20 лет, чтобы вычислить точное число комбинаций из шести стандартных деталей Lego 2x4. Оказалось, из них можно собрать ровно 915 103 765 уникальных трехмерных фигур.\\n\\nДолгое время задача считалась неразрешимой из-за астрономического числа вариантов. Ученый создал специальный алгоритм, который перебрал и проверил все возможные схемы сборки.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T00:16:11+00:00"
+    },
+    "07940b5ba145636af83c339d58cd648c": {
+      "value": "{\"text\": \"Создатель QR-кода Масахиро Хара признался, что идею паттерна подсмотрел в игре го, когда играл с отцом в детстве.\\n\\nЧерно-белые камни на доске подсказали инженеру, как зашифровать максимум данных за секунду. Сегодня эта разработка помогает миллионам людей по всему миру.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 7, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нет нового измеримого результата, улучшения качества жизни или спасения. Это исторический факт со старой историей разработки, под критерии хороших новостей рубрики не подходит.\"}",
+      "cached_at": "2026-12-30T00:16:13+00:00"
+    },
+    "f221cda09963119075cc78d3e58df67e": {
+      "value": "{\"title\": \"Аналоговые механики в цифровых продуктах\", \"text\": \"Создатель QR-кода нашел паттерн для кодирования данных, вдохновившись настольной игрой го. Необычный перенос традиционных логических систем в прикладные интерфейсы может упростить навигацию в сложных приложениях.\\n\\nЗапустите студию UX-дизайна для логистических компаний, которая переносит принципы настольных игр на интерфейсы терминалов. Доход от проектной разработки.\\n\\nГлавный риск заключается в том, что клиенты могут предпочесть стандартные решения.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T00:16:15+00:00"
+    },
+    "18c1cbf91ac227065107a9678ed5c9d0": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"unknown\",\n  \"medical_safe\": true,\n  \"grammar_ok\": false,\n  \"topic_tag\": \"Малый бизнес\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 3,\n    \"credibility\": 5,\n    \"interest\": 4,\n    \"usefulness\": 3,\n    \"naturalness\": 4,\n    \"grammar\": 6\n  },\n  \"reject_reason\": \"Материал основан на обсуждении исторических фактов создания QR-кода и игры го, а не на реальном свежем бизнес-событии или подтвержденном рыночном спросе. Бизнес-идея построена на умозаключении без конкретного продукта и валидации.\"\n}",
+      "cached_at": "2026-12-30T00:16:17+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 810,
-      "estimated_minutes": 810
+      "runs": 811,
+      "estimated_minutes": 811
     }
   }
 }

@@ -6869,6 +6869,36 @@
       "event_date": "2026-12-29",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "b89d74da485e95e7",
+      "idempotency_key": "6e53bb6412fa9a8257d129b2",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nДатский математик потратил 20 лет, чтобы вычислить точное число комбинаций из шести стандартных деталей Lego 2x4. Оказалось, из них можно собрать ровно 915 103 765 уникальных трехмерных фигур.\n\nДолгое время задача считалась неразрешимой из-за астрономического числа вариантов. Ученый создал специальный алгоритм, который перебрал и проверил все возможные схемы сборки.\n\nИсточник: https://newatlas.com/science/lego-combinations-mathematics",
+      "source_url": "https://newatlas.com/science/lego-combinations-mathematics/",
+      "source_name": "New Atlas",
+      "source_item_id": "4c7c5ee207ffc294",
+      "title": "Mathematician solves 20-year Lego mystery with a staggering answer",
+      "quality_score": 90.0,
+      "significance_score": 71.2,
+      "interest_score": 85.4,
+      "format_name": "fact_story",
+      "created_at": "2026-12-30T00:16:11+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "f5d36ee9e67cc2e6ff730af1c9c6342f",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Наука",
+      "event_date": "2026-12-30",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }
