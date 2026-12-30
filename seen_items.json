@@ -101804,6 +101804,41 @@
       "published_at": "2026-12-30T13:04:11+00:00",
       "fetched_at": "2026-12-30T18:01:10+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "f40276bb62e821a8": {
+      "id": "f40276bb62e821a8",
+      "source_id": "bbc_science_env",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "canonical_url": "https://bbc.co.uk/news/articles/cm2kkvd35dldo?at_campaign=rss&at_medium=RSS",
+      "content_hash": "1d16451150226a815219fed196020f7a",
+      "simhash": 10540400721307245217,
+      "tokens": [
+        "califor",
+        "reels",
+        "another",
+        "winter",
+        "storm",
+        "year",
+        "parade",
+        "faces",
+        "uncerta",
+        "much",
+        "souther",
+        "flood",
+        "watch",
+        "storms",
+        "expecte",
+        "dump",
+        "excessi",
+        "rain",
+        "bring",
+        "powerfu",
+        "winds"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-30T18:09:22+00:00",
+      "fetched_at": "2026-12-30T18:16:11+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -104515,7 +104550,8 @@
     "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training": "3a336d2fc74c8710",
     "https://jonathanlhuang.com/llms": "75eaf8df788fdb3e",
     "https://electrek.co/2026/12/30/are-evs-really-ready-for-prime-time-this-delivery-fleet-is-putting-that-to-the-test": "4085bf1a1a9138b8",
-    "https://electrek.co/2026/12/30/reefer-madness-aussie-double-reefer-road-train-gets-going-with-electric-power": "af66490956ae520d"
+    "https://electrek.co/2026/12/30/reefer-madness-aussie-double-reefer-road-train-gets-going-with-electric-power": "af66490956ae520d",
+    "https://bbc.co.uk/news/articles/cm2kkvd35dldo?at_campaign=rss&at_medium=RSS": "f40276bb62e821a8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -107227,6 +107263,7 @@
     "c869869ad58ddbfcfc0975192b706b67": "3a336d2fc74c8710",
     "01a09aca880bb13b78e2cfc8ef0b61f1": "75eaf8df788fdb3e",
     "43a5968e5ab8946f57dfa6770c9fe124": "4085bf1a1a9138b8",
-    "2ccf302e2c4de29eda6e0a815c738b43": "af66490956ae520d"
+    "2ccf302e2c4de29eda6e0a815c738b43": "af66490956ae520d",
+    "1d16451150226a815219fed196020f7a": "f40276bb62e821a8"
   }
 }

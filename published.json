@@ -3944,6 +3944,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "f2a8a5fffe384933",
+      "idempotency_key": "68470990c2c44129ebb497f6",
+      "media_id": "17962121499318696",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhlRlXyG3WI",
+      "rubric": "good_news",
+      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+      "text": "🌍 Хорошие новости\n\nВ дикую природу Саудовской Аравии впервые с девяностых годов вернули редких аравийских каракалов. Двух хищников выпустили в заповедник в рамках масштабной программы по восстановлению экосистем.\n\nЭто первые возвращенные крупные хищники из 23 запланированных к расселению видов.\n\nИсточник: https://goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve",
+      "source_url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-30T18:16:24+00:00",
+      "published_local_hour": 21,
+      "format_name": "fact_story",
+      "content_hash": "8f11e0f0c6158ec6020eabc081051529",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4838,6 +4858,12 @@
     "7b2a59bb29530c25d9b11b03": {
       "media_id": "18357005629282284",
       "published_at": "2026-12-30T17:31:27+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "68470990c2c44129ebb497f6": {
+      "media_id": "17962121499318696",
+      "published_at": "2026-12-30T18:16:24+00:00",
       "rubric": "good_news",
       "dry_run": false
     }
