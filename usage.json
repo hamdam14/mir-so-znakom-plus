@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-30": {
-      "llm_output_tokens": 39087,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 183977,
-      "threads_read_calls": 182,
-      "llm_requests": 141
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_requests": 180
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
       "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "llm_requests": 164
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "quota_pauses": 129
     },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
+    "2026-12-30": {
+      "llm_output_tokens": 40617,
+      "llm_requests": 146,
       "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_requests": 81
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_requests": 151
+      "llm_input_tokens": 191492,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 182,
+      "quota_pauses": 0
     },
     "2026-12-28": {
       "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
+      "llm_requests": 180,
       "threads_publish_calls": 44,
       "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
       "threads_read_calls": 206,
-      "llm_requests": 180
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193,
-      "llm_requests": 180
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_requests": 259
+      "quota_pauses": 74
     },
     "2026-12-26": {
       "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
+      "llm_requests": 168,
       "threads_publish_calls": 32,
       "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "llm_requests": 168
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
-      "quota_pauses": 129,
+      "threads_read_calls": 239,
+      "quota_pauses": 27
+    },
+    "2026-12-29": {
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193,
+      "quota_pauses": 147
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "quota_pauses": 466
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "quota_pauses": 33
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
       "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_requests": 180
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "quota_pauses": 56
     }
   },
   "llm_cache": {
@@ -6595,12 +6595,32 @@
     "801e672e4c3fcd4d60e51e2a6af97720": {
       "value": "[\n  {\n    \"id\": \"c3326bf8e70e2e9a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4085bf1a1a9138b8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"af66490956ae520d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b3a1ee2392c3ed01\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"36307e73b8505ec4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальное обсуждение на форуме, не тянет на полноценную новость\"\n  },\n  {\n    \"id\": \"460a8850beb963bb\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие рассуждения о лидерстве и планировании, нет конкретного события\"\n  },\n  {\n    \"id\": \"66755e0e962d1138\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 25,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Колумнистика и философия технологий без инфоповода\"\n  },\n  {\n    \"id\": \"fdbf63475927bcf2\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкое научное исследование почвенных микроорганизмов\"\n  },\n  {\n    \"id\": \"c30596daae4c2214\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-30T14:01:25+00:00"
+    },
+    "0373750861c9d8c86044ba29e95e07ac": {
+      "value": "[\n  {\n    \"id\": \"32330c4eb4c175be\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c3326bf8e70e2e9a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Завершен практический проект по переработке, результаты опубликованы в отчете.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dd6ab6a8b06941ac\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 60,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективные предсказания и аналитический обзор тенденций, а не конкретное завершенное событие или открытие.\"\n  },\n  {\n    \"id\": \"f3cfd5069c2fa473\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d4b591967cbab10b\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком короткий заголовок без конкретики и выводов, академический спор на ранней стадии.\"\n  },\n  {\n    \"id\": \"c30596daae4c2214\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"37b890ddbdbaea39\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 68,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"fc2ef9ee4abe7774\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это трейлер художественного сериала (развлекательный контент), не подходит под науку и технологии.\"\n  }\n]",
+      "cached_at": "2026-12-30T14:16:21+00:00"
+    },
+    "bd3f1f4c8edeca28b389e0697ba226bb": {
+      "value": "{\n  \"text\": \"Тимлид AGIMA провел эксперимент: сравнил код на PHP, написанный разработчиками и ИИ-агентами. Оказалось, что качество и типичные ошибки, вроде проблем с безопасностью IDOR, идентичны. Различить автора по стилю написания невозможно.\\n\\nРезультаты показывают, что при проверке кода не имеет значения, кто его написал. Ответственность за архитектурные просчеты и баги всегда лежит на том, кто принимает пул-реквест. Тесты из статьи доступны для изучения прямо сейчас.\",\n  \"format\": \"release_brief\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 9,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-30T14:17:22+00:00"
+    },
+    "3e287f30ff8db5c5b614071fae6d20e6": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является интерактивной статьей-загадкой и разбором примеров с Хабра (Q&A/тест для читателей), а не конкретным свежим релизом технологии, запуском продукта или измеримым научным/индустриальным прорывом. Событие формата «тимлид опубликовал тест» не подходит под строгие критерии новостной ленты.\"}",
+      "cached_at": "2026-12-30T14:17:36+00:00"
+    },
+    "a1b64c70ef93d61afc030dce4409a3b1": {
+      "value": "{\"text\": \"Вырубка лесов в Амазонии и саваннах Серраду в Бразилии сократилась до ректого минимума за всю историю наблюдений.\\n\\nЗа год потери леса уменьшились на 42 процента, составив 1288 квадратных миль. Это рекордно низкий показатель с момента запуска спутникового мониторинга.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T14:17:42+00:00"
+    },
+    "f81b8436c8d6fa14fa13b1fb5d69e944": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Экология\", \"corrected_text\": \"Вырубка лесов в Амазонии и саваннах Серраду в Бразилии сократилась до рекордного минимума за всю историю наблюдений. За год потери леса уменьшились на 42 процента, составив 1288 квадратных миль.\\n\\nЭто самый низкий показатель с момента запуска спутникового мониторинга.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T14:17:51+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 866,
-      "estimated_minutes": 866
+      "runs": 867,
+      "estimated_minutes": 867
     }
   }
 }
