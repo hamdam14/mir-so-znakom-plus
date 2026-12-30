@@ -3764,6 +3764,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "c865d60e711c8ea8",
+      "idempotency_key": "243a42ba96d108c79de68063",
+      "media_id": "18445337503146210",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhkY8TBlQoS",
+      "rubric": "ai_news",
+      "title": "Open-source проект myccarl/ai-shortVideo-pipeline: Open-source AI short-video factory: one idea in, a finished film out. Arrange characters, places and props on a canvas, ",
+      "text": "🤖 Новости ИИ\n\nНа GitHub вышел проект ai-shortVideo-pipeline для генерации коротких роликов по одной идее. Инструмент позволяет настраивать персонажей и реквизит на холсте, переснимать сцены покадрово и превращать фото товаров в рекламные видео.\n\nПроект доступен под лицензией MIT для самостоятельного развертывания.\n\nИсточник: https://github.com/myccarl/ai-shortVideo-pipeline",
+      "source_url": "https://github.com/myccarl/ai-shortVideo-pipeline",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-30T10:01:30+00:00",
+      "published_local_hour": 13,
+      "format_name": "workflow_change",
+      "content_hash": "ae28284ed0aa91791237470bf63770e4",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4605,6 +4625,12 @@
       "media_id": "18225372160357098",
       "published_at": "2026-12-30T08:31:29+00:00",
       "rubric": "business_idea",
+      "dry_run": false
+    },
+    "243a42ba96d108c79de68063": {
+      "media_id": "18445337503146210",
+      "published_at": "2026-12-30T10:01:30+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
