@@ -1,94 +1,94 @@
 {
   "daily": {
     "2026-12-22": {
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
       "threads_read_calls": 85,
       "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
       "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
       "llm_requests": 81,
-      "quota_pauses": 0
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "quota_pauses": 129
-    },
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "quota_pauses": 27
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "quota_pauses": 147
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "quota_pauses": 466
-    },
-    "2026-12-30": {
-      "threads_read_calls": 127,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 6,
-      "llm_input_tokens": 66541,
-      "llm_output_tokens": 10175,
-      "llm_requests": 55,
-      "quota_pauses": 0
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "quota_pauses": 74
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "quota_pauses": 56
+      "llm_output_tokens": 25930
     },
     "2026-12-21": {
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
       "threads_read_calls": 38,
       "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
       "llm_requests": 151,
-      "quota_pauses": 33
+      "llm_output_tokens": 38160
     },
     "2026-12-27": {
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
       "threads_read_calls": 287,
       "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
       "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
       "llm_requests": 164,
-      "quota_pauses": 0
+      "llm_output_tokens": 32989
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 40,
+      "quota_pauses": 147,
+      "threads_read_calls": 193,
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "llm_output_tokens": 50886
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 44,
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924
+    },
+    "2026-12-30": {
+      "threads_publish_calls": 6,
+      "quota_pauses": 0,
+      "threads_read_calls": 127,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 71270,
+      "llm_requests": 59,
+      "llm_output_tokens": 10860
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054
     }
   },
   "llm_cache": {
@@ -6251,12 +6251,28 @@
     "e46e0f09d75baf2d8349816ff0b09a64": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал основан на личном опыте и эксперименте разработчика, а не на крупном релизе, официальном обновлении или подтвержденном институциональном открытии. Согласно правилам, личный опыт и частные кейсы без масштабного новостного повода не подлежат публикации.\"}",
       "cached_at": "2026-12-30T05:31:41+00:00"
+    },
+    "411b0488a4ec53b72aa1938a7dbdff8a": {
+      "value": "[\n  {\n    \"id\": \"ad9c8a434aa0d023\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Цель по сохранению 30% океанов пока не выполнена полностью, хотя есть прогресс.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f4a156915902217d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект подан на согласование в FCC, реализация впереди.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T05:46:10+00:00"
+    },
+    "5d48b31e7d62fb00f6ca8e25e10183f7": {
+      "value": "{\"text\": \"Цель защитить 30 процентов океанов к 2030 году пока не выполнена, но за прошлый год мир сделал важный шаг вперед.\\n\\nК концу 2025 года под защитой государства оказалось 9,9 процента морских экосистем.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Новость о том, что цель НЕ выполнена и находится не по графику. Это не хорошая новость с конкретным позитивным результатом, а констатация отставания от плана.\"}",
+      "cached_at": "2026-12-30T05:46:21+00:00"
+    },
+    "df76c4c3b91583e030281a27e5bd7582": {
+      "value": "{\"text\": \"SpaceX подала заявку на создание спутниковой сети Lunarlink из 605 аппаратов для связи между Землей и Луной.\\n\\nПроект обеспечит интернетом лунные миссии и космические аппараты на трассе перелета. Сейчас концепция находится на рассмотрении Федеральной комиссии по связи США.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T05:46:28+00:00"
+    },
+    "5802ba8767fc548a39e0b7dbb47d4b0c": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"SpaceX подала заявку в Федеральную комиссию по связи США на создание группировки Lunarlink из 605 спутников.\\n\\nСистема обеспечит стабильную связь между Землей, Луной и космическими аппаратами на трассе перелета. Проект находится на стадии рассмотрения профильным ведомством.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T05:46:28+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 832,
-      "estimated_minutes": 832
+      "runs": 833,
+      "estimated_minutes": 833
     }
   }
 }
