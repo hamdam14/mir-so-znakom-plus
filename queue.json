@@ -7019,6 +7019,36 @@
       "event_date": "2026-12-30",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "452c95276b7c9add",
+      "idempotency_key": "2ffc2ce895c51ddbad465f05",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nПопулярные электрические ловушки для комаров в реальных условиях уничтожают в среднем всего по 2,5 насекомого за ночь. Биологи проверили приборы на открытом воздухе и выяснили, что свет и углекислый газ привлекают кого угодно — от мошек до полезных бабочек, но не комаров.\n\nЗа девять ночей тестов три ловушки поймали 68 насекомых, из которых кровососущими оказались лишь 22 экземпляра.\n\nИсточник: https://nplus1.ru/news/2026/12/30/electrical-bug-zappers",
+      "source_url": "https://nplus1.ru/news/2026/12/30/electrical-bug-zappers",
+      "source_name": "N+1 (Наука и технологии)",
+      "source_item_id": "aacd6c094de06fcf",
+      "title": "Противомоскитные лампы убили всего по 2,5 кровососущих комара за ночь",
+      "quality_score": 91.7,
+      "significance_score": 64.2,
+      "interest_score": 72.8,
+      "format_name": "problem_solution",
+      "created_at": "2026-12-30T05:01:23+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "90c29662f703211a7418f7b3ca9c2da0",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Технологии",
+      "event_date": "2026-12-30",
+      "editorial_score": 9.17,
+      "editorial_notes": ""
     }
   ]
 }

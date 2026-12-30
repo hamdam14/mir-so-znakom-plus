@@ -92700,6 +92700,27 @@
       "published_at": "2026-12-30T04:28:04+00:00",
       "fetched_at": "2026-12-30T04:46:15+00:00",
       "status": "rejected:Это внутренний отчет редакции о собственном росте и планах, не представляющий интереса для широкой аудитории."
+    },
+    "aacd6c094de06fcf": {
+      "id": "aacd6c094de06fcf",
+      "source_id": "nplus1",
+      "title": "Противомоскитные лампы убили всего по 2,5 кровососущих комара за ночь",
+      "canonical_url": "https://nplus1.ru/news/2026/12/30/electrical-bug-zappers",
+      "content_hash": "90c29662f703211a7418f7b3ca9c2da0",
+      "simhash": 3748258228158385144,
+      "tokens": [
+        "противо",
+        "лампы",
+        "убили",
+        "всего",
+        "кровосо",
+        "комара",
+        "ночь"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-30T04:50:00+00:00",
+      "fetched_at": "2026-12-30T05:01:11+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -95183,7 +95204,8 @@
     "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html": "60f26b04140087fe",
     "https://cleantechnica.com/2026/12/29/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpengs-turing-ai-chip": "abe3f1c4f0471189",
     "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally": "818ef8cf20a7287e",
-    "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication": "4609468a06ed917b"
+    "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication": "4609468a06ed917b",
+    "https://nplus1.ru/news/2026/12/30/electrical-bug-zappers": "aacd6c094de06fcf"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -97667,6 +97689,7 @@
     "fdcd616c7df25f8ed7d99846711bd8b0": "60f26b04140087fe",
     "28040e6514dd167688933bb3eab5df12": "abe3f1c4f0471189",
     "431cc42a5eef77f4e2d518b83b901856": "818ef8cf20a7287e",
-    "83d65906e192e2f4b32d235836091b90": "4609468a06ed917b"
+    "83d65906e192e2f4b32d235836091b90": "4609468a06ed917b",
+    "90c29662f703211a7418f7b3ca9c2da0": "aacd6c094de06fcf"
   }
 }

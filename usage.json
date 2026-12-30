@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177
-    },
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38
-    },
     "2026-12-28": {
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
       "llm_output_tokens": 51924,
-      "threads_read_calls": 206
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "llm_requests": 180
     },
     "2026-12-30": {
-      "llm_cache_hits": 0,
-      "llm_requests": 46,
-      "quota_pauses": 0,
-      "llm_input_tokens": 55986,
+      "llm_output_tokens": 9260,
+      "threads_read_calls": 123,
       "threads_publish_calls": 4,
-      "llm_output_tokens": 8759,
-      "threads_read_calls": 123
+      "llm_input_tokens": 59230,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_requests": 49
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_requests": 259
+    },
+    "2026-12-29": {
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "quota_pauses": 147,
+      "llm_requests": 180
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_requests": 81
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_requests": 151
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_requests": 164
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_requests": 180
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_requests": 180
     },
     "2026-12-26": {
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
       "llm_output_tokens": 32054,
-      "threads_read_calls": 239
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_requests": 168
     }
   },
   "llm_cache": {
@@ -6215,12 +6215,24 @@
     "c5cb3aafc843c7a839ea6c4792b2fadd": {
       "value": "[\n  {\n    \"id\": \"4609468a06ed917b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это внутренний отчет редакции о собственном росте и планах, не представляющий интереса для широкой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-30T04:47:00+00:00"
+    },
+    "a45d38330d575b9873179233e27447fc": {
+      "value": "[\n  {\n    \"id\": \"aacd6c094de06fcf\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Исследование эффективности популярных бытовых устройств\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T05:01:18+00:00"
+    },
+    "44348714114c63a13cec31cf17a84ef6": {
+      "value": "{\"text\": \"Популярные электрические ловушки для комаров в реальных условиях уничтожают в среднем всего по 2,5 насекомого за ночь. \\n\\nБиологи проверили приборы на открытом воздухе и выяснили, что ультрафиолет и углекислый газ привлекают кого угодно — от безобидных мошек до полезных бабочек, но только не тех комаров, которые кусают людей.\\n\\nЗа девять ночей тестов три ловушки поймали 68 насекомых, из которых кровососущими оказались лишь 22.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T05:01:22+00:00"
+    },
+    "f2312e8a31c9ee035e50f5eb791c44ee": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"Популярные электрические ловушки для комаров в реальных условиях уничтожают в среднем всего по 2,5 насекомого за ночь. Биологи проверили приборы на открытом воздухе и выяснили, что свет и углекислый газ привлекают кого угодно — от мошек до полезных бабочек, но не комаров.\\n\\nЗа девять ночей тестов три ловушки поймали 68 насекомых, из которых кровососущими оказались лишь 22 экземпляра.\", \"scores\": {\"relevance\": 9, \"credibility\": 10, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T05:01:23+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 829,
-      "estimated_minutes": 829
+      "runs": 830,
+      "estimated_minutes": 830
     }
   }
 }
