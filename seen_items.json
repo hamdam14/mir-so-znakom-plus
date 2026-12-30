@@ -102934,6 +102934,79 @@
       "published_at": "2026-12-30T20:12:23+00:00",
       "fetched_at": "2026-12-30T21:31:09+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "e5988111ad7ff66b": {
+      "id": "e5988111ad7ff66b",
+      "source_id": "bbc_science_env",
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "canonical_url": "https://bbc.co.uk/news/videos/c8wyy7er7zxdo?at_campaign=rss&at_medium=RSS",
+      "content_hash": "9ce5a59e8597308e060c1603b79c48df",
+      "simhash": 13271972620470631023,
+      "tokens": [
+        "powerfu",
+        "storm",
+        "pummels",
+        "califor",
+        "floodin",
+        "streets",
+        "submerg",
+        "vehicle",
+        "forecas",
+        "warn",
+        "heavy",
+        "rain",
+        "strong",
+        "winds",
+        "mountai",
+        "snow",
+        "continu",
+        "year",
+        "disrupt",
+        "travel",
+        "celebra"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-30T21:31:57+00:00",
+      "fetched_at": "2026-12-30T21:46:11+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "ad22af7b74833049": {
+      "id": "ad22af7b74833049",
+      "source_id": "robot_report",
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "canonical_url": "https://therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai",
+      "content_hash": "4e45f9fa6c6f5557ac08cc94635ce12a",
+      "simhash": 9374781321386053675,
+      "tokens": [
+        "demos",
+        "don",
+        "ship",
+        "inside",
+        "anyware",
+        "robotic",
+        "deploym",
+        "engine",
+        "physica",
+        "pairs",
+        "foundat",
+        "models",
+        "instinc",
+        "memory",
+        "pixmo",
+        "robots",
+        "turn",
+        "reliabl",
+        "industr",
+        "labor",
+        "post",
+        "appeare",
+        "robot",
+        "repo"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-30T21:19:04+00:00",
+      "fetched_at": "2026-12-30T21:46:11+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -105674,7 +105747,9 @@
     "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly": "204cd1671ec5d4b2",
     "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse": "eaabb1bbab960fb9",
     "https://github.com/tickernelz/opencode-mem": "407adafd667616a0",
-    "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html": "638d320990789ed3"
+    "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html": "638d320990789ed3",
+    "https://bbc.co.uk/news/videos/c8wyy7er7zxdo?at_campaign=rss&at_medium=RSS": "e5988111ad7ff66b",
+    "https://therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai": "ad22af7b74833049"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -108415,6 +108490,8 @@
     "da5b8fd3d40665539405361e988fa89b": "204cd1671ec5d4b2",
     "d941affec4ddd89a0629d835bae4baad": "eaabb1bbab960fb9",
     "9810a51248ab063de45ee2f5f3d4e860": "407adafd667616a0",
-    "0556f41876411a5c88cad9592b17d2da": "638d320990789ed3"
+    "0556f41876411a5c88cad9592b17d2da": "638d320990789ed3",
+    "9ce5a59e8597308e060c1603b79c48df": "e5988111ad7ff66b",
+    "4e45f9fa6c6f5557ac08cc94635ce12a": "ad22af7b74833049"
   }
 }
