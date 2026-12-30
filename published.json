@@ -3844,6 +3844,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "7159265c8a653c0b",
+      "idempotency_key": "3d2f31948573a298201d4036",
+      "media_id": "17924011803550291",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhk33ctFpkm",
+      "rubric": "innovations",
+      "title": "Astronauts successfully replace cooling pump on ISS: NASA",
+      "text": "🚀 Инновации\n\nАстронавты NASA успешно заменили вышедший из строя насос системы охлаждения МКС прямо в открытом космосе. Новый агрегат установили на ферменной конструкции станции за шестичасовой выход.\n\nПродолжительность ремонта в безвоздушном пространстве составила 6 часов и 15 минут.\n\nИсточник: https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+      "source_url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+      "source_name": "Phys.org — Space",
+      "published_at": "2026-12-30T14:31:40+00:00",
+      "published_local_hour": 17,
+      "format_name": "how_it_works",
+      "content_hash": "acf5222f9cd15a7e9f7630fe5fce5900",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4709,6 +4729,12 @@
       "media_id": "18026494637953658",
       "published_at": "2026-12-30T13:46:47+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "3d2f31948573a298201d4036": {
+      "media_id": "17924011803550291",
+      "published_at": "2026-12-30T14:31:40+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
