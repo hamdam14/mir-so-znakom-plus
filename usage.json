@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-29": {
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "threads_read_calls": 193,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40
-    },
     "2026-12-23": {
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
       "quota_pauses": 466,
       "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26
-    },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42
-    },
-    "2026-12-30": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 117748,
-      "llm_output_tokens": 21168,
-      "llm_requests": 96,
-      "threads_read_calls": 156,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 18
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12
     },
     "2026-12-26": {
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
       "quota_pauses": 27,
       "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2
     },
     "2026-12-27": {
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
       "quota_pauses": 0,
       "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4
+    },
+    "2026-12-30": {
+      "llm_requests": 99,
+      "llm_output_tokens": 22196,
+      "threads_read_calls": 156,
+      "quota_pauses": 0,
+      "llm_input_tokens": 122657,
+      "threads_publish_calls": 18,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -6415,12 +6415,24 @@
     "f6bb1bbef6047173ca7cd9fd2401c552": {
       "value": "[\n  {\n    \"id\": \"3e4f13456b64ba70\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"addc7385675d87c6\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-30T10:01:18+00:00"
+    },
+    "1f8012a53db4b6bdc81bc4e5608272bb": {
+      "value": "[\n  {\n    \"id\": \"814318391f17ad2d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированная хабрастатья для разработчиков (туториал по Symfony MCP), малоинтересна широкой аудитории.\"\n  },\n  {\n    \"id\": \"3e4f13456b64ba70\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"baac2f770d454a1f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие рассуждения и банальные сценарии использования ИИ, нет конкретной свежей новости или прорыва.\"\n  },\n  {\n    \"id\": \"466493908adb6780\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Упоминается дата из будущего в тексте источника (2026 год), возможно опечатка в оригинале, но событие важное для аппаратной базы ИИ.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7b3c968d1629894e\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком короткий заголовок без пояснений, медицинская специфика требует более понятного для широких масс описания.\"\n  },\n  {\n    \"id\": \"9a0d4b43ed6c556b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это технический релиз репозитория на GitHub для системных администраторов, не формат медиа.\"\n  }\n]",
+      "cached_at": "2026-12-30T10:16:16+00:00"
+    },
+    "94ecbd9e05153ae320c7f98dbc37a7de": {
+      "value": "{\"text\": \"Компания SK hynix досрочно запустила массовое производство быстрой памяти HBM4E для ИИ-ускорителей, опередив конкурентов. Первой в серию пошла не флагманская 12-слойная модель, а более практичная 8-слойная версия емкостью 32 гигабайта.\\n\\nТакое решение приняли под запросы рынка, где важен баланс цены, энергопотребления и пропускной способности, а не только максимальный объем. Выпуск стартовал в декабре вместо запланированного начала 2027 года.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T10:16:17+00:00"
+    },
+    "e492a0af15728a514ea2f6877e262322": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Дата события в источнике указана из будущего (декабрь 2026 года), что нарушает требования к фактической верификации свежих событий на текущий момент.\"}",
+      "cached_at": "2026-12-30T10:16:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 850,
-      "estimated_minutes": 850
+      "runs": 851,
+      "estimated_minutes": 851
     }
   }
 }
