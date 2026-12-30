@@ -1,94 +1,94 @@
 {
   "daily": {
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56
+    },
     "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
       "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
       "llm_output_tokens": 52380,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129
     },
     "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
       "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
       "llm_output_tokens": 25930,
-      "llm_requests": 81
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151
-    },
-    "2026-12-30": {
-      "threads_publish_calls": 0,
-      "llm_input_tokens": 41275,
-      "threads_read_calls": 115,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 6696,
-      "llm_requests": 32
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0
     },
     "2026-12-29": {
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193,
-      "quota_pauses": 147,
       "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193,
       "llm_output_tokens": 50886,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "quota_pauses": 147
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33
     },
     "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
       "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206,
       "llm_output_tokens": 51924,
-      "llm_requests": 180
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74
     },
     "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
       "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
       "llm_output_tokens": 32989,
-      "llm_requests": 164
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466
+    },
+    "2026-12-30": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 0,
+      "threads_read_calls": 115,
+      "llm_output_tokens": 7375,
+      "llm_requests": 36,
+      "llm_input_tokens": 46018,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -6159,12 +6159,28 @@
     "5e165db7ff9cbf420ba88d0ca3c88788": {
       "value": "[\n  {\n    \"id\": \"5228b71180c03e1a\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это рекламная подборка/список товаров (топ трейлеров), что не подходит под наши критерии качественных новостей.\"\n  },\n  {\n    \"id\": \"0bbf0966c40d4fd9\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактная и незавершенная мысль, отсутствие конкретного события, факта или технологии.\"\n  }\n]",
       "cached_at": "2026-12-30T02:46:11+00:00"
+    },
+    "1f470b8c29b028553fad4a0c0edf18e5": {
+      "value": "[\n  {\n    \"id\": \"58a84bb04bf36cb9\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Анонс от автопроизводителя, серийный выпуск ожидается позже\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T03:01:13+00:00"
+    },
+    "b435231e247f0bf0e21d6e106bb90a7a": {
+      "value": "{\"text\": \"Концерн Volkswagen возвращает на рынок компактный городской хэтчбек, но уже полностью на электротяге под именем ID. Up. Автомобиль создан как доступный городской транспорт с минимальным расходом энергии для ежедневных поездок на работу. Инженеры обещают сохранить габариты предшественника, а полноценный серийный выпуск модели намечен на ближайшие годы.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T03:01:15+00:00"
+    },
+    "a95b99f078f424b95ac2e6a9e502000d": {
+      "value": "{\"title\": \"Электрификация микромобильности в городе\", \"text\": \"Автоконцерны возвращают формат компактных городских машин под электрические линейки, делая ставку на доступность и маневренность в плотной застройке.\\n\\nМожно запустить сервис по брендированию и переоборудованию таких компактных электрокаров под нужды локальной курьерской доставки или мобильных коворкингов для фрилансеров. Доход формируется за счет долгосрочной аренды и сервисного обслуживания парка для малого бизнеса.\\n\\nГлавный риск связан с развитием городской зарядной инфраструктуры, поэтому перед стартом стоит протестировать спрос на аренду машин с фиксированными ночными слотами подзарядки.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T03:01:17+00:00"
+    },
+    "a512605f350ad9961db4033ec629718a": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Автоконцерны возвращают формат компактных городских машин под электрические линейки, делая ставку на доступность в плотной застройке.\\n\\nМожно запустить сервис по брендированию и переоборудованию таких электрокаров под нужды локальной курьерской доставки или мобильных коворкингов.\\n\\nМодель монетизации строится на долгосрочной аренде и сервисном обслуживании парка для малого бизнеса.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T03:01:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 821,
-      "estimated_minutes": 821
+      "runs": 822,
+      "estimated_minutes": 822
     }
   }
 }

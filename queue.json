@@ -6929,6 +6929,36 @@
       "event_date": "2026-12-30",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "5736e6d6317d1007",
+      "idempotency_key": "87cc1e5ab2099bd00e7348f7",
+      "rubric": "business_idea",
+      "text": "💡 Бизнес-идея дня\n\nАвтоконцерны возвращают формат компактных городских машин под электрические линейки, делая ставку на доступность в плотной застройке.\n\nМожно запустить сервис по брендированию и переоборудованию таких электрокаров под нужды локальной курьерской доставки или мобильных коворкингов.\n\nМодель монетизации строится на долгосрочной аренде и сервисном обслуживании парка для малого бизнеса.\n\nИсточник: https://cleantechnica.com/2026/12/29/id-every1-becomes-id-up",
+      "source_url": "https://cleantechnica.com/2026/12/29/id-every1-becomes-id-up/",
+      "source_name": "CleanTechnica",
+      "source_item_id": "58a84bb04bf36cb9",
+      "title": "Электрификация микромобильности в городе",
+      "quality_score": 88.3,
+      "significance_score": 85.0,
+      "interest_score": 88.3,
+      "format_name": "trend_hypothesis",
+      "created_at": "2026-12-30T03:01:19+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "8b340fd40eba77bea9209d4f7f4eca59",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Транспорт",
+      "event_date": "2026-12-30",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
