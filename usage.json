@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "llm_cache_hits": 274
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "llm_cache_hits": 0
-    },
-    "2026-12-29": {
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "llm_cache_hits": 2
-    },
-    "2026-12-30": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 158367,
-      "threads_publish_calls": 24,
-      "threads_read_calls": 171,
-      "llm_output_tokens": 31458,
-      "llm_requests": 124,
-      "llm_cache_hits": 0
-    },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "llm_cache_hits": 0
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "llm_cache_hits": 12
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "llm_cache_hits": 6
-    },
     "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
       "quota_pauses": 0,
       "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
       "llm_requests": 164,
-      "llm_cache_hits": 4
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44
+    },
+    "2026-12-29": {
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40
     },
     "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
       "quota_pauses": 129,
       "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
       "llm_requests": 180,
-      "llm_cache_hits": 0
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26
+    },
+    "2026-12-30": {
+      "llm_output_tokens": 33239,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_input_tokens": 167183,
+      "llm_requests": 130,
+      "threads_read_calls": 173,
+      "threads_publish_calls": 24
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32
     },
     "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
       "quota_pauses": 33,
       "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
       "llm_requests": 151,
-      "llm_cache_hits": 50
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14
     }
   },
   "llm_cache": {
@@ -6527,12 +6527,36 @@
     "5f351102809421a0e4f65dd377a90972": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Команда Telegram выпустила модель TinyASR для распознавания речи на устройствах на 75 языках. Инструмент доступен бесплатно для любых сторонних разработчиков.\\n\\nВ тестах на смешанной русской и английской речи модель обошла аналоги от OpenAI и NVIDIA по точности транскрипции.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-30T12:31:21+00:00"
+    },
+    "fd24ed03544ba62e9e9c4ab56911327c": {
+      "value": "[\n  {\n    \"id\": \"8f36134049cd95e8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c74dba0095254075\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"08e589d0b5211ad4\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6eb81c8911833de5\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"43b910f0d0bf4300\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это рекламная или экспертная статья-мнение (блог на Хабре), а не новость о реальном технологическом прорыве.\"\n  },\n  {\n    \"id\": \"5a5b0499babc6337\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Развлекательный новогодний пост-исследование по кинофильму с использованием ИИ, не подходит по формат новостей.\"\n  },\n  {\n    \"id\": \"e08ceba913cfaf26\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 74,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3e4f13456b64ba70\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f3567c8470ac0124\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкое научное исследование без готового практического результата для широкой аудитории.\"\n  },\n  {\n    \"id\": \"c30596daae4c2214\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока лабораторный робот-эксперимент\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T12:46:15+00:00"
+    },
+    "808b9695a948dc29b60b22815cd83c10": {
+      "value": "{\"text\": \"Искусственные нейросети помогли ученым объяснить, почему людям сложнее распознавать лица незнакомых расовых групп. Исследование в PNAS Nexus показало, что так называемый «эффект другой расы» напрямую зависит от разнообразия визуального опыта в модели.\\n\\nСети обучали на разных наборах данных: алгоритмы с ограниченным набором лиц демонстрировали те же ошибки, что и люди при встрече с незнакомыми фенотипами.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 6, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Научное исследование без практического ИИ-инструмента или релиза\"}",
+      "cached_at": "2026-12-30T12:46:20+00:00"
+    },
+    "854c42c515751e0bc03dd0f3019b335a": {
+      "value": "{\"text\": \"Раньше удержать вес после диеты казалось почти невозможным, а теперь ученые из Университета Оулу доказали: специальное приложение помогает не только похудеть, но и закрепить результат на полтора года.\\n\\nЗа 18 месяцев наблюдения пользователи сервиса уменьшили объем талии и улучшили показатели артериального давления.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T12:46:23+00:00"
+    },
+    "4f42c4aef0d36c1ad1c68a345ee8b50f": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Ученые из Университета Оулу выяснили, что специальное приложение для контроля веса помогает не только худеть, но и удерживать результат.\\n\\nЗа 18 месяцев наблюдения пользователи сервиса уменьшили объем талии и зафиксировали улучшение показателей артериального давления.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T12:46:26+00:00"
+    },
+    "251d3baf2cc44f56026d368bb0db73ee": {
+      "value": "{\"text\": \"Заброшенный биотуалет в Миссури десять лет назад превратился в праздничный арт-объект.\\n\\nКаждый декабрь необычная инсталляция привлекает внимание местных жителей и помогает собирать продукты для нуждающихся.\\n\\nЗа годы акции волонтеры собрали уже более 5 тонн еды.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T12:46:27+00:00"
+    },
+    "4fb52157cc1721b82f2410467bbcc737": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Общество\", \"corrected_text\": \"Заброшенный биотуалет в американском Миссури стал центром ежегодной благотворительной акции. Проект стартовал десять лет назад как шутка отца и дочери, а теперь превратился в праздничную инсталляцию.\\n\\nЗа эти годы необычный пункт сбора помог собрать более пяти тонн продуктов для местных жителей, оказавшихся в трудной жизненной ситуации.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T12:46:30+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 860,
-      "estimated_minutes": 860
+      "runs": 861,
+      "estimated_minutes": 861
     }
   }
 }
