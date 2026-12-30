@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-29": {
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "llm_output_tokens": 50886
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054
-    },
     "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
       "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
       "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-30": {
-      "llm_requests": 29,
-      "llm_input_tokens": 38978,
-      "threads_read_calls": 115,
-      "threads_publish_calls": 0,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_output_tokens": 6118
+      "threads_read_calls": 85
     },
     "2026-12-21": {
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
       "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
       "quota_pauses": 33,
-      "llm_output_tokens": 38160
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 40,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
+    },
+    "2026-12-30": {
+      "threads_publish_calls": 0,
+      "quota_pauses": 0,
+      "llm_input_tokens": 39791,
+      "llm_output_tokens": 6351,
+      "llm_requests": 30,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 115
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177
     },
     "2026-12-28": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
       "threads_publish_calls": 44,
-      "llm_cache_hits": 0,
       "quota_pauses": 74,
-      "llm_output_tokens": 51924
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285
     }
   },
   "llm_cache": {
@@ -6147,12 +6147,16 @@
     "806568486adaa2b58515b8684b4b2867": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Робототехника\", \"corrected_text\": \"В китайском угольном разрезе начали работать 300 тяжелых самосвалов без водителей и со сменными батареями. Роботизированная станция меняет аккумулятор всего за шесть минут.\\n\\nМашины рассчитаны на круглосуточную работу при экстремальных морозах до минус сорока градусов.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-30T02:01:15+00:00"
+    },
+    "00c185b984ba9722dc7ff5473ea7e68e": {
+      "value": "[\n  {\n    \"id\": \"8f73876da9a53778\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Прогноз на долгосрочную перспективу до 2070 года по данным отчета ООН.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ce0ba4cb47d2d441\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это персональное событие (день рождения блога), не представляющее широкого интереса для научно-технологической повестки.\"\n  }\n]",
+      "cached_at": "2026-12-30T02:16:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 818,
-      "estimated_minutes": 818
+      "runs": 819,
+      "estimated_minutes": 819
     }
   }
 }

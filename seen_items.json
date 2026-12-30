@@ -92260,6 +92260,79 @@
       "published_at": "2026-12-30T01:47:41+00:00",
       "fetched_at": "2026-12-30T02:01:09+00:00",
       "status": "queued"
+    },
+    "ce0ba4cb47d2d441": {
+      "id": "ce0ba4cb47d2d441",
+      "source_id": "hacker_news_api",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "canonical_url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
+      "content_hash": "d995f3830e206d53241cb888d55e5c2c",
+      "simhash": 6823909757905015819,
+      "tokens": [
+        "happy",
+        "17th",
+        "birthda",
+        "krebson",
+        "com",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "126",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T23:33:38+00:00",
+      "fetched_at": "2026-12-30T02:16:07+00:00",
+      "status": "rejected:Это персональное событие (день рождения блога), не представляющее широкого интереса для научно-технологической повестки."
+    },
+    "8f73876da9a53778": {
+      "id": "8f73876da9a53778",
+      "source_id": "optimist_daily",
+      "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+      "canonical_url": "https://optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2",
+      "content_hash": "52f611d71125a205a34180e6b3964cd4",
+      "simhash": 17663699707631956093,
+      "tokens": [
+        "investi",
+        "planeta",
+        "health",
+        "unlock",
+        "trillio",
+        "year",
+        "2070",
+        "optimis",
+        "daily",
+        "editori",
+        "team",
+        "many",
+        "2026",
+        "doing",
+        "good",
+        "making",
+        "money",
+        "stopped",
+        "looking",
+        "like",
+        "trade",
+        "off",
+        "best",
+        "busines",
+        "stories",
+        "follow",
+        "places",
+        "rarely",
+        "goes",
+        "find",
+        "models",
+        "pay",
+        "people",
+        "planet"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-30T00:00:53+00:00",
+      "fetched_at": "2026-12-30T02:16:06+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -94732,7 +94805,9 @@
     "https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge": "a3da9eb83c3cb73c",
     "https://simonwillison.net/2026/Dec/30/amos-wenger": "6aea4c605a613610",
     "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html": "10244cb4b01da071",
-    "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work": "75cf6cd4ef8abcd5"
+    "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work": "75cf6cd4ef8abcd5",
+    "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com": "ce0ba4cb47d2d441",
+    "https://optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2": "8f73876da9a53778"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -97205,6 +97280,8 @@
     "249722418f94623ed0d71b876c66ea5e": "a3da9eb83c3cb73c",
     "36ff63c91af05eeb1f3d819133b3036e": "6aea4c605a613610",
     "88b863bb667a831971594d3471fa1fd9": "10244cb4b01da071",
-    "c82106725e567127f53caeca47b1b9cc": "75cf6cd4ef8abcd5"
+    "c82106725e567127f53caeca47b1b9cc": "75cf6cd4ef8abcd5",
+    "d995f3830e206d53241cb888d55e5c2c": "ce0ba4cb47d2d441",
+    "52f611d71125a205a34180e6b3964cd4": "8f73876da9a53778"
   }
 }
