@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_input_tokens": 242923,
-      "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12
-    },
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274
-    },
     "2026-12-24": {
       "threads_read_calls": 177,
       "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
       "threads_publish_calls": 42,
       "quota_pauses": 129,
-      "llm_cache_hits": 0
-    },
-    "2026-12-30": {
-      "threads_read_calls": 131,
-      "llm_output_tokens": 12841,
-      "llm_input_tokens": 81611,
-      "llm_requests": 67,
-      "threads_publish_calls": 8,
-      "quota_pauses": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
       "llm_cache_hits": 0
     },
     "2026-12-28": {
       "threads_read_calls": 206,
       "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
       "threads_publish_calls": 44,
       "quota_pauses": 74,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6
+    },
+    "2026-12-30": {
+      "threads_read_calls": 131,
+      "llm_output_tokens": 14176,
+      "threads_publish_calls": 8,
+      "quota_pauses": 0,
+      "llm_requests": 73,
+      "llm_input_tokens": 89298,
+      "llm_cache_hits": 0
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "threads_publish_calls": 40,
+      "quota_pauses": 147,
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
       "llm_cache_hits": 0
     },
     "2026-12-27": {
       "threads_read_calls": 287,
       "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
       "threads_publish_calls": 42,
       "quota_pauses": 0,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
       "llm_cache_hits": 4
     },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50
     }
   },
   "llm_cache": {
@@ -6299,12 +6299,36 @@
     "3f30afc34c8d362d173b310a2f69f502": {
       "value": "{\"text\": \"Астронавт Лука Пармитано готовится занять кресло пилота в новом артемидском полете NASA, запланированном на 2027 год.\\n\\nПодготовка включает сложные тренировки на симуляторах и проверку систем жизнеобеспечения для будущей лунной миссии.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Событие в будущем (2027 год), нет конкретного завершенного результата или пользы для людей прямо сейчас, оценка релевантности и интереса низкая для рубрики хороших новостей.\"}",
       "cached_at": "2026-12-30T06:31:43+00:00"
+    },
+    "47ae9c65984c77f22332c14b5a3448a1": {
+      "value": "[\n  {\n    \"id\": \"940d7c42b4afea0a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слух/неподтвержденная информация или спекулятивный кейс с сомнительным заголовком.\"\n  },\n  {\n    \"id\": \"1f94174e2f16a020\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 15,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный внутренний отчет платформы 1С, неинтересный широкой аудитории.\"\n  },\n  {\n    \"id\": \"56732034b107fae8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"fa336c3bb0d1851e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект для автоматизации рабочих процессов.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d3eb13c0712d6708\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент доступен в виде open-source репозитория.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T06:46:07+00:00"
+    },
+    "08f294b9a2bfa2c8a1a57a348709c344": {
+      "value": "{\"text\": \"Появился open-source проект Sim для превращения рутинных бизнес-процессов в автономные фоновые агенты. Платформа поддерживает более 280 интеграций, гарантирует стабильное выполнение задач и включает встроенные инструменты для мониторинга.\\n\\nКод распространяется под лицензией Apache 2.0 и уже доступен на GitHub для самостоятельного развертывания.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T06:46:10+00:00"
+    },
+    "60cf211b2e2932c009f380a62e712b7e": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Отсутствует конкретное свежее событие. Источник описывает существующий open-source репозиторий с большим количеством звезд и старых интеграций без привязки к релизу или обновлению на указанную дату.\"}",
+      "cached_at": "2026-12-30T06:46:18+00:00"
+    },
+    "52604f415f72ed0cfce6d211189c0979": {
+      "value": "{\"text\": \"Астронавты успешно завершили ремонт внешней системы охлаждения на американском сегменте Международной космической станции, устранив утечку аммиака.\\n\\nРаботы в открытом космосе заняли около семи часов, в течение которых специалисты заменили неисправный клапан и провели тестирование контура.\\n\\nВся операция проходила на высоте более 400 километров при температурных перепадах от минус 150 до плюс 120 градусов.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Тема относится к рутинным космическим операциям, а не к инновациям (инженерия, медицина, энергетика, новые материалы, стартапы).\"}",
+      "cached_at": "2026-12-30T06:46:29+00:00"
+    },
+    "18976c89a4608bebb0ac1d6b7c6f8499": {
+      "value": "{\"text\": \"На GitHub выложили пайплайн ai-shortVideo-pipeline для создания коротких видео по одной идее. Инструмент позволяет расставлять персонажей и реквизит на холсте и переснимать сцены по кадрам.\\n\\nПроект опубликован по лицензии MIT для самостоятельного запуска.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T06:46:31+00:00"
+    },
+    "3f1af86c6239eee40688fc1e5fb30644": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"На GitHub вышел проект ai-shortVideo-pipeline для генерации коротких роликов по одной идее. Инструмент позволяет настраивать персонажей и реквизит на холсте, переснимать сцены покадрово и превращать фото товаров в рекламные видео.\\n\\nПроект доступен под лицензией MIT для самостоятельного развертывания.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T06:46:38+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 836,
-      "estimated_minutes": 836
+      "runs": 837,
+      "estimated_minutes": 837
     }
   }
 }
