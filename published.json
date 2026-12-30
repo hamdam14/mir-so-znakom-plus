@@ -3704,6 +3704,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "161b241f30f59a01",
+      "idempotency_key": "0f24ce35b8153fc66bcdbab1",
+      "media_id": "18479281840136060",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhj_V3lG0AY",
+      "rubric": "innovations",
+      "title": "SpaceX pursues 605-satellite Lunarlink system to link Earth and the Moon",
+      "text": "🚀 Инновации\n\nSpaceX подала заявку в Федеральную комиссию по связи США на создание группировки Lunarlink из 605 спутников.\n\nСистема обеспечит стабильную связь между Землей, Луной и космическими аппаратами на трассе перелета. Проект находится на стадии рассмотрения профильным ведомством.\n\nИсточник: https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application",
+      "source_url": "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
+      "source_name": "New Atlas",
+      "published_at": "2026-12-30T06:17:46+00:00",
+      "published_local_hour": 9,
+      "format_name": "problem_solution",
+      "content_hash": "ae681c3af05bdec6f1007bca203406f7",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4527,6 +4547,12 @@
       "media_id": "18111308864649516",
       "published_at": "2026-12-30T05:31:54+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "0f24ce35b8153fc66bcdbab1": {
+      "media_id": "18479281840136060",
+      "published_at": "2026-12-30T06:17:46+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
