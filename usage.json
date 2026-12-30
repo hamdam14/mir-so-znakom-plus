@@ -1,94 +1,94 @@
 {
   "daily": {
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_requests": 180
+    },
     "2026-12-25": {
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
       "llm_cache_hits": 6,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "quota_pauses": 147,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 242923
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_requests": 180
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
       "llm_cache_hits": 12,
-      "llm_input_tokens": 305685
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_requests": 259
     },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "threads_publish_calls": 44,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233098
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "quota_pauses": 147,
+      "threads_publish_calls": 40,
+      "llm_requests": 180
     },
     "2026-12-30": {
-      "threads_read_calls": 159,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 161,
+      "llm_input_tokens": 136577,
+      "llm_output_tokens": 25757,
       "quota_pauses": 0,
-      "llm_output_tokens": 24427,
-      "llm_requests": 106,
       "threads_publish_calls": 20,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 132022
+      "llm_requests": 109
     },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 81
     },
     "2026-12-26": {
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 196063
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_requests": 168
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_requests": 180
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_requests": 151
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_requests": 164
     }
   },
   "llm_cache": {
@@ -6455,12 +6455,24 @@
     "bcab18414e1861e451428320cfc536f2": {
       "value": "{\"text\": \"Система контроля «человек в цикле» за работой ИИ часто превращается в пустую формальность. Из-за когнитивных искажений проверяющие привыкают бездумно одобрять готовые ответы моделей.\\n\\nРешить проблему помогают стандарты ODPS, ODCS и Ossie. Они перестраивают процесс так, чтобы включать глубокую аналитику проверяющего только в критических точках, а не проверять каждый шаг алгоритма.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Это аналитическая статья (перевод), а не конкретный релиз инструмента или модели ИИ. Слишком теоретически для практической пользы.\"}",
       "cached_at": "2026-12-30T10:46:22+00:00"
+    },
+    "3a76fdb1043fa18169684c9ad8a78a9f": {
+      "value": "[\n  {\n    \"id\": \"11d310ab8223080e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"политические слушания и регуляторные споры, не подходит для позитивного медиа\"\n  },\n  {\n    \"id\": \"6154978cc33cd7fd\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"негативная новость об удалении функции в гаджете\"\n  },\n  {\n    \"id\": \"ad9dc7fa064e4ab2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"узкоспециализированный технический разбор метода\"\n  },\n  {\n    \"id\": \"3e4f13456b64ba70\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e600a57abd7447f0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 25,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"личный блог-пост / субъективный опыт использования инструментов\"\n  },\n  {\n    \"id\": \"08563118f7175c64\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"565b1ffbdb6bee38\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком краткое описание, дублирующее заголовок\"\n  },\n  {\n    \"id\": \"feac4ea101900b1b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"критический материал о рекламе лекарств, не подходит по тематике\"\n  },\n  {\n    \"id\": \"d8606dd78580531c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"24d5fb466dd372b8\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"автоматическая карточка репозитория GitHub, не является полноценной новостью\"\n  }\n]",
+      "cached_at": "2026-12-30T11:01:14+00:00"
+    },
+    "e0770c0a9be0d2293a0425c2bcaea9b8": {
+      "value": "{\"text\": \"Раньше ягуаров в США почти не встречали, но теперь они снова возвращаются из Мексики в Аризону.\\n\\nВ южной части штата камеры зафиксировали еще одну дикую кошку. Это дает шанс на возрождение популяции хищников на юго-западе США.\\n\\nЖивотное пришло самостоятельно.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T11:01:15+00:00"
+    },
+    "6a164096d7ce8ff8637e508b4bf16df9": {
+      "value": "{\"approved\": true, \"is_fresh_image_needed\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"В южной части Аризоны камеры зафиксировали еще одного ягуара, самостоятельно пришедшего из Мексики. Это уже вторая за последнее время редкая дикая кошка в регионе.\\n\\nНовые кадры дают экологам надежду на постепенное возвращение популяции хищников на юго-запад США.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T11:01:17+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 853,
-      "estimated_minutes": 853
+      "runs": 854,
+      "estimated_minutes": 854
     }
   }
 }
