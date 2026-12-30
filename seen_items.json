@@ -92479,6 +92479,55 @@
       "published_at": "2026-12-30T02:50:37+00:00",
       "fetched_at": "2026-12-30T03:01:09+00:00",
       "status": "queued_business_idea"
+    },
+    "be012deeae9bb383": {
+      "id": "be012deeae9bb383",
+      "source_id": "new_atlas",
+      "title": "FDA raises safety concerns over popular at-home LED face masks",
+      "canonical_url": "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks",
+      "content_hash": "beceabf596fa1aa4c56f65ae2066041a",
+      "simhash": 4072096907590549098,
+      "tokens": [
+        "fda",
+        "raises",
+        "safety",
+        "concern",
+        "popular",
+        "home",
+        "led",
+        "face",
+        "masks",
+        "devices",
+        "designe",
+        "rejuven",
+        "skin",
+        "colored",
+        "light",
+        "under",
+        "renewed",
+        "scrutin",
+        "followi",
+        "reports",
+        "potenti",
+        "serious",
+        "injurie",
+        "includi",
+        "impaire",
+        "vision",
+        "burns",
+        "permane",
+        "looking",
+        "changes",
+        "continu",
+        "reading",
+        "categor",
+        "medical",
+        "medic"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-30T03:03:00+00:00",
+      "fetched_at": "2026-12-30T03:16:04+00:00",
+      "status": "rejected:Негативная новость о проблемах с безопасностью и травмах от устройств, не подходит для позитивного медиа."
     }
   },
   "url_index": {
@@ -94957,7 +95006,8 @@
     "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers": "858aa052a18bf59d",
     "https://newatlas.com/rvs-motorhomes/14-best-tiny-campers-2026": "5228b71180c03e1a",
     "https://habr.com/ru/articles/1126862": "0bbf0966c40d4fd9",
-    "https://cleantechnica.com/2026/12/29/id-every1-becomes-id-up": "58a84bb04bf36cb9"
+    "https://cleantechnica.com/2026/12/29/id-every1-becomes-id-up": "58a84bb04bf36cb9",
+    "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks": "be012deeae9bb383"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -97436,6 +97486,7 @@
     "b67fe745fe49c89c8b5871cf32bcf068": "858aa052a18bf59d",
     "ca3bb5180413203cbe02e421483ac053": "5228b71180c03e1a",
     "c0199c1392bf7934275ac6a5610e5ff4": "0bbf0966c40d4fd9",
-    "3e67512c69cef10ac57472037a07be92": "58a84bb04bf36cb9"
+    "3e67512c69cef10ac57472037a07be92": "58a84bb04bf36cb9",
+    "beceabf596fa1aa4c56f65ae2066041a": "be012deeae9bb383"
   }
 }
