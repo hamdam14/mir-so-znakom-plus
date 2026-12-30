@@ -92333,6 +92333,33 @@
       "published_at": "2026-12-30T00:00:53+00:00",
       "fetched_at": "2026-12-30T02:16:06+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "858aa052a18bf59d": {
+      "id": "858aa052a18bf59d",
+      "source_id": "hacker_news_api",
+      "title": "The next wave of software innovation will come from removing layers",
+      "canonical_url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "content_hash": "b67fe745fe49c89c8b5871cf32bcf068",
+      "simhash": 9376141814475578642,
+      "tokens": [
+        "next",
+        "wave",
+        "softwar",
+        "innovat",
+        "come",
+        "removin",
+        "layers",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-29T15:33:56+00:00",
+      "fetched_at": "2026-12-30T02:31:08+00:00",
+      "status": "rejected:Обсуждение на форуме без конкретного практического продукта или события"
     }
   },
   "url_index": {
@@ -94807,7 +94834,8 @@
     "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html": "10244cb4b01da071",
     "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work": "75cf6cd4ef8abcd5",
     "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com": "ce0ba4cb47d2d441",
-    "https://optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2": "8f73876da9a53778"
+    "https://optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2": "8f73876da9a53778",
+    "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers": "858aa052a18bf59d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -97282,6 +97310,7 @@
     "88b863bb667a831971594d3471fa1fd9": "10244cb4b01da071",
     "c82106725e567127f53caeca47b1b9cc": "75cf6cd4ef8abcd5",
     "d995f3830e206d53241cb888d55e5c2c": "ce0ba4cb47d2d441",
-    "52f611d71125a205a34180e6b3964cd4": "8f73876da9a53778"
+    "52f611d71125a205a34180e6b3964cd4": "8f73876da9a53778",
+    "b67fe745fe49c89c8b5871cf32bcf068": "858aa052a18bf59d"
   }
 }
