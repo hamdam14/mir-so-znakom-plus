@@ -3924,6 +3924,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "398dbb02beaa85f3",
+      "idempotency_key": "7b2a59bb29530c25d9b11b03",
+      "media_id": "18357005629282284",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhlMcD0ieEq",
+      "rubric": "good_news",
+      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "text": "🌍 Хорошие новости\n\nПростой анализ крови помог исправить три четверти врачебных ошибок при диагностике болезни Альцгеймера. Тест точно определяет ключевой маркер патологии и уже получил одобрение регуляторов в США.\n\nНовый метод сокращает путь пациентов к точным результатам и позволяет вовремя начать необходимую терапию на ранней стадии.\n\nИсточник: https://sciencedaily.com/releases/2026/12/261229020635.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "source_name": "ScienceDaily — Health & Medicine",
+      "published_at": "2026-12-30T17:31:27+00:00",
+      "published_local_hour": 20,
+      "format_name": "fact_story",
+      "content_hash": "75e8aeec256723dea6a55ce3747a35a6",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4813,6 +4833,12 @@
       "media_id": "18041279762885828",
       "published_at": "2026-12-30T16:46:50+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "7b2a59bb29530c25d9b11b03": {
+      "media_id": "18357005629282284",
+      "published_at": "2026-12-30T17:31:27+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
