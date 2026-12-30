@@ -6959,6 +6959,36 @@
       "event_date": "2026-12-30",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "3bc762cf4c513c06",
+      "idempotency_key": "2ad28c1bae60bb3aa652fe4e",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nАстрономы вдвое увеличили список известных систем с экзокометами. Ученые фиксируют не сами объекты, а шлейфы газа и пыли, которые те оставляют, проходя по дискам своих звезд.\n\nДанные получены при анализе архивов космического телескопа TESS.\n\nИсточник: https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
+      "source_url": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
+      "source_name": "Phys.org — Space",
+      "source_item_id": "60f26b04140087fe",
+      "title": "Astronomers just doubled the number of known transiting exocomet systems",
+      "quality_score": 88.3,
+      "significance_score": 73.6,
+      "interest_score": 78.4,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-30T03:29:53+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "fdcd616c7df25f8ed7d99846711bd8b0",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Космос",
+      "event_date": "2026-12-30",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

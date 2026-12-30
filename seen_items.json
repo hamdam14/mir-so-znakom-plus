@@ -92528,6 +92528,51 @@
       "published_at": "2026-12-30T03:03:00+00:00",
       "fetched_at": "2026-12-30T03:16:04+00:00",
       "status": "rejected:Негативная новость о проблемах с безопасностью и травмах от устройств, не подходит для позитивного медиа."
+    },
+    "60f26b04140087fe": {
+      "id": "60f26b04140087fe",
+      "source_id": "phys_space",
+      "title": "Astronomers just doubled the number of known transiting exocomet systems",
+      "canonical_url": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
+      "content_hash": "fdcd616c7df25f8ed7d99846711bd8b0",
+      "simhash": 13946647826109473629,
+      "tokens": [
+        "astrono",
+        "doubled",
+        "number",
+        "known",
+        "transit",
+        "exocome",
+        "systems",
+        "comets",
+        "relativ",
+        "small",
+        "things",
+        "grand",
+        "scheme",
+        "cosmos",
+        "sometim",
+        "even",
+        "hard",
+        "time",
+        "detecti",
+        "own",
+        "backyar",
+        "come",
+        "surpris",
+        "some",
+        "cases",
+        "been",
+        "able",
+        "detect",
+        "around",
+        "other",
+        "stars"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-30T03:20:01+00:00",
+      "fetched_at": "2026-12-30T03:29:44+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -95007,7 +95052,8 @@
     "https://newatlas.com/rvs-motorhomes/14-best-tiny-campers-2026": "5228b71180c03e1a",
     "https://habr.com/ru/articles/1126862": "0bbf0966c40d4fd9",
     "https://cleantechnica.com/2026/12/29/id-every1-becomes-id-up": "58a84bb04bf36cb9",
-    "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks": "be012deeae9bb383"
+    "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks": "be012deeae9bb383",
+    "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html": "60f26b04140087fe"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -97487,6 +97533,7 @@
     "ca3bb5180413203cbe02e421483ac053": "5228b71180c03e1a",
     "c0199c1392bf7934275ac6a5610e5ff4": "0bbf0966c40d4fd9",
     "3e67512c69cef10ac57472037a07be92": "58a84bb04bf36cb9",
-    "beceabf596fa1aa4c56f65ae2066041a": "be012deeae9bb383"
+    "beceabf596fa1aa4c56f65ae2066041a": "be012deeae9bb383",
+    "fdcd616c7df25f8ed7d99846711bd8b0": "60f26b04140087fe"
   }
 }
