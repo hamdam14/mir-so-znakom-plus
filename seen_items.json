@@ -92721,6 +92721,52 @@
       "published_at": "2026-12-30T04:50:00+00:00",
       "fetched_at": "2026-12-30T05:01:11+00:00",
       "status": "queued"
+    },
+    "893ec35eb836d3f3": {
+      "id": "893ec35eb836d3f3",
+      "source_id": "mongabay",
+      "title": "An Australian lizard finds allies in Indigenous rangers",
+      "canonical_url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers",
+      "content_hash": "d7dec1a90ef1d88291f766fcaa4ca087",
+      "simhash": 9088226726028080476,
+      "tokens": [
+        "austral",
+        "lizard",
+        "finds",
+        "allies",
+        "indigen",
+        "rangers",
+        "founder",
+        "briefs",
+        "occasio",
+        "series",
+        "mongaba",
+        "rhett",
+        "ayers",
+        "butler",
+        "shares",
+        "analysi",
+        "perspec",
+        "story",
+        "summari",
+        "great",
+        "desert",
+        "skink",
+        "tjakura",
+        "stout",
+        "orange",
+        "rather",
+        "unusual",
+        "reptile",
+        "lives",
+        "family",
+        "groups",
+        "paren"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-30T04:59:45+00:00",
+      "fetched_at": "2026-12-30T05:16:08+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -95205,7 +95251,8 @@
     "https://cleantechnica.com/2026/12/29/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpengs-turing-ai-chip": "abe3f1c4f0471189",
     "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally": "818ef8cf20a7287e",
     "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication": "4609468a06ed917b",
-    "https://nplus1.ru/news/2026/12/30/electrical-bug-zappers": "aacd6c094de06fcf"
+    "https://nplus1.ru/news/2026/12/30/electrical-bug-zappers": "aacd6c094de06fcf",
+    "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers": "893ec35eb836d3f3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -97690,6 +97737,7 @@
     "28040e6514dd167688933bb3eab5df12": "abe3f1c4f0471189",
     "431cc42a5eef77f4e2d518b83b901856": "818ef8cf20a7287e",
     "83d65906e192e2f4b32d235836091b90": "4609468a06ed917b",
-    "90c29662f703211a7418f7b3ca9c2da0": "aacd6c094de06fcf"
+    "90c29662f703211a7418f7b3ca9c2da0": "aacd6c094de06fcf",
+    "d7dec1a90ef1d88291f766fcaa4ca087": "893ec35eb836d3f3"
   }
 }
