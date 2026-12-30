@@ -1,85 +1,94 @@
 {
   "daily": {
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "quota_pauses": 0
     },
     "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "quota_pauses": 74,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 233098
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "quota_pauses": 74
     },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "quota_pauses": 0
+    },
+    "2026-12-30": {
       "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275
+      "llm_input_tokens": 15974,
+      "threads_read_calls": 0,
+      "llm_output_tokens": 2643,
+      "llm_cache_hits": 0,
+      "llm_requests": 11,
+      "threads_publish_calls": 0
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "quota_pauses": 56
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "quota_pauses": 466
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "quota_pauses": 27
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "quota_pauses": 33
     },
     "2026-12-29": {
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "quota_pauses": 147,
       "llm_cache_hits": 2,
-      "llm_input_tokens": 242923
+      "llm_input_tokens": 242923,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
+      "quota_pauses": 147
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "quota_pauses": 129
     }
   },
   "llm_cache": {
@@ -6022,12 +6031,56 @@
     "7cce36f4138df938839b0a2ecbdddb75": {
       "value": "[\n  {\n    \"id\": \"19705e1f7916402d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"46205a813b634ca3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторный прототип гибкого сенсора\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"763928140c622eed\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Исследование конструкции твердотельных аккумуляторов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c2812d3bb170212d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком теоретическое исследование для далекой будущей миссии\"\n  },\n  {\n    \"id\": \"15203f587bcaca31\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 74,\n    \"interest\": 68,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Материал на стадии разработки\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ee416f614b5fe36a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Практичная разработка для энергосетей\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f70329f863766f74\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 86,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Метод на стадии исследований\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-29T15:31:29+00:00"
+    },
+    "fec9591453bcd2b104ee4ba5eb75147e": {
+      "value": "[\n  {\n    \"id\": \"dc6fe72e5e790430\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Налоговое законодательство США нерелевантно для широкой русскоязычной аудитории.\"\n  },\n  {\n    \"id\": \"3f6ef0bc4e3cd97d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f55994fd15d3e664\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Ситуация с рынком недвижимости в США не подходит под тематику медиа.\"\n  },\n  {\n    \"id\": \"d01f8d004eb71225\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость связана с военными ударами и отменой авиарейсов (негатив).\"\n  },\n  {\n    \"id\": \"9945c85b008c935e\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 25,\n    \"interest\": 15,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Падение биржевых индексов и рынка — негатив.\"\n  },\n  {\n    \"id\": \"b82745751c506175\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d414e6369b828a6a\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 15,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Массовое закрытие магазинов — негативная новость.\"\n  },\n  {\n    \"id\": \"0ca8d05838f52f3d\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 55,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3ed9522f545545e0\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"44016edb5bad2ee5\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мотивационный пост/колонка без конкретного практического или научного события.\"\n  }\n]",
+      "cached_at": "2026-12-30T00:01:11+00:00"
+    },
+    "4d6c8b2ab6f6acf5297262ac07b146c4": {
+      "value": "{\"text\": \"Лидеры ведущих ИИ-компаний, включая руководителей OpenAI, Anthropic, Google, Meta и xAI, вызлены в конгресс США на слушания 9 февраля.\\n\\nКомитет по энергетике и торговле намерен обсудить создание четких правил регулирования индустрии и разработку обязательных стандартов безопасности.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Политическая новость, не относится к новым моделям, инструментам или практическому применению ИИ\"}",
+      "cached_at": "2026-12-30T00:01:13+00:00"
+    },
+    "5a664e8ef784cc6bfa0e0fb7543956e2": {
+      "value": "{\"text\": \"\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 2, \"credibility\": 8, \"interest\": 3, \"usefulness\": 2, \"naturalness\": 5}, \"reject_reason\": \"Это статья с разбором книги по управлению проектами, а не новость о конкретном позитивном событии, улучшающем жизнь людей или планету. Не подходит под рубрику.\"}",
+      "cached_at": "2026-12-30T00:01:17+00:00"
+    },
+    "8da685345eafb977535b279ed66281b9": {
+      "value": "{\"text\": \"Пользователи устали скачивать приложения для каждого заказа, и компании начали отказываться от цифровых ошейников в пользу универсальных веб-интерфейсов.\\n\\nИнженеры создают легкие сервисы без установки на смартфон, которые работают прямо в браузере за секунду.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7}, \"reject_reason\": \"Тема маркетинговая и потребительская, а не инженерная или научно-технологическая.\"}",
+      "cached_at": "2026-12-30T00:01:18+00:00"
+    },
+    "5fcc272d8912f7803d7f78d3e20a13f4": {
+      "value": "{\"text\": \"Владелец сети кофеен открыл уже 46-е заведение, заручившись поддержкой сооснователя Panda Express в качестве ментора.\\n\\nКлючом к масштабированию бизнеса стали советы опытного предпринимателя по выстраиванию процессов и стандартизации.\\n\\nСейчас сеть продолжает расти, открывая новые точки в разных городах.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Это история успеха предпринимателя и советы по бизнесу, а не конкретное позитивное событие из категории 'Хорошие новости мира' (нет спасения, экологии, медицины или масштабной благотворительности).\"}",
+      "cached_at": "2026-12-30T00:01:23+00:00"
+    },
+    "ea081128540e4739c5a7a08d87659ce2": {
+      "value": "{\"title\": \"Правовой аудит стартапов\", \"text\": \"Конгресс США готовится ввести новые федеральные правила регулирования ИИ, что грозит жесткими требованиями к разработчикам.\\n\\nПроект предлагает юридический консалтинг и аудит готовности стартапов к грядущим федеральным стандартам безопасности через разовую оценку рисков.\\n\\nГлавный риск - изменение требований в процессе обсуждения законов.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T00:01:25+00:00"
+    },
+    "250a0fbe475d4d86e700c9cd0a7107ed": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 5, \"grammar\": 8}, \"reject_reason\": \"Исходная новость посвящена политическим слушаниям в Конгрессе США с участием глав ведущих ИИ-компаний. Черновик пытается искусственно притянуть к этому новому событию бизнес-идею (консалтинг стартапов), которая отсутствует в первоисточнике. Это нарушает правило достоверности и требования рубрики business_idea о подтвержденном продукте и спросе.\"}",
+      "cached_at": "2026-12-30T00:01:29+00:00"
+    },
+    "bdd4a1de8eff9f3921243f34e3143058": {
+      "value": "{\n  \"title\": \"Отказ от обязательных мобильных приложений\",\n  \"text\": \"Покупатели устали скачивать отдельные приложения для разовых покупок, чувствуя себя на цифровом поводке.\\n\\nРешением может стать запуск облегченных веб-сервисов на базе мессенджеров для локальных магазинов. Доход — фиксированная абонентская плата за управление заказами без комиссии маркетплейсов.\\n\\nГлавный риск — привычка клиентов к крупным экосистемам, поэтому гипотезу стоит протестировать на сегменте редких услуг.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 9,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-30T00:01:31+00:00"
+    },
+    "e2addebb2953a694cbdf3eaab7c07ad7": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 5, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 5, \"grammar\": 6}, \"reject_reason\": \"Источник содержит обсуждение тренда и вирусный пост, а не конкретное готовое событие, продукт или запуск. Рубрика business_idea требует подтвержденный продукт и модель, а здесь описаны общие рыночные предположения и гипотезы.\"}",
+      "cached_at": "2026-12-30T00:01:33+00:00"
+    },
+    "ef744c63fd431be0679e8941db5cc342": {
+      "value": "{\"title\": \"Аудит завышенных бюджетов мегапроектов\", \"text\": \"Исследования крупных проектов показывают высокую долю неудач из-за изначально нереалистичных прогнозов и перерасхода бюджетов на этапе планирования.\\n\\nВозможна ниша независимого аудита смет и сроков для строительных и IT-подрядчиков. Доход идет от фиксированной оплаты за экспертную проверку проектной документации перед запуском.\\n\\nГлавный риск — высокая порог входа в экспертизу сложных индустрий.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T00:01:34+00:00"
+    },
+    "16a259698b5e72ee6babec4fd2ec6ac3": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Первоисточник — обзор чужой книги и рассуждения о менеджменте, а не реальное свежее событие, запуск или подтвержденный рыночный кейс для рубрики business_idea.\"}",
+      "cached_at": "2026-12-30T00:01:39+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 809,
-      "estimated_minutes": 809
+      "runs": 810,
+      "estimated_minutes": 810
     }
   }
 }
