@@ -102906,6 +102906,34 @@
       "published_at": "2026-12-30T21:15:36+00:00",
       "fetched_at": "2026-12-30T21:16:12+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "638d320990789ed3": {
+      "id": "638d320990789ed3",
+      "source_id": "hacker_news_api",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "canonical_url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "content_hash": "0556f41876411a5c88cad9592b17d2da",
+      "simhash": 193707872813784076,
+      "tokens": [
+        "rss",
+        "best",
+        "social",
+        "media",
+        "network",
+        "platfor",
+        "protoco",
+        "here",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "136",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T20:12:23+00:00",
+      "fetched_at": "2026-12-30T21:31:09+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -105645,7 +105673,8 @@
     "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire": "fac33969244ced51",
     "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly": "204cd1671ec5d4b2",
     "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse": "eaabb1bbab960fb9",
-    "https://github.com/tickernelz/opencode-mem": "407adafd667616a0"
+    "https://github.com/tickernelz/opencode-mem": "407adafd667616a0",
+    "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html": "638d320990789ed3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -108385,6 +108414,7 @@
     "414e16b9a3b28b13e9b549e400454a8f": "fac33969244ced51",
     "da5b8fd3d40665539405361e988fa89b": "204cd1671ec5d4b2",
     "d941affec4ddd89a0629d835bae4baad": "eaabb1bbab960fb9",
-    "9810a51248ab063de45ee2f5f3d4e860": "407adafd667616a0"
+    "9810a51248ab063de45ee2f5f3d4e860": "407adafd667616a0",
+    "0556f41876411a5c88cad9592b17d2da": "638d320990789ed3"
   }
 }
