@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
-      "llm_requests": 180
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "quota_pauses": 147,
-      "threads_read_calls": 193,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2,
-      "llm_requests": 180
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_requests": 259
-    },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
       "quota_pauses": 0,
       "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
       "llm_cache_hits": 274,
-      "llm_requests": 81
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685
     },
     "2026-12-30": {
-      "llm_output_tokens": 38208,
       "quota_pauses": 0,
       "threads_read_calls": 180,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 39087,
+      "llm_requests": 141,
       "threads_publish_calls": 28,
-      "llm_input_tokens": 182299,
-      "llm_cache_hits": 0,
-      "llm_requests": 140
+      "llm_input_tokens": 183977
     },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_requests": 151
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "llm_requests": 180
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "llm_requests": 180
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "llm_requests": 164
+    "2026-12-29": {
+      "quota_pauses": 147,
+      "threads_read_calls": 193,
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923
     },
     "2026-12-26": {
-      "llm_output_tokens": 32054,
       "quota_pauses": 27,
       "threads_read_calls": 239,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
       "llm_cache_hits": 0,
-      "llm_requests": 168
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "threads_read_calls": 287,
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960
     }
   },
   "llm_cache": {
@@ -6591,12 +6591,16 @@
     "748a4d9037e63ee716ce12a66ef4c674": {
       "value": "{\"text\": \"ИИ помогает юристам брать больше клиентов, снижая стоимость рутинных задач. В США 92% граждан с низким доходом не могут позволить себе адвоката из-за высоких ставок по 500-800 долларов в час.\\n\\nТехнологии автоматизируют подготовку документов, закрывая дефицит доступной юридической помощи.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Статья носит общий колумнистический характер, это мнение автора о рынке, а не конкретный технический релиз или инструмент.\"}",
       "cached_at": "2026-12-30T13:46:35+00:00"
+    },
+    "801e672e4c3fcd4d60e51e2a6af97720": {
+      "value": "[\n  {\n    \"id\": \"c3326bf8e70e2e9a\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4085bf1a1a9138b8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"af66490956ae520d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b3a1ee2392c3ed01\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 76,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"36307e73b8505ec4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Локальное обсуждение на форуме, не тянет на полноценную новость\"\n  },\n  {\n    \"id\": \"460a8850beb963bb\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие рассуждения о лидерстве и планировании, нет конкретного события\"\n  },\n  {\n    \"id\": \"66755e0e962d1138\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 25,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Колумнистика и философия технологий без инфоповода\"\n  },\n  {\n    \"id\": \"fdbf63475927bcf2\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкое научное исследование почвенных микроорганизмов\"\n  },\n  {\n    \"id\": \"c30596daae4c2214\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T14:01:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 865,
-      "estimated_minutes": 865
+      "runs": 866,
+      "estimated_minutes": 866
     }
   }
 }
