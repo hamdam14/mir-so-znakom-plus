@@ -1,13 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-27T18:01:07+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 98 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-27T18:01:09+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2091,13 @@
       "component": "threads_api",
       "severity": "error",
       "message": "Ошибка публикации 67c094749d22294f: Контейнер 18104294783139099 завершился со статусом ERROR: ERROR",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-30T07:01:39+00:00",
+      "component": "threads_api",
+      "severity": "error",
+      "message": "Ошибка публикации f01ed2ec41090adc: Threads API HTTP 400 (code=-1): Fatal",
       "details": {}
     }
   ]
