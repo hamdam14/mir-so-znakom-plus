@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42
-    },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26
-    },
-    "2026-12-29": {
-      "llm_requests": 180,
+    "2026-12-30": {
       "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "threads_publish_calls": 40
+      "threads_publish_calls": 34,
+      "llm_output_tokens": 50511,
+      "llm_requests": 170,
+      "llm_input_tokens": 226730,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0
     },
     "2026-12-21": {
-      "llm_requests": 151,
       "threads_read_calls": 38,
+      "threads_publish_calls": 14,
       "llm_output_tokens": 38160,
+      "llm_requests": 151,
       "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14
+      "quota_pauses": 33
     },
-    "2026-12-30": {
-      "llm_requests": 168,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 49481,
-      "llm_input_tokens": 223834,
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
       "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "threads_publish_calls": 34
+      "quota_pauses": 129
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "quota_pauses": 147
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27
     }
   },
   "llm_cache": {
@@ -6703,12 +6703,20 @@
     "050472e7a98c257f62688032621e996f": {
       "value": "{\"text\": \"Обычные листья клубники содержат больше защитных антиоксидантов, чем сами ягоды, и могут помогать при болезни Паркинсона.\\n\\nУчёные выяснили, что экстракт из клубничных листьев улучшил координаку движений и защитил нервные клетки у лабораторных мышей.\\n\\nСейчас это ранние лабораторные тесты на животных.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-30T16:17:08+00:00"
+    },
+    "42ee65578b440178b73ddca9c106f74e": {
+      "value": "[\n  {\n    \"id\": \"ec04deb663c853bd\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Трагедия, большое количество смертей от болезни, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"7336ae8b4e22e9c4\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"441b2791eaf48550\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 82,\n    \"interest\": 78,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторное открытие физиков, до массовых устройств нужно время.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"bd089495d0f9b563\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"fc9fc70ae6181c38\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная рекламная статья / кейс по софту для узкого круга лиц.\"\n  },\n  {\n    \"id\": \"be293e9123bc2f12\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 72,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"204cd1671ec5d4b2\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"fa9a7edda6bbeb36\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3a1564f44047cbda\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T16:31:14+00:00"
+    },
+    "7660160ef9ce8a7306966e4d168412b5": {
+      "value": "{\"text\": \"Биологи выяснили, как древние моржи отрастили свои знаменитые клыки более 15 миллионов лет назад.\\n\\nАнализ окаменелостей вымершего вида Neotherium mirum показал, что их клыки росли всю жизнь благодаря уникальному строению корней зубов.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 3, \"credibility\": 9, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 7}, \"reject_reason\": \"Это палеонтологическое исследование древних видов, в нем нет конкретного положительного результата или пользы для людей и природы, что нарушает жесткие правила рубрики хороших новостей.\"}",
+      "cached_at": "2026-12-30T16:31:26+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 875,
-      "estimated_minutes": 875
+      "runs": 876,
+      "estimated_minutes": 876
     }
   }
 }
