@@ -92934,6 +92934,47 @@
       "published_at": "2026-12-30T05:25:57+00:00",
       "fetched_at": "2026-12-30T05:46:07+00:00",
       "status": "queued"
+    },
+    "4fb5cc22ea70c919": {
+      "id": "4fb5cc22ea70c919",
+      "source_id": "cleantechnica",
+      "title": "California Industrial Decarbonization: 3 Policy Priorities for 2027",
+      "canonical_url": "https://cleantechnica.com/2026/12/29/california-industrial-decarbonization-3-policy-priorities-for-2027",
+      "content_hash": "63190ae41009bc675f8c0cf8b2b775c6",
+      "simhash": 10422263522561485321,
+      "tokens": [
+        "califor",
+        "industr",
+        "decarbo",
+        "policy",
+        "priorit",
+        "2027",
+        "cut",
+        "manufac",
+        "emissio",
+        "electri",
+        "rates",
+        "clean",
+        "buildin",
+        "materia",
+        "program",
+        "cleaner",
+        "cement",
+        "lauren",
+        "kubiak",
+        "senior",
+        "scienti",
+        "climate",
+        "energy",
+        "nrdc",
+        "one",
+        "top",
+        "states"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-30T04:50:12+00:00",
+      "fetched_at": "2026-12-30T06:01:08+00:00",
+      "status": "rejected:Слишком узкая региональная политическая повестка (планы политики для Калифорнии на 2027 год), не имеющая конкретного свершившегося технологического прорыва."
     }
   },
   "url_index": {
@@ -95423,7 +95464,8 @@
     "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601": "862ba2433f844693",
     "https://habr.com/ru/articles/1126870": "8e7a61c315e2c9b1",
     "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say": "ad9c8a434aa0d023",
-    "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application": "f4a156915902217d"
+    "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application": "f4a156915902217d",
+    "https://cleantechnica.com/2026/12/29/california-industrial-decarbonization-3-policy-priorities-for-2027": "4fb5cc22ea70c919"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -97913,6 +97955,7 @@
     "34039bdd730b685ce014bc09c9441f18": "862ba2433f844693",
     "b53e9ccf14a6d758dbd8191a3130c0fd": "8e7a61c315e2c9b1",
     "3d3873245ff428228b2e5a7c5f98a4f1": "ad9c8a434aa0d023",
-    "ae681c3af05bdec6f1007bca203406f7": "f4a156915902217d"
+    "ae681c3af05bdec6f1007bca203406f7": "f4a156915902217d",
+    "63190ae41009bc675f8c0cf8b2b775c6": "4fb5cc22ea70c919"
   }
 }
