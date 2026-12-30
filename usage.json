@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0
-    },
     "2026-12-21": {
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
       "threads_read_calls": 38,
       "quota_pauses": 33,
-      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
       "llm_cache_hits": 50
     },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274
-    },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "llm_cache_hits": 0
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0
-    },
     "2026-12-29": {
-      "llm_requests": 180,
-      "llm_output_tokens": 50886,
       "threads_read_calls": 193,
       "quota_pauses": 147,
-      "llm_input_tokens": 242923,
       "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
       "llm_cache_hits": 2
     },
     "2026-12-27": {
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
       "threads_read_calls": 287,
       "quota_pauses": 0,
-      "llm_input_tokens": 184652,
       "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
       "llm_cache_hits": 4
     },
     "2026-12-30": {
-      "llm_requests": 99,
-      "llm_output_tokens": 22196,
       "threads_read_calls": 156,
       "quota_pauses": 0,
-      "llm_input_tokens": 122657,
       "threads_publish_calls": 18,
+      "llm_input_tokens": 125247,
+      "llm_output_tokens": 22969,
+      "llm_requests": 101,
       "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_cache_hits": 6
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "llm_cache_hits": 274
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "llm_cache_hits": 0
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_cache_hits": 0
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "llm_cache_hits": 0
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_cache_hits": 12
     }
   },
   "llm_cache": {
@@ -6427,12 +6427,20 @@
     "e492a0af15728a514ea2f6877e262322": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Дата события в источнике указана из будущего (декабрь 2026 года), что нарушает требования к фактической верификации свежих событий на текущий момент.\"}",
       "cached_at": "2026-12-30T10:16:19+00:00"
+    },
+    "20c5602084ead2537c2e3ab8d6b36c48": {
+      "value": "[\n  {\n    \"id\": \"64c659cf7b743cf2\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"45221b548e5ff20c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 88,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Технологии нейроинтерфейсов активно развиваются, но пока массово недоступны.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"053db00bc5db42c1\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Анонс рекламного мероприятия/вебинара, а не самостоятельная научная новость.\"\n  },\n  {\n    \"id\": \"836cb04b6d6768fc\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный личный эксперимент и туториал для разработчиков.\"\n  },\n  {\n    \"id\": \"3e4f13456b64ba70\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e388be92be960354\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкое этологическое исследование, малоинтересное широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-30T10:31:13+00:00"
+    },
+    "374a55ca937736f73ac840455c431057": {
+      "value": "{\"text\": \"Итоговые обзоры года часто состоят из тревожных сводок, но в энергетике 2026-й принес рекордные результаты.\\n\\nПо всему миру возобновляемые источники энергии побили исторические максимумы по объемам выработки, а поддержка экологических инициатив выросла в ключевых регионах.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 7}, \"reject_reason\": \"Это общий ретроспективный обзор года, а не конкретное единичное событие с измеримым результатом.\"}",
+      "cached_at": "2026-12-30T10:31:17+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 851,
-      "estimated_minutes": 851
+      "runs": 852,
+      "estimated_minutes": 852
     }
   }
 }
