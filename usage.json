@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74,
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924
-    },
-    "2026-12-30": {
-      "llm_input_tokens": 25004,
-      "threads_publish_calls": 0,
-      "quota_pauses": 0,
-      "llm_requests": 18,
-      "threads_read_calls": 115,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 4324
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "threads_publish_calls": 40,
-      "quota_pauses": 147,
-      "llm_requests": 180,
-      "threads_read_calls": 193,
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 50886
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590
-    },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
       "llm_requests": 151,
       "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
-      "llm_output_tokens": 38160
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "quota_pauses": 147,
+      "threads_publish_calls": 40
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
       "llm_requests": 180,
       "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
       "llm_cache_hits": 6,
-      "llm_output_tokens": 38988
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45
+    },
+    "2026-12-30": {
+      "llm_requests": 26,
+      "threads_read_calls": 115,
+      "llm_output_tokens": 5691,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 35668,
+      "quota_pauses": 0,
+      "threads_publish_calls": 0
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42
     },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
       "llm_requests": 180,
       "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 52380
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42
     }
   },
   "llm_cache": {
@@ -6103,12 +6103,44 @@
     "8d02b9a53f12e852d51740fa99055828": {
       "value": "[\n  {\n    \"id\": \"a3da9eb83c3cb73c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b17610bb15b62e51\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная новость об угрозе экологии и расширении шахты, не подходит под формат позитивного медиа.\"\n  }\n]",
       "cached_at": "2026-12-30T01:16:31+00:00"
+    },
+    "b7ff760f179b6357a96dee2b0fa0dff4": {
+      "value": "[\n  {\n    \"id\": \"10244cb4b01da071\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Теоретическое исследование\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6aea4c605a613610\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T01:31:05+00:00"
+    },
+    "0e9d7d9658d9b41ae876bdd393e9ebff": {
+      "value": "{\"text\": \"Программист Амос Венгер поделился опытом перехода на разработку с помощью нейросетей. По его словам, ручное написание кода ушло в прошлое, уступив место созданию архитектуры.\\n\\nТеперь он чувствует себя скорее изобретателем, чем ремесленником.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Мнение без конкретного релиза или инструмента\"}",
+      "cached_at": "2026-12-30T01:31:07+00:00"
+    },
+    "7d418026a23bc02387ae1686b0d61c3f": {
+      "value": "{\"text\": \"Астрофизики рассчитали, что планеты возле белых карликов могут удерживать жидкую воду не за счет тепла звезды, а благодаря ее мощному магнитному полю. В таких условиях электрические токи в недрах планеты способны искусственно подогревать ее атмосферу.\\n\\nПока это чисто теоретическое моделирование на основе физических формул. Ученые просчитали стабильность таких орбит на горизонте до 5 миллиардов лет.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T01:31:09+00:00"
+    },
+    "51ba31b1f4ca4484a78e3a3978f25918": {
+      "value": "{\n  \"approved\": false,\n  \"is_fresh_event\": false,\n  \"event_date\": \"2026-12-30\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Космос\",\n  \"corrected_text\": \"\",\n  \"scores\": {\n    \"relevance\": 5,\n    \"credibility\": 7,\n    \"interest\": 6,\n    \"usefulness\": 6,\n    \"naturalness\": 7,\n    \"grammar\": 8\n  },\n  \"reject_reason\": \"Материал является теоретическим исследованием без конкретного нового прикладного события или запуска, что не соответствует строгим критериям свежих инноваций для медиа.\"\n}",
+      "cached_at": "2026-12-30T01:31:11+00:00"
+    },
+    "076245dd576cf17730dadb75881a965f": {
+      "value": "{\n  \"title\": \"Мерч по астрономии для планетариев\",\n  \"text\": \"Астрономы пересматривают критерии обитаемости экзопланет, учитывая магнитные поля белых карликов. Это подогревает интерес к глубокому космосу.\\n\\nЗапустите печать коллекционных карт звездного неба и тетрадей для планетариев, продавая их через маркетплейсы.\\n\\nПроверьте спрос через предзаказ небольшой партии.\",\n  \"format\": \"trend_hypothesis\",\n  \"scores\": {\n    \"relevance\": 8,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-30T01:31:13+00:00"
+    },
+    "cf30fa6ad64536894468f6469792e140": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Космос\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 3, \"credibility\": 4, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 4, \"grammar\": 6}, \"reject_reason\": \"В первоисточнике нет конкретной бизнес-идеи или проверенного продукта — обсуждаются теоретические астрофизические модели обитаемости планет у белых карликов. Черновик предлагает искусственную связку науки с печатью тетрадей.\"}",
+      "cached_at": "2026-12-30T01:31:15+00:00"
+    },
+    "7a0102f3ea8444c3d3e71603b2a7e942": {
+      "value": "{\"title\": \"Конструктор MVP для непрограммистов\", \"text\": \"Разработчики всё чаще делегируют рутину и переходят к роли архитекторов и изобретателей продуктов, не погружаясь в написание каждой строки кода.\\n\\nВозможная ниша — запуск микростудии по быстрой сборке прототипов для экспертов из офлайн-сферы, у которых есть идеи сервисов, но нет технического бэкграунда. Монетизация через фиксированную оплату за рабочую версию продукта.\\n\\nГлавный риск заключается в высокой зависимости от сторонних платформ автоматизации, поэтому стоит начать с ручного тестирования гипотезы на одном клиенте.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-30T01:31:17+00:00"
+    },
+    "fab843aa1f63034a2e7391ac6a3b6909": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 6}, \"reject_reason\": \"Источник содержит личное мнение разработчика в формате блога, а не конкретное свежее бизнес-событие или подтвержденный кейс. Это рассуждения, а не проверенная бизнес-модель.\"}",
+      "cached_at": "2026-12-30T01:31:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 815,
-      "estimated_minutes": 815
+      "runs": 816,
+      "estimated_minutes": 816
     }
   }
 }
