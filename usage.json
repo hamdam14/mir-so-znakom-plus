@@ -1,94 +1,94 @@
 {
   "daily": {
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0
-    },
-    "2026-12-30": {
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "threads_read_calls": 146,
-      "quota_pauses": 0,
-      "llm_output_tokens": 20379,
-      "llm_requests": 92,
-      "llm_input_tokens": 114332,
-      "llm_cache_hits": 0
-    },
-    "2026-12-29": {
-      "threads_publish_calls": 40,
-      "threads_read_calls": 193,
-      "quota_pauses": 147,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2
-    },
-    "2026-12-28": {
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0
+      "threads_read_calls": 38
     },
     "2026-12-25": {
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
       "llm_input_tokens": 238960,
-      "llm_cache_hits": 6
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239
+    },
+    "2026-12-30": {
+      "llm_input_tokens": 115015,
+      "llm_output_tokens": 20472,
+      "llm_cache_hits": 0,
+      "llm_requests": 93,
+      "quota_pauses": 0,
+      "threads_publish_calls": 16,
+      "threads_read_calls": 148
+    },
+    "2026-12-29": {
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287
     },
     "2026-12-22": {
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
       "llm_input_tokens": 118275,
-      "llm_cache_hits": 274
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85
     },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206
     }
   },
   "llm_cache": {
@@ -6399,12 +6399,16 @@
     "adc8cc81bd9e7e086cb043e7ff8df0df": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Аудитория главных ИИ-артистов на Spotify за последние полгода сократилась на 66%. Проект Soulless зафиксировал падение во всех музыкальных жанрах.\\n\\nБольше всего слушателей потеряли проекты VAELORA и Red Village — падение составило от 81% до 87%. Если летом у топ-исполнителей было более миллиона ежемесячных прослушиваний, то сейчас показатели упали до 200–300 тысяч.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-30T09:01:43+00:00"
+    },
+    "7aae074035427c850d0736b5959baea6": {
+      "value": "[\n  {\n    \"id\": \"3e4f13456b64ba70\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-30T09:16:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 846,
-      "estimated_minutes": 846
+      "runs": 847,
+      "estimated_minutes": 847
     }
   }
 }
