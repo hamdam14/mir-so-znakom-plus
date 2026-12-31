@@ -109680,6 +109680,46 @@
       "published_at": "2026-12-31T19:27:58+00:00",
       "fetched_at": "2026-12-31T19:31:05+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "39e61a5355f5f5c9": {
+      "id": "39e61a5355f5f5c9",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект pensarai/apex: AI-powered offensive security testing using autonomous agents, directly in your terminal.",
+      "canonical_url": "https://github.com/pensarai/apex",
+      "content_hash": "9373919413a5400f4279694acf8eb10d",
+      "simhash": 4011470746119332204,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "pensara",
+        "apex",
+        "powered",
+        "offensi",
+        "securit",
+        "testing",
+        "autonom",
+        "agents",
+        "directl",
+        "termina",
+        "репозит",
+        "github",
+        "355",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "sdk",
+        "anthrop",
+        "cyberse"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T19:53:54+00:00",
+      "fetched_at": "2026-12-31T20:01:07+00:00",
+      "status": "rejected:Инструменты для кибератак и пентеста с использованием ИИ могут нести потенциальные риски безопасности и не подходят под формат позитивного медиа."
     }
   },
   "url_index": {
@@ -112596,7 +112636,8 @@
     "https://huggingface.co/blog/agentic-resource-discovery": "abe57bd87e14a041",
     "https://tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers": "a28400845a97b302",
     "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant": "f51004df7fa137a8",
-    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": "201cd1b787144cc3"
+    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": "201cd1b787144cc3",
+    "https://github.com/pensarai/apex": "39e61a5355f5f5c9"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -115513,6 +115554,7 @@
     "60608189e121cee3787bbabd35ffac6b": "abe57bd87e14a041",
     "b0e35f90ae2bc507f91ebfd7d4a48ecf": "a28400845a97b302",
     "124d5818aaa90da4e01aecc8a442b502": "f51004df7fa137a8",
-    "cd8cc161c8d16937994070b95b8c287a": "201cd1b787144cc3"
+    "cd8cc161c8d16937994070b95b8c287a": "201cd1b787144cc3",
+    "9373919413a5400f4279694acf8eb10d": "39e61a5355f5f5c9"
   }
 }
