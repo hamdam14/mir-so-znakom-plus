@@ -105794,6 +105794,54 @@
       "published_at": "2026-12-31T09:40:28+00:00",
       "fetched_at": "2026-12-31T09:46:03+00:00",
       "status": "rejected:Это субъективное эссе/мнение автора, а не конкретная новость или научное достижение."
+    },
+    "bee0e672469ea13e": {
+      "id": "bee0e672469ea13e",
+      "source_id": "habr_ai",
+      "title": "Как сделать афишу и аудиоанонс в GPTunneL и обновить их при переносе концерта",
+      "canonical_url": "https://habr.com/ru/companies/gptunnel/articles/1127262",
+      "content_hash": "38bac63f4afafddbca5d8e0f83ea4de8",
+      "simhash": 1213022683340720180,
+      "tokens": [
+        "сделать",
+        "афишу",
+        "аудиоан",
+        "gptunne",
+        "обновит",
+        "перенос",
+        "концерт",
+        "декабря",
+        "прод",
+        "выкатыв",
+        "знают",
+        "всё",
+        "равно",
+        "именно",
+        "праздни",
+        "кто",
+        "нибудь",
+        "пишет",
+        "там",
+        "одна",
+        "мелочь",
+        "поправи",
+        "быстро",
+        "наша",
+        "полчаса",
+        "предста",
+        "релиз",
+        "случилс",
+        "афиша",
+        "выкачен",
+        "анонс",
+        "проде",
+        "команда",
+        "разошл"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T09:51:55+00:00",
+      "fetched_at": "2026-12-31T10:01:04+00:00",
+      "status": "rejected:Это частный кейс/инструкция по использованию конкретного сервиса, а не широкая новость об ИИ для массовой аудитории."
     }
   },
   "url_index": {
@@ -108611,7 +108659,8 @@
     "https://habr.com/ru/companies/selectel/articles/1126486": "411202088437bafa",
     "https://nplus1.ru/material/2026/12/31/smell-resurrects-the-past": "ad61ed8df25f2cc1",
     "https://news.mongabay.com/2026/12/nigerian-billionaire-dangotes-ambitious-refinery-plan-in-kenya-faces-land-rights-test": "4c3b7b4205b537b1",
-    "https://habr.com/ru/articles/1127258": "2e8b4340b746b0e5"
+    "https://habr.com/ru/articles/1127258": "2e8b4340b746b0e5",
+    "https://habr.com/ru/companies/gptunnel/articles/1127262": "bee0e672469ea13e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -111429,6 +111478,7 @@
     "742f36bf830618a28b94d66961f7b45f": "411202088437bafa",
     "a88470c8224c498bec865b02df8e3884": "ad61ed8df25f2cc1",
     "dec26acbe2dd4d3997e749ac209b5130": "4c3b7b4205b537b1",
-    "b6ecc9ab60423085f3a8b89f3be2b3b9": "2e8b4340b746b0e5"
+    "b6ecc9ab60423085f3a8b89f3be2b3b9": "2e8b4340b746b0e5",
+    "38bac63f4afafddbca5d8e0f83ea4de8": "bee0e672469ea13e"
   }
 }
