@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129
-    },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
+      "quota_pauses": 466,
       "llm_cache_hits": 12,
       "llm_requests": 259,
       "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
       "llm_input_tokens": 305685,
-      "quota_pauses": 466
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193,
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
-      "quota_pauses": 147
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74
-    },
-    "2026-12-30": {
-      "llm_output_tokens": 53514,
-      "threads_read_calls": 205,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0
+      "threads_read_calls": 100
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
+      "quota_pauses": 0,
       "llm_cache_hits": 274,
       "llm_requests": 81,
       "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
-      "quota_pauses": 0
+      "threads_read_calls": 85
     },
     "2026-12-31": {
-      "llm_output_tokens": 18613,
-      "threads_read_calls": 168,
+      "quota_pauses": 0,
       "llm_cache_hits": 0,
-      "llm_requests": 88,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 97719,
-      "quota_pauses": 0
+      "llm_requests": 95,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 20264,
+      "llm_input_tokens": 107059,
+      "threads_read_calls": 172
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38
     },
     "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
+      "quota_pauses": 27,
       "llm_cache_hits": 0,
       "llm_requests": 168,
       "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
       "llm_input_tokens": 196063,
-      "quota_pauses": 27
+      "threads_read_calls": 239
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206
+    },
+    "2026-12-29": {
+      "quota_pauses": 147,
+      "llm_cache_hits": 2,
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 50886,
+      "llm_input_tokens": 242923,
+      "threads_read_calls": 193
+    },
+    "2026-12-30": {
+      "quota_pauses": 107,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 53514,
+      "llm_input_tokens": 241374,
+      "threads_read_calls": 205
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287
     }
   },
   "llm_cache": {
@@ -7112,12 +7112,40 @@
     "f1cbf4d2b87c47c6d71ddd8f7a035d74": {
       "value": "{\"text\": \"Свободный браузер Chromium теперь доступен в каталоге F-Droid для пользователей Android, что позволяет устанавливать его без использования сервисов Google.\\n\\nРазработчики смогли решить проблемы сборочного процесса для открытого репозитория, и теперь приложение получает обновления напрямую через независимый каталог.\\n\\nСборка уже доступна для загрузки, текущая версия пакета синхронизирована с актуальным релизным каналом проекта.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Тема слишком узкая для рубрики инноваций, скорее новость софта.\"}",
       "cached_at": "2026-12-31T13:47:05+00:00"
+    },
+    "6dc24a32c1845ffecce4dbf2f0933363": {
+      "value": "[\n  {\n    \"id\": \"0ef11c0e0529f9ce\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7e41af04d2720fa1\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 85,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"535f32e8edb32bdd\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3df89a0f4e62a967\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Блог-пост автора с обзором гаджетов, недостаточно значимо для новостного медиа.\"\n  },\n  {\n    \"id\": \"0d4b14a3b19f57be\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 82,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока исследование в формате препринта.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"0ed09aacf1fadbf5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Просто упоминание репозитория без масштабного инфоповода.\"\n  },\n  {\n    \"id\": \"1db3cb00fe7d336d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный репозиторий сомнительного характера.\"\n  }\n]",
+      "cached_at": "2026-12-31T14:01:13+00:00"
+    },
+    "af578e751af8aef11f43fd4e3fdf3d27": {
+      "value": "{\"text\": \"В клинике Майо создали ИИ-алгоритм, который анализирует медицинские карты пациентов и определяет точные зоны метастазирования при раке молочной железы.\\n\\nСистема автоматически находит нужные данные в неструктурированных записях врачей, экономя время онкологов при поиске метастазов.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T14:01:14+00:00"
+    },
+    "cab92a7f8e22ff51005f7517ebefab73": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"В клинике Майо разработали ИИ-алгоритм для анализа медицинских карт, который определяет зоны метастазирования при раке молочной железы.\\n\\nСистема автоматически находит нужные данные в неструктурированных записях врачей, помогая точнее планировать лечение.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T14:01:16+00:00"
+    },
+    "b36e6088df0fd63547da7bdee1324a8b": {
+      "value": "{\"text\": \"Астероиды Диморф и Дидим теперь видны в деталях благодаря новому снимку аппарата Hera Европейского космического агентства. Солнечный свет падает снизу, подчеркивая каждый кратер и неровность рельефа.\\n\\nКосмический зонд сейчас находится на этапе детальной разведки системы двойного астероида.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T14:01:18+00:00"
+    },
+    "bb7778c8946b855f1b8742907358f42a": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Астероиды Диморф и Дидим получили новые детальные снимки благодаря аппарату Hera Европейского космического агентства. Падающий снизу солнечный свет подчеркнул каждый кратер и неровность рельефа двойной системы.\\n\\nЗонд продолжает этап детальной разведки в рамках миссии по планетарной защите.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T14:01:20+00:00"
+    },
+    "2ac90ad3d9a55eb624167c661e22cecb": {
+      "value": "{\"text\": \"Испанская логистическая компания Transbernal пересадила часть фур на электротягу и сократила расходы на топливо. Семь электрических грузовиков Mercedes уже прошли 850 тысяч километров.\\n\\nКаждые 100 километров пробега экономят перевозчику почти 20 евро по сравнению с дизельными аналогами.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T14:01:22+00:00"
+    },
+    "4af33bbd1c294060c4d62fd13ba6189b": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Испанский логистический оператор Transbernal подвел итоги работы семи электрических грузовиков Mercedes eActros 600. Машины уже преодолели 850 тысяч километров.\\n\\nПереход на электротягу позволил компании экономить почти 20 евро на каждые 100 километров пробега по сравнению с дизельными аналогами.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T14:01:24+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 962,
-      "estimated_minutes": 962
+      "runs": 963,
+      "estimated_minutes": 963
     }
   }
 }

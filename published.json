@@ -4336,6 +4336,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "b10179d08017dcbd",
+      "idempotency_key": "8f742de2932255be6ec67f99",
+      "media_id": "18130795342905287",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhnZN1uG9hN",
+      "rubric": "ai_news",
+      "title": "Finding where breast cancer has spread: AI scans medical records to spot metastatic disease",
+      "text": "🤖 Новости ИИ\n\nВ клинике Майо разработали ИИ-алгоритм для анализа медицинских карт, который определяет зоны метастазирования при раке молочной железы.\n\nСистема автоматически находит нужные данные в неструктурированных записях врачей, помогая точнее планировать лечение.\n\nИсточник: https://medicalxpress.com/news/2026-06-breast-cancer-ai-scans-medical.html",
+      "source_url": "https://medicalxpress.com/news/2026-06-breast-cancer-ai-scans-medical.html",
+      "source_name": "Medical Xpress",
+      "published_at": "2026-12-31T14:01:34+00:00",
+      "published_local_hour": 17,
+      "format_name": "release_brief",
+      "content_hash": "caf3f8e58bffb4f7cb5808b701ae27ad",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5315,6 +5335,12 @@
       "media_id": "17982686333933868",
       "published_at": "2026-12-31T13:16:31+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "8f742de2932255be6ec67f99": {
+      "media_id": "18130795342905287",
+      "published_at": "2026-12-31T14:01:34+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
