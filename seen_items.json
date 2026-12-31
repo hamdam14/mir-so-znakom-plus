@@ -104814,6 +104814,75 @@
       "published_at": "2026-12-31T05:37:52+00:00",
       "fetched_at": "2026-12-31T05:46:07+00:00",
       "status": "rejected:Материал больше о проблемах и сокращении заработка, чем о позитивном развитии или технологическом прорыве."
+    },
+    "abc40677102f28d1": {
+      "id": "abc40677102f28d1",
+      "source_id": "hacker_news_api",
+      "title": "Request Your Claude Data",
+      "canonical_url": "https://declauding.org/",
+      "content_hash": "79ea9e49b5f9ebad49efffec303214a6",
+      "simhash": 9815453808773084552,
+      "tokens": [
+        "request",
+        "claude",
+        "data",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "137",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T04:22:03+00:00",
+      "fetched_at": "2026-12-31T06:01:12+00:00",
+      "status": "rejected:Слишком узкая техническая дискуссия (требование выгрузки данных), мало общего интереса для широкой аудитории."
+    },
+    "4027165e66f3b650": {
+      "id": "4027165e66f3b650",
+      "source_id": "mongabay",
+      "title": "Satellites are getting better at telling forests from plantations",
+      "canonical_url": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations",
+      "content_hash": "3f2c1bd571e60e9ae97b118321799597",
+      "simhash": 12870636845213970762,
+      "tokens": [
+        "satelli",
+        "getting",
+        "better",
+        "telling",
+        "forests",
+        "plantat",
+        "founder",
+        "briefs",
+        "occasio",
+        "series",
+        "mongaba",
+        "rhett",
+        "ayers",
+        "butler",
+        "shares",
+        "analysi",
+        "perspec",
+        "story",
+        "summari",
+        "clear",
+        "hectare",
+        "rainfor",
+        "plant",
+        "oil",
+        "palms",
+        "within",
+        "few",
+        "years",
+        "some",
+        "based",
+        "monitor",
+        "systems"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-31T05:54:35+00:00",
+      "fetched_at": "2026-12-31T06:01:11+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -107603,7 +107672,9 @@
     "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html": "1832c81bb9f8658f",
     "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026": "c2a0981f2c573f6d",
     "https://sifted.eu/articles/europes-tech-leaders-share-their-new-years-resolutions-for-2027": "1312566f4a170d46",
-    "https://news.mongabay.com/2026/12/as-dal-lake-changes-kashmirs-lotus-harvesters-face-a-shrinking-livelihood": "154ccca40a228131"
+    "https://news.mongabay.com/2026/12/as-dal-lake-changes-kashmirs-lotus-harvesters-face-a-shrinking-livelihood": "154ccca40a228131",
+    "https://declauding.org/": "abc40677102f28d1",
+    "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations": "4027165e66f3b650"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -110393,6 +110464,8 @@
     "6825cbf95bc18070480ad44dacff4f44": "1832c81bb9f8658f",
     "8d65bd0f70677a71d8bdb744c5a1b59b": "c2a0981f2c573f6d",
     "749319f025463d7005767799b33dbcbe": "1312566f4a170d46",
-    "f99c970021c589075250e0672c842fff": "154ccca40a228131"
+    "f99c970021c589075250e0672c842fff": "154ccca40a228131",
+    "79ea9e49b5f9ebad49efffec303214a6": "abc40677102f28d1",
+    "3f2c1bd571e60e9ae97b118321799597": "4027165e66f3b650"
   }
 }

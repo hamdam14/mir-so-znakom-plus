@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-30": {
-      "llm_input_tokens": 241374,
-      "llm_output_tokens": 53514,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205,
-      "quota_pauses": 107,
-      "threads_publish_calls": 40
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32
-    },
-    "2026-12-31": {
-      "llm_input_tokens": 36117,
-      "llm_output_tokens": 6852,
-      "llm_requests": 33,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 131,
-      "quota_pauses": 0,
-      "threads_publish_calls": 6
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0
     },
     "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
       "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
+      "threads_publish_calls": 42,
       "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129
     },
     "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "llm_cache_hits": 2,
       "threads_read_calls": 193,
-      "quota_pauses": 147,
-      "threads_publish_calls": 40
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "llm_output_tokens": 50886,
+      "quota_pauses": 147
     },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0
+    },
+    "2026-12-31": {
+      "threads_read_calls": 131,
+      "threads_publish_calls": 6,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 38066,
+      "llm_requests": 35,
+      "llm_output_tokens": 7213,
+      "quota_pauses": 0
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466
+    },
+    "2026-12-30": {
+      "threads_read_calls": 205,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 241374,
+      "llm_requests": 180,
+      "llm_output_tokens": 53514,
+      "quota_pauses": 107
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
       "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74
     }
   },
   "llm_cache": {
@@ -6892,12 +6892,20 @@
     "2974db91805bd0e6ea12348ac67970a5": {
       "value": "[\n  {\n    \"id\": \"154ccca40a228131\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал больше о проблемах и сокращении заработка, чем о позитивном развитии или технологическом прорыве.\"\n  }\n]",
       "cached_at": "2026-12-31T05:46:14+00:00"
+    },
+    "96f83068a359da88c337404aaeeff10c": {
+      "value": "[\n  {\n    \"id\": \"4027165e66f3b650\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"abc40677102f28d1\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая техническая дискуссия (требование выгрузки данных), мало общего интереса для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2026-12-31T06:01:20+00:00"
+    },
+    "355a9211142ffac05b3162a70d4abd6f": {
+      "value": "{\"text\": \"Спутники научились безошибочно отличать дикие леса от монокультурных плантаций масличных пальм.\\n\\nНовые алгоритмы мониторинга учитывают разнообразие биомассы и структуру крон. Это помогает экологам точнее оценивать масштабы вырубки тропиков.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 4, \"credibility\": 5, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5}, \"reject_reason\": \"Это аналитическая колонка и описание метода без конкретного позитивного результата спасения природы или измеримого улучшения экологии.\"}",
+      "cached_at": "2026-12-31T06:01:27+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 930,
-      "estimated_minutes": 930
+      "runs": 931,
+      "estimated_minutes": 931
     }
   }
 }
