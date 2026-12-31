@@ -4376,6 +4376,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "29071e472ef85681",
+      "idempotency_key": "9c0e6de58d1b840d9151c198",
+      "media_id": "18121698617326900",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhnjfD3IexJ",
+      "rubric": "innovations",
+      "title": "Hera’s underlit view of rocky asteroids",
+      "text": "🚀 Инновации\n\nАстероиды Диморф и Дидим получили новые детальные снимки благодаря аппарату Hera Европейского космического агентства. Падающий снизу солнечный свет подчеркнул каждый кратер и неровность рельефа двойной системы.\n\nЗонд продолжает этап детальной разведки в рамках миссии по планетарной защите.\n\nИсточник: https://esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+      "source_url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-underlit-view-of-rocky-asteroids",
+      "source_name": "European Space Agency (ESA)",
+      "published_at": "2026-12-31T15:31:16+00:00",
+      "published_local_hour": 18,
+      "format_name": "problem_solution",
+      "content_hash": "c7487dea37b3031e68f0e1097703dc06",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5367,6 +5387,12 @@
       "media_id": "18668305081006285",
       "published_at": "2026-12-31T14:46:21+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "9c0e6de58d1b840d9151c198": {
+      "media_id": "18121698617326900",
+      "published_at": "2026-12-31T15:31:16+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
