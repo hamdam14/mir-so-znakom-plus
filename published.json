@@ -4296,6 +4296,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "a7b94111c8166ebf",
+      "idempotency_key": "0f36d3934bb62b962d8c79c1",
+      "media_id": "17996613312093311",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhnO6n8IBVt",
+      "rubric": "innovations",
+      "title": "Europe is funding digital twins of the Earth, but policymakers are barely mentioning them",
+      "text": "🚀 Инновации\n\nВ Европе создают детальные цифровые копии Земли, чтобы заранее просчитывать удары стихии по конкретным городам и лесам. Модели работают на суперкомпьютерах и позволяют испытывать сценарии засухи или наводнений.\n\nПроект финансируется ЕС, однако недавнее исследование показало, что климатическая политика региона пока почти не учитывает эти виртуальные системы.\n\nИсточник: https://techxplore.com/news/2026-12-europe-funding-digital-twins-earth.html",
+      "source_url": "https://techxplore.com/news/2026-12-europe-funding-digital-twins-earth.html",
+      "source_name": "Phys.org — Technology",
+      "published_at": "2026-12-31T12:31:33+00:00",
+      "published_local_hour": 15,
+      "format_name": "future_shift",
+      "content_hash": "1235fd5e5a43daffc7481326f5f8c44c",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5263,6 +5283,12 @@
       "media_id": "17921923749665990",
       "published_at": "2026-12-31T11:46:23+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "0f36d3934bb62b962d8c79c1": {
+      "media_id": "17996613312093311",
+      "published_at": "2026-12-31T12:31:33+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

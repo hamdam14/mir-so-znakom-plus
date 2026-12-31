@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-22": {
+    "2026-12-31": {
+      "llm_input_tokens": 84508,
       "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-30": {
-      "quota_pauses": 107,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205,
-      "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 53514
-    },
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989
+      "llm_output_tokens": 16395,
+      "threads_read_calls": 164,
+      "llm_requests": 76,
+      "threads_publish_calls": 24,
+      "llm_cache_hits": 0
     },
     "2026-12-26": {
+      "llm_input_tokens": 196063,
       "quota_pauses": 27,
-      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
       "threads_read_calls": 239,
       "llm_requests": 168,
-      "llm_input_tokens": 196063,
       "threads_publish_calls": 32,
-      "llm_output_tokens": 32054
+      "llm_cache_hits": 0
     },
-    "2026-12-29": {
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
+    "2026-12-30": {
+      "llm_input_tokens": 241374,
+      "quota_pauses": 107,
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
       "llm_requests": 180,
-      "llm_input_tokens": 242923,
       "threads_publish_calls": 40,
-      "llm_output_tokens": 50886
+      "llm_cache_hits": 0
     },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274
     },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4
     },
     "2026-12-24": {
+      "llm_input_tokens": 233310,
       "quota_pauses": 129,
-      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
       "threads_read_calls": 177,
       "llm_requests": 180,
-      "llm_input_tokens": 233310,
       "threads_publish_calls": 42,
-      "llm_output_tokens": 52380
+      "llm_cache_hits": 0
     },
     "2026-12-25": {
+      "llm_input_tokens": 238960,
       "quota_pauses": 56,
-      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
       "threads_read_calls": 285,
       "llm_requests": 180,
-      "llm_input_tokens": 238960,
       "threads_publish_calls": 45,
-      "llm_output_tokens": 38988
+      "llm_cache_hits": 6
     },
-    "2026-12-31": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 161,
-      "llm_requests": 70,
-      "llm_input_tokens": 76896,
-      "threads_publish_calls": 22,
-      "llm_output_tokens": 15314
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12
+    },
+    "2026-12-29": {
+      "llm_input_tokens": 242923,
+      "quota_pauses": 147,
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50
     }
   },
   "llm_cache": {
@@ -7040,12 +7040,36 @@
     "2327fdb0ecb554d1c8c3165131adc573": {
       "value": "[\n  {\n    \"id\": \"ba9caf0a93f4b783\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Судебные иски, аддикции и юридические разбирательства не подходят по тематике позитивного медиа.\"\n  },\n  {\n    \"id\": \"1535ad8d1783f15c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"авторское исследование и эксперимент, требует дальнейшего подтверждения в научном сообществе\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-31T12:01:10+00:00"
+    },
+    "bd01991b462dc03de3e9c68eadaff824": {
+      "value": "[\n  {\n    \"id\": \"c7a1ded5f1f28da8\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Основано на препринте с arXiv, требует рецензирования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"71c86ae938fb5dbc\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a15128510fe69bde\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T12:31:15+00:00"
+    },
+    "22d195b8638064d348e32c9913512eca": {
+      "value": "{\"text\": \"Разработчик превратил обычные пятничные игры в слова с друзьями в бенчмарк для языковых моделей. Система сводит ИИ-агентов через MCP в словесные поединки и позволяет устроить матч против собственного агента.\\n\\nПроект показал неожиданные результаты: одна из моделей умудрилась занять в турнире одновременно второе и последнее места.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 5, \"credibility\": 5, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Личный пет-проект разработчика, нет релиза коммерческого или open-source инструмента для широкой аудитории.\"}",
+      "cached_at": "2026-12-31T12:31:16+00:00"
+    },
+    "bac79cfb132b02c354c7fb62ada4a5d7": {
+      "value": "{\"text\": \"В Канаде запустили новую модель долгосрочного финансирования экологии. Вместо коротких грантов коренные общины Севера получили стабильный бюджет на защиту дикой природы под своим управлением.\\n\\nПервый этап программы обеспечил охрану лесов на площади более миллиона квадратных километров.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T12:31:18+00:00"
+    },
+    "063a35dae2fcb5a34e951f4fc95e8e4e": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"В Канаде внедрили модель долгосрочного финансирования экологии вместо коротких грантов. Коренные общины Севера получили стабильный бюджет на защиту дикой природы под своим управлением.\\n\\nПервый этап программы обеспечил охрану лесов на площади более миллиона квадратных километров.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T12:31:20+00:00"
+    },
+    "8a8b7fa66c7273a0a5fcd79c2705cbb1": {
+      "value": "{\"text\": \"Древняя галактика RUBIES-166691 возрастом около 1,5 млрд лет от Большого взрыва удивила астрономов неожиданной структурой.\\n\\nКосмический телескоп «Джеймс Уэбб» показал, что при сосредоточении массы в центре, почти половина новых звезд рождается во внешнем кольце. Исследование находится на стадии препринта и ждет рецензирования.\\n\\nОбнаруженная кольцевая структура охватывает область звездообразования на периферии объекта.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 8, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T12:31:23+00:00"
+    },
+    "b009c562951d158f32c5792d4a2825d6": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2025-12-18\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Черновик представляет собой сухой пересказ сырого препринта сarXiv, который еще не прошел рецензирование, и дублирует информацию неуклюжими фразами без практической пользы или яркого интереса для широкой аудитории.\"}",
+      "cached_at": "2026-12-31T12:31:24+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 956,
-      "estimated_minutes": 956
+      "runs": 957,
+      "estimated_minutes": 957
     }
   }
 }
