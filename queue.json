@@ -7889,6 +7889,36 @@
       "event_date": "2026-12-31",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "10457d366e6de46a",
+      "idempotency_key": "bd5f911222a326705687b581",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nВ Нью-Йорке серые строительные леса и защитные навесы начали превращать в гигантские холсты для современного искусства. Некоммерческий фонд Facade Foundation разместил работы фотографов прямо на уличных конструкциях зданий.\n\nПервым арт-объектом стал портрет работы Лолы Флэш на фасаде отеля Martinique у площади Грили.\n\nИсточник: https://fastcompany.com/91660191/meet-the-team-turning-nyc-scaffolding-into-art",
+      "source_url": "https://www.fastcompany.com/91660191/meet-the-team-turning-nyc-scaffolding-into-art",
+      "source_name": "Fast Company",
+      "source_item_id": "c5f7ec2badfc475d",
+      "title": "Meet the team turning NYC scaffolding into art",
+      "quality_score": 86.7,
+      "significance_score": 63.1,
+      "interest_score": 76.4,
+      "format_name": "fact_story",
+      "created_at": "2026-12-31T11:31:17+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "4f24870044ca1da2a5dbd70b627e69eb",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Дизайн",
+      "event_date": "2026-12-31",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }
