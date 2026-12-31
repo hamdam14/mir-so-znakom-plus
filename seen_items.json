@@ -109585,6 +109585,101 @@
       "published_at": "2026-12-30T00:00:00+00:00",
       "fetched_at": "2026-12-31T19:16:04+00:00",
       "status": "queued"
+    },
+    "a28400845a97b302": {
+      "id": "a28400845a97b302",
+      "source_id": "hacker_news_api",
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "canonical_url": "https://tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "content_hash": "b0e35f90ae2bc507f91ebfd7d4a48ecf",
+      "simhash": 11106989064891946113,
+      "tokens": [
+        "claude",
+        "sent",
+        "plainte",
+        "chat",
+        "titles",
+        "third",
+        "party",
+        "tracker",
+        "via",
+        "cloaked",
+        "subdoma",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "145",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T16:22:24+00:00",
+      "fetched_at": "2026-12-31T19:31:05+00:00",
+      "status": "rejected:Негативная новость об утечке данных/треккерах, не подходит для позитивного медиа."
+    },
+    "f51004df7fa137a8": {
+      "id": "f51004df7fa137a8",
+      "source_id": "cleantechnica",
+      "title": "Sans AI Type Face Is AI Resistant",
+      "canonical_url": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant",
+      "content_hash": "124d5818aaa90da4e01aecc8a442b502",
+      "simhash": 5302133348746547277,
+      "tokens": [
+        "sans",
+        "type",
+        "face",
+        "resista",
+        "eating",
+        "brains",
+        "everyth",
+        "else",
+        "makes",
+        "humans",
+        "strange",
+        "mysteri",
+        "creatur",
+        "read",
+        "nationa",
+        "securit",
+        "agency",
+        "warning",
+        "everyon",
+        "listen",
+        "artific",
+        "intelli",
+        "soon",
+        "able",
+        "break",
+        "virtual"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T19:08:05+00:00",
+      "fetched_at": "2026-12-31T19:31:04+00:00",
+      "status": "rejected:Кликбейт и сомнительный материал против ИИ, не несет практической или позитивной ценности."
+    },
+    "201cd1b787144cc3": {
+      "id": "201cd1b787144cc3",
+      "source_id": "techcrunch_ai",
+      "title": "AI is coming up with math that even experts find strange",
+      "canonical_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "content_hash": "cd8cc161c8d16937994070b95b8c287a",
+      "simhash": 9009429640438732098,
+      "tokens": [
+        "coming",
+        "math",
+        "even",
+        "experts",
+        "find",
+        "strange",
+        "ideas",
+        "own",
+        "includi",
+        "kind"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "fetched_at": "2026-12-31T19:31:05+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -112498,7 +112593,10 @@
     "https://ghuntley.com/quine": "9a41e72f32ff77c3",
     "https://spectrum.ieee.org/computer-science-board-game": "2aa79217bee9fe11",
     "https://bbc.co.uk/news/videos/cqj99eprpv42o?at_campaign=rss&at_medium=RSS": "530a3ed348c4d3da",
-    "https://huggingface.co/blog/agentic-resource-discovery": "abe57bd87e14a041"
+    "https://huggingface.co/blog/agentic-resource-discovery": "abe57bd87e14a041",
+    "https://tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers": "a28400845a97b302",
+    "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant": "f51004df7fa137a8",
+    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": "201cd1b787144cc3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -115412,6 +115510,9 @@
     "3d796fe8c6ea0becb5e1e8143c4fb8c8": "9a41e72f32ff77c3",
     "1c00ca62a6fd050765e3793c4d1919da": "2aa79217bee9fe11",
     "fb7561f8cf384d966d5cd18dafa4eb2c": "530a3ed348c4d3da",
-    "60608189e121cee3787bbabd35ffac6b": "abe57bd87e14a041"
+    "60608189e121cee3787bbabd35ffac6b": "abe57bd87e14a041",
+    "b0e35f90ae2bc507f91ebfd7d4a48ecf": "a28400845a97b302",
+    "124d5818aaa90da4e01aecc8a442b502": "f51004df7fa137a8",
+    "cd8cc161c8d16937994070b95b8c287a": "201cd1b787144cc3"
   }
 }

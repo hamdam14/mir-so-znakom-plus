@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "llm_output_tokens": 51924
-    },
-    "2026-12-31": {
-      "llm_cache_hits": 0,
-      "threads_read_calls": 196,
-      "threads_publish_calls": 40,
-      "quota_pauses": 0,
-      "llm_input_tokens": 160935,
-      "llm_requests": 142,
-      "llm_output_tokens": 31119
-    },
     "2026-12-27": {
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
       "quota_pauses": 0,
       "llm_input_tokens": 184652,
       "llm_requests": 164,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
       "llm_output_tokens": 32989
     },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
-      "threads_publish_calls": 40,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "llm_requests": 180,
-      "llm_output_tokens": 50886
-    },
-    "2026-12-30": {
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205,
-      "threads_publish_calls": 40,
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374,
-      "llm_requests": 180,
-      "llm_output_tokens": 53514
-    },
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
       "quota_pauses": 0,
       "llm_input_tokens": 118275,
       "llm_requests": 81,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
       "llm_output_tokens": 25930
     },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988
-    },
     "2026-12-23": {
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
       "quota_pauses": 466,
       "llm_input_tokens": 305685,
       "llm_requests": 259,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
       "llm_output_tokens": 79590
     },
-    "2026-12-24": {
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-30": {
+      "quota_pauses": 107,
+      "llm_input_tokens": 241374,
+      "llm_requests": 180,
+      "threads_read_calls": 205,
+      "threads_publish_calls": 40,
       "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
+      "llm_output_tokens": 53514
+    },
+    "2026-12-31": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 161778,
+      "llm_requests": 143,
+      "threads_read_calls": 196,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 31456
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-24": {
       "quota_pauses": 129,
       "llm_input_tokens": 233310,
       "llm_requests": 180,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
       "llm_output_tokens": 52380
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-29": {
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 50886
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924
     }
   },
   "llm_cache": {
@@ -7328,12 +7328,16 @@
     "c137362b230e241ec70dbc0ec4d8131c": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышла первая версия инструмента Agentic Resource Discovery и системы Banyan на платформе Hugging Face. Они помогают ИИ-агентам автоматически находить открытые датасеты в сети без ручной настройки.\\n\\nПроект уже доступен разработчикам.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-31T19:16:12+00:00"
+    },
+    "8901896bc2587843b1617f668800b17e": {
+      "value": "[\n  {\n    \"id\": \"a28400845a97b302\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная новость об утечке данных/треккерах, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"f51004df7fa137a8\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Кликбейт и сомнительный материал против ИИ, не несет практической или позитивной ценности.\"\n  },\n  {\n    \"id\": \"201cd1b787144cc3\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока ранние наблюдения ученых, требующие проверки\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T19:31:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 985,
-      "estimated_minutes": 985
+      "runs": 986,
+      "estimated_minutes": 986
     }
   }
 }
