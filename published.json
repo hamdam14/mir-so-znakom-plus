@@ -4436,6 +4436,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "7130f84162c22557",
+      "idempotency_key": "9a66be726d49519cc4fbd4fc",
+      "media_id": "18009754791111891",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhn2YDiFuOR",
+      "rubric": "good_news",
+      "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+      "text": "🌍 Хорошие новости\n\nЧастные землевладельцы в Южной Африке добровольно передали свои земли под охрану ради спасения уникального Флористического королевства.\n\nЗдесь сосредоточено около 9,5 тысячи видов растений, 70% из которых не встречаются больше нигде на планете.\n\nИсточник: https://goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation",
+      "source_url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-31T18:16:22+00:00",
+      "published_local_hour": 21,
+      "format_name": "contrast_progress",
+      "content_hash": "d0f914b8f8c890a1154b29955340c03a",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5445,6 +5465,12 @@
       "media_id": "18008576526041715",
       "published_at": "2026-12-31T17:17:18+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "9a66be726d49519cc4fbd4fc": {
+      "media_id": "18009754791111891",
+      "published_at": "2026-12-31T18:16:22+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
