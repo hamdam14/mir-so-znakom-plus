@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56
-    },
     "2026-12-28": {
+      "llm_cache_hits": 0,
       "threads_read_calls": 206,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924,
       "threads_publish_calls": 44,
-      "quota_pauses": 74
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0
-    },
-    "2026-12-30": {
-      "threads_read_calls": 205,
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
       "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 53514,
-      "threads_publish_calls": 40,
-      "quota_pauses": 107
+      "llm_output_tokens": 51924
     },
     "2026-12-31": {
+      "llm_cache_hits": 0,
       "threads_read_calls": 196,
-      "llm_requests": 139,
-      "llm_input_tokens": 157577,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 30519,
       "threads_publish_calls": 40,
-      "quota_pauses": 0
+      "quota_pauses": 0,
+      "llm_input_tokens": 160935,
+      "llm_requests": 142,
+      "llm_output_tokens": 31119
     },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
-      "quota_pauses": 147
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
       "threads_publish_calls": 42,
-      "quota_pauses": 129
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "llm_output_tokens": 32989
     },
     "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
       "threads_publish_calls": 32,
-      "quota_pauses": 27
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "llm_output_tokens": 50886
+    },
+    "2026-12-30": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 205,
+      "threads_publish_calls": 40,
+      "quota_pauses": 107,
+      "llm_input_tokens": 241374,
+      "llm_requests": 180,
+      "llm_output_tokens": 53514
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380
     }
   },
   "llm_cache": {
@@ -7316,12 +7316,24 @@
     "02fe1d703ae8d663db3fdbe035678824": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"В первоисточнике отсутствует четкое описание подтвержденного свежего события с конкретной датой и деталями реализации, представлено лишь обсуждение на агрегаторе (Hacker News) без проверяемых первоисточников.\"}",
       "cached_at": "2026-12-31T19:01:13+00:00"
+    },
+    "a50b913d5eda0b6db692060fa5f76a85": {
+      "value": "[\n  {\n    \"id\": \"2aa79217bee9fe11\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 45,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Позитивная семейная история об энтузиазме инженера\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"abe57bd87e14a041\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"530a3ed348c4d3da\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Отмена исторического мероприятия из-за погоды — это негативное/расстраивающее событие, не подходит для позитивного медиа.\"\n  }\n]",
+      "cached_at": "2026-12-31T19:16:08+00:00"
+    },
+    "111e5f8ba3d956042f8653b7d01257f7": {
+      "value": "{\"text\": \"Вышла первая версия инструмента Agentic Resource Discovery и системы Banyan. Они помогают ИИ-агентам автоматически находить и подключаться к нужным открытым датасетам в сети без ручной настройки.\\n\\nПроект уже доступен разработчикам на платформе Hugging Face.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T19:16:10+00:00"
+    },
+    "c137362b230e241ec70dbc0ec4d8131c": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышла первая версия инструмента Agentic Resource Discovery и системы Banyan на платформе Hugging Face. Они помогают ИИ-агентам автоматически находить открытые датасеты в сети без ручной настройки.\\n\\nПроект уже доступен разработчикам.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T19:16:12+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 984,
-      "estimated_minutes": 984
+      "runs": 985,
+      "estimated_minutes": 985
     }
   }
 }

@@ -8279,6 +8279,36 @@
       "event_date": "2026-12-31",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "7dd3aca45a61e1a9",
+      "idempotency_key": "2de58ef5e877e2f8e98c7c41",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nВышла первая версия инструмента Agentic Resource Discovery и системы Banyan на платформе Hugging Face. Они помогают ИИ-агентам автоматически находить открытые датасеты в сети без ручной настройки.\n\nПроект уже доступен разработчикам.\n\nИсточник: https://huggingface.co/blog/agentic-resource-discovery",
+      "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source_name": "Hugging Face Blog",
+      "source_item_id": "abe57bd87e14a041",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "quality_score": 88.3,
+      "significance_score": 74.7,
+      "interest_score": 70.0,
+      "format_name": "practical_takeaway",
+      "created_at": "2026-12-31T19:16:12+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "60608189e121cee3787bbabd35ffac6b",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-30",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
