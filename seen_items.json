@@ -103869,6 +103869,76 @@
       "published_at": "2026-12-31T00:03:00+00:00",
       "fetched_at": "2026-12-31T00:16:08+00:00",
       "status": "queued_business_idea"
+    },
+    "ba3e99b3579c86b2": {
+      "id": "ba3e99b3579c86b2",
+      "source_id": "cleantechnica",
+      "title": "Update: The Latest on China’s 4,000-Meter Flying Generators",
+      "canonical_url": "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators",
+      "content_hash": "89a5d24f1ff36ce617be3456a84ce271",
+      "simhash": 17711749009601495871,
+      "tokens": [
+        "update",
+        "latest",
+        "china",
+        "000",
+        "meter",
+        "flying",
+        "generat",
+        "cleante",
+        "been",
+        "coverin",
+        "develop",
+        "turbine",
+        "because",
+        "seems",
+        "most",
+        "potenti",
+        "airborn",
+        "power",
+        "unlike",
+        "kites",
+        "sails",
+        "these",
+        "wind",
+        "experim",
+        "pushing",
+        "renewab",
+        "energy",
+        "entirel",
+        "operati"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T00:25:58+00:00",
+      "fetched_at": "2026-12-31T00:31:25+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "2614d3448d31fe57": {
+      "id": "2614d3448d31fe57",
+      "source_id": "hacker_news_api",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "canonical_url": "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography",
+      "content_hash": "4dac1a122c5472ce0250f3faa5010327",
+      "simhash": 772087324214400001,
+      "tokens": [
+        "usg",
+        "follow",
+        "joint",
+        "stateme",
+        "post",
+        "quantum",
+        "cryptog",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "124",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T22:10:02+00:00",
+      "fetched_at": "2026-12-31T00:31:26+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -106632,7 +106702,9 @@
     "https://fastcompany.com/91664539/tj-maxx-is-opening-stores-in-places-you-might-not-expect-heres-why": "eb6386fd8b1d9116",
     "https://habr.com/ru/articles/1127022": "3ecb072a13916dd5",
     "https://bbc.co.uk/news/articles/cmkggw51egl3o?at_campaign=rss&at_medium=RSS": "2f0fbce3fc87e34e",
-    "https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat": "2369469713ddf605"
+    "https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat": "2369469713ddf605",
+    "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators": "ba3e99b3579c86b2",
+    "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography": "2614d3448d31fe57"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -109396,6 +109468,8 @@
     "26cf8e44dfb7f3ad128de0454339c789": "eb6386fd8b1d9116",
     "ab5cecd22ba82d5b9491fce53f498f83": "3ecb072a13916dd5",
     "dc56cb14ead17161be8ca28a2e9c0dc0": "2f0fbce3fc87e34e",
-    "8b521532cb8db0a8fc0c0c000eb01529": "2369469713ddf605"
+    "8b521532cb8db0a8fc0c0c000eb01529": "2369469713ddf605",
+    "89a5d24f1ff36ce617be3456a84ce271": "ba3e99b3579c86b2",
+    "4dac1a122c5472ce0250f3faa5010327": "2614d3448d31fe57"
   }
 }
