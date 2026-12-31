@@ -109872,6 +109872,45 @@
       "published_at": "2026-12-31T20:32:17+00:00",
       "fetched_at": "2026-12-31T20:46:04+00:00",
       "status": "rejected:Материал носит политический и протекционистский характер, содержит негативную окраску и критику правительственных решений, что не соответствует формату позитивного медиа."
+    },
+    "3e9022bd9fc1f82f": {
+      "id": "3e9022bd9fc1f82f",
+      "source_id": "cleantechnica",
+      "title": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?",
+      "canonical_url": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027",
+      "content_hash": "fb6eb5d1b1f7dc04cfe3627190a81978",
+      "simhash": 6131857198630770143,
+      "tokens": [
+        "year",
+        "resolut",
+        "make",
+        "food",
+        "eat",
+        "2027",
+        "predict",
+        "trends",
+        "everywh",
+        "media",
+        "week",
+        "makes",
+        "sense",
+        "largess",
+        "decembe",
+        "holiday",
+        "season",
+        "pull",
+        "back",
+        "settle",
+        "down",
+        "regroup",
+        "better",
+        "self",
+        "rings"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T20:38:01+00:00",
+      "fetched_at": "2026-12-31T21:01:03+00:00",
+      "status": "rejected:Это абстрактные рассуждения и прогнозы на далёкий 2027 год, а не конкретная новость или подтверждённое инновационное событие."
     }
   },
   "url_index": {
@@ -112793,7 +112832,8 @@
     "https://fastcompany.com/91664702/a-major-change-to-medicaid-takes-effect-tomorrow-millions-of-americans-could-be-affected": "cdb700491eb2ddfc",
     "https://fastcompany.com/91664651/why-the-best-growth-strategy-starts-like-a-3000-piece-puzzle": "1380f3a95002a90b",
     "https://river.ai/river-1-base": "7044ff7fddc86b9e",
-    "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa": "82f362b9735b64b5"
+    "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa": "82f362b9735b64b5",
+    "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027": "3e9022bd9fc1f82f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -115715,6 +115755,7 @@
     "8b7be4edcd70e85d8f55da849fbe0386": "cdb700491eb2ddfc",
     "5a9a612b29a5dd67d467a8455c473583": "1380f3a95002a90b",
     "e2fef1312187e07a711afe77d0b1dd54": "7044ff7fddc86b9e",
-    "e1c3644903cc0e61a2942923dd1ac466": "82f362b9735b64b5"
+    "e1c3644903cc0e61a2942923dd1ac466": "82f362b9735b64b5",
+    "fb6eb5d1b1f7dc04cfe3627190a81978": "3e9022bd9fc1f82f"
   }
 }
