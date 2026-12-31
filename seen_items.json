@@ -104210,6 +104210,82 @@
       "published_at": "2026-12-31T01:30:52+00:00",
       "fetched_at": "2026-12-31T01:46:24+00:00",
       "status": "queued"
+    },
+    "674f102759d6758b": {
+      "id": "674f102759d6758b",
+      "source_id": "hacker_news_api",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "canonical_url": "https://independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "content_hash": "81cf5f784151106b6930ae890709d552",
+      "simhash": 6789767484380599586,
+      "tokens": [
+        "vegetab",
+        "half",
+        "nutriti",
+        "years",
+        "ago",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "126",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T16:38:42+00:00",
+      "fetched_at": "2026-12-31T02:01:05+00:00",
+      "status": "rejected:Негативный тренд без конкретного позитивного решения или прорыва."
+    },
+    "4f897b9d00d98f66": {
+      "id": "4f897b9d00d98f66",
+      "source_id": "new_atlas",
+      "title": "China made a floating Moon car designed to reach a blistering 124 mph",
+      "canonical_url": "https://newatlas.com/technology/floating-moon-car-reach-124-mph",
+      "content_hash": "f87ca9bafd184a2f2f76897adaa9e54b",
+      "simhash": 15861459140838750261,
+      "tokens": [
+        "china",
+        "made",
+        "floatin",
+        "moon",
+        "car",
+        "designe",
+        "reach",
+        "blister",
+        "124",
+        "mph",
+        "been",
+        "half",
+        "century",
+        "since",
+        "nasa",
+        "astrona",
+        "last",
+        "crawled",
+        "across",
+        "lunar",
+        "landsca",
+        "amounte",
+        "souped",
+        "golf",
+        "cart",
+        "chinese",
+        "enginee",
+        "elected",
+        "forgo",
+        "wheel",
+        "altoget",
+        "create",
+        "buggy",
+        "truly",
+        "flies",
+        "continu",
+        "readi"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T01:42:51+00:00",
+      "fetched_at": "2026-12-31T02:01:04+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -106982,7 +107058,9 @@
     "https://cleantechnica.com/2026/12/30/powerstead-heads-to-virginia-to-help-cut-electric-bills-under-jan-1-plug-in-solar-law": "917e3e14e9eacf6e",
     "https://cleantechnica.com/2026/12/30/tesla-door-handles-nhtsa-investigation-spacex-grok-elon-musk-congress": "edcfd562269af4ed",
     "https://github.com/dylantarre/animation-principles": "5aa77975ec6adca9",
-    "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections": "5073023ca2a71d0e"
+    "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections": "5073023ca2a71d0e",
+    "https://independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html": "674f102759d6758b",
+    "https://newatlas.com/technology/floating-moon-car-reach-124-mph": "4f897b9d00d98f66"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -109755,6 +109833,8 @@
     "fd78ccd0d1c9f3e08af8dfc5ac9804a3": "917e3e14e9eacf6e",
     "a3773acaf0c4a6425e16539f295bb3e8": "edcfd562269af4ed",
     "02944c4afe0b78d244cf0318d760e89c": "5aa77975ec6adca9",
-    "e4478274d7d53b163b3dc39717fe9a49": "5073023ca2a71d0e"
+    "e4478274d7d53b163b3dc39717fe9a49": "5073023ca2a71d0e",
+    "81cf5f784151106b6930ae890709d552": "674f102759d6758b",
+    "f87ca9bafd184a2f2f76897adaa9e54b": "4f897b9d00d98f66"
   }
 }
