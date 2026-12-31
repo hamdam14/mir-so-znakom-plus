@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-27": {
-      "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "quota_pauses": 0
-    },
     "2026-12-31": {
-      "llm_requests": 36,
+      "quota_pauses": 0,
       "threads_publish_calls": 8,
-      "llm_output_tokens": 7460,
-      "llm_input_tokens": 38969,
       "llm_cache_hits": 0,
+      "llm_requests": 37,
       "threads_read_calls": 135,
-      "quota_pauses": 0
-    },
-    "2026-12-29": {
-      "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
-      "quota_pauses": 147
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "quota_pauses": 0
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "quota_pauses": 27
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "quota_pauses": 33
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "quota_pauses": 466
+      "llm_input_tokens": 39811,
+      "llm_output_tokens": 7794
     },
     "2026-12-30": {
-      "llm_requests": 180,
+      "quota_pauses": 107,
       "threads_publish_calls": 40,
-      "llm_output_tokens": 53514,
-      "llm_input_tokens": 241374,
       "llm_cache_hits": 0,
+      "llm_requests": 180,
       "threads_read_calls": 205,
-      "quota_pauses": 107
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989
+    },
+    "2026-12-29": {
+      "quota_pauses": 147,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590
     },
     "2026-12-24": {
-      "llm_requests": 180,
+      "quota_pauses": 129,
       "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
       "llm_cache_hits": 0,
+      "llm_requests": 180,
       "threads_read_calls": 177,
-      "quota_pauses": 129
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054
     },
     "2026-12-28": {
-      "llm_requests": 180,
+      "quota_pauses": 74,
       "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
       "llm_cache_hits": 0,
+      "llm_requests": 180,
       "threads_read_calls": 206,
-      "quota_pauses": 74
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924
     },
     "2026-12-25": {
-      "llm_requests": 180,
+      "quota_pauses": 56,
       "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
       "llm_cache_hits": 6,
+      "llm_requests": 180,
       "threads_read_calls": 285,
-      "quota_pauses": 56
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930
     }
   },
   "llm_cache": {
@@ -6904,12 +6904,16 @@
     "ef52fcb19b23704cb57c26d04913abfd": {
       "value": "[\n  {\n    \"id\": \"897856a72fc2b06f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"Неудачный личный опыт разработки, мало полезных практических фактов.\",\n    \"reject_reason\": \"Личный опыт создания пет-проекта без инновационного прорыва или завершенного полезного продукта.\"\n  },\n  {\n    \"id\": \"08fd60ec504b7ed8\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Колонка/мнение психолога-консультанта, не является новостью или значимым практическим открытием.\"\n  }\n]",
       "cached_at": "2026-12-31T06:31:17+00:00"
+    },
+    "b71c6996d137ef9eac2dd8b31db9ff50": {
+      "value": "[\n  {\n    \"id\": \"b7c1a36e11780237\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о погоде, сильных дождях и жаре содержит элементы негатива/климатических проблем, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"b6539236d007f7ba\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"концепция на стадии разработки и оценки\"\n  },\n  {\n    \"id\": \"c2f30f531e9f9e23\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 25,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактное обсуждение на форуме без конкретного факта, релиза или исследования.\"\n  }\n]",
+      "cached_at": "2026-12-31T07:01:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 934,
-      "estimated_minutes": 934
+      "runs": 935,
+      "estimated_minutes": 935
     }
   }
 }

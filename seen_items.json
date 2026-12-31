@@ -104972,6 +104972,116 @@
       "published_at": "2026-12-31T06:00:00+00:00",
       "fetched_at": "2026-12-31T06:31:11+00:00",
       "status": "rejected:Колонка/мнение психолога-консультанта, не является новостью или значимым практическим открытием."
+    },
+    "8f2d7bfcf1bde1ea": {
+      "id": "8f2d7bfcf1bde1ea",
+      "source_id": "hacker_news_api",
+      "title": "Why I love Julia",
+      "canonical_url": "https://blog.ofdisorder.de/blogs/006.html",
+      "content_hash": "7e1ebffc0943000269f48346b082fcaf",
+      "simhash": 9845028556642505738,
+      "tokens": [
+        "love",
+        "julia",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "125",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T09:22:20+00:00",
+      "fetched_at": "2026-12-31T07:01:05+00:00",
+      "status": "rejected:opinion_or_qa_title"
+    },
+    "b7c1a36e11780237": {
+      "id": "b7c1a36e11780237",
+      "source_id": "bbc_science_env",
+      "title": "Record rainfall and summer heatwaves, Northern Ireland's weather in 2026",
+      "canonical_url": "https://bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_campaign=rss&at_medium=RSS",
+      "content_hash": "741871268142d4a0a6c2eb6d503c0306",
+      "simhash": 14717201149027930652,
+      "tokens": [
+        "record",
+        "rainfal",
+        "summer",
+        "heatwav",
+        "norther",
+        "ireland",
+        "weather",
+        "2026",
+        "wettest",
+        "january",
+        "almost",
+        "150",
+        "years",
+        "four",
+        "been",
+        "year",
+        "contras",
+        "across"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-31T06:52:41+00:00",
+      "fetched_at": "2026-12-31T07:01:06+00:00",
+      "status": "rejected:Новость о погоде, сильных дождях и жаре содержит элементы негатива/климатических проблем, не подходит для позитивного медиа."
+    },
+    "c2f30f531e9f9e23": {
+      "id": "c2f30f531e9f9e23",
+      "source_id": "hacker_news_api",
+      "title": "Computer, Please",
+      "canonical_url": "https://computerplease.dev/",
+      "content_hash": "50e0e4bb9ec688b19e646c00f891f141",
+      "simhash": 4620891315000317440,
+      "tokens": [
+        "compute",
+        "please",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "139",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T01:19:32+00:00",
+      "fetched_at": "2026-12-31T07:01:05+00:00",
+      "status": "rejected:Слишком абстрактное обсуждение на форуме без конкретного факта, релиза или исследования."
+    },
+    "b6539236d007f7ba": {
+      "id": "b6539236d007f7ba",
+      "source_id": "happy_eco_news",
+      "title": "Bamboo as a Low-Carbon Transportation Fuel Offers a Cleaner, Affordable Option",
+      "canonical_url": "https://happyeconews.com/bamboo-as-a-low-carbon-transportation-fuel",
+      "content_hash": "0e95d1fd42c6c6c4535eb2fc1a3c4784",
+      "simhash": 4799712145513518922,
+      "tokens": [
+        "bamboo",
+        "low",
+        "carbon",
+        "transpo",
+        "fuel",
+        "offers",
+        "cleaner",
+        "afforda",
+        "option",
+        "happy",
+        "eco",
+        "cost",
+        "same",
+        "gasolin",
+        "while",
+        "produci",
+        "far",
+        "fewer",
+        "emissio",
+        "post"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-31T07:00:00+00:00",
+      "fetched_at": "2026-12-31T07:01:04+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -107765,7 +107875,11 @@
     "https://declauding.org/": "abc40677102f28d1",
     "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations": "4027165e66f3b650",
     "https://habr.com/ru/companies/timeweb/articles/1117590": "897856a72fc2b06f",
-    "https://fastcompany.com/91661001/high-achiever-ask-yourself-this-before-setting-a-new-years-resolution": "08fd60ec504b7ed8"
+    "https://fastcompany.com/91661001/high-achiever-ask-yourself-this-before-setting-a-new-years-resolution": "08fd60ec504b7ed8",
+    "https://blog.ofdisorder.de/blogs/006.html": "8f2d7bfcf1bde1ea",
+    "https://bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_campaign=rss&at_medium=RSS": "b7c1a36e11780237",
+    "https://computerplease.dev/": "c2f30f531e9f9e23",
+    "https://happyeconews.com/bamboo-as-a-low-carbon-transportation-fuel": "b6539236d007f7ba"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -110559,6 +110673,10 @@
     "79ea9e49b5f9ebad49efffec303214a6": "abc40677102f28d1",
     "3f2c1bd571e60e9ae97b118321799597": "4027165e66f3b650",
     "7e9a0a982d78031d18140a07928bd3ee": "897856a72fc2b06f",
-    "7d11a5485a899067c9adc12158f802ce": "08fd60ec504b7ed8"
+    "7d11a5485a899067c9adc12158f802ce": "08fd60ec504b7ed8",
+    "7e1ebffc0943000269f48346b082fcaf": "8f2d7bfcf1bde1ea",
+    "741871268142d4a0a6c2eb6d503c0306": "b7c1a36e11780237",
+    "50e0e4bb9ec688b19e646c00f891f141": "c2f30f531e9f9e23",
+    "0e95d1fd42c6c6c4535eb2fc1a3c4784": "b6539236d007f7ba"
   }
 }
