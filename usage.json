@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_requests": 259
-    },
     "2026-12-24": {
       "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
       "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
       "quota_pauses": 129,
       "llm_requests": 180
-    },
-    "2026-12-30": {
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205,
-      "llm_input_tokens": 241374,
-      "threads_publish_calls": 40,
-      "quota_pauses": 107,
-      "llm_requests": 180
-    },
-    "2026-12-31": {
-      "llm_output_tokens": 27213,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 185,
-      "llm_input_tokens": 142043,
-      "threads_publish_calls": 34,
-      "quota_pauses": 0,
-      "llm_requests": 124
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
-      "llm_input_tokens": 242923,
-      "threads_publish_calls": 40,
-      "quota_pauses": 147,
-      "llm_requests": 180
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_requests": 151
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_requests": 81
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_requests": 168
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74,
-      "llm_requests": 180
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0,
-      "llm_requests": 164
     },
     "2026-12-25": {
       "llm_output_tokens": 38988,
       "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
       "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
       "quota_pauses": 56,
       "llm_requests": 180
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_requests": 259
+    },
+    "2026-12-30": {
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
+      "threads_read_calls": 205,
+      "quota_pauses": 107,
+      "llm_requests": 180
+    },
+    "2026-12-29": {
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "llm_requests": 180
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_requests": 168
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_requests": 151
+    },
+    "2026-12-31": {
+      "llm_output_tokens": 27911,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 36,
+      "llm_input_tokens": 145525,
+      "threads_read_calls": 188,
+      "quota_pauses": 0,
+      "llm_requests": 127
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "llm_requests": 164
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "llm_requests": 180
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_requests": 81
     }
   },
   "llm_cache": {
@@ -7256,12 +7256,24 @@
     "f6ace17587cbb1128cc91d032a50d049": {
       "value": "{\"text\": \"Раньше ученые только догадывались, как ДНК управляет формированием скелета эмбриона. Теперь исследователи картировали работу ключевых генов HOX.\\n\\nЭто дало точное понимание развития позвоночника человека на ранних этапах.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 3, \"credibility\": 9, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 8}, \"reject_reason\": \"Фундаментальное исследование без конкретного позитивного результата для улучшения качества жизни или спасения прямо сейчас. Нарушение правила рубрики.\"}",
       "cached_at": "2026-12-31T17:01:28+00:00"
+    },
+    "efcc382073f2ae2930061df2b4b6148b": {
+      "value": "[\n  {\n    \"id\": \"4859bdc2d4b25a4b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока лабораторные испытания на моделях-на-чипе\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"545f078ac3d4c566\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость содержит негатив, насилие и сообщения о гибели людей, что противоречит формату позитивного медиа.\"\n  },\n  {\n    \"id\": \"21c1a3377c47cb76\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика связана с войной, политикой и законодательными запретами, что не подходит под тематику инноваций, технологий и добрых новостей.\"\n  }\n]",
+      "cached_at": "2026-12-31T17:17:07+00:00"
+    },
+    "f2ae976310e0f1b3fbbd690289717272": {
+      "value": "{\"text\": \"Две генетически одинаковые опухоли почки питаются крови совсем по-разному. К такому выводу пришли ученые, вырастив микроскопические ткани на миниатюрном чипе.\\n\\nУстройство имитирует работу реальных органов в лаборатории. Это помогло заметить скрытую уязвимость редкого рака, которую раньше не удавалось зафиксировать на стандартных лабораторных мышах.\\n\\nПатент на чип уже подан, но до клинических испытаний на людях пройдет еще несколько лет.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T17:17:09+00:00"
+    },
+    "30f23bb50e6ccfc8b203e6cc8389b515": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": false, \"grammar_ok\": false, \"topic_tag\": \"Медицина\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 6}, \"reject_reason\": \"Раннее лабораторное исследование на модели-на-чипе (early_research). В черновике содержатся грамматические ошибки («питаются крови») и спекулятивные детали («Патент на чип уже подан»), отсутствующие в первоисточнике.\"}",
+      "cached_at": "2026-12-31T17:17:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 976,
-      "estimated_minutes": 976
+      "runs": 977,
+      "estimated_minutes": 977
     }
   }
 }

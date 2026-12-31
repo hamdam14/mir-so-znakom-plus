@@ -4416,6 +4416,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "cc9d6ea488d87c74",
+      "idempotency_key": "90e8494c30988f07ffe91872",
+      "media_id": "18008576526041715",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhnvnu3mvQ3",
+      "rubric": "ai_news",
+      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "text": "🤖 Новости ИИ\n\nКоманда Samsung Account внедрила мультиагентную систему AIOps на базе Amazon Bedrock AgentCore для поддержки сервиса на 2,1 млрд пользователей.\n\nИнженеры переключились на агентное проектирование, передав рутинные задачи мониторинга автономным алгоритмам.\n\nИсточник: https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+      "source_name": "AWS Machine Learning Blog",
+      "published_at": "2026-12-31T17:17:18+00:00",
+      "published_local_hour": 20,
+      "format_name": "workflow_change",
+      "content_hash": "f3917d377b2d12144b3a29adcfff1ae2",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5418,6 +5438,12 @@
     "c5ff0ee19a58a4d148936630": {
       "media_id": "18022413485986339",
       "published_at": "2026-12-31T16:16:45+00:00",
+      "rubric": "ai_news",
+      "dry_run": false
+    },
+    "90e8494c30988f07ffe91872": {
+      "media_id": "18008576526041715",
+      "published_at": "2026-12-31T17:17:18+00:00",
       "rubric": "ai_news",
       "dry_run": false
     }
