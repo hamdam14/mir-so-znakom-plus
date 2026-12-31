@@ -1,103 +1,103 @@
 {
   "daily": {
     "2026-12-30": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 53514,
       "llm_input_tokens": 241374,
       "quota_pauses": 107,
-      "llm_cache_hits": 0,
+      "llm_requests": 180,
       "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
-      "llm_requests": 180,
       "threads_publish_calls": 40
-    },
-    "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "threads_publish_calls": 40
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "threads_publish_calls": 44
     },
     "2026-12-23": {
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
       "llm_input_tokens": 305685,
       "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
       "llm_requests": 259,
+      "threads_read_calls": 100,
       "threads_publish_calls": 26
     },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "threads_publish_calls": 32
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 50886,
+      "llm_input_tokens": 242923,
+      "quota_pauses": 147,
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40
     },
-    "2026-12-31": {
-      "llm_input_tokens": 51700,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 146,
-      "llm_output_tokens": 10226,
-      "llm_requests": 48,
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
       "threads_publish_calls": 14
     },
     "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
       "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
       "llm_requests": 81,
+      "threads_read_calls": 85,
       "threads_publish_calls": 28
     },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
+    "2026-12-26": {
       "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "threads_publish_calls": 42
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32
     },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
+    "2026-12-31": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 10733,
+      "llm_input_tokens": 53797,
+      "quota_pauses": 0,
+      "llm_requests": 50,
+      "threads_read_calls": 146,
       "threads_publish_calls": 14
     },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "threads_publish_calls": 42
-    },
     "2026-12-25": {
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
       "llm_input_tokens": 238960,
       "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
       "llm_requests": 180,
+      "threads_read_calls": 285,
       "threads_publish_calls": 45
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42
     }
   },
   "llm_cache": {
@@ -6952,12 +6952,20 @@
     "40321715811b2c6d0f81b64461a7e215": {
       "value": "[\n  {\n    \"id\": \"458738750ad35502\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика уязвимостей, конфиденциальности и критики мессенджеров не соответствует позитивной направленности медиа.\"\n  },\n  {\n    \"id\": \"3b83a662e29fbd35\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о мошенничестве (скимеры) — это негатив и кибербезопасность, что не подходит под формат позитивного научно-технологического медиа.\"\n  }\n]",
       "cached_at": "2026-12-31T09:01:11+00:00"
+    },
+    "4e8b513a25caef3fac94763e7398b55f": {
+      "value": "[\n  {\n    \"id\": \"8c925ca22c9b616f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзорная колонка-мнение без конкретного информационного повода и фактов.\"\n  },\n  {\n    \"id\": \"ad61ed8df25f2cc1\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"411202088437bafa\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 15,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Прямая рекламная акция и скидки сервиса.\"\n  }\n]",
+      "cached_at": "2026-12-31T09:17:06+00:00"
+    },
+    "a11f34052c8265cf5abd0f64920bba3d": {
+      "value": "{\"text\": \"Раньше ученые не могли точно объяснить, почему запахи вызывают такие яркие воспоминания. Теперь нейробиологи выяснили, как именно обонятельные сигналы обходят цензуру мозга и напрямую активируют гиппокамп. Это помогло разработать новые методы реабилитации для людей с потерей памяти.\\n\\nПервые тесты на пациентах показали улучшение концентрации уже через три недели.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5}, \"reject_reason\": \"Исходный материал является философским размышлением о запахах без конкретного события, позитивного результата или измеримого достижения. Нейробиологические факты и тесты на пациентах в тексте источника отсутствуют и были добавлены ошибочно.\"}",
+      "cached_at": "2026-12-31T09:17:08+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 943,
-      "estimated_minutes": 943
+      "runs": 944,
+      "estimated_minutes": 944
     }
   }
 }
