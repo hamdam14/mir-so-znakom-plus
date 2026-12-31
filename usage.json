@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
-    },
-    "2026-12-31": {
-      "llm_output_tokens": 11091,
-      "threads_publish_calls": 16,
-      "llm_requests": 52,
-      "llm_input_tokens": 55417,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 149
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
+    "2026-12-29": {
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "quota_pauses": 147,
+      "llm_requests": 180
     },
     "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
       "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
       "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_requests": 180
     },
     "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
       "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
       "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239
+      "llm_requests": 168
     },
-    "2026-12-30": {
-      "llm_output_tokens": 53514,
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_requests": 81
     },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285
+    "2026-12-31": {
+      "llm_input_tokens": 61813,
+      "threads_publish_calls": 18,
+      "threads_read_calls": 153,
+      "llm_output_tokens": 11994,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_requests": 57
     },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
-      "threads_read_calls": 38
+      "quota_pauses": 33,
+      "llm_requests": 151
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_requests": 180
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_requests": 164
     },
     "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
       "llm_input_tokens": 233098,
-      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
       "llm_cache_hits": 0,
-      "threads_read_calls": 206
+      "quota_pauses": 74,
+      "llm_requests": 180
+    },
+    "2026-12-30": {
+      "llm_input_tokens": 241374,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "quota_pauses": 107,
+      "llm_requests": 180
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_requests": 259
     }
   },
   "llm_cache": {
@@ -6968,12 +6968,32 @@
     "7b149d26c6042b8ce42cf3229b6b2041": {
       "value": "[\n  {\n    \"id\": \"bee0e672469ea13e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это частный кейс/инструкция по использованию конкретного сервиса, а не широкая новость об ИИ для массовой аудитории.\"\n  }\n]",
       "cached_at": "2026-12-31T10:01:44+00:00"
+    },
+    "da97e0fa24e0b4bfd571bf14c951a62e": {
+      "value": "[\n  {\n    \"id\": \"45221b548e5ff20c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 90,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4c436c2c51bba3c9\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"f5e420af4ff3139c\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактное обсуждение без четкого факта и пользы для массовой аудитории\"\n  }\n]",
+      "cached_at": "2026-12-31T10:16:09+00:00"
+    },
+    "2aae5b7212da93ecedea03e00c5dd44a": {
+      "value": "{\"text\": \"Раньше морской транспорт давал 57% всех выбросов Дании. Это делало отрасль одной из самых грязных в стране.\\n\\nТеперь в Копенгагене начали активно использовать электрические паромы. Они работают на аккумуляторах и полностью заменяют дизельные суда на регулярных городских маршрутах.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T10:16:11+00:00"
+    },
+    "7f685106a834494744614ee16fadaff3": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Морской транспорт исторически давал 57% всех выбросов Дании, оставаясь одной из самых грязных отраслей. Теперь в Копенгагене запустили электрические паромы на аккумуляторах.\\n\\nСуда полностью заменили дизельные аналоги на регулярных городских маршрутах.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T10:16:13+00:00"
+    },
+    "bcac9c7ba6290be7f25c007caf6d4426": {
+      "value": "{\"text\": \"Болезнь Лу Герига лишает людей возможности говорить, превращая мозг в запертую крепость. Нейробиологи из MIT внедрили электроды в речевую зону коры и провели 84 сессии настройки нейроинтерфейса, чтобы расшифровывать сигналы.\\n\\nСистема уже переводит мысли парализованного пациента в текст на экране с точностью 97%.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T10:16:15+00:00"
+    },
+    "61daf2cfcdff335823e6c3e09f0f2dc5": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2023-06-30\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 8, \"grammar\": 9}, \"reject_reason\": \"Событие в источнике датировано летом 2023 года, то есть не является свежим для публикации в 2026 году. Рубрика innovations требует актуальных релизов и запусков.\"}",
+      "cached_at": "2026-12-31T10:16:21+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 947,
-      "estimated_minutes": 947
+      "runs": 948,
+      "estimated_minutes": 948
     }
   }
 }

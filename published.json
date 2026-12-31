@@ -4236,6 +4236,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "4c5ea74d8df87a38",
+      "idempotency_key": "09ae4656b7a18a18282cad25",
+      "media_id": "18136794049692092",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhm_dheHJzz",
+      "rubric": "good_news",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "text": "🌍 Хорошие новости\n\nМорской транспорт исторически давал 57% всех выбросов Дании, оставаясь одной из самых грязных отраслей. Теперь в Копенгагене запустили электрические паромы на аккумуляторах.\n\nСуда полностью заменили дизельные аналоги на регулярных городских маршрутах.\n\nИсточник: https://technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping",
+      "source_url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "source_name": "MIT Technology Review",
+      "published_at": "2026-12-31T10:16:31+00:00",
+      "published_local_hour": 13,
+      "format_name": "contrast_progress",
+      "content_hash": "3e66014da8ecaadbc55524b03f5d66cb",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5185,6 +5205,12 @@
       "media_id": "18389221549242923",
       "published_at": "2026-12-31T09:31:17+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "09ae4656b7a18a18282cad25": {
+      "media_id": "18136794049692092",
+      "published_at": "2026-12-31T10:16:31+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
