@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28
-    },
     "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_requests": 151,
       "quota_pauses": 33,
-      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
       "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14
-    },
-    "2026-12-30": {
-      "threads_read_calls": 205,
-      "llm_requests": 180,
-      "quota_pauses": 107,
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 241374,
-      "threads_publish_calls": 40
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798
     },
     "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_requests": 180,
       "quota_pauses": 147,
-      "llm_output_tokens": 50886,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
       "llm_cache_hits": 2,
-      "llm_input_tokens": 242923,
-      "threads_publish_calls": 40
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "llm_input_tokens": 242923
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652
     },
     "2026-12-31": {
-      "threads_read_calls": 185,
-      "llm_requests": 119,
       "quota_pauses": 0,
-      "llm_output_tokens": 26276,
+      "threads_publish_calls": 34,
+      "llm_requests": 122,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 136154,
-      "threads_publish_calls": 34
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44
+      "llm_output_tokens": 26748,
+      "threads_read_calls": 185,
+      "llm_input_tokens": 139941
     },
     "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_requests": 168,
       "quota_pauses": 27,
-      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-30": {
+      "quota_pauses": 107,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
+      "llm_input_tokens": 241374
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098
     }
   },
   "llm_cache": {
@@ -7236,12 +7236,24 @@
     "e024f262d20c6f1190a44b956b5cc059": {
       "value": "[\n  {\n    \"id\": \"b26890de57252148\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока в виде пет-проекта и обсуждения на Hacker News\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9d81f00da092756d\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 68,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Концепт оптимизации промптов\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"34e0441169a99ba5\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика кибератак и уязвимостей не подходит под формат позитивных и практичных новостей\"\n  }\n]",
       "cached_at": "2026-12-31T16:31:15+00:00"
+    },
+    "73d318611381735148f4a24bf04fc952": {
+      "value": "[\n  {\n    \"id\": \"1184c3e0683ee442\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"22944f9ee6b71bf0\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T16:47:14+00:00"
+    },
+    "23f96a59e361180d3ccccb62428c9418": {
+      "value": "{\"text\": \"Раньше уникальные дикие цветы Южной Африки ютились лишь на изолированных участках, страдая от вырубки.\\n\\nТеперь частные землевладельцы добровольно передали свои территории под охрану, защитив место обитания тысяч редких растений.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T16:47:16+00:00"
+    },
+    "6a2a024590d13cab1b2c5dd2d1187588": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Частные землевладельцы в Южной Африке добровольно передали свои земли под охрану ради спасения уникального Флористического королевства.\\n\\nЗдесь сосредоточено около 9,5 тысячи видов растений, 70% из которых не встречаются больше нигде на планете.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T16:47:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 974,
-      "estimated_minutes": 974
+      "runs": 975,
+      "estimated_minutes": 975
     }
   }
 }

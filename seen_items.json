@@ -108755,6 +108755,51 @@
       "published_at": "2026-12-31T12:15:39+00:00",
       "fetched_at": "2026-12-31T16:31:07+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "1184c3e0683ee442": {
+      "id": "1184c3e0683ee442",
+      "source_id": "goodnewsnetwork",
+      "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+      "canonical_url": "https://goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation",
+      "content_hash": "d0f914b8f8c890a1154b29955340c03a",
+      "simhash": 18229728144669088521,
+      "tokens": [
+        "private",
+        "landown",
+        "south",
+        "africa",
+        "flower",
+        "kingdom",
+        "volunte",
+        "propert",
+        "conserv",
+        "year",
+        "volunta",
+        "committ",
+        "help",
+        "create",
+        "suite",
+        "protect",
+        "areas",
+        "one",
+        "most",
+        "beautif",
+        "places",
+        "approxi",
+        "500",
+        "plant",
+        "species",
+        "found",
+        "nowhere",
+        "else",
+        "earth",
+        "scienti",
+        "call"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-31T16:30:19+00:00",
+      "fetched_at": "2026-12-31T16:46:28+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -111646,7 +111691,8 @@
     "https://space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets": "85b7f47a1f5246d1",
     "https://stopartex.com/ttps": "34e0441169a99ba5",
     "https://github.com/sunmodza/picgrep": "b26890de57252148",
-    "https://brendangregg.com/blog/2026-12-29/performance-prompts.html": "9d81f00da092756d"
+    "https://brendangregg.com/blog/2026-12-29/performance-prompts.html": "9d81f00da092756d",
+    "https://goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation": "1184c3e0683ee442"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -114538,6 +114584,7 @@
     "9a2d69fbb2da000bb03deb677a30f141": "85b7f47a1f5246d1",
     "527020d3fa5e328589d6f7e24fcd58b7": "34e0441169a99ba5",
     "d24830541a6c77dfa6883cd093ad1790": "b26890de57252148",
-    "248f743476311fa520946e0904f560c9": "9d81f00da092756d"
+    "248f743476311fa520946e0904f560c9": "9d81f00da092756d",
+    "d0f914b8f8c890a1154b29955340c03a": "1184c3e0683ee442"
   }
 }

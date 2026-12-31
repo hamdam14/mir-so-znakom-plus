@@ -8219,6 +8219,36 @@
       "event_date": "2026-12-31",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "7130f84162c22557",
+      "idempotency_key": "9a66be726d49519cc4fbd4fc",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nЧастные землевладельцы в Южной Африке добровольно передали свои земли под охрану ради спасения уникального Флористического королевства.\n\nЗдесь сосредоточено около 9,5 тысячи видов растений, 70% из которых не встречаются больше нигде на планете.\n\nИсточник: https://goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation",
+      "source_url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "source_name": "Good News Network",
+      "source_item_id": "1184c3e0683ee442",
+      "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+      "quality_score": 86.7,
+      "significance_score": 72.3,
+      "interest_score": 79.1,
+      "format_name": "contrast_progress",
+      "created_at": "2026-12-31T16:47:19+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "d0f914b8f8c890a1154b29955340c03a",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2026-12-31",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }
