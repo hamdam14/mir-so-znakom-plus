@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
+    "2026-12-31": {
+      "llm_output_tokens": 18353,
+      "threads_read_calls": 168,
+      "quota_pauses": 0,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
       "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798
+      "llm_input_tokens": 96175,
+      "llm_requests": 86
     },
     "2026-12-26": {
-      "llm_requests": 168,
-      "threads_read_calls": 239,
       "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
       "llm_cache_hits": 0,
       "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063
+      "llm_input_tokens": 196063,
+      "llm_requests": 168
     },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098
-    },
-    "2026-12-31": {
-      "llm_requests": 82,
-      "threads_read_calls": 164,
-      "llm_output_tokens": 17623,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 24,
-      "quota_pauses": 0,
-      "llm_input_tokens": 91818
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180
     },
     "2026-12-30": {
-      "llm_requests": 180,
-      "threads_read_calls": 205,
       "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
+      "quota_pauses": 107,
       "llm_cache_hits": 0,
       "threads_publish_calls": 40,
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374
-    },
-    "2026-12-29": {
-      "llm_requests": 180,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923
+      "llm_input_tokens": 241374,
+      "llm_requests": 180
     },
     "2026-12-27": {
-      "llm_requests": 164,
-      "threads_read_calls": 287,
       "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
       "llm_cache_hits": 4,
       "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
       "quota_pauses": 0,
-      "llm_input_tokens": 184652
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
+    },
+    "2026-12-29": {
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
     }
   },
   "llm_cache": {
@@ -7088,12 +7088,28 @@
     "7e580da5a66ddec3506d728bc46f63a3": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"В источнике отсутствует точная дата свежего события — указана лишь общая статичная информация о репозитории на GitHub с условной датой 2026-12-31, что не является конкретным релизом или новостным поводом.\"}",
       "cached_at": "2026-12-31T13:01:17+00:00"
+    },
+    "64fda157d8b22bed15f2eb862e39d81d": {
+      "value": "[\n  {\n    \"id\": \"cd7e336029440a16\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это календарь событий/подборка, а не конкретный новостной факт или научное достижение.\"\n  },\n  {\n    \"id\": \"080f30822dd5006b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2e3b954433fe1353\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T13:16:13+00:00"
+    },
+    "383ce47a9085a7f2d31a3dde7180d077": {
+      "value": "{\"text\": \"Вышел проект Folo — open-source RSS-клиент со встроенным искусственным интеллектом для фильтрации и суммаризации лент.\\n\\nИнструмент на TypeScript распространяется по лицензии AGPL-3.0 и уже набрал почти сорок тысяч звезд на GitHub.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T13:16:15+00:00"
+    },
+    "169ccf9b53f51ecd29cb0e43c467ca84": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел проект Folo — open-source RSS-клиент со встроенным искусственным интеллектом для фильтрации и суммаризации лент.\\n\\nИнструмент на TypeScript распространяется по лицензии AGPL-3.0 и уже набрал почти сорок тысяч звезд на GitHub.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T13:16:17+00:00"
+    },
+    "d2766ae4a2e48c5dfc239590faa32651": {
+      "value": "{\"text\": \"Археологи выяснили, что древние образцы «грибка» в амазонских пещерах на самом деле оказались остатками хлеба. Ученые изучили древние углеродистые следы и доказали, что коренные жители региона выпекали и закапывали в почву лепешки еще тысячи лет назад. Возраст находок превышает 4000 лет.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T13:16:19+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 959,
-      "estimated_minutes": 959
+      "runs": 960,
+      "estimated_minutes": 960
     }
   }
 }

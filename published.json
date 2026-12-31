@@ -4316,6 +4316,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "7d69cdd1f20e4bae",
+      "idempotency_key": "7705c2edcd2f754be14ebf04",
+      "media_id": "17982686333933868",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhnUDrAFKgg",
+      "rubric": "good_news",
+      "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+      "text": "🌍 Хорошие новости\n\nВ Канаде внедрили модель долгосрочного финансирования экологии вместо коротких грантов. Коренные общины Севера получили стабильный бюджет на защиту дикой природы под своим управлением.\n\nПервый этап программы обеспечил охрану лесов на площади более миллиона квадратных километров.\n\nИсточник: https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north",
+      "source_url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+      "source_name": "Mongabay Conservation News",
+      "published_at": "2026-12-31T13:16:31+00:00",
+      "published_local_hour": 16,
+      "format_name": "fact_story",
+      "content_hash": "daee5ca8c03e4228dd37f7929cb1bd85",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5289,6 +5309,12 @@
       "media_id": "17996613312093311",
       "published_at": "2026-12-31T12:31:33+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "7705c2edcd2f754be14ebf04": {
+      "media_id": "17982686333933868",
+      "published_at": "2026-12-31T13:16:31+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }

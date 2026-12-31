@@ -107261,6 +107261,104 @@
       "published_at": "2026-12-31T12:59:49+00:00",
       "fetched_at": "2026-12-31T13:01:11+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "cd7e336029440a16": {
+      "id": "cd7e336029440a16",
+      "source_id": "space_com",
+      "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
+      "canonical_url": "https://space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century",
+      "content_hash": "612f70a003bdb1dc38693ee8c00243e3",
+      "simhash": 2930591412568402693,
+      "tokens": [
+        "must",
+        "see",
+        "skywatc",
+        "events",
+        "2027",
+        "supermo",
+        "eclipse",
+        "century",
+        "two",
+        "solar",
+        "brillia",
+        "mars",
+        "jupiter",
+        "meteor",
+        "showers",
+        "under",
+        "dark",
+        "skies",
+        "make",
+        "excepti",
+        "year",
+        "here",
+        "dates",
+        "need",
+        "know"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T13:00:00+00:00",
+      "fetched_at": "2026-12-31T13:16:09+00:00",
+      "status": "rejected:Это календарь событий/подборка, а не конкретный новостной факт или научное достижение."
+    },
+    "2e3b954433fe1353": {
+      "id": "2e3b954433fe1353",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект RSSNext/Folo: 🧡 Folo is the AI RSS Reader",
+      "canonical_url": "https://github.com/RSSNext/Folo",
+      "content_hash": "58f60be8620753f8b31bc9eadf6bae58",
+      "simhash": 12414338896638248012,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "rssnext",
+        "folo",
+        "rss",
+        "reader",
+        "репозит",
+        "github",
+        "39599",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "agpl",
+        "описани",
+        "темы",
+        "rsshub"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T13:13:37+00:00",
+      "fetched_at": "2026-12-31T13:16:10+00:00",
+      "status": "queued"
+    },
+    "080f30822dd5006b": {
+      "id": "080f30822dd5006b",
+      "source_id": "ars_science",
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "canonical_url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread",
+      "content_hash": "72d7e3482bc815a2adbc490af6adc946",
+      "simhash": 14692762649624526580,
+      "tokens": [
+        "amazon",
+        "indigen",
+        "breads",
+        "thought",
+        "fungus",
+        "actuall",
+        "bread",
+        "misiden",
+        "humans",
+        "apparen",
+        "prepare",
+        "stored",
+        "soil"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T13:00:55+00:00",
+      "fetched_at": "2026-12-31T13:16:08+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -110113,7 +110211,10 @@
     "https://bbc.co.uk/weather/articles/crvgg8jelg1xo?at_campaign=rss&at_medium=RSS": "6db31370504b825d",
     "https://github.com/opengeos/geoai": "539d052c8c1ea5f4",
     "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make": "7d107a1c1ff8b032",
-    "https://github.com/zeroclaw-labs/zeroclaw": "d9e1d511cb4b2917"
+    "https://github.com/zeroclaw-labs/zeroclaw": "d9e1d511cb4b2917",
+    "https://space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century": "cd7e336029440a16",
+    "https://github.com/RSSNext/Folo": "2e3b954433fe1353",
+    "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread": "080f30822dd5006b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -112966,6 +113067,9 @@
     "50ec2bd24f63b9485e9bda6e16baf36b": "6db31370504b825d",
     "7e7c6eb26266246434387d843bc99ab1": "539d052c8c1ea5f4",
     "bbbb0c970f40003479cd3a6724a77943": "7d107a1c1ff8b032",
-    "b609d05702c8e1652abb5d2977ed11b5": "d9e1d511cb4b2917"
+    "b609d05702c8e1652abb5d2977ed11b5": "d9e1d511cb4b2917",
+    "612f70a003bdb1dc38693ee8c00243e3": "cd7e336029440a16",
+    "58f60be8620753f8b31bc9eadf6bae58": "2e3b954433fe1353",
+    "72d7e3482bc815a2adbc490af6adc946": "080f30822dd5006b"
   }
 }
