@@ -4076,6 +4076,26 @@
         "shares": 0
       },
       "metrics_updated_at": "2026-12-31T00:59:31+00:00"
+    },
+    {
+      "id": "36364d95b6e7754c",
+      "idempotency_key": "81345f4e11d949abe56d31c3",
+      "media_id": "18402834769160819",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhmUhybHJHc",
+      "rubric": "innovations",
+      "title": "HARMONY project ends with final report and film on recycling rare earth magnets",
+      "text": "🚀 Инновации\n\nЗавершился трехлетний европейский проект HARMONY, инженеры которого отработали полный цикл возврата редких элементов из отслуживших магнитов.\n\nСпециалисты создали три специализированные установки и провели восемь испытаний на пилотных линиях для переработки неодим-железо-боровых сплавов.\n\nИсточник: https://techxplore.com/news/2026-12-harmony-recycling-rare-earth-magnets.html",
+      "source_url": "https://techxplore.com/news/2026-12-harmony-recycling-rare-earth-magnets.html",
+      "source_name": "Tech Xplore",
+      "published_at": "2026-12-31T04:01:24+00:00",
+      "published_local_hour": 7,
+      "format_name": "future_shift",
+      "content_hash": "085dae1ac93e71625abf675d16158116",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -4977,6 +4997,12 @@
       "media_id": "17962121499318696",
       "published_at": "2026-12-30T18:16:24+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "81345f4e11d949abe56d31c3": {
+      "media_id": "18402834769160819",
+      "published_at": "2026-12-31T04:01:24+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
