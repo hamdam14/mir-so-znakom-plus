@@ -4136,6 +4136,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "d04ea657ebeef547",
+      "idempotency_key": "cce67472bacd541a5122e9ed",
+      "media_id": "18090359144709404",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhmltAiFgqU",
+      "rubric": "good_news",
+      "title": "Indonesia court rules strategic projects cannot override environmental, community protections",
+      "text": "🌍 Хорошие новости\n\nКонституционный суд Индонезии запретил властям обходить экологические законы ради ускоренной стройки.\n\nТеперь статус национальных проектов не позволит игнорировать права местных жителей и защиту природы при реализации будущих инициатив.\n\nИсточник: https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections",
+      "source_url": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
+      "source_name": "Mongabay Conservation News",
+      "published_at": "2026-12-31T06:31:28+00:00",
+      "published_local_hour": 9,
+      "format_name": "human_impact",
+      "content_hash": "e4478274d7d53b163b3dc39717fe9a49",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5055,6 +5075,12 @@
       "media_id": "18138727309684342",
       "published_at": "2026-12-31T05:31:20+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "cce67472bacd541a5122e9ed": {
+      "media_id": "18090359144709404",
+      "published_at": "2026-12-31T06:31:28+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
