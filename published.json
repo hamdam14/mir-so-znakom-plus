@@ -4156,6 +4156,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "e1faffe7e82664c9",
+      "idempotency_key": "72036fd5cafa563b6a26749b",
+      "media_id": "18186642127431507",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhmq2K_EUx0",
+      "rubric": "ai_news",
+      "title": "Open-source проект dylantarre/animation-principles: Disney's 12 principles of animation, as skills for AI coding agents. Works with Claude Code, Codex, Antigravity, Cursor,",
+      "text": "🤖 Новости ИИ\n\nВышел open-source проект dylantarre/animation-principles, который обучает ИИ-агентов 12 классическим принципам анимации Диснея.\n\nИнструмент совместим с Claude Code, Cursor и другими средами разработки. Он помогает ИИ точнее рассчитывать тайминги и физику движения интерфейсов.\n\nИсточник: https://github.com/dylantarre/animation-principles",
+      "source_url": "https://github.com/dylantarre/animation-principles",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-31T07:16:22+00:00",
+      "published_local_hour": 10,
+      "format_name": "workflow_change",
+      "content_hash": "02944c4afe0b78d244cf0318d760e89c",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5081,6 +5101,12 @@
       "media_id": "18090359144709404",
       "published_at": "2026-12-31T06:31:28+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "72036fd5cafa563b6a26749b": {
+      "media_id": "18186642127431507",
+      "published_at": "2026-12-31T07:16:22+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
