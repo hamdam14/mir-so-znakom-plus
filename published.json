@@ -4096,6 +4096,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "6a4c986e5e923a6b",
+      "idempotency_key": "bdc575074156bf28645e57a6",
+      "media_id": "18125167448062578",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhmZrGajp1Y",
+      "rubric": "good_news",
+      "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+      "text": "🌍 Хорошие новости\n\nБританский бегун Марк Эллисон завершает свой 365-й полумарафон подряд. Спортсмен бегал каждый день на протяжении года в память о семье.\n\nЗа время масштабной благотворительной акции удалось собрать около 10,3 тысячи долларов для местного хосписа.\n\nИсточник: https://goodnewsnetwork.org/mark-allison-365-half-marathons-hospice",
+      "source_url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+      "source_name": "Good News Network",
+      "published_at": "2026-12-31T04:46:20+00:00",
+      "published_local_hour": 7,
+      "format_name": "fact_story",
+      "content_hash": "63008805bc784b6574975e6ffac139b7",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5003,6 +5023,12 @@
       "media_id": "18402834769160819",
       "published_at": "2026-12-31T04:01:24+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "bdc575074156bf28645e57a6": {
+      "media_id": "18125167448062578",
+      "published_at": "2026-12-31T04:46:20+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
