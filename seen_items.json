@@ -109911,6 +109911,48 @@
       "published_at": "2026-12-31T20:38:01+00:00",
       "fetched_at": "2026-12-31T21:01:03+00:00",
       "status": "rejected:Это абстрактные рассуждения и прогнозы на далёкий 2027 год, а не конкретная новость или подтверждённое инновационное событие."
+    },
+    "9f086af51a7bc3e4": {
+      "id": "9f086af51a7bc3e4",
+      "source_id": "un_news",
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "canonical_url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+      "content_hash": "6518bc38bc7f22a55ada167cf68bcaf3",
+      "simhash": 16549936989353005605,
+      "tokens": [
+        "world",
+        "brief",
+        "escalat",
+        "violenc",
+        "sudan",
+        "gedaref",
+        "state",
+        "gruesom",
+        "killing",
+        "mozambi",
+        "peaceke",
+        "lebanon",
+        "begin",
+        "withdra",
+        "eastern",
+        "part",
+        "taking",
+        "devasta",
+        "toll",
+        "civilia",
+        "driving",
+        "further",
+        "displac",
+        "humanit",
+        "coordin",
+        "office",
+        "ocha",
+        "thursda"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "fetched_at": "2026-12-31T21:16:04+00:00",
+      "status": "rejected:Новость содержит сообщения о насилии, убийствах и эскалации конфликтов, что противоречит концепции позитивного медиа."
     }
   },
   "url_index": {
@@ -112833,7 +112875,8 @@
     "https://fastcompany.com/91664651/why-the-best-growth-strategy-starts-like-a-3000-piece-puzzle": "1380f3a95002a90b",
     "https://river.ai/river-1-base": "7044ff7fddc86b9e",
     "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa": "82f362b9735b64b5",
-    "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027": "3e9022bd9fc1f82f"
+    "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027": "3e9022bd9fc1f82f",
+    "https://news.un.org/feed/view/en/story/2026/12/1169098": "9f086af51a7bc3e4"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -115756,6 +115799,7 @@
     "5a9a612b29a5dd67d467a8455c473583": "1380f3a95002a90b",
     "e2fef1312187e07a711afe77d0b1dd54": "7044ff7fddc86b9e",
     "e1c3644903cc0e61a2942923dd1ac466": "82f362b9735b64b5",
-    "fb6eb5d1b1f7dc04cfe3627190a81978": "3e9022bd9fc1f82f"
+    "fb6eb5d1b1f7dc04cfe3627190a81978": "3e9022bd9fc1f82f",
+    "6518bc38bc7f22a55ada167cf68bcaf3": "9f086af51a7bc3e4"
   }
 }
