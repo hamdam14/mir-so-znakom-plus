@@ -104724,6 +104724,47 @@
       "published_at": "2026-12-30T22:09:49+00:00",
       "fetched_at": "2026-12-31T05:01:07+00:00",
       "status": "rejected:Непонятный заголовок, не содержащий полезной новости для широкой аудитории."
+    },
+    "c2a0981f2c573f6d": {
+      "id": "c2a0981f2c573f6d",
+      "source_id": "sifted_eu",
+      "title": "The funding records broken by European startups in 2026",
+      "canonical_url": "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026",
+      "content_hash": "8d65bd0f70677a71d8bdb744c5a1b59b",
+      "simhash": 15853445844719403022,
+      "tokens": [
+        "funding",
+        "records",
+        "broken",
+        "europea",
+        "startup",
+        "2026"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-31T05:00:52+00:00",
+      "fetched_at": "2026-12-31T05:16:22+00:00",
+      "status": "rejected:Материал о финансовых рекордах без конкретного прорывного продукта или технологии."
+    },
+    "1312566f4a170d46": {
+      "id": "1312566f4a170d46",
+      "source_id": "sifted_eu",
+      "title": "Europe’s tech leaders share their New Year’s resolutions for 2027",
+      "canonical_url": "https://sifted.eu/articles/europes-tech-leaders-share-their-new-years-resolutions-for-2027",
+      "content_hash": "749319f025463d7005767799b33dbcbe",
+      "simhash": 10797655397846243905,
+      "tokens": [
+        "europe",
+        "tech",
+        "leaders",
+        "share",
+        "year",
+        "resolut",
+        "2027"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-31T05:00:35+00:00",
+      "fetched_at": "2026-12-31T05:16:22+00:00",
+      "status": "rejected:Мнения и пожелания лидеров индустрии не представляют практического или научного интереса для широкой аудитории."
     }
   },
   "url_index": {
@@ -107510,7 +107551,9 @@
     "https://cleantechnica.com/2026/12/30/media-predicts-massive-charging-chaos-over-holidays": "a6a4bd059aa8eb0d",
     "https://newatlas.com/materials/borate-assisted-fractionation-lignin-wood": "463e9b0928cf4c67",
     "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges": "d9c41087296aecea",
-    "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html": "1832c81bb9f8658f"
+    "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html": "1832c81bb9f8658f",
+    "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026": "c2a0981f2c573f6d",
+    "https://sifted.eu/articles/europes-tech-leaders-share-their-new-years-resolutions-for-2027": "1312566f4a170d46"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -110297,6 +110340,8 @@
     "2f348129377fd24528e0d71cb1f8708d": "a6a4bd059aa8eb0d",
     "346f62437cfb3d113ad64d973fb20547": "463e9b0928cf4c67",
     "eb32992ae6257cf32538f36b3b06a123": "d9c41087296aecea",
-    "6825cbf95bc18070480ad44dacff4f44": "1832c81bb9f8658f"
+    "6825cbf95bc18070480ad44dacff4f44": "1832c81bb9f8658f",
+    "8d65bd0f70677a71d8bdb744c5a1b59b": "c2a0981f2c573f6d",
+    "749319f025463d7005767799b33dbcbe": "1312566f4a170d46"
   }
 }
