@@ -110173,6 +110173,30 @@
       "published_at": "2026-12-31T21:45:08+00:00",
       "fetched_at": "2026-12-31T21:46:17+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "a7a319fa27fa17db": {
+      "id": "a7a319fa27fa17db",
+      "source_id": "hacker_news_api",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "canonical_url": "https://nimony.org/version_6_0_0.html",
+      "content_hash": "29e6213394c0cddbba0dcad94ca15788",
+      "simhash": 5197423664404420098,
+      "tokens": [
+        "nimony",
+        "final",
+        "evoluti",
+        "nim",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T16:39:45+00:00",
+      "fetched_at": "2026-12-31T22:01:09+00:00",
+      "status": "rejected:Слишком узкоспециализированная новость для разработчиков, не подходит для широкой аудитории."
     }
   },
   "url_index": {
@@ -113102,7 +113126,8 @@
     "https://fastcompany.com/91664812/trump-chinese-car-ban-bill": "5958f51070c83c7d",
     "https://fastcompany.com/91664819/copper-tariffs-trump": "ea6fecd652051f71",
     "https://fastcompany.com/91664823/mortgage-freddie-mac-housing": "ac9c10b32192e1f3",
-    "https://habr.com/ru/articles/1127350": "31f6d5a8585b9620"
+    "https://habr.com/ru/articles/1127350": "31f6d5a8585b9620",
+    "https://nimony.org/version_6_0_0.html": "a7a319fa27fa17db"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116032,6 +116057,7 @@
     "f0d57c9291286aa4a3ddb4c40bc7a824": "5958f51070c83c7d",
     "805001e1f41a5feac75e02e1561f26e2": "ea6fecd652051f71",
     "7811a7811562378d5467f39c61f0e77f": "ac9c10b32192e1f3",
-    "b8d5f6df2156fd4ea5b17eab8a05025d": "31f6d5a8585b9620"
+    "b8d5f6df2156fd4ea5b17eab8a05025d": "31f6d5a8585b9620",
+    "29e6213394c0cddbba0dcad94ca15788": "a7a319fa27fa17db"
   }
 }
