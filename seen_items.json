@@ -106145,6 +106145,52 @@
       "published_at": "2026-12-31T10:00:42+00:00",
       "fetched_at": "2026-12-31T10:31:02+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "469b45b2ebabb68e": {
+      "id": "469b45b2ebabb68e",
+      "source_id": "fast_company",
+      "title": "Robots, stepped-up security, and ‘adaptive autonomy’ will dominate the AI headlines in 2027",
+      "canonical_url": "https://fastcompany.com/91664567/robots-stepped-up-security-and-adaptive-autonomy-will-dominate-the-ai-headlines-in-2027",
+      "content_hash": "2ab1146b35c918aefed363540519b566",
+      "simhash": 16715835976309613174,
+      "tokens": [
+        "robots",
+        "stepped",
+        "securit",
+        "adaptiv",
+        "autonom",
+        "dominat",
+        "headlin",
+        "2027",
+        "2026",
+        "nearly",
+        "every",
+        "sector",
+        "saw",
+        "transfo",
+        "everyda",
+        "operati",
+        "includi",
+        "medical",
+        "appoint",
+        "ecommer",
+        "cyberse",
+        "agents",
+        "automat",
+        "busines",
+        "society",
+        "year",
+        "ahead",
+        "part",
+        "fast",
+        "company",
+        "media",
+        "partne"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-31T10:01:00+00:00",
+      "fetched_at": "2026-12-31T10:46:12+00:00",
+      "status": "rejected:Это прогноз и спекуляция на будущее (2027 год), а не свершившееся событие или конкретный факт."
     }
   },
   "url_index": {
@@ -108970,7 +109016,8 @@
     "https://fastcompany.com/91659272/the-19-best-tools-of-2026": "2fbd4f44ffcfffd8",
     "https://fastcompany.com/91661952/how-ai-won-over-corporate-america-in-2026-worker-complaints-be-damned": "99ce67548f17439c",
     "https://habr.com/ru/companies/magnus-tech/articles/1127222": "0ed1e5c94b184cfa",
-    "https://habr.com/ru/articles/1127174": "b13ebf1982953a67"
+    "https://habr.com/ru/articles/1127174": "b13ebf1982953a67",
+    "https://fastcompany.com/91664567/robots-stepped-up-security-and-adaptive-autonomy-will-dominate-the-ai-headlines-in-2027": "469b45b2ebabb68e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -111796,6 +111843,7 @@
     "84a31568fbd934fa8fe4cb80a89da6a0": "2fbd4f44ffcfffd8",
     "a89d5e3ccbe17d237ec2293114f070d7": "99ce67548f17439c",
     "fcce1ffa29b06eaffe2f7a9cd40cefe2": "0ed1e5c94b184cfa",
-    "7ccbfdd9d3ce7928f0fff23b3cdada3b": "b13ebf1982953a67"
+    "7ccbfdd9d3ce7928f0fff23b3cdada3b": "b13ebf1982953a67",
+    "2ab1146b35c918aefed363540519b566": "469b45b2ebabb68e"
   }
 }

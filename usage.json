@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "threads_publish_calls": 42
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "threads_publish_calls": 42
-    },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
       "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "threads_publish_calls": 14
-    },
-    "2026-12-30": {
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
-      "llm_requests": 180,
-      "threads_publish_calls": 40
-    },
-    "2026-12-31": {
-      "llm_input_tokens": 63099,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 153,
-      "llm_output_tokens": 12438,
-      "llm_requests": 58,
-      "threads_publish_calls": 18
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "threads_publish_calls": 28
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "threads_publish_calls": 26
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "threads_publish_calls": 32
-    },
-    "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "threads_publish_calls": 40
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_requests": 151
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
       "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
       "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "threads_publish_calls": 45
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_requests": 180
     },
     "2026-12-28": {
-      "llm_input_tokens": 233098,
       "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
       "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "threads_publish_calls": 44
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "llm_requests": 180
+    },
+    "2026-12-31": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 63806,
+      "llm_output_tokens": 12559,
+      "threads_read_calls": 153,
+      "threads_publish_calls": 18,
+      "llm_cache_hits": 0,
+      "llm_requests": 59
+    },
+    "2026-12-30": {
+      "quota_pauses": 107,
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "llm_requests": 180
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_requests": 168
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "llm_requests": 164
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_requests": 81
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_requests": 259
+    },
+    "2026-12-29": {
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "llm_requests": 180
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -6992,12 +6992,16 @@
     "d7f9efd276516d86b61569817210356c": {
       "value": "[\n  {\n    \"id\": \"2fbd4f44ffcfffd8\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Подборка ссылок и инструментов (список), не подходит под формат новости.\"\n  },\n  {\n    \"id\": \"99ce67548f17439c\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обзорный материал с упоминанием скандалов и жалоб, содержит элементы негатива.\"\n  },\n  {\n    \"id\": \"0ed1e5c94b184cfa\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это дайджест за месяц с упоминанием скандалов и ошибок, формат не подходит для отдельной позитивной новости.\"\n  },\n  {\n    \"id\": \"b13ebf1982953a67\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 82,\n    \"interest\": 88,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока предварительные астрономические изыскания с помощью ИИ\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-31T10:31:09+00:00"
+    },
+    "ee3c812164da70a5dcd2b1e28499da77": {
+      "value": "[\n  {\n    \"id\": \"469b45b2ebabb68e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это прогноз и спекуляция на будущее (2027 год), а не свершившееся событие или конкретный факт.\"\n  }\n]",
+      "cached_at": "2026-12-31T10:46:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 949,
-      "estimated_minutes": 949
+      "runs": 950,
+      "estimated_minutes": 950
     }
   }
 }
