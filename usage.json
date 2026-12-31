@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
-    },
     "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
       "quota_pauses": 0,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
       "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287
     },
     "2026-12-30": {
-      "llm_input_tokens": 241374,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
       "quota_pauses": 107,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514
-    },
-    "2026-12-31": {
-      "llm_input_tokens": 10667,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 0,
-      "llm_requests": 9,
-      "quota_pauses": 0,
-      "threads_read_calls": 119,
-      "llm_output_tokens": 2219
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
       "llm_requests": 180,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988
+      "llm_cache_hits": 0,
+      "threads_read_calls": 205
     },
     "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
       "quota_pauses": 147,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
       "llm_requests": 180,
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
     },
     "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
       "quota_pauses": 27,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177
+    },
+    "2026-12-31": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 0,
+      "llm_input_tokens": 14184,
+      "llm_output_tokens": 2734,
+      "llm_requests": 12,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 119
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206
     }
   },
   "llm_cache": {
@@ -6796,12 +6796,24 @@
     "f5119f414b06d3d478bee030c5215967": {
       "value": "[\n  {\n    \"id\": \"e86f33793227f47b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал посвящен экологическим кризисам, войнам и неудачам переговоров, что противоречит формату позитивного медиа.\"\n  },\n  {\n    \"id\": \"f101b4fd68aa9639\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 25,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактное обсуждение без конкретного научного или практического инфоповода.\"\n  }\n]",
       "cached_at": "2026-12-31T01:01:23+00:00"
+    },
+    "f8aba86e29c60cb026a2d6c99aad123f": {
+      "value": "[\n  {\n    \"id\": \"917e3e14e9eacf6e\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Актуально для региона с новым законодательством\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"6b5077d11294f88f\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о рисках пожаров и инвазивных растениях не подходит под позитивную концепцию медиа\"\n  }\n]",
+      "cached_at": "2026-12-31T01:31:30+00:00"
+    },
+    "a5795a598ba2531837d708e5f2a37a70": {
+      "value": "{\"text\": \"В Вирджинии разрешили подключать компактные солнечные панели прямо в бытовую розетку на балконе или во дворе. Такие мини-станции позволяют жильцам квартир и домов самостоятельно вырабатывать часть энергии и снижать счета за электричество.\\n\\nЗакон вступил в силу 1 января.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T01:31:37+00:00"
+    },
+    "65a5ec26f5ce70c5c237886ab87761fc": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"В Вирджинии разрешили подключать компактные солнечные панели прямо в бытовую розетку на балконе или во дворе. Такие мини-станции позволяют жильцам самостоятельно вырабатывать часть энергии и снижать счета за электричество.\\n\\nЗакон вступил в силу 1 января.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T01:31:43+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 912,
-      "estimated_minutes": 912
+      "runs": 913,
+      "estimated_minutes": 913
     }
   }
 }
