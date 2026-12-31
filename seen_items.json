@@ -107359,6 +107359,35 @@
       "published_at": "2026-12-31T13:00:55+00:00",
       "fetched_at": "2026-12-31T13:16:08+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "3290c9dd641d8c91": {
+      "id": "3290c9dd641d8c91",
+      "source_id": "hacker_news_api",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "canonical_url": "https://f-droid.org/packages/org.chromium.chrome.fdroid",
+      "content_hash": "18cf0e5f71e60c7d392a8d2ebac10c42",
+      "simhash": 5491922025117184778,
+      "tokens": [
+        "chromiu",
+        "open",
+        "source",
+        "web",
+        "browser",
+        "google",
+        "chrome",
+        "built",
+        "droid",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T07:49:12+00:00",
+      "fetched_at": "2026-12-31T13:46:21+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -110214,7 +110243,8 @@
     "https://github.com/zeroclaw-labs/zeroclaw": "d9e1d511cb4b2917",
     "https://space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century": "cd7e336029440a16",
     "https://github.com/RSSNext/Folo": "2e3b954433fe1353",
-    "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread": "080f30822dd5006b"
+    "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread": "080f30822dd5006b",
+    "https://f-droid.org/packages/org.chromium.chrome.fdroid": "3290c9dd641d8c91"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -113070,6 +113100,7 @@
     "b609d05702c8e1652abb5d2977ed11b5": "d9e1d511cb4b2917",
     "612f70a003bdb1dc38693ee8c00243e3": "cd7e336029440a16",
     "58f60be8620753f8b31bc9eadf6bae58": "2e3b954433fe1353",
-    "72d7e3482bc815a2adbc490af6adc946": "080f30822dd5006b"
+    "72d7e3482bc815a2adbc490af6adc946": "080f30822dd5006b",
+    "18cf0e5f71e60c7d392a8d2ebac10c42": "3290c9dd641d8c91"
   }
 }
