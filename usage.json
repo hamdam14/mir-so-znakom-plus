@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "threads_read_calls": 285
-    },
-    "2026-12-24": {
+    "2026-12-31": {
       "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "threads_read_calls": 177
-    },
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "threads_read_calls": 193
+      "llm_input_tokens": 6525,
+      "llm_requests": 5,
+      "quota_pauses": 0,
+      "llm_output_tokens": 1523,
+      "threads_read_calls": 0,
+      "threads_publish_calls": 0
     },
     "2026-12-26": {
       "llm_cache_hits": 0,
-      "quota_pauses": 27,
       "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
       "llm_requests": 168,
-      "threads_read_calls": 239
-    },
-    "2026-12-31": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 1740,
-      "threads_publish_calls": 0,
-      "llm_output_tokens": 767,
-      "llm_requests": 1,
-      "threads_read_calls": 0
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "threads_read_calls": 287
-    },
-    "2026-12-30": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 53514,
-      "llm_requests": 180,
-      "threads_read_calls": 205
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32
     },
     "2026-12-23": {
       "llm_cache_hits": 12,
-      "quota_pauses": 466,
       "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
       "llm_requests": 259,
-      "threads_read_calls": 100
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "threads_read_calls": 85
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "threads_read_calls": 206
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26
     },
     "2026-12-21": {
       "llm_cache_hits": 50,
-      "quota_pauses": 33,
       "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
       "llm_requests": 151,
-      "threads_read_calls": 38
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28
+    },
+    "2026-12-30": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 241374,
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
+      "threads_publish_calls": 40
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40
     }
   },
   "llm_cache": {
@@ -6764,12 +6764,28 @@
     "73e7ed252132fa054038fe122ee4403c": {
       "value": "[\n  {\n    \"id\": \"aca299a2cedf9f4b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Конфликт местных жителей с проектом дата-центра, элемент негатива.\"\n  },\n  {\n    \"id\": \"a68c186b1ebed53c\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Американская программа налоговых вычетов, нерелевантно для широкой русскоязычной аудитории.\"\n  },\n  {\n    \"id\": \"5a4d860b8f228b09\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рекламный характер новости о новом меню в фастфуд-сети.\"\n  },\n  {\n    \"id\": \"5e1e2ce0db565105\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Скандал и оскорбительные высказывания топ-менеджера, негатив.\"\n  },\n  {\n    \"id\": \"6c282ee2d9b9662d\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Судебный иск и штраф для компании, новость судебной хроники/негатив.\"\n  },\n  {\n    \"id\": \"eb6386fd8b1d9116\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Бизнес-заметка об открытии магазинов в США, малоинтересно для нашей аудитории.\"\n  },\n  {\n    \"id\": \"3ecb072a13916dd5\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Шуточный пост на Хабре о рабочем процессе.\"\n  }\n]",
       "cached_at": "2026-12-31T00:01:10+00:00"
+    },
+    "687d17f0680c889862d5150b1dc089a5": {
+      "value": "[\n  {\n    \"id\": \"2369469713ddf605\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект находится в стадии реализации\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"2f0fbce3fc87e34e\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость связана с эрозией берегов и отступлением из-за природных сил, что несет в себе эко-тревожность.\"\n  }\n]",
+      "cached_at": "2026-12-31T00:16:12+00:00"
+    },
+    "87bfb33b12b100ef37b8ae14bd136602": {
+      "value": "{\"text\": \"В Нью-Дели начали строить крупнейший в мире музей YUGANDHAR размером 1,9 миллиона квадратных футов. Проект охватит пять тысяч лет истории Индии и объединит тысячи экспонатов под одной крышей.\\n\\nЗавершение строительства запланировано на ближайшие годы.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Тема относится к культуре и архитектуре, а не к технологиям рубрики Инновации.\"}",
+      "cached_at": "2026-12-31T00:16:16+00:00"
+    },
+    "1fc3ac1e5bf4b5fc4e8127482de8f57f": {
+      "value": "{\"title\": \"Консьерж-сервис для культурного туризма\", \"text\": \"В Нью-Дели строится крупнейший в мире музей площадью почти 2 млн кв. футов с экспозицией о пяти тысячах лет истории.\\n\\nГипотеза: запустить агентство нишевых туров для независимых путешественников с бронированием редких слотов и гидами-археологами. Доход от комиссии за организацию.\\n\\nГлавный риск — логистика на месте, проверим через пробную продажу пяти туров.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T00:16:28+00:00"
+    },
+    "c705c3958b85bc3a60ae7ed929a2d2cf": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"В Нью-Дели начали строить крупнейший музей мира площадью почти 2 млн кв. футов, охватывающий 5 тысяч лет истории.\\n\\nБизнес-идея: агентство нишевых туров для путешественников с гидами-археологами. Доход идет с комиссии за организацию редких слотов.\\n\\nГлавный риск — сложная логистика, которую протестируем на первой продаже пяти поездок.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T00:16:32+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 907,
-      "estimated_minutes": 907
+      "runs": 908,
+      "estimated_minutes": 908
     }
   }
 }

@@ -103795,6 +103795,80 @@
       "published_at": "2026-12-30T17:57:27+00:00",
       "fetched_at": "2026-12-31T00:01:07+00:00",
       "status": "rejected:Шуточный пост на Хабре о рабочем процессе."
+    },
+    "2f0fbce3fc87e34e": {
+      "id": "2f0fbce3fc87e34e",
+      "source_id": "bbc_science_env",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "canonical_url": "https://bbc.co.uk/news/articles/cmkggw51egl3o?at_campaign=rss&at_medium=RSS",
+      "content_hash": "dc56cb14ead17161be8ca28a2e9c0dc0",
+      "simhash": 7212572503516928418,
+      "tokens": [
+        "england",
+        "record",
+        "breakin",
+        "coastal",
+        "path",
+        "facing",
+        "rerouti",
+        "battle",
+        "sea",
+        "world",
+        "longest",
+        "managed",
+        "having",
+        "moved",
+        "inland",
+        "because",
+        "forces",
+        "nature"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-31T00:10:50+00:00",
+      "fetched_at": "2026-12-31T00:16:09+00:00",
+      "status": "rejected:Новость связана с эрозией берегов и отступлением из-за природных сил, что несет в себе эко-тревожность."
+    },
+    "2369469713ddf605": {
+      "id": "2369469713ddf605",
+      "source_id": "new_atlas",
+      "title": "India to build world's largest museum: 1.9M sq ft, 5,000 years of history",
+      "canonical_url": "https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat",
+      "content_hash": "8b521532cb8db0a8fc0c0c000eb01529",
+      "simhash": 8267154353249824044,
+      "tokens": [
+        "india",
+        "build",
+        "world",
+        "largest",
+        "museum",
+        "000",
+        "years",
+        "history",
+        "calling",
+        "buffs",
+        "soon",
+        "want",
+        "book",
+        "trip",
+        "delhi",
+        "capital",
+        "cross",
+        "bucket",
+        "list",
+        "worthy",
+        "item",
+        "off",
+        "continu",
+        "reading",
+        "categor",
+        "archeol",
+        "science",
+        "tags"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T00:03:00+00:00",
+      "fetched_at": "2026-12-31T00:16:08+00:00",
+      "status": "queued_business_idea"
     }
   },
   "url_index": {
@@ -106556,7 +106630,9 @@
     "https://fastcompany.com/91664614/meta-slur-apology-alexandr-wang": "5e1e2ce0db565105",
     "https://fastcompany.com/91664644/snapchat-children-safety-addictive-states-settlement": "6c282ee2d9b9662d",
     "https://fastcompany.com/91664539/tj-maxx-is-opening-stores-in-places-you-might-not-expect-heres-why": "eb6386fd8b1d9116",
-    "https://habr.com/ru/articles/1127022": "3ecb072a13916dd5"
+    "https://habr.com/ru/articles/1127022": "3ecb072a13916dd5",
+    "https://bbc.co.uk/news/articles/cmkggw51egl3o?at_campaign=rss&at_medium=RSS": "2f0fbce3fc87e34e",
+    "https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat": "2369469713ddf605"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -109318,6 +109394,8 @@
     "60d248a55cfee391bf5db98eb10cd712": "5e1e2ce0db565105",
     "b6c17cb0b0e4a968d588b81ea48af753": "6c282ee2d9b9662d",
     "26cf8e44dfb7f3ad128de0454339c789": "eb6386fd8b1d9116",
-    "ab5cecd22ba82d5b9491fce53f498f83": "3ecb072a13916dd5"
+    "ab5cecd22ba82d5b9491fce53f498f83": "3ecb072a13916dd5",
+    "dc56cb14ead17161be8ca28a2e9c0dc0": "2f0fbce3fc87e34e",
+    "8b521532cb8db0a8fc0c0c000eb01529": "2369469713ddf605"
   }
 }

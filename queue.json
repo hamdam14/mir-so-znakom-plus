@@ -7649,6 +7649,36 @@
       "event_date": "2026-12-30",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "df4e743437074876",
+      "idempotency_key": "a9c098be6ee97783ec496d5e",
+      "rubric": "business_idea",
+      "text": "💡 Бизнес-идея дня\n\nВ Нью-Дели начали строить крупнейший музей мира площадью почти 2 млн кв. футов, охватывающий 5 тысяч лет истории.\n\nБизнес-идея: агентство нишевых туров для путешественников с гидами-археологами. Доход идет с комиссии за организацию редких слотов.\n\nГлавный риск — сложная логистика, которую протестируем на первой продаже пяти поездок.\n\nИсточник: https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat",
+      "source_url": "https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat/",
+      "source_name": "New Atlas",
+      "source_item_id": "2369469713ddf605",
+      "title": "Консьерж-сервис для культурного туризма",
+      "quality_score": 86.7,
+      "significance_score": 85.0,
+      "interest_score": 86.7,
+      "format_name": "trend_hypothesis",
+      "created_at": "2026-12-31T00:16:32+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "ddd08a4d3cbd3537c8765d7e4726c2f1",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Малый бизнес",
+      "event_date": "2026-12-31",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }
