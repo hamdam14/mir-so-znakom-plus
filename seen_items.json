@@ -109029,6 +109029,58 @@
       "published_at": "2026-12-31T14:14:30+00:00",
       "fetched_at": "2026-12-31T17:16:24+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "1fbcca8a20b8f1a6": {
+      "id": "1fbcca8a20b8f1a6",
+      "source_id": "medicalxpress",
+      "title": "South Africa confirms Zika virus in traveler from Vietnam",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-south-africa-zika-virus-vietnam.html",
+      "content_hash": "610f01e88fd5a483c2497313bb958764",
+      "simhash": 8096881101211341170,
+      "tokens": [
+        "south",
+        "africa",
+        "confirm",
+        "zika",
+        "virus",
+        "travele",
+        "vietnam",
+        "returni",
+        "having",
+        "there",
+        "evidenc",
+        "local",
+        "transmi"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-31T17:20:01+00:00",
+      "fetched_at": "2026-12-31T17:31:07+00:00",
+      "status": "rejected:Новость о вирусе Зика относится к негативной медицинской повестке."
+    },
+    "990e64c81a132d96": {
+      "id": "990e64c81a132d96",
+      "source_id": "hacker_news_api",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "canonical_url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+      "content_hash": "24a8a0cd2add26a209dd7b83983baa96",
+      "simhash": 15861033327405995538,
+      "tokens": [
+        "good",
+        "enough",
+        "local",
+        "inferen",
+        "mac",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T14:04:36+00:00",
+      "fetched_at": "2026-12-31T17:31:08+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -111927,7 +111979,9 @@
     "https://medicalxpress.com/news/2026-12-reveals-key-genes-human-spine.html": "6c9ef02a1ff07727",
     "https://news.un.org/feed/view/en/story/2026/12/1169096": "545f078ac3d4c566",
     "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html": "21c1a3377c47cb76",
-    "https://sciencedaily.com/releases/2026/12/261230080903.htm": "4859bdc2d4b25a4b"
+    "https://sciencedaily.com/releases/2026/12/261230080903.htm": "4859bdc2d4b25a4b",
+    "https://medicalxpress.com/news/2026-12-south-africa-zika-virus-vietnam.html": "1fbcca8a20b8f1a6",
+    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac": "990e64c81a132d96"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -114826,6 +114880,8 @@
     "6b4239a5f0b5ddda6bd544525de8cb98": "6c9ef02a1ff07727",
     "48bb69515113713c054c2e7a0dba51fe": "545f078ac3d4c566",
     "16938a0d801513e5a161fe9bb118edfb": "21c1a3377c47cb76",
-    "dc55415f2a5d4f23ed1edfd3a6c84764": "4859bdc2d4b25a4b"
+    "dc55415f2a5d4f23ed1edfd3a6c84764": "4859bdc2d4b25a4b",
+    "610f01e88fd5a483c2497313bb958764": "1fbcca8a20b8f1a6",
+    "24a8a0cd2add26a209dd7b83983baa96": "990e64c81a132d96"
   }
 }

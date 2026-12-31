@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_requests": 180
-    },
     "2026-12-25": {
-      "llm_output_tokens": 38988,
       "llm_cache_hits": 6,
       "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
+      "llm_requests": 180,
       "threads_read_calls": 285,
       "quota_pauses": 56,
-      "llm_requests": 180
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_requests": 259
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988
     },
     "2026-12-30": {
-      "llm_output_tokens": 53514,
       "llm_cache_hits": 0,
       "threads_publish_calls": 40,
-      "llm_input_tokens": 241374,
+      "llm_requests": 180,
       "threads_read_calls": 205,
       "quota_pauses": 107,
-      "llm_requests": 180
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193,
-      "quota_pauses": 147,
-      "llm_requests": 180
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_requests": 168
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_requests": 151
-    },
-    "2026-12-31": {
-      "llm_output_tokens": 27911,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 36,
-      "llm_input_tokens": 145525,
-      "threads_read_calls": 188,
-      "quota_pauses": 0,
-      "llm_requests": 127
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_requests": 164
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "llm_requests": 180
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
       "llm_cache_hits": 274,
       "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
+      "llm_requests": 81,
       "threads_read_calls": 85,
       "quota_pauses": 0,
-      "llm_requests": 81
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924
+    },
+    "2026-12-31": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 36,
+      "llm_requests": 129,
+      "threads_read_calls": 188,
+      "quota_pauses": 0,
+      "llm_input_tokens": 147124,
+      "llm_output_tokens": 28271
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054
     }
   },
   "llm_cache": {
@@ -7268,12 +7268,20 @@
     "30f23bb50e6ccfc8b203e6cc8389b515": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": false, \"grammar_ok\": false, \"topic_tag\": \"Медицина\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 6}, \"reject_reason\": \"Раннее лабораторное исследование на модели-на-чипе (early_research). В черновике содержатся грамматические ошибки («питаются крови») и спекулятивные детали («Патент на чип уже подан»), отсутствующие в первоисточнике.\"}",
       "cached_at": "2026-12-31T17:17:11+00:00"
+    },
+    "6d67d0032eb04babf78631c81565b376": {
+      "value": "[\n  {\n    \"id\": \"1fbcca8a20b8f1a6\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о вирусе Зика относится к негативной медицинской повестке.\"\n  },\n  {\n    \"id\": \"990e64c81a132d96\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T17:31:12+00:00"
+    },
+    "b2f4831da28c42cc45e112603f89f5b3": {
+      "value": "{\"text\": \"На Hacker News обсуждают локальный запуск языковых моделей на компьютерах Mac без мощных серверных видеокарт.\\n\\nОптимизированные веса моделей выдают приемлемую скорость генерации текста прямо на железе Apple Silicon, расходуя минимум оперативной памяти.\\n\\nПодход протестирован на чипах M-серии.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Обсуждение на форуме без конкретного нового релиза или релевантной утилиты для широкой аудитории.\"}",
+      "cached_at": "2026-12-31T17:31:14+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 977,
-      "estimated_minutes": 977
+      "runs": 978,
+      "estimated_minutes": 978
     }
   }
 }
