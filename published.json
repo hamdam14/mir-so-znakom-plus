@@ -4276,6 +4276,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "d24568bc42642e6a",
+      "idempotency_key": "b8813ff6fa56a8bf3575c67e",
+      "media_id": "17921923749665990",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhnJvrOoFkM",
+      "rubric": "good_news",
+      "title": "Indigenous cultural practices shape new approach to heart health",
+      "text": "🌍 Хорошие новости\n\nУченые выяснили, что интеграция традиционных практик осознанности и родного языка помогает снизить артериальное давление.\n\nВ ходе исследования на Гавайях у местных жителей зафиксировали улучшение показателей работы сердца после занятий с погружением в родную культуру.\n\nИсточник: https://medicalxpress.com/news/2026-12-indigenous-cultural-approach-heart-health.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-indigenous-cultural-approach-heart-health.html",
+      "source_name": "Medical Xpress",
+      "published_at": "2026-12-31T11:46:23+00:00",
+      "published_local_hour": 14,
+      "format_name": "contrast_progress",
+      "content_hash": "e783469ee7d1c0e231ed88f831ef41b1",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5237,6 +5257,12 @@
       "media_id": "18151823377574622",
       "published_at": "2026-12-31T11:01:29+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "b8813ff6fa56a8bf3575c67e": {
+      "media_id": "17921923749665990",
+      "published_at": "2026-12-31T11:46:23+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }

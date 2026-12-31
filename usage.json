@@ -1,103 +1,103 @@
 {
   "daily": {
     "2026-12-23": {
+      "llm_requests": 259,
       "llm_input_tokens": 305685,
       "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
       "llm_output_tokens": 79590,
-      "llm_cache_hits": 12
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100
     },
     "2026-12-29": {
+      "llm_requests": 180,
       "llm_input_tokens": 242923,
       "quota_pauses": 147,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 193,
-      "llm_requests": 180,
       "llm_output_tokens": 50886,
-      "llm_cache_hits": 2
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50
-    },
-    "2026-12-30": {
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
+      "llm_cache_hits": 2,
       "threads_publish_calls": 40,
-      "threads_read_calls": 205,
-      "llm_requests": 180,
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0
+      "threads_read_calls": 193
     },
     "2026-12-28": {
+      "llm_requests": 180,
       "llm_input_tokens": 233098,
       "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "llm_requests": 180,
       "llm_output_tokens": 51924,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287
     },
     "2026-12-31": {
-      "llm_input_tokens": 75002,
+      "llm_requests": 69,
+      "llm_input_tokens": 76063,
       "quota_pauses": 0,
-      "threads_publish_calls": 20,
-      "threads_read_calls": 157,
-      "llm_requests": 68,
-      "llm_output_tokens": 14720,
-      "llm_cache_hits": 0
+      "llm_output_tokens": 15085,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 22,
+      "threads_read_calls": 161
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38
     },
     "2026-12-26": {
+      "llm_requests": 168,
       "llm_input_tokens": 196063,
       "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_requests": 168,
       "llm_output_tokens": 32054,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "llm_input_tokens": 241374,
+      "quota_pauses": 107,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 205
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285
     }
   },
   "llm_cache": {
@@ -7032,12 +7032,16 @@
     "28dda66d0cb0b7413179ec9bc289a032": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Дизайн\", \"corrected_text\": \"В Нью-Йорке серые строительные леса и защитные навесы начали превращать в гигантские холсты для современного искусства. Некоммерческий фонд Facade Foundation разместил работы фотографов прямо на уличных конструкциях зданий.\\n\\nПервым арт-объектом стал портрет работы Лолы Флэш на фасаде отеля Martinique у площади Грили.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-31T11:31:17+00:00"
+    },
+    "921c423ec2ca7283aedba17df6397ce7": {
+      "value": "[\n  {\n    \"id\": \"4e74247bcf4a8769\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка историй за прошедший год, а не свежее новостное событие.\"\n  },\n  {\n    \"id\": \"85ca7f2cc75c1ffc\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал написан в излишне неформальном блоггерском стиле, больше похож на личный проект, не подходит под формат новостного медиа.\"\n  },\n  {\n    \"id\": \"4e7a3b7ffa7eb921\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость содержит выраженный негативный и тревожный акцент (риски для экосистем из-за изменения климата), что противоречит позитивной направленности медиа.\"\n  }\n]",
+      "cached_at": "2026-12-31T11:46:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 953,
-      "estimated_minutes": 953
+      "runs": 954,
+      "estimated_minutes": 954
     }
   }
 }
