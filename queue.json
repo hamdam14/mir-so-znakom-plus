@@ -8309,6 +8309,36 @@
       "event_date": "2026-12-30",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "fea75610c3bad74a",
+      "idempotency_key": "91926f19344c18ea87cf5eea",
+      "rubric": "business_idea",
+      "text": "💡 Бизнес-идея дня\n\nПоявление модульных фреймворков с микроядерной архитектурой для ИИ-агентов создает спрос на кастомные расширения и интеграции. Идея состоит в создании специализированных плагинов под конкретные отраслевые задачи для таких систем.\n\nЦелевая аудитория — малый бизнес, автоматизирующий рутину. Доход формируется за счет разовой разработки и технического сопровождения.\n\nИсточник: https://github.com/henrydaum/second-brain",
+      "source_url": "https://github.com/henrydaum/second-brain",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "source_item_id": "0a6f9e969e36d633",
+      "title": "Разработка плагинов для агентских ОС",
+      "quality_score": 88.3,
+      "significance_score": 85.0,
+      "interest_score": 88.3,
+      "format_name": "trend_hypothesis",
+      "created_at": "2026-12-31T22:31:22+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "b0b4d5815dbd99529a7ea9694b2bddf6",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2026-12-31",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
