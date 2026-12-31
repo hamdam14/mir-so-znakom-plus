@@ -109322,6 +109322,56 @@
       "published_at": "2026-12-31T18:15:07+00:00",
       "fetched_at": "2026-12-31T18:30:58+00:00",
       "status": "rejected:Это краудфандинговая кампания (Kickstarter) и коммерческий промо-продукт, что нарушает правила отбора."
+    },
+    "0522e838d169f83b": {
+      "id": "0522e838d169f83b",
+      "source_id": "cleantechnica",
+      "title": "High Gas Prices Push Americans Toward Electric Vehicles, But Market & Policies Still Way Behind",
+      "canonical_url": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind",
+      "content_hash": "fcae892dd2282222a9584fb94079a907",
+      "simhash": 18294857790927448956,
+      "tokens": [
+        "high",
+        "gas",
+        "prices",
+        "push",
+        "america",
+        "toward",
+        "electri",
+        "vehicle",
+        "market",
+        "policie",
+        "still",
+        "way",
+        "behind",
+        "scott",
+        "cooney",
+        "recentl",
+        "sat",
+        "down",
+        "chris",
+        "harto",
+        "consume",
+        "reports",
+        "talk",
+        "increas",
+        "interes",
+        "greater",
+        "fuel",
+        "efficie",
+        "thanks",
+        "also",
+        "fact",
+        "much",
+        "populat",
+        "very",
+        "uninfor",
+        "inexper"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T18:36:38+00:00",
+      "fetched_at": "2026-12-31T18:46:08+00:00",
+      "status": "rejected:Материал носит дискуссионный характер о проблемах рынка и неосведомленности потребителей, а не сообщает о конкретной позитивной технологической новости или прорыве."
     }
   },
   "url_index": {
@@ -112228,7 +112278,8 @@
     "https://phys.org/news/2026-12-efficient-biofactories.html": "14c9b04c850ddf43",
     "https://fastcompany.com/91664706/gen-alpha-has-a-bizarre-reason-to-be-especially-excited-about-new-years-eve-this-year": "ef858eb0105535e7",
     "https://awfulaitools.com/blog": "3bc2ef31d560e327",
-    "https://newatlas.com/knives-multitools/gripngo-pro-pocket-ratchet-screwdriver": "e26d11b15d3df451"
+    "https://newatlas.com/knives-multitools/gripngo-pro-pocket-ratchet-screwdriver": "e26d11b15d3df451",
+    "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind": "0522e838d169f83b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -115135,6 +115186,7 @@
     "097d0b11ce46fe33baa87bef3791fadd": "14c9b04c850ddf43",
     "084b7c8b999f75fe572006dd871c5b4e": "ef858eb0105535e7",
     "993e8476e15250f91fd168123e2e5622": "3bc2ef31d560e327",
-    "9afdeb674cacb7d5812b57d9afd45367": "e26d11b15d3df451"
+    "9afdeb674cacb7d5812b57d9afd45367": "e26d11b15d3df451",
+    "fcae892dd2282222a9584fb94079a907": "0522e838d169f83b"
   }
 }
