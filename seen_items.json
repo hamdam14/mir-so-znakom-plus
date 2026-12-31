@@ -103939,6 +103939,76 @@
       "published_at": "2026-12-30T22:10:02+00:00",
       "fetched_at": "2026-12-31T00:31:26+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "e86f33793227f47b": {
+      "id": "e86f33793227f47b",
+      "source_id": "mongabay",
+      "title": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
+      "canonical_url": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026",
+      "content_hash": "b6b33eadc5b03417cffa1baec0d774a8",
+      "simhash": 1846867381936765541,
+      "tokens": [
+        "environ",
+        "crises",
+        "gripped",
+        "southea",
+        "asia",
+        "air",
+        "water",
+        "wildlif",
+        "2026",
+        "chiang",
+        "mai",
+        "thailan",
+        "often",
+        "year",
+        "grappli",
+        "externa",
+        "uncerta",
+        "against",
+        "backdro",
+        "wars",
+        "disrupt",
+        "artific",
+        "intelli",
+        "advance",
+        "deepeni",
+        "climate",
+        "crisis",
+        "31st",
+        "annual",
+        "round",
+        "nego"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-30T22:00:18+00:00",
+      "fetched_at": "2026-12-31T01:01:09+00:00",
+      "status": "rejected:Материал посвящен экологическим кризисам, войнам и неудачам переговоров, что противоречит формату позитивного медиа."
+    },
+    "f101b4fd68aa9639": {
+      "id": "f101b4fd68aa9639",
+      "source_id": "hacker_news_api",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "canonical_url": "https://metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "content_hash": "37140229634d1ca590a74f9ca4672c69",
+      "simhash": 623068937016104339,
+      "tokens": [
+        "cryptog",
+        "main",
+        "charact",
+        "syndrom",
+        "problem",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "122",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T21:55:29+00:00",
+      "fetched_at": "2026-12-31T01:01:12+00:00",
+      "status": "rejected:Слишком абстрактное обсуждение без конкретного научного или практического инфоповода."
     }
   },
   "url_index": {
@@ -106704,7 +106774,9 @@
     "https://bbc.co.uk/news/articles/cmkggw51egl3o?at_campaign=rss&at_medium=RSS": "2f0fbce3fc87e34e",
     "https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat": "2369469713ddf605",
     "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators": "ba3e99b3579c86b2",
-    "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography": "2614d3448d31fe57"
+    "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography": "2614d3448d31fe57",
+    "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026": "e86f33793227f47b",
+    "https://metzdowd.com/pipermail/cryptography/2026-December/039869.html": "f101b4fd68aa9639"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -109470,6 +109542,8 @@
     "dc56cb14ead17161be8ca28a2e9c0dc0": "2f0fbce3fc87e34e",
     "8b521532cb8db0a8fc0c0c000eb01529": "2369469713ddf605",
     "89a5d24f1ff36ce617be3456a84ce271": "ba3e99b3579c86b2",
-    "4dac1a122c5472ce0250f3faa5010327": "2614d3448d31fe57"
+    "4dac1a122c5472ce0250f3faa5010327": "2614d3448d31fe57",
+    "b6b33eadc5b03417cffa1baec0d774a8": "e86f33793227f47b",
+    "37140229634d1ca590a74f9ca4672c69": "f101b4fd68aa9639"
   }
 }
