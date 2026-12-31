@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
+    "2026-12-29": {
+      "threads_publish_calls": 40,
+      "quota_pauses": 147,
+      "threads_read_calls": 193,
       "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2
     },
     "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
       "threads_publish_calls": 44,
-      "llm_input_tokens": 233098
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-30": {
-      "quota_pauses": 107,
-      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
       "llm_requests": 180,
-      "llm_output_tokens": 53514,
-      "threads_read_calls": 205,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 241374
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0
     },
     "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
       "threads_publish_calls": 32,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-29": {
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923
-    },
-    "2026-12-31": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_requests": 21,
-      "llm_output_tokens": 4741,
-      "threads_read_calls": 119,
-      "threads_publish_calls": 0,
-      "llm_input_tokens": 25499
-    },
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960
+      "quota_pauses": 27,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0
     },
     "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
       "threads_publish_calls": 26,
-      "llm_input_tokens": 305685
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0
+    },
+    "2026-12-31": {
+      "threads_publish_calls": 0,
+      "quota_pauses": 0,
+      "threads_read_calls": 119,
+      "llm_requests": 22,
+      "llm_input_tokens": 26135,
+      "llm_output_tokens": 4865,
+      "llm_cache_hits": 0
+    },
+    "2026-12-30": {
+      "threads_publish_calls": 40,
+      "quota_pauses": 107,
+      "threads_read_calls": 205,
+      "llm_requests": 180,
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -6844,12 +6844,16 @@
     "5fb68733cddf5dd0ad00a8f1f7eec3a1": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"Индия за одиннадцать месяцев установила рекордные 44,7 ГВт солнечных мощностей, уже обогнав общие показатели прошлого года. Энергетики активно комбинируют станции с крупными накопителями энергии, решая проблему пиковых нагрузок в сети.\\n\\nКрупнейший игрок сектора, Adani Green Energy, довела собственный портфель зеленых проектов до 20,76 ГВт на фоне масштабного перехода страны на возобновляемые источники.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-31T03:01:17+00:00"
+    },
+    "1d123cee72e3f97d7ce9dae75e4f6acc": {
+      "value": "[\n  {\n    \"id\": \"f61793de237368e0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативный оттенок и обвинения в шпионаже в заголовке, материал не соответствует позитивной направленности медиа.\"\n  }\n]",
+      "cached_at": "2026-12-31T03:31:30+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 920,
-      "estimated_minutes": 920
+      "runs": 921,
+      "estimated_minutes": 921
     }
   }
 }

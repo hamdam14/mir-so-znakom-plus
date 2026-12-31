@@ -104485,6 +104485,34 @@
       "published_at": "2026-12-31T02:55:40+00:00",
       "fetched_at": "2026-12-31T03:01:05+00:00",
       "status": "queued"
+    },
+    "f61793de237368e0": {
+      "id": "f61793de237368e0",
+      "source_id": "hacker_news_api",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "canonical_url": "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+      "content_hash": "14a1391015189ecc918c9c768610bd19",
+      "simhash": 14420720092809577858,
+      "tokens": [
+        "anthrop",
+        "replace",
+        "spyware",
+        "umber",
+        "finch",
+        "another",
+        "glisten",
+        "summit",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "139",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T01:14:32+00:00",
+      "fetched_at": "2026-12-31T03:31:25+00:00",
+      "status": "rejected:Негативный оттенок и обвинения в шпионаже в заголовке, материал не соответствует позитивной направленности медиа."
     }
   },
   "url_index": {
@@ -107264,7 +107292,8 @@
     "https://tgk.dev/": "4f760f5121419462",
     "https://newatlas.com/diet-nutrition-2026": "0fb7ad914e8be1c5",
     "https://optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2": "66b4f03e9a9bffad",
-    "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout": "ac9a97e63d74a14b"
+    "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout": "ac9a97e63d74a14b",
+    "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another": "f61793de237368e0"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -110044,6 +110073,7 @@
     "313e5a06155f1796af96868e20ecb9b5": "4f760f5121419462",
     "e0ca741d25901846812791c86cc4d4e5": "0fb7ad914e8be1c5",
     "73a2cf2fb6ac75fbdbfb856b1b85667d": "66b4f03e9a9bffad",
-    "5787bb83f1192019c629edad40bd1575": "ac9a97e63d74a14b"
+    "5787bb83f1192019c629edad40bd1575": "ac9a97e63d74a14b",
+    "14a1391015189ecc918c9c768610bd19": "f61793de237368e0"
   }
 }
