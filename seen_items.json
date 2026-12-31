@@ -108043,6 +108043,54 @@
       "published_at": "2026-12-31T14:45:19+00:00",
       "fetched_at": "2026-12-31T14:46:08+00:00",
       "status": "rejected:Технический релиз open-source шлюза для LLM, слишком узкий инструмент для общего медиаформата."
+    },
+    "5cb1ea386179bf41": {
+      "id": "5cb1ea386179bf41",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект straylabs-ai/deadend-cli: Agentic pentest tooling. Currently achieving 81% (KIMI K2.5) on XBOW's benchmark in full black-box. Completely Self-host",
+      "canonical_url": "https://github.com/straylabs-ai/deadend-cli",
+      "content_hash": "daf868e3cbc148263bec58f5ee8a993c",
+      "simhash": 2579039091665498696,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "strayla",
+        "deadend",
+        "cli",
+        "agentic",
+        "pentest",
+        "tooling",
+        "current",
+        "achievi",
+        "kimi",
+        "xbow",
+        "benchma",
+        "full",
+        "black",
+        "box",
+        "complet",
+        "self",
+        "host",
+        "репозит",
+        "github",
+        "350",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "agpl",
+        "описани",
+        "hosted",
+        "every",
+        "model",
+        "availab",
+        "litellm"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T14:59:21+00:00",
+      "fetched_at": "2026-12-31T15:01:06+00:00",
+      "status": "rejected:Инструменты для пентеста (атакующей кибербезопасности) не подходят по критерию безопасности и позитивной направленности медиа"
     }
   },
   "url_index": {
@@ -110915,7 +110963,8 @@
     "https://news.un.org/feed/view/en/story/2026/12/1169094": "e3a85ef071bf4240",
     "https://nplus1.ru/blog/2026/12/31/burning-sparklers-for-science": "4db9c33ae5702918",
     "https://github.com/tencentmusic/jugg": "23c6566d39a804b1",
-    "https://github.com/mnfst/manifest": "16a67becc52236c6"
+    "https://github.com/mnfst/manifest": "16a67becc52236c6",
+    "https://github.com/straylabs-ai/deadend-cli": "5cb1ea386179bf41"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -113788,6 +113837,7 @@
     "939b04907ed747da133a988f8d9446d3": "e3a85ef071bf4240",
     "9c89dd9f0fd991a526b632453ef0dae6": "4db9c33ae5702918",
     "dbc26b6cfcbbe70b628da9ad837d350d": "23c6566d39a804b1",
-    "116a52462d275750d6551a42eba64089": "16a67becc52236c6"
+    "116a52462d275750d6551a42eba64089": "16a67becc52236c6",
+    "daf868e3cbc148263bec58f5ee8a993c": "5cb1ea386179bf41"
   }
 }
