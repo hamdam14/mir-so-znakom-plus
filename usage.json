@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100
-    },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
+      "threads_read_calls": 85,
       "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
-      "threads_read_calls": 85
-    },
-    "2026-12-31": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_requests": 95,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 20264,
-      "llm_input_tokens": 107059,
-      "threads_read_calls": 172
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285
-    },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206
-    },
-    "2026-12-29": {
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "quota_pauses": 0
     },
     "2026-12-30": {
-      "quota_pauses": 107,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
+      "threads_read_calls": 205,
       "threads_publish_calls": 40,
-      "llm_output_tokens": 53514,
       "llm_input_tokens": 241374,
-      "threads_read_calls": 205
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 53514,
+      "llm_requests": 180,
+      "quota_pauses": 107
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "quota_pauses": 33
+    },
+    "2026-12-31": {
+      "threads_read_calls": 172,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 113788,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 21384,
+      "llm_requests": 100,
+      "quota_pauses": 0
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "quota_pauses": 129
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "quota_pauses": 74
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "quota_pauses": 27
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
+      "quota_pauses": 147
     },
     "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
+      "threads_read_calls": 287,
       "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
       "llm_input_tokens": 184652,
-      "threads_read_calls": 287
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "quota_pauses": 56
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "quota_pauses": 466
     }
   },
   "llm_cache": {
@@ -7140,12 +7140,32 @@
     "4af33bbd1c294060c4d62fd13ba6189b": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Испанский логистический оператор Transbernal подвел итоги работы семи электрических грузовиков Mercedes eActros 600. Машины уже преодолели 850 тысяч километров.\\n\\nПереход на электротягу позволил компании экономить почти 20 евро на каждые 100 километров пробега по сравнению с дизельными аналогами.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-31T14:01:24+00:00"
+    },
+    "9f67dceba9922ff3a93ea5158361b5a1": {
+      "value": "[\n  {\n    \"id\": \"5b9035e12bffb1a4\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"85d23902b4149836\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"930621c744dd76b2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактное философское рассуждение / мнение, а не конкретная технологическая новость\"\n  },\n  {\n    \"id\": \"5d57960b8c8ee283\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Нетипичный хакерский экспириенс со спамботами, не подходит по формат позитивного научно-технологического медиа\"\n  }\n]",
+      "cached_at": "2026-12-31T14:16:08+00:00"
+    },
+    "988134c944b60c26a12ced108f60b0ca": {
+      "value": "{\"text\": \"Леса планеты начали поглощать на 25% больше углекислого газа, чем сто лет назад.\\n\\nМеждународная команда ученых проанализировала годичные кольца 144 видов деревьев из 500 лесов мира. Анализ показал, что с 1901 года растения стали значительно эффективнее справляться с фотосинтезом.\\n\\nИсследование охватило данные наблюдений за целый век.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T14:16:09+00:00"
+    },
+    "3b6dbd4badf275914a5efd90f4dced73": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Леса планеты начали поглощать на 25% больше углекислого газа, чем сто лет назад. Ученые проанализировали годичные кольца 144 видов деревьев из 500 лесов мира.\\n\\nИсследование показало, что с 1901 года растения стали эффективнее справляться с фотосинтезом, адаптируясь к меняющейся атмосфере.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T14:16:11+00:00"
+    },
+    "d8a1668256d267bf2dc8ff89cab7cbf7": {
+      "value": "{\"text\": \"Атомные субмарины после службы веками занимали могильники, потому что их реакторы не умели безопасно разбирать.\\n\\nИнженеры Королевского флота Великобритании впервые разрезали реакторный отсек списанной подлодки HMS Swiftsure прямо на части для переработки, а не закопали целиком.\\n\\nВесь процесс утилизации занял несколько лет и потребовал создания новых роботизированных систем для работы с радиоактивным железом.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T14:16:13+00:00"
+    },
+    "66a3943840e8586a133a08345bb1cc44": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 8, \"credibility\": 7, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Несоответствие рубрике: военная тематика и утилизация атомных подводных лодок не относятся к позитивным новостям (good_news) или бизнес-идеям (business_idea), а для рубрики innovations текст слишком сфокусирован на военной сфере без прямой пользы для широкой гражданской аудитории.\"}",
+      "cached_at": "2026-12-31T14:16:18+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 963,
-      "estimated_minutes": 963
+      "runs": 964,
+      "estimated_minutes": 964
     }
   }
 }

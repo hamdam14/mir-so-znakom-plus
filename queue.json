@@ -8069,6 +8069,36 @@
       "event_date": "2026-12-31",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "7f53da29db3d227e",
+      "idempotency_key": "915c867b931f087f167e5c3d",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nЛеса планеты начали поглощать на 25% больше углекислого газа, чем сто лет назад. Ученые проанализировали годичные кольца 144 видов деревьев из 500 лесов мира.\n\nИсследование показало, что с 1901 года растения стали эффективнее справляться с фотосинтезом, адаптируясь к меняющейся атмосфере.\n\nИсточник: https://goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows",
+      "source_url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+      "source_name": "Good News Network",
+      "source_item_id": "5b9035e12bffb1a4",
+      "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+      "quality_score": 91.7,
+      "significance_score": 79.3,
+      "interest_score": 80.9,
+      "format_name": "human_impact",
+      "created_at": "2026-12-31T14:16:11+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "de712df056a348de78d3f5b042bff518",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2026-12-31",
+      "editorial_score": 9.17,
+      "editorial_notes": ""
     }
   ]
 }
