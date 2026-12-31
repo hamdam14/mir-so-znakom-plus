@@ -110310,6 +110310,48 @@
       "published_at": "2026-12-31T22:30:56+00:00",
       "fetched_at": "2026-12-31T22:31:06+00:00",
       "status": "queued_business_idea"
+    },
+    "8c75eda32440d4c1": {
+      "id": "8c75eda32440d4c1",
+      "source_id": "simon_willison",
+      "title": "Grok 5 and River-1-Base",
+      "canonical_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "content_hash": "d2610dfa9d5e010f0c9f108461114bbc",
+      "simhash": 7641154408810719175,
+      "tokens": [
+        "grok",
+        "river",
+        "base",
+        "last",
+        "day",
+        "2026",
+        "two",
+        "separat",
+        "labs",
+        "rushing",
+        "one",
+        "model",
+        "spacex",
+        "super",
+        "intelli",
+        "embrace",
+        "embarra",
+        "renamin",
+        "spacexs",
+        "earlier",
+        "year",
+        "name",
+        "switche",
+        "terms",
+        "service",
+        "october",
+        "12th",
+        "ann"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "fetched_at": "2026-12-31T23:46:02+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -113243,7 +113285,8 @@
     "https://nimony.org/version_6_0_0.html": "a7a319fa27fa17db",
     "https://twitter.com/thdxr/status/2138493207973376212": "7f4721d6040d8dc0",
     "https://github.com/AnnenkovLabs/girl-agent": "6c9214848935ad2c",
-    "https://github.com/henrydaum/second-brain": "0a6f9e969e36d633"
+    "https://github.com/henrydaum/second-brain": "0a6f9e969e36d633",
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1": "8c75eda32440d4c1"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116177,6 +116220,7 @@
     "29e6213394c0cddbba0dcad94ca15788": "a7a319fa27fa17db",
     "b4152a7bfae8cde2c5e0ac86e3589a81": "7f4721d6040d8dc0",
     "5ed0945c1bb0d66dda82408b33cd2520": "6c9214848935ad2c",
-    "945c5d2df4eb8de7ede0f06baf29cfa1": "0a6f9e969e36d633"
+    "945c5d2df4eb8de7ede0f06baf29cfa1": "0a6f9e969e36d633",
+    "d2610dfa9d5e010f0c9f108461114bbc": "8c75eda32440d4c1"
   }
 }

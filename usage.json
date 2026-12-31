@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-30": {
-      "threads_read_calls": 205,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374,
-      "llm_output_tokens": 53514
-    },
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-31": {
-      "threads_read_calls": 196,
-      "llm_requests": 161,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "quota_pauses": 0,
-      "llm_input_tokens": 182468,
-      "llm_output_tokens": 34870
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_requests": 180,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380
-    },
     "2026-12-21": {
-      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
       "llm_requests": 151,
       "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160
+      "threads_read_calls": 38,
+      "quota_pauses": 33
+    },
+    "2026-12-30": {
+      "llm_output_tokens": 53514,
+      "llm_input_tokens": 241374,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 205,
+      "quota_pauses": 107
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "quota_pauses": 129
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "quota_pauses": 466
+    },
+    "2026-12-29": {
+      "llm_output_tokens": 50886,
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193,
+      "quota_pauses": 147
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "quota_pauses": 0
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "quota_pauses": 0
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "quota_pauses": 27
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206,
+      "quota_pauses": 74
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "quota_pauses": 56
+    },
+    "2026-12-31": {
+      "llm_output_tokens": 35300,
+      "llm_input_tokens": 186409,
+      "threads_publish_calls": 40,
+      "llm_requests": 164,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 196,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -7404,12 +7404,24 @@
     "33a5c05c471ae0df7877da078123c133": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Появление модульных фреймворков с микроядерной архитектурой для ИИ-агентов создает спрос на кастомные расширения и интеграции. Идея состоит в создании специализированных плагинов под конкретные отраслевые задачи для таких систем.\\n\\nЦелевая аудитория — малый бизнес, автоматизирующий рутину. Доход формируется за счет разовой разработки и технического сопровождения.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2026-12-31T22:31:22+00:00"
+    },
+    "86a9d8728be04abf5fe9198dc6b697b2": {
+      "value": "[\n  {\n    \"id\": \"8c75eda32440d4c1\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Основано на внутренних бенчмарках и заявлениях разработчиков.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T23:46:06+00:00"
+    },
+    "5856593c7265bba70f7d2eb5541581d4": {
+      "value": "{\"text\": \"SpaceX представила Grok 5 — языковую модель на 1,8 триллиона параметров с петлевой архитектурой. Ее обучили на 100 триллионах токенов с использованием 220 000 чипов NVIDIA за 11 дней.\\n\\nСистема показала высокие результаты во внутренних инженерных тестах на задачах SpaceX и Tesla. Модель собрана на новом стеке C++.\\n\\nНовинка сейчас находится в закрытой бета-версии.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T23:46:09+00:00"
+    },
+    "08506507c5f39b070561b6b7a662dca3": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Будущая дата события (2026 год) в источнике указывает на вымышленный или ошибочный контент, публикация отклонена по критерию фактической достоверности.\"}",
+      "cached_at": "2026-12-31T23:46:11+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 1003,
-      "estimated_minutes": 1003
+      "runs": 1004,
+      "estimated_minutes": 1004
     }
   }
 }
