@@ -104703,6 +104703,27 @@
       "published_at": "2026-12-31T04:29:16+00:00",
       "fetched_at": "2026-12-31T04:31:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "1832c81bb9f8658f": {
+      "id": "1832c81bb9f8658f",
+      "source_id": "hacker_news_api",
+      "title": "BBB(3, 3) ) 10 ↑↑↑ 3",
+      "canonical_url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "content_hash": "6825cbf95bc18070480ad44dacff4f44",
+      "simhash": 770380572894713730,
+      "tokens": [
+        "bbb",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "136",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T22:09:49+00:00",
+      "fetched_at": "2026-12-31T05:01:07+00:00",
+      "status": "rejected:Непонятный заголовок, не содержащий полезной новости для широкой аудитории."
     }
   },
   "url_index": {
@@ -107488,7 +107509,8 @@
     "https://news.un.org/feed/view/en/story/2026/12/1169091": "2b3042db4840a0e1",
     "https://cleantechnica.com/2026/12/30/media-predicts-massive-charging-chaos-over-holidays": "a6a4bd059aa8eb0d",
     "https://newatlas.com/materials/borate-assisted-fractionation-lignin-wood": "463e9b0928cf4c67",
-    "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges": "d9c41087296aecea"
+    "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges": "d9c41087296aecea",
+    "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html": "1832c81bb9f8658f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -110274,6 +110296,7 @@
     "09cca0711afa426028014ba272425e67": "2b3042db4840a0e1",
     "2f348129377fd24528e0d71cb1f8708d": "a6a4bd059aa8eb0d",
     "346f62437cfb3d113ad64d973fb20547": "463e9b0928cf4c67",
-    "eb32992ae6257cf32538f36b3b06a123": "d9c41087296aecea"
+    "eb32992ae6257cf32538f36b3b06a123": "d9c41087296aecea",
+    "6825cbf95bc18070480ad44dacff4f44": "1832c81bb9f8658f"
   }
 }
