@@ -105502,6 +105502,91 @@
       "published_at": "2026-12-31T08:33:04+00:00",
       "fetched_at": "2026-12-31T08:46:03+00:00",
       "status": "rejected:Слишком узкоспециализированный технический туториал/багфикс для разработчиков"
+    },
+    "bc6f2875f06f5950": {
+      "id": "bc6f2875f06f5950",
+      "source_id": "bbc_science_env",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "canonical_url": "https://bbc.co.uk/news/articles/cwlyy8dexke3o?at_campaign=rss&at_medium=RSS",
+      "content_hash": "63b8f35044937b9f9dfb80b798d02487",
+      "simhash": 10992759841876278873,
+      "tokens": [
+        "dozens",
+        "feared",
+        "dead",
+        "avalanc",
+        "buries",
+        "kashmir",
+        "village",
+        "rescue",
+        "operati",
+        "still",
+        "under",
+        "way",
+        "death",
+        "toll",
+        "yet",
+        "been",
+        "confirm"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-31T08:48:16+00:00",
+      "fetched_at": "2026-12-31T09:01:08+00:00",
+      "status": "rejected:negative_or_tragedy"
+    },
+    "458738750ad35502": {
+      "id": "458738750ad35502",
+      "source_id": "hacker_news_api",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "canonical_url": "https://symbolic.software/blog/2026-12-30-whatsapp",
+      "content_hash": "813f44616b0d641d367aa92a1d8e6a21",
+      "simhash": 720774248179487746,
+      "tokens": [
+        "whatsap",
+        "metadat",
+        "collect",
+        "undermi",
+        "end",
+        "encrypt",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "137",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T06:05:35+00:00",
+      "fetched_at": "2026-12-31T09:01:07+00:00",
+      "status": "rejected:Тематика уязвимостей, конфиденциальности и критики мессенджеров не соответствует позитивной направленности медиа."
+    },
+    "3b83a662e29fbd35": {
+      "id": "3b83a662e29fbd35",
+      "source_id": "hacker_news_api",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "canonical_url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "content_hash": "e971a33823ad3de609a0d8957d6ead6c",
+      "simhash": 1887030528440833666,
+      "tokens": [
+        "card",
+        "skimmer",
+        "hiding",
+        "inside",
+        "icon",
+        "invisib",
+        "1px",
+        "image",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-30T18:58:40+00:00",
+      "fetched_at": "2026-12-31T09:01:07+00:00",
+      "status": "rejected:Новость о мошенничестве (скимеры) — это негатив и кибербезопасность, что не подходит под формат позитивного научно-технологического медиа."
     }
   },
   "url_index": {
@@ -108311,7 +108396,10 @@
     "https://producthunt.com/products/meta": "32f2b985c3d559fe",
     "https://producthunt.com/products/extract-by-firecrawl": "14f545a13537d39f",
     "https://producthunt.com/products/unsloth": "67d10290377b08aa",
-    "https://habr.com/ru/articles/1127244": "2d20c210e51b5afd"
+    "https://habr.com/ru/articles/1127244": "2d20c210e51b5afd",
+    "https://bbc.co.uk/news/articles/cwlyy8dexke3o?at_campaign=rss&at_medium=RSS": "bc6f2875f06f5950",
+    "https://symbolic.software/blog/2026-12-30-whatsapp": "458738750ad35502",
+    "https://twitter.com/Scott_Helme/status/2138230239595503641": "3b83a662e29fbd35"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -111121,6 +111209,9 @@
     "e3efe8d31a91512022d6f787403b3186": "32f2b985c3d559fe",
     "fc117236ee2cae62c9a269d02ceb979e": "14f545a13537d39f",
     "ee1e63ee54d012fd05eadf83cfc3146a": "67d10290377b08aa",
-    "3956b11975c8e583d76e8b87b4b7cd2e": "2d20c210e51b5afd"
+    "3956b11975c8e583d76e8b87b4b7cd2e": "2d20c210e51b5afd",
+    "63b8f35044937b9f9dfb80b798d02487": "bc6f2875f06f5950",
+    "813f44616b0d641d367aa92a1d8e6a21": "458738750ad35502",
+    "e971a33823ad3de609a0d8957d6ead6c": "3b83a662e29fbd35"
   }
 }
