@@ -108681,6 +108681,80 @@
       "published_at": "2026-12-31T16:00:00+00:00",
       "fetched_at": "2026-12-31T16:16:04+00:00",
       "status": "queued"
+    },
+    "34e0441169a99ba5": {
+      "id": "34e0441169a99ba5",
+      "source_id": "hacker_news_api",
+      "title": "ARTEX attacks and how to stop them",
+      "canonical_url": "https://stopartex.com/ttps",
+      "content_hash": "527020d3fa5e328589d6f7e24fcd58b7",
+      "simhash": 14569339872516544298,
+      "tokens": [
+        "artex",
+        "attacks",
+        "stop",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T09:42:04+00:00",
+      "fetched_at": "2026-12-31T16:31:07+00:00",
+      "status": "rejected:Тематика кибератак и уязвимостей не подходит под формат позитивных и практичных новостей"
+    },
+    "b26890de57252148": {
+      "id": "b26890de57252148",
+      "source_id": "hacker_news_api",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "canonical_url": "https://github.com/sunmodza/picgrep",
+      "content_hash": "d24830541a6c77dfa6883cd093ad1790",
+      "simhash": 5385338152311963430,
+      "tokens": [
+        "show",
+        "picgrep",
+        "ripgrep",
+        "images",
+        "cat",
+        "sofa",
+        "dog",
+        "ocr",
+        "clip",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "135",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T07:55:34+00:00",
+      "fetched_at": "2026-12-31T16:31:07+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "9d81f00da092756d": {
+      "id": "9d81f00da092756d",
+      "source_id": "hacker_news_api",
+      "title": "Performance Prompts",
+      "canonical_url": "https://brendangregg.com/blog/2026-12-29/performance-prompts.html",
+      "content_hash": "248f743476311fa520946e0904f560c9",
+      "simhash": 585631866890540032,
+      "tokens": [
+        "perform",
+        "prompts",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "141",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T12:15:39+00:00",
+      "fetched_at": "2026-12-31T16:31:07+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -111569,7 +111643,10 @@
     "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war": "e967aed4960d5e03",
     "https://entrepreneur.com/leadership/dont-set-a-new-years-resolution-do-this-instead/501453": "ab3ecd733d8e0da0",
     "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": "3af302c47a281a13",
-    "https://space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets": "85b7f47a1f5246d1"
+    "https://space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets": "85b7f47a1f5246d1",
+    "https://stopartex.com/ttps": "34e0441169a99ba5",
+    "https://github.com/sunmodza/picgrep": "b26890de57252148",
+    "https://brendangregg.com/blog/2026-12-29/performance-prompts.html": "9d81f00da092756d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -114458,6 +114535,9 @@
     "ab7a0071e8c78fb505fec50cd0e42083": "e967aed4960d5e03",
     "b525012d5b9c9a6e06a8b30aa6bffbb7": "ab3ecd733d8e0da0",
     "8527ceb30db5c6e1943670cc0728699f": "3af302c47a281a13",
-    "9a2d69fbb2da000bb03deb677a30f141": "85b7f47a1f5246d1"
+    "9a2d69fbb2da000bb03deb677a30f141": "85b7f47a1f5246d1",
+    "527020d3fa5e328589d6f7e24fcd58b7": "34e0441169a99ba5",
+    "d24830541a6c77dfa6883cd093ad1790": "b26890de57252148",
+    "248f743476311fa520946e0904f560c9": "9d81f00da092756d"
   }
 }
