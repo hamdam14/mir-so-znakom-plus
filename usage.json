@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-30": {
-      "llm_output_tokens": 53514,
-      "quota_pauses": 107,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205,
-      "llm_input_tokens": 241374,
-      "threads_publish_calls": 40,
-      "llm_requests": 180
-    },
-    "2026-12-31": {
-      "llm_output_tokens": 32582,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 196,
-      "llm_input_tokens": 168104,
-      "threads_publish_calls": 40,
-      "llm_requests": 150
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "llm_requests": 164
-    },
     "2026-12-26": {
-      "llm_output_tokens": 32054,
       "quota_pauses": 27,
-      "llm_cache_hits": 0,
+      "llm_requests": 168,
       "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "llm_requests": 168
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
-      "llm_input_tokens": 242923,
-      "threads_publish_calls": 40,
-      "llm_requests": 180
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "quota_pauses": 74,
+      "llm_output_tokens": 32054,
       "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "llm_requests": 180
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_requests": 180
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
       "quota_pauses": 466,
-      "llm_cache_hits": 12,
+      "llm_requests": 259,
       "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
       "threads_publish_calls": 26,
-      "llm_requests": 259
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_requests": 151
+      "llm_input_tokens": 305685
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
       "quota_pauses": 0,
-      "llm_cache_hits": 274,
+      "llm_requests": 81,
       "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
       "threads_publish_calls": 28,
-      "llm_requests": 81
+      "llm_input_tokens": 118275
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-30": {
+      "quota_pauses": 107,
+      "llm_requests": 180,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-29": {
+      "quota_pauses": 147,
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098
+    },
+    "2026-12-31": {
+      "quota_pauses": 0,
+      "llm_requests": 151,
+      "threads_read_calls": 196,
+      "llm_output_tokens": 32815,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 168878
     },
     "2026-12-24": {
-      "llm_output_tokens": 52380,
       "quota_pauses": 129,
-      "llm_cache_hits": 0,
+      "llm_requests": 180,
       "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 42,
-      "llm_requests": 180
+      "llm_input_tokens": 233310
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798
     }
   },
   "llm_cache": {
@@ -7360,12 +7360,16 @@
     "5bca0e5fd1c57dc6b0b93221e770f596": {
       "value": "[\n  {\n    \"id\": \"9f086af51a7bc3e4\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 0,\n    \"interest\": 0,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость содержит сообщения о насилии, убийствах и эскалации конфликтов, что противоречит концепции позитивного медиа.\"\n  }\n]",
       "cached_at": "2026-12-31T21:16:06+00:00"
+    },
+    "4e95fe659e43067ad0cdf1292c2f107f": {
+      "value": "[\n  {\n    \"id\": \"28573d71d5227a87\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это промо-анонс подкаста/отчета компании, а не самостоятельная новость с практическими результатами.\"\n  },\n  {\n    \"id\": \"5958f51070c83c7d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политическая и санкционная новость, не подходит под формат позитивного и конструктивного медиа.\"\n  }\n]",
+      "cached_at": "2026-12-31T21:31:07+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 994,
-      "estimated_minutes": 994
+      "runs": 995,
+      "estimated_minutes": 995
     }
   }
 }

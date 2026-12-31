@@ -109953,6 +109953,99 @@
       "published_at": "2026-12-31T12:00:00+00:00",
       "fetched_at": "2026-12-31T21:16:04+00:00",
       "status": "rejected:Новость содержит сообщения о насилии, убийствах и эскалации конфликтов, что противоречит концепции позитивного медиа."
+    },
+    "f5c3b96689affe94": {
+      "id": "f5c3b96689affe94",
+      "source_id": "hacker_news_api",
+      "title": "Grok 5",
+      "canonical_url": "https://spacexsi.com/news/grok-5",
+      "content_hash": "438b02dacf3dc10331cfa77918568ee6",
+      "simhash": 576588347334472706,
+      "tokens": [
+        "grok",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "202",
+        "коммент",
+        "157",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T20:43:39+00:00",
+      "fetched_at": "2026-12-31T21:31:03+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "28573d71d5227a87": {
+      "id": "28573d71d5227a87",
+      "source_id": "robot_report",
+      "title": "Is your organization ready for robots?",
+      "canonical_url": "https://therobotreport.com/is-your-organization-ready-for-robots",
+      "content_hash": "9ca41691f1d6c635ac44c9e2789074d5",
+      "simhash": 5152051693617883587,
+      "tokens": [
+        "organiz",
+        "ready",
+        "robots",
+        "john",
+        "healy",
+        "intel",
+        "joins",
+        "week",
+        "highlig",
+        "results",
+        "recent",
+        "robotic",
+        "readine",
+        "gap",
+        "post",
+        "appeare",
+        "robot"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T21:14:21+00:00",
+      "fetched_at": "2026-12-31T21:31:03+00:00",
+      "status": "rejected:Это промо-анонс подкаста/отчета компании, а не самостоятельная новость с практическими результатами."
+    },
+    "5958f51070c83c7d": {
+      "id": "5958f51070c83c7d",
+      "source_id": "fast_company",
+      "title": "Trump signs 15-year ban on Chinese autos",
+      "canonical_url": "https://fastcompany.com/91664812/trump-chinese-car-ban-bill",
+      "content_hash": "f0d57c9291286aa4a3ddb4c40bc7a824",
+      "simhash": 5598481401843434425,
+      "tokens": [
+        "trump",
+        "signs",
+        "year",
+        "ban",
+        "chinese",
+        "autos",
+        "preside",
+        "donald",
+        "signed",
+        "bill",
+        "vehicle",
+        "united",
+        "states",
+        "least",
+        "years",
+        "deliver",
+        "victory",
+        "america",
+        "auto",
+        "compani",
+        "fightin",
+        "compete",
+        "against",
+        "booming",
+        "industr",
+        "republi"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2026-12-31T20:55:37+00:00",
+      "fetched_at": "2026-12-31T21:31:03+00:00",
+      "status": "rejected:Политическая и санкционная новость, не подходит под формат позитивного и конструктивного медиа."
     }
   },
   "url_index": {
@@ -112876,7 +112969,10 @@
     "https://river.ai/river-1-base": "7044ff7fddc86b9e",
     "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa": "82f362b9735b64b5",
     "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027": "3e9022bd9fc1f82f",
-    "https://news.un.org/feed/view/en/story/2026/12/1169098": "9f086af51a7bc3e4"
+    "https://news.un.org/feed/view/en/story/2026/12/1169098": "9f086af51a7bc3e4",
+    "https://spacexsi.com/news/grok-5": "f5c3b96689affe94",
+    "https://therobotreport.com/is-your-organization-ready-for-robots": "28573d71d5227a87",
+    "https://fastcompany.com/91664812/trump-chinese-car-ban-bill": "5958f51070c83c7d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -115800,6 +115896,9 @@
     "e2fef1312187e07a711afe77d0b1dd54": "7044ff7fddc86b9e",
     "e1c3644903cc0e61a2942923dd1ac466": "82f362b9735b64b5",
     "fb6eb5d1b1f7dc04cfe3627190a81978": "3e9022bd9fc1f82f",
-    "6518bc38bc7f22a55ada167cf68bcaf3": "9f086af51a7bc3e4"
+    "6518bc38bc7f22a55ada167cf68bcaf3": "9f086af51a7bc3e4",
+    "438b02dacf3dc10331cfa77918568ee6": "f5c3b96689affe94",
+    "9ca41691f1d6c635ac44c9e2789074d5": "28573d71d5227a87",
+    "f0d57c9291286aa4a3ddb4c40bc7a824": "5958f51070c83c7d"
   }
 }
