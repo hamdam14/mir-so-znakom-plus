@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 50886,
+    "2026-12-24": {
       "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193,
-      "quota_pauses": 147,
-      "threads_publish_calls": 40
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42
-    },
-    "2026-12-26": {
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44
-    },
-    "2026-12-30": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 53514,
-      "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "threads_read_calls": 205,
-      "quota_pauses": 107,
-      "threads_publish_calls": 40
-    },
-    "2026-12-31": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 17089,
-      "llm_requests": 79,
-      "llm_input_tokens": 88192,
-      "threads_read_calls": 164,
-      "quota_pauses": 0,
-      "threads_publish_calls": 24
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310
     },
     "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
       "llm_requests": 180,
-      "llm_input_tokens": 238960,
       "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
       "quota_pauses": 56,
-      "threads_publish_calls": 45
+      "llm_input_tokens": 238960
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685
     },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
       "llm_requests": 151,
-      "llm_input_tokens": 201798,
       "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
       "quota_pauses": 33,
-      "threads_publish_calls": 14
+      "llm_input_tokens": 201798
     },
-    "2026-12-24": {
+    "2026-12-26": {
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063
+    },
+    "2026-12-28": {
       "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098
+    },
+    "2026-12-31": {
+      "llm_requests": 82,
+      "threads_read_calls": 164,
+      "llm_output_tokens": 17623,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 24,
+      "quota_pauses": 0,
+      "llm_input_tokens": 91818
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "quota_pauses": 107,
+      "llm_input_tokens": 241374
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652
     }
   },
   "llm_cache": {
@@ -7076,12 +7076,24 @@
     "5fe7ebc655ad3e92b967897f992d16ce": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"В источнике отсутствует конкретное свежее событие (релиз, обновление, версия). Описан старый репозиторий с общим описанием, что не подходит под критерии свежей новости.\"}",
       "cached_at": "2026-12-31T12:46:27+00:00"
+    },
+    "247d4f4ba920f060006b67abfd35588c": {
+      "value": "[\n  {\n    \"id\": \"7d107a1c1ff8b032\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативный тон, критика автопроизводителя, не подходит для позитивного медиа.\"\n  },\n  {\n    \"id\": \"d9e1d511cb4b2917\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект на GitHub, требует тестирования в реальных условиях\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T13:01:13+00:00"
+    },
+    "8230104e4cfc49547fed4e6496fd151b": {
+      "value": "{\"text\": \"На GitHub вышел проект Zeroclaw — быстрая и полностью автономная инфраструктура для персональных ИИ-ассистентов. Платформа написана на Rust и распространяется под открытой лицензией Apache 2.0.\\n\\nСистему можно развернуть на любой операционной системе и платформе, а компоненты легко заменяются под конкретные задачи. Проект уже набрал почти 34 тысячи звезд.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T13:01:15+00:00"
+    },
+    "7e580da5a66ddec3506d728bc46f63a3": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"В источнике отсутствует точная дата свежего события — указана лишь общая статичная информация о репозитории на GitHub с условной датой 2026-12-31, что не является конкретным релизом или новостным поводом.\"}",
+      "cached_at": "2026-12-31T13:01:17+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 958,
-      "estimated_minutes": 958
+      "runs": 959,
+      "estimated_minutes": 959
     }
   }
 }
