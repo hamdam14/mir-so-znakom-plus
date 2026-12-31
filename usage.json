@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-31": {
-      "llm_output_tokens": 8181,
-      "llm_requests": 39,
-      "quota_pauses": 0,
-      "threads_publish_calls": 12,
-      "llm_input_tokens": 41277,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 142
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193
-    },
-    "2026-12-30": {
-      "llm_output_tokens": 53514,
-      "llm_requests": 180,
-      "quota_pauses": 107,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 241374,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205
-    },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
       "llm_requests": 151,
+      "threads_read_calls": 38,
       "quota_pauses": 33,
+      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
       "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85
+      "llm_cache_hits": 50
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
       "llm_requests": 259,
+      "threads_read_calls": 100,
       "quota_pauses": 466,
+      "llm_output_tokens": 79590,
       "threads_publish_calls": 26,
       "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100
+      "llm_cache_hits": 12
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "llm_output_tokens": 50886,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2
     },
     "2026-12-24": {
-      "llm_output_tokens": 52380,
       "llm_requests": 180,
+      "threads_read_calls": 177,
       "quota_pauses": 129,
+      "llm_output_tokens": 52380,
       "threads_publish_calls": 42,
       "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177
+      "llm_cache_hits": 0
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0
+    },
+    "2026-12-31": {
+      "llm_requests": 46,
+      "threads_read_calls": 142,
+      "quota_pauses": 0,
+      "llm_output_tokens": 9748,
+      "threads_publish_calls": 12,
+      "llm_input_tokens": 50013,
+      "llm_cache_hits": 0
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "threads_read_calls": 205,
+      "quota_pauses": 107,
+      "llm_output_tokens": 53514,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -6916,12 +6916,40 @@
     "b1247dc0b285774f70632e3af9161791": {
       "value": "[\n  {\n    \"id\": \"ac93478bb0f8cd7b\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная тема (вымирание видов), не подходит по критерию позитивных новостей медиа.\"\n  }\n]",
       "cached_at": "2026-12-31T08:01:09+00:00"
+    },
+    "090326ccd78f7b0a281b5e3d4d633116": {
+      "value": "[\n  {\n    \"id\": \"07cca8fdffd67644\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это итоговая подборка ссылок и дайджест за год, а не конкретная новость или событие.\"\n  },\n  {\n    \"id\": \"fccb9aa1a125ab21\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 25,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о том, что мотоцикл не нашёл покупателя на аукционе — слишком узкая и не несёт значимой практической или позитивной ценности.\"\n  },\n  {\n    \"id\": \"9902e55c4c60a104\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это просто общий репозиторий со списками бесплатных вещей, а не прорывное или конкретное технологическое событие.\"\n  },\n  {\n    \"id\": \"67d10290377b08aa\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Локальный инструмент для генерации медиаконтента.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"14f545a13537d39f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент для поиска людей через LLM, требует внимания к вопросам приватности.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"32f2b985c3d559fe\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Разработка от Meta по конвертации видео в 3D-модели.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T08:16:16+00:00"
+    },
+    "54368267f117f7ea1ca106ce72eb5f83": {
+      "value": "{\"text\": \"Meta выпустила ActionMeshV2 — инструмент для конвертации обычных видеозаписей в динамичные трехмерные модели. Технология восстанавливает движение объектов и персонажей напрямую из видеопотока, экономя часы ручного моделирования.\\n\\nПроект доступен в открытом доступе на GitHub для разработчиков и исследователей.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T08:16:19+00:00"
+    },
+    "0d59a8a78fb1361408963dd91f119f9d": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Meta выпустила ActionMeshV2 — инструмент для конвертации обычных видеозаписей в динамичные трехмерные модели. Технология восстанавливает движение объектов и персонажей напрямую из видеопотока, экономя часы ручного моделирования.\\n\\nПроект доступен в открытом доступе на GitHub для разработчиков и исследователей.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T08:16:22+00:00"
+    },
+    "3232360f22ef0d33dbaad1aa5a572911": {
+      "value": "{\"text\": \"Вышел инструмент Firecrawl People Search для поиска по базе из более чем 250 миллионов людей прямо внутри интерфейса ChatGPT и Claude.\\n\\nЗапрос обрабатывается силами языковой модели, позволяя находить нужные контакты по текстовым описаниям без сложных фильтров в сторонних базах данных.\\n\\nИнструмент доступен для использования внутри популярных чат-ботов.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T08:16:25+00:00"
+    },
+    "7b571d53254df383b70cabc7435cf1d3": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2026-12-29\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 6, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Инструменты для массового поиска людей по базам данных через LLM вызывают серьезные вопросы к безопасности персональных данных и приватности, что противоречит стандартам безопасности и пользы медиа.\"}",
+      "cached_at": "2026-12-31T08:16:29+00:00"
+    },
+    "3c87e3f56574c20ace49fa745dbb20ed": {
+      "value": "{\"text\": \"Вышел Unsloth Creative Studio — локальный инструмент для генерации картинок, видео и аудио на вашем компьютере. Программа работает напрямую с железом устройства без отправки данных в облако.\\n\\nПроект доступен в open-source на GitHub.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T08:16:32+00:00"
+    },
+    "4a6e1b84c7484e8cffaf709c2cb42412": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел Unsloth Creative Studio — локальный инструмент для генерации картинок, видео и аудио на вашем компьютере.\\n\\nПрограмма работает напрямую с железом устройства без отправки данных в облако, исходный код проекта открыт.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T08:17:06+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 939,
-      "estimated_minutes": 939
+      "runs": 940,
+      "estimated_minutes": 940
     }
   }
 }
