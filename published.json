@@ -4196,6 +4196,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "b25e1bb5c933bc64",
+      "idempotency_key": "f2c75f44aed3899293da4722",
+      "media_id": "17967307470271977",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhm1IM-Fq1G",
+      "rubric": "ai_news",
+      "title": "ActionMeshV2 by Meta",
+      "text": "🤖 Новости ИИ\n\nMeta выпустила ActionMeshV2 — инструмент для конвертации обычных видеозаписей в динамичные трехмерные модели. Технология восстанавливает движение объектов и персонажей напрямую из видеопотока, экономя часы ручного моделирования.\n\nПроект доступен в открытом доступе на GitHub для разработчиков и исследователей.\n\nИсточник: https://producthunt.com/products/meta",
+      "source_url": "https://www.producthunt.com/products/meta",
+      "source_name": "Product Hunt",
+      "published_at": "2026-12-31T08:46:15+00:00",
+      "published_local_hour": 11,
+      "format_name": "practical_takeaway",
+      "content_hash": "e3efe8d31a91512022d6f787403b3186",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5133,6 +5153,12 @@
       "media_id": "18125652292989644",
       "published_at": "2026-12-31T08:01:21+00:00",
       "rubric": "business_idea",
+      "dry_run": false
+    },
+    "f2c75f44aed3899293da4722": {
+      "media_id": "17967307470271977",
+      "published_at": "2026-12-31T08:46:15+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

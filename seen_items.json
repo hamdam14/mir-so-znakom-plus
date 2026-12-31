@@ -105451,6 +105451,57 @@
       "published_at": "2026-12-31T04:02:02+00:00",
       "fetched_at": "2026-12-31T08:16:09+00:00",
       "status": "queued"
+    },
+    "2d20c210e51b5afd": {
+      "id": "2d20c210e51b5afd",
+      "source_id": "habr_ai",
+      "title": "Как сменить провайдера в OpenCode, сохранить часть диалога и не отправить старую версию файла",
+      "canonical_url": "https://habr.com/ru/articles/1127244",
+      "content_hash": "3956b11975c8e583d76e8b87b4b7cd2e",
+      "simhash": 14627718565658489135,
+      "tokens": [
+        "сменить",
+        "провайд",
+        "opencod",
+        "сохрани",
+        "часть",
+        "диалога",
+        "отправи",
+        "старую",
+        "версию",
+        "файла",
+        "прочита",
+        "layout",
+        "txt",
+        "заменил",
+        "нём",
+        "единств",
+        "строку",
+        "через",
+        "fork",
+        "продолж",
+        "разгово",
+        "другим",
+        "первом",
+        "запросе",
+        "нему",
+        "нашлась",
+        "старая",
+        "строка",
+        "когда",
+        "вернула",
+        "исходну",
+        "сессию",
+        "попроси",
+        "перечит",
+        "файл",
+        "одном",
+        "ока"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T08:33:04+00:00",
+      "fetched_at": "2026-12-31T08:46:03+00:00",
+      "status": "rejected:Слишком узкоспециализированный технический туториал/багфикс для разработчиков"
     }
   },
   "url_index": {
@@ -108259,7 +108310,8 @@
     "https://github.com/wdhdev/free-for-life": "9902e55c4c60a104",
     "https://producthunt.com/products/meta": "32f2b985c3d559fe",
     "https://producthunt.com/products/extract-by-firecrawl": "14f545a13537d39f",
-    "https://producthunt.com/products/unsloth": "67d10290377b08aa"
+    "https://producthunt.com/products/unsloth": "67d10290377b08aa",
+    "https://habr.com/ru/articles/1127244": "2d20c210e51b5afd"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -111068,6 +111120,7 @@
     "4ba4a45313981ef4f2959f9bdf3fc423": "9902e55c4c60a104",
     "e3efe8d31a91512022d6f787403b3186": "32f2b985c3d559fe",
     "fc117236ee2cae62c9a269d02ceb979e": "14f545a13537d39f",
-    "ee1e63ee54d012fd05eadf83cfc3146a": "67d10290377b08aa"
+    "ee1e63ee54d012fd05eadf83cfc3146a": "67d10290377b08aa",
+    "3956b11975c8e583d76e8b87b4b7cd2e": "2d20c210e51b5afd"
   }
 }
