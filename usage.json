@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26
-    },
-    "2026-12-31": {
-      "llm_output_tokens": 29805,
-      "threads_read_calls": 192,
-      "quota_pauses": 0,
-      "llm_requests": 136,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 153941,
-      "threads_publish_calls": 38
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42
-    },
     "2026-12-25": {
-      "llm_output_tokens": 38988,
       "threads_read_calls": 285,
-      "quota_pauses": 56,
       "llm_requests": 180,
-      "llm_cache_hits": 6,
       "llm_input_tokens": 238960,
-      "threads_publish_calls": 45
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56
     },
     "2026-12-28": {
-      "llm_output_tokens": 51924,
       "threads_read_calls": 206,
-      "quota_pauses": 74,
       "llm_requests": 180,
-      "llm_cache_hits": 0,
       "llm_input_tokens": 233098,
-      "threads_publish_calls": 44
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193,
-      "quota_pauses": 147,
-      "llm_requests": 180,
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 242923,
-      "threads_publish_calls": 40
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28
-    },
-    "2026-12-30": {
-      "llm_output_tokens": 53514,
-      "threads_read_calls": 205,
-      "quota_pauses": 107,
-      "llm_requests": 180,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 241374,
-      "threads_publish_calls": 40
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
+      "quota_pauses": 74
     },
     "2026-12-27": {
-      "llm_output_tokens": 32989,
       "threads_read_calls": 287,
-      "quota_pauses": 0,
       "llm_requests": 164,
-      "llm_cache_hits": 4,
       "llm_input_tokens": 184652,
-      "threads_publish_calls": 42
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0
     },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "quota_pauses": 27,
-      "llm_requests": 168,
+    "2026-12-30": {
+      "threads_read_calls": 205,
+      "llm_requests": 180,
+      "llm_input_tokens": 241374,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32
+      "llm_output_tokens": 53514,
+      "threads_publish_calls": 40,
+      "quota_pauses": 107
+    },
+    "2026-12-31": {
+      "threads_read_calls": 196,
+      "llm_requests": 139,
+      "llm_input_tokens": 157577,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 30519,
+      "threads_publish_calls": 40,
+      "quota_pauses": 0
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 50886,
+      "threads_publish_calls": 40,
+      "quota_pauses": 147
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0
     },
     "2026-12-21": {
-      "llm_output_tokens": 38160,
       "threads_read_calls": 38,
-      "quota_pauses": 33,
       "llm_requests": 151,
-      "llm_cache_hits": 50,
       "llm_input_tokens": 201798,
-      "threads_publish_calls": 14
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27
     }
   },
   "llm_cache": {
@@ -7304,12 +7304,24 @@
     "40d3c516450c9db6274fa7adf82e53ef": {
       "value": "[\n  {\n    \"id\": \"0522e838d169f83b\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал носит дискуссионный характер о проблемах рынка и неосведомленности потребителей, а не сообщает о конкретной позитивной технологической новости или прорыве.\"\n  }\n]",
       "cached_at": "2026-12-31T18:46:13+00:00"
+    },
+    "5b6d1b9ce6707e50d1ccf3666ceecf29": {
+      "value": "[\n  {\n    \"id\": \"9a41e72f32ff77c3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b0cbe5f579d6109b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал о закрытии проектов и неудачах не соответствует позитивной направленности медиа\"\n  },\n  {\n    \"id\": \"f266636248e71247\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость касается законов США и локального регулирования здравоохранения, низкая релевантность для широкой русскоязычной аудитории\"\n  },\n  {\n    \"id\": \"b76392e1169ee29c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T19:01:10+00:00"
+    },
+    "44af2f7344b2d7ea245bef5ba4265182": {
+      "value": "{\"text\": \"Инженеры объединили 9502 языка программирования в один бесконечный цикл, который последовательно компилирует сам себя.\\n\\nПрограмма запускает цепочку трансляторов: код на одном языке генерирует текст на другом, пока круг не замкнется на исходном файле.\\n\\nЭксперимент задействовал версии от ассемблера до редких академических языков.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T19:01:11+00:00"
+    },
+    "02fe1d703ae8d663db3fdbe035678824": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"В первоисточнике отсутствует четкое описание подтвержденного свежего события с конкретной датой и деталями реализации, представлено лишь обсуждение на агрегаторе (Hacker News) без проверяемых первоисточников.\"}",
+      "cached_at": "2026-12-31T19:01:13+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 983,
-      "estimated_minutes": 983
+      "runs": 984,
+      "estimated_minutes": 984
     }
   }
 }

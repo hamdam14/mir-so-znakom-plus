@@ -4456,6 +4456,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "25eaff176b277fce",
+      "idempotency_key": "7364b65eb2ff1aa667fbb478",
+      "media_id": "18237952558335645",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhn7hr3lN21",
+      "rubric": "ai_news",
+      "title": "Open-source проект RSSNext/Folo: 🧡 Folo is the AI RSS Reader",
+      "text": "🤖 Новости ИИ\n\nВышел проект Folo — open-source RSS-клиент со встроенным искусственным интеллектом для фильтрации и суммаризации лент.\n\nИнструмент на TypeScript распространяется по лицензии AGPL-3.0 и уже набрал почти сорок тысяч звезд на GitHub.\n\nИсточник: https://github.com/RSSNext/Folo",
+      "source_url": "https://github.com/RSSNext/Folo",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2026-12-31T19:01:22+00:00",
+      "published_local_hour": 22,
+      "format_name": "release_brief",
+      "content_hash": "58f60be8620753f8b31bc9eadf6bae58",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5471,6 +5491,12 @@
       "media_id": "18009754791111891",
       "published_at": "2026-12-31T18:16:22+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "7364b65eb2ff1aa667fbb478": {
+      "media_id": "18237952558335645",
+      "published_at": "2026-12-31T19:01:22+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
