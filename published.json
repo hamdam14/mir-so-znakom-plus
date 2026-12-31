@@ -4256,6 +4256,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "98c74a277c0ea40c",
+      "idempotency_key": "989b658e3f1326054899470b",
+      "media_id": "18151823377574622",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhnEmiJlVho",
+      "rubric": "ai_news",
+      "title": "Unsloth Creative Studio",
+      "text": "🤖 Новости ИИ\n\nВышел Unsloth Creative Studio — локальный инструмент для генерации картинок, видео и аудио на вашем компьютере.\n\nПрограмма работает напрямую с железом устройства без отправки данных в облако, исходный код проекта открыт.\n\nИсточник: https://producthunt.com/products/unsloth",
+      "source_url": "https://www.producthunt.com/products/unsloth",
+      "source_name": "Product Hunt",
+      "published_at": "2026-12-31T11:01:29+00:00",
+      "published_local_hour": 14,
+      "format_name": "practical_takeaway",
+      "content_hash": "ee1e63ee54d012fd05eadf83cfc3146a",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5211,6 +5231,12 @@
       "media_id": "18136794049692092",
       "published_at": "2026-12-31T10:16:31+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "989b658e3f1326054899470b": {
+      "media_id": "18151823377574622",
+      "published_at": "2026-12-31T11:01:29+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }

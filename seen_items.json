@@ -106191,6 +106191,70 @@
       "published_at": "2026-12-31T10:01:00+00:00",
       "fetched_at": "2026-12-31T10:46:12+00:00",
       "status": "rejected:Это прогноз и спекуляция на будущее (2027 год), а не свершившееся событие или конкретный факт."
+    },
+    "29b597c69d1b4d3b": {
+      "id": "29b597c69d1b4d3b",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект binkljinokef/claude-code-skills: A pack of Claude Code skills for AI drama and comic production",
+      "canonical_url": "https://github.com/binkljinokef/claude-code-skills",
+      "content_hash": "d371a25d9769ce248c70f66e78e39cec",
+      "simhash": 11892475216673928008,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "binklji",
+        "claude",
+        "code",
+        "skills",
+        "pack",
+        "drama",
+        "comic",
+        "product",
+        "репозит",
+        "github",
+        "330",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "cli"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T11:00:18+00:00",
+      "fetched_at": "2026-12-31T11:01:05+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "fb465208d6ad1d83": {
+      "id": "fb465208d6ad1d83",
+      "source_id": "space_com",
+      "title": "Travel through cosmic time with the best astronomy images of 2026",
+      "canonical_url": "https://space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
+      "content_hash": "93c4a0230f3dd84a116334e92beb0692",
+      "simhash": 5271498768651781180,
+      "tokens": [
+        "travel",
+        "through",
+        "cosmic",
+        "time",
+        "best",
+        "astrono",
+        "images",
+        "2026",
+        "let",
+        "take",
+        "walk",
+        "down",
+        "memory",
+        "lane"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "fetched_at": "2026-12-31T11:01:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -109017,7 +109081,9 @@
     "https://fastcompany.com/91661952/how-ai-won-over-corporate-america-in-2026-worker-complaints-be-damned": "99ce67548f17439c",
     "https://habr.com/ru/companies/magnus-tech/articles/1127222": "0ed1e5c94b184cfa",
     "https://habr.com/ru/articles/1127174": "b13ebf1982953a67",
-    "https://fastcompany.com/91664567/robots-stepped-up-security-and-adaptive-autonomy-will-dominate-the-ai-headlines-in-2027": "469b45b2ebabb68e"
+    "https://fastcompany.com/91664567/robots-stepped-up-security-and-adaptive-autonomy-will-dominate-the-ai-headlines-in-2027": "469b45b2ebabb68e",
+    "https://github.com/binkljinokef/claude-code-skills": "29b597c69d1b4d3b",
+    "https://space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026": "fb465208d6ad1d83"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -111844,6 +111910,8 @@
     "a89d5e3ccbe17d237ec2293114f070d7": "99ce67548f17439c",
     "fcce1ffa29b06eaffe2f7a9cd40cefe2": "0ed1e5c94b184cfa",
     "7ccbfdd9d3ce7928f0fff23b3cdada3b": "b13ebf1982953a67",
-    "2ab1146b35c918aefed363540519b566": "469b45b2ebabb68e"
+    "2ab1146b35c918aefed363540519b566": "469b45b2ebabb68e",
+    "d371a25d9769ce248c70f66e78e39cec": "29b597c69d1b4d3b",
+    "93c4a0230f3dd84a116334e92beb0692": "fb465208d6ad1d83"
   }
 }
