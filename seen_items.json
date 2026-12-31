@@ -104665,6 +104665,44 @@
       "published_at": "2026-12-31T03:56:06+00:00",
       "fetched_at": "2026-12-31T04:16:04+00:00",
       "status": "queued"
+    },
+    "d9c41087296aecea": {
+      "id": "d9c41087296aecea",
+      "source_id": "mongabay",
+      "title": "The year in insects: New species described and emerging conservation challenges",
+      "canonical_url": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges",
+      "content_hash": "eb32992ae6257cf32538f36b3b06a123",
+      "simhash": 14148762164881459370,
+      "tokens": [
+        "year",
+        "insects",
+        "species",
+        "describ",
+        "emergin",
+        "conserv",
+        "challen",
+        "mongaba",
+        "reporte",
+        "global",
+        "ecologi",
+        "cultura",
+        "importa",
+        "2026",
+        "science",
+        "while",
+        "scienti",
+        "emphasi",
+        "need",
+        "researc",
+        "tropica",
+        "rarely",
+        "studied",
+        "ignored"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-31T04:29:16+00:00",
+      "fetched_at": "2026-12-31T04:31:04+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -107449,7 +107487,8 @@
     "https://entrepreneur.com/building-a-business/i-asked-24-leaders-about-their-biggest-risks-heres-what-every-entrepreneur-should-know": "bcb96191008a20de",
     "https://news.un.org/feed/view/en/story/2026/12/1169091": "2b3042db4840a0e1",
     "https://cleantechnica.com/2026/12/30/media-predicts-massive-charging-chaos-over-holidays": "a6a4bd059aa8eb0d",
-    "https://newatlas.com/materials/borate-assisted-fractionation-lignin-wood": "463e9b0928cf4c67"
+    "https://newatlas.com/materials/borate-assisted-fractionation-lignin-wood": "463e9b0928cf4c67",
+    "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges": "d9c41087296aecea"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -110234,6 +110273,7 @@
     "90705d3458aba6893ba3347a44bdc2fa": "bcb96191008a20de",
     "09cca0711afa426028014ba272425e67": "2b3042db4840a0e1",
     "2f348129377fd24528e0d71cb1f8708d": "a6a4bd059aa8eb0d",
-    "346f62437cfb3d113ad64d973fb20547": "463e9b0928cf4c67"
+    "346f62437cfb3d113ad64d973fb20547": "463e9b0928cf4c67",
+    "eb32992ae6257cf32538f36b3b06a123": "d9c41087296aecea"
   }
 }
