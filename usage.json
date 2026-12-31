@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652
-    },
     "2026-12-30": {
-      "quota_pauses": 107,
-      "llm_requests": 180,
       "threads_read_calls": 205,
+      "llm_input_tokens": 241374,
       "llm_output_tokens": 53514,
-      "llm_cache_hits": 0,
       "threads_publish_calls": 40,
-      "llm_input_tokens": 241374
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
       "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-29": {
-      "quota_pauses": 147,
-      "llm_requests": 180,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923
-    },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098
+      "quota_pauses": 107,
+      "llm_cache_hits": 0
     },
     "2026-12-31": {
-      "quota_pauses": 0,
-      "llm_requests": 151,
       "threads_read_calls": 196,
-      "llm_output_tokens": 32815,
-      "llm_cache_hits": 0,
+      "llm_input_tokens": 174777,
+      "llm_output_tokens": 33700,
       "threads_publish_calls": 40,
-      "llm_input_tokens": 168878
+      "llm_requests": 155,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "llm_cache_hits": 2
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0
     },
     "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_requests": 180,
       "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
       "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
       "threads_publish_calls": 42,
-      "llm_input_tokens": 233310
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0
     },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_requests": 151,
       "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
       "threads_publish_calls": 14,
-      "llm_input_tokens": 201798
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50
     }
   },
   "llm_cache": {
@@ -7364,12 +7364,28 @@
     "4e95fe659e43067ad0cdf1292c2f107f": {
       "value": "[\n  {\n    \"id\": \"28573d71d5227a87\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это промо-анонс подкаста/отчета компании, а не самостоятельная новость с практическими результатами.\"\n  },\n  {\n    \"id\": \"5958f51070c83c7d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политическая и санкционная новость, не подходит под формат позитивного и конструктивного медиа.\"\n  }\n]",
       "cached_at": "2026-12-31T21:31:07+00:00"
+    },
+    "3a77efc8dcd87229e1dc74f89db7f648": {
+      "value": "[\n  {\n    \"id\": \"ea6fecd652051f71\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Политическая новость о введении торговых пошлин и росте цен, не подходит под позитивное медиа.\"\n  },\n  {\n    \"id\": \"31f6d5a8585b9620\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Узкоспециализированный технический материал для разработчиков.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ac9c10b32192e1f3\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 25,\n    \"interest\": 15,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Финансовый негатив (рост ипотечных ставок), не соответствует формату добрых и позитивных новостей.\"\n  }\n]",
+      "cached_at": "2026-12-31T21:46:19+00:00"
+    },
+    "1c03f549337001538124b37a3add37b8": {
+      "value": "{\"text\": \"Вышло руководство по ускорению работы моделей на движке llama.cpp под Android. Автор показал, как снизить задержку обработки промпта до 8 миллисекунд через кэширование на уровне ОС.\\n\\nДобиться прироста помогает сохранение промпта в файл и точечная очистка KV-кэша через C++ в JNI без использования второй модели.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Слишком узкоспециализированный материал для разработчиков (низкая релевантность для широкой аудитории рубрики)\"}",
+      "cached_at": "2026-12-31T21:46:21+00:00"
+    },
+    "61d21d5f7eb3923904eb432556ee0937": {
+      "value": "{\"title\": \"Оптимизация локальных языковых моделей\", \"text\": \"Разработчики мобильного софта столкнулись с задержками при повторной обработке промптов на локальных LLM под Android.\\n\\nРешением может стать микросервис или утилита для профилирования и ускорения работы локальных моделей под конкретные чипсеты. Целевая аудитория — создатели офлайн-приложений с текстом и голосом. Модель монетизации — разовая продажа оптимизированных профилей сборки.\\n\\nГлавный риск заключается в быстрой смене архитектур процессоров, требующей постоянного обновления кода.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T21:46:23+00:00"
+    },
+    "e6e8b931bd770d8fc9df0ac4be39e5b9": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 4, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Исходный материал является технической статьей-инструкцией (личным опытом разработчика на Хабре) по оптимизации кода на C++ в llama.cpp, а не подтвержденным рыночным запуском или бизнес-идеей с проверенным спросом.\"}",
+      "cached_at": "2026-12-31T21:46:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 995,
-      "estimated_minutes": 995
+      "runs": 996,
+      "estimated_minutes": 996
     }
   }
 }
