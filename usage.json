@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100
-    },
     "2026-12-29": {
       "llm_requests": 180,
-      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
       "quota_pauses": 147,
       "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
       "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
       "threads_read_calls": 193
-    },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287
-    },
-    "2026-12-31": {
-      "llm_requests": 69,
-      "llm_input_tokens": 76063,
-      "quota_pauses": 0,
-      "llm_output_tokens": 15085,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 22,
-      "threads_read_calls": 161
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177
     },
     "2026-12-30": {
       "llm_requests": 180,
-      "llm_input_tokens": 241374,
+      "llm_cache_hits": 0,
       "quota_pauses": 107,
       "llm_output_tokens": 53514,
-      "llm_cache_hits": 0,
       "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
       "threads_read_calls": 205
+    },
+    "2026-12-31": {
+      "llm_requests": 70,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_output_tokens": 15314,
+      "threads_publish_calls": 22,
+      "llm_input_tokens": 76896,
+      "threads_read_calls": 161
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38
     },
     "2026-12-25": {
       "llm_requests": 180,
-      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
       "quota_pauses": 56,
       "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
       "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
       "threads_read_calls": 285
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206
     }
   },
   "llm_cache": {
@@ -7036,12 +7036,16 @@
     "921c423ec2ca7283aedba17df6397ce7": {
       "value": "[\n  {\n    \"id\": \"4e74247bcf4a8769\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка историй за прошедший год, а не свежее новостное событие.\"\n  },\n  {\n    \"id\": \"85ca7f2cc75c1ffc\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал написан в излишне неформальном блоггерском стиле, больше похож на личный проект, не подходит под формат новостного медиа.\"\n  },\n  {\n    \"id\": \"4e7a3b7ffa7eb921\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 60,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость содержит выраженный негативный и тревожный акцент (риски для экосистем из-за изменения климата), что противоречит позитивной направленности медиа.\"\n  }\n]",
       "cached_at": "2026-12-31T11:46:13+00:00"
+    },
+    "2327fdb0ecb554d1c8c3165131adc573": {
+      "value": "[\n  {\n    \"id\": \"ba9caf0a93f4b783\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Судебные иски, аддикции и юридические разбирательства не подходят по тематике позитивного медиа.\"\n  },\n  {\n    \"id\": \"1535ad8d1783f15c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"авторское исследование и эксперимент, требует дальнейшего подтверждения в научном сообществе\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T12:01:10+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 954,
-      "estimated_minutes": 954
+      "runs": 955,
+      "estimated_minutes": 955
     }
   }
 }
