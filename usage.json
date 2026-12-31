@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74,
-      "llm_cache_hits": 0
-    },
     "2026-12-30": {
-      "llm_input_tokens": 241374,
-      "llm_requests": 180,
-      "threads_read_calls": 205,
       "llm_output_tokens": 53514,
-      "threads_publish_calls": 40,
       "quota_pauses": 107,
-      "llm_cache_hits": 0
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 205,
       "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6
+      "llm_input_tokens": 241374,
+      "threads_publish_calls": 40
     },
     "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "llm_requests": 180,
-      "threads_read_calls": 193,
       "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
       "quota_pauses": 147,
-      "llm_cache_hits": 2
-    },
-    "2026-12-31": {
-      "llm_input_tokens": 128651,
-      "llm_requests": 113,
-      "threads_read_calls": 181,
-      "llm_output_tokens": 24434,
-      "threads_publish_calls": 32,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0
-    },
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193,
       "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40
     },
     "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
       "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
       "quota_pauses": 0,
-      "llm_cache_hits": 4
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_cache_hits": 0
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
       "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
       "quota_pauses": 0,
-      "llm_cache_hits": 274
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26
+    },
+    "2026-12-31": {
+      "llm_output_tokens": 25951,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 185,
+      "llm_requests": 118,
+      "llm_input_tokens": 135318,
+      "threads_publish_calls": 34
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45
     }
   },
   "llm_cache": {
@@ -7212,12 +7212,32 @@
     "bd510136228bfec4bc44c77c91917ada": {
       "value": "{\"text\": \"Раньше для сладости нужен был только сахар, но природа придумала иные механизмы.\\n\\nУченые составили молекулярную карту западноафриканского растения, чей белок тауматин слаще сахара более чем в 100 000 раз. Исследование открывает путь к созданию безопасных низкокалорийных подсластителей на основе растительных белков.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное научное исследование молекулярной структуры без конкретного результата по улучшению жизни или массовому внедрению.\"}",
       "cached_at": "2026-12-31T16:01:10+00:00"
+    },
+    "8c5f7c0f32dabdc7fc1e2cab096444d0": {
+      "value": "[\n  {\n    \"id\": \"3af302c47a281a13\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 85,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Исследование MIT, метод компьютерного моделирования\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3a17263d87a4dee5\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это рекламный или аналитический список стартапов, не несущий конкретной практической пользы или прорывной технологической новости\"\n  },\n  {\n    \"id\": \"b26890de57252148\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Инструмент для разработчиков (Open Source проект)\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"86e8a095ddd859fd\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 50,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал о проблемах и трудностях масштабирования, а не о позитивном готовом решении\"\n  },\n  {\n    \"id\": \"e967aed4960d5e03\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость сильно завязана на геополитику и торговые ограничения, что не подходит для позитивного медиа\"\n  },\n  {\n    \"id\": \"85b7f47a1f5246d1\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 78,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ab3ecd733d8e0da0\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Банальный мотивационный совет / лайфстайл-колонка, нет научного или технологического события\"\n  },\n  {\n    \"id\": \"0b44d2d2a4564d75\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Популярный open-source проект с GitHub\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T16:16:13+00:00"
+    },
+    "4f6a74728d125a66cfc09f604e8bf623": {
+      "value": "{\"text\": \"Инженеры из MIT научились моделировать микродефекты в сверхпроводящих магнитах для компактных термоядерных реакторов. Такой подход помогает предсказать, как дефекты материала влияют на его магнитное поле, еще до создания реального образца.\\n\\nСейчас метод протестирован на компьютерных моделях, а следующие испытания затронут физические прототипы.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T16:16:18+00:00"
+    },
+    "431f4b267b78f3469174f7e61b87f83a": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Энергетика\", \"corrected_text\": \"Инженеры из MIT создали метод компьютерного моделирования микродефектов в сверхпроводящих магнитах для компактных термоядерных реакторов.\\n\\nТехнология позволяет предсказать влияние дефектов на магнитное поле до создания реального образца. Следующим этапом станут испытания на физических прототипах.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T16:16:19+00:00"
+    },
+    "9bc488bae128970d511421b602c70345": {
+      "value": "{\"text\": \"Зонд NASA OSIRIS-APEX изучил Землю как далекую экзопланету, проанализировав солнечный свет, отраженный от океанов.\\n\\nИнженеры использовали этот метод, чтобы научить телескопы безошибочно находить жидкую воду на планетах за пределами Солнечной системы. Проект находится на стадии наземных тестовых калибровок приборов.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T16:16:25+00:00"
+    },
+    "deb3b6f95c8c22dce4c905ea58f7c4bf": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"Зонд NASA OSIRIS-APEX изучил Землю как далекую экзопланету, проанализировав солнечный свет, отраженный от океанов.\\n\\nИнженеры использовали этот метод, чтобы научить телескопы безошибочно находить жидкую воду на планетах за пределами Солнечной системы на стадии наземных тестов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T16:16:36+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 972,
-      "estimated_minutes": 972
+      "runs": 973,
+      "estimated_minutes": 973
     }
   }
 }
