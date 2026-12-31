@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50
-    },
-    "2026-12-31": {
-      "threads_read_calls": 188,
-      "llm_output_tokens": 28271,
-      "llm_requests": 129,
-      "llm_input_tokens": 147124,
-      "quota_pauses": 0,
-      "threads_publish_calls": 36,
-      "llm_cache_hits": 0
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "llm_cache_hits": 0
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6
-    },
-    "2026-12-30": {
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
-      "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0
-    },
     "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
       "llm_requests": 180,
       "llm_input_tokens": 242923,
-      "quota_pauses": 147,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
       "threads_publish_calls": 40,
-      "llm_cache_hits": 2
+      "quota_pauses": 147,
+      "threads_read_calls": 193
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "threads_read_calls": 285
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "quota_pauses": 107,
+      "threads_read_calls": 205
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27,
+      "threads_read_calls": 239
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "threads_read_calls": 177
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "threads_read_calls": 38
     },
     "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
       "llm_requests": 164,
       "llm_input_tokens": 184652,
-      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
       "threads_publish_calls": 42,
-      "llm_cache_hits": 4
+      "quota_pauses": 0,
+      "threads_read_calls": 287
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "threads_read_calls": 85
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "quota_pauses": 74,
+      "threads_read_calls": 206
+    },
+    "2026-12-31": {
+      "llm_requests": 133,
+      "llm_input_tokens": 151578,
+      "llm_output_tokens": 29188,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 36,
+      "quota_pauses": 0,
+      "threads_read_calls": 188
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466,
+      "threads_read_calls": 100
     }
   },
   "llm_cache": {
@@ -7276,12 +7276,28 @@
     "b2f4831da28c42cc45e112603f89f5b3": {
       "value": "{\"text\": \"На Hacker News обсуждают локальный запуск языковых моделей на компьютерах Mac без мощных серверных видеокарт.\\n\\nОптимизированные веса моделей выдают приемлемую скорость генерации текста прямо на железе Apple Silicon, расходуя минимум оперативной памяти.\\n\\nПодход протестирован на чипах M-серии.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Обсуждение на форуме без конкретного нового релиза или релевантной утилиты для широкой аудитории.\"}",
       "cached_at": "2026-12-31T17:31:14+00:00"
+    },
+    "7247ad852c6137d71a495ea7decbb3d0": {
+      "value": "[\n  {\n    \"id\": \"41b0d9304fffe3e1\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ae21fd48d6b992d9\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"реклама коммерческого облачного сервиса AWS\"\n  },\n  {\n    \"id\": \"14c9b04c850ddf43\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"метод пока находится на стадии лабораторных исследований и генной инженерии хлоропластов\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T18:01:07+00:00"
+    },
+    "8c34e70a09bb68805b7330cc62c28b1a": {
+      "value": "{\"text\": \"В январе жители Земли смогут увидеть сближение Венеры с тонким серпом Луны и встретить первый метеорный поток года Квадрантиды. Также в этом месяце появится самая близкая к Земле полная луна года — суперлуние, на поверхности которой удастся разглядеть два крупных кратера.\\n\\nКомету Энке в этот период можно будет найти в ночном небе с помощью бинокля. Пик активности метеорного потока придется на первые ночи января, когда в час будет падать до 80 «падающих звезд».\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Тема относится к астрономическим наблюдениям, а не к инновациям, инженерии или новым технологиям.\"}",
+      "cached_at": "2026-12-31T18:01:09+00:00"
+    },
+    "cb3c8dac1c88c29c70f7fe9a7b7d0338": {
+      "value": "{\"text\": \"Ученые научились встраивать целые цепочки искусственных генов внутрь хлоропластов растений за один раз, превращая их в живые мини-заводы.\\n\\nМетод позволяет растению одновременно синтезировать сложные лекарства и ценные биоматериалы вместо привычного крахмала. Технология находится на стадии лабораторных экспериментов.\\n\\nИсследователи работают с ДНК хлоропластов, а не с ядром клетки.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T18:01:17+00:00"
+    },
+    "e7005fdf9b16c678fea8399146decca4": {
+      "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2026-12-31\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Биотехнологии\",\n  \"corrected_text\": \"Ученые научились встраивать целые цепочки синтетических генов внутрь хлоропластов растений за один подход, превращая их в эффективные биофабрики. Метод позволяет производить сложные белки, фармацевтические препараты и биоматериалы.\\n\\nТехнология пока находится на стадии лабораторных исследований. Специалисты работают с ДНК хлоропластов, а не с клеточным ядром.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2026-12-31T18:01:21+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 979,
-      "estimated_minutes": 979
+      "runs": 980,
+      "estimated_minutes": 980
     }
   }
 }

@@ -8249,6 +8249,36 @@
       "event_date": "2026-12-31",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "be60ef1b2428e4be",
+      "idempotency_key": "1c03efd0ef9ee408f0a0f07a",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nУченые научились встраивать целые цепочки синтетических генов внутрь хлоропластов растений за один подход, превращая их в эффективные биофабрики. Метод позволяет производить сложные белки, фармацевтические препараты и биоматериалы.\n\nТехнология пока находится на стадии лабораторных исследований. Специалисты работают с ДНК хлоропластов, а не с клеточным ядром.\n\nИсточник: https://phys.org/news/2026-12-efficient-biofactories.html",
+      "source_url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "source_name": "Phys.org — Biology & Nature",
+      "source_item_id": "14c9b04c850ddf43",
+      "title": "Turning plants into efficient biofactories",
+      "quality_score": 88.3,
+      "significance_score": 72.5,
+      "interest_score": 67.8,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-31T18:01:21+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "097d0b11ce46fe33baa87bef3791fadd",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Биотехнологии",
+      "event_date": "2026-12-31",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
