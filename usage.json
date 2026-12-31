@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-29": {
-      "quota_pauses": 147,
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
-      "threads_publish_calls": 40
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26
-    },
     "2026-12-30": {
-      "quota_pauses": 107,
-      "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0,
       "threads_read_calls": 205,
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "llm_output_tokens": 53514,
+      "llm_input_tokens": 241374,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 40
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28
     },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
       "threads_read_calls": 38,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
       "threads_publish_calls": 14
     },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26
+    },
     "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
       "threads_read_calls": 177,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 42
     },
     "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
       "threads_read_calls": 287,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
       "threads_publish_calls": 42
     },
-    "2026-12-25": {
-      "quota_pauses": 56,
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
       "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45
+      "quota_pauses": 147,
+      "llm_output_tokens": 50886,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40
     },
     "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
       "threads_read_calls": 206,
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 44
     },
     "2026-12-31": {
-      "quota_pauses": 0,
-      "llm_requests": 24,
-      "llm_input_tokens": 27463,
-      "llm_output_tokens": 5089,
-      "llm_cache_hits": 0,
       "threads_read_calls": 123,
+      "llm_requests": 27,
+      "quota_pauses": 0,
+      "llm_output_tokens": 5877,
+      "llm_input_tokens": 31093,
+      "llm_cache_hits": 0,
       "threads_publish_calls": 2
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28
     }
   },
   "llm_cache": {
@@ -6856,12 +6856,24 @@
     "fedb24b0d0b630978a13d20680eaae79": {
       "value": "[\n  {\n    \"id\": \"bcb96191008a20de\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Мнение предпринимателей без конкретного прорывного события или научной новизны, ближе к блогу или колонке\"\n  }\n]",
       "cached_at": "2026-12-31T04:01:11+00:00"
+    },
+    "3ea512f8403eb19cb02c94334da36ec8": {
+      "value": "[\n  {\n    \"id\": \"2b3042db4840a0e1\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость связана с уходом чиновника и памятью погибших, не подходит под формат позитивного практичного медиа о науке и технологиях.\"\n  },\n  {\n    \"id\": \"463e9b0928cf4c67\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a6a4bd059aa8eb0d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал опровергает слухи СМИ о зарядках в Австралии, локальная повестка мало интересна широкой аудитории.\"\n  },\n  {\n    \"id\": \"c7890e1223c8a850\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2026-12-31T04:16:15+00:00"
+    },
+    "6c5e3f052eab90f1f9d5eb4ca8ffd019": {
+      "value": "{\"text\": \"Ученые из EPFL и Университета Британской Колумбии создали новый метод переработки древесных отходов, который позволяет извлекать из сырья максимум полезных компонентов без агрессивной химии.\\n\\nТехнология использует щадящие растворители, превращая щепу в чистую целлюлозу и ценные химические соединения за один производственный цикл.\\n\\nСейчас метод проходит лабораторные испытания на пилотных установках.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T04:16:21+00:00"
+    },
+    "8c3d111cf5e902d9de342c5cc5e092f4": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-31\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"Ученые из EPFL и Университета Британской Колумбии создали новый метод переработки древесных отходов, который позволяет извлекать из сырья максимум полезных компонентов без агрессивной химии.\\n\\nТехнология использует щадящие растворители, превращая щепу в чистую целлюлозу и ценные химические соединения за один цикл. Метод проходит испытания на пилотных установках.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2026-12-31T04:16:25+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 923,
-      "estimated_minutes": 923
+      "runs": 924,
+      "estimated_minutes": 924
     }
   }
 }

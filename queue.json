@@ -7769,6 +7769,36 @@
       "event_date": "2026-12-31",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "34eb16fdd4daafee",
+      "idempotency_key": "5686dbfac4f3b8419e975b05",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nУченые из EPFL и Университета Британской Колумбии создали новый метод переработки древесных отходов, который позволяет извлекать из сырья максимум полезных компонентов без агрессивной химии.\n\nТехнология использует щадящие растворители, превращая щепу в чистую целлюлозу и ценные химические соединения за один цикл. Метод проходит испытания на пилотных установках.\n\nИсточник: https://newatlas.com/materials/borate-assisted-fractionation-lignin-wood",
+      "source_url": "https://newatlas.com/materials/borate-assisted-fractionation-lignin-wood/",
+      "source_name": "New Atlas",
+      "source_item_id": "463e9b0928cf4c67",
+      "title": "New process unlocks more value out of wood waste",
+      "quality_score": 88.3,
+      "significance_score": 71.2,
+      "interest_score": 71.4,
+      "format_name": "how_it_works",
+      "created_at": "2026-12-31T04:16:25+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "346f62437cfb3d113ad64d973fb20547",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Технологии",
+      "event_date": "2026-12-31",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
