@@ -107965,6 +107965,84 @@
       "published_at": "2026-12-31T14:00:00+00:00",
       "fetched_at": "2026-12-31T14:31:00+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "23c6566d39a804b1": {
+      "id": "23c6566d39a804b1",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект tencentmusic/jugg: Instant hot reload & fast incremental compilation plugin for Android Studio. See changes in 3 seconds without Gradle ove",
+      "canonical_url": "https://github.com/tencentmusic/jugg",
+      "content_hash": "dbc26b6cfcbbe70b628da9ad837d350d",
+      "simhash": 13591475770986033960,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "tencent",
+        "jugg",
+        "instant",
+        "hot",
+        "reload",
+        "fast",
+        "increme",
+        "compila",
+        "plugin",
+        "android",
+        "studio",
+        "see",
+        "changes",
+        "seconds",
+        "without",
+        "gradle",
+        "ove",
+        "репозит",
+        "github",
+        "623",
+        "звёзд",
+        "язык",
+        "java",
+        "лицензи",
+        "noasser",
+        "описани",
+        "overhea",
+        "темы"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T14:45:51+00:00",
+      "fetched_at": "2026-12-31T14:46:08+00:00",
+      "status": "rejected:Слишком узкоспециализированная техническая новость для разработчиков под Android, не подходит для широкой аудитории Threads."
+    },
+    "16a67becc52236c6": {
+      "id": "16a67becc52236c6",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект mnfst/manifest: Open-source LLM gateway 🦚",
+      "canonical_url": "https://github.com/mnfst/manifest",
+      "content_hash": "116a52462d275750d6551a42eba64089",
+      "simhash": 3227040135622587720,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "mnfst",
+        "manifes",
+        "llm",
+        "gateway",
+        "репозит",
+        "github",
+        "7741",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "governa",
+        "sdk"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T14:45:19+00:00",
+      "fetched_at": "2026-12-31T14:46:08+00:00",
+      "status": "rejected:Технический релиз open-source шлюза для LLM, слишком узкий инструмент для общего медиаформата."
     }
   },
   "url_index": {
@@ -110835,7 +110913,9 @@
     "https://newatlas.com/military/first-submarine-reactor-dismantling": "85d23902b4149836",
     "https://news.un.org/feed/view/en/story/2026/12/1169093": "be8b01cfb3c3acf0",
     "https://news.un.org/feed/view/en/story/2026/12/1169094": "e3a85ef071bf4240",
-    "https://nplus1.ru/blog/2026/12/31/burning-sparklers-for-science": "4db9c33ae5702918"
+    "https://nplus1.ru/blog/2026/12/31/burning-sparklers-for-science": "4db9c33ae5702918",
+    "https://github.com/tencentmusic/jugg": "23c6566d39a804b1",
+    "https://github.com/mnfst/manifest": "16a67becc52236c6"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -113706,6 +113786,8 @@
     "f9fea885479cbd9d785be608e145d815": "85d23902b4149836",
     "bd571531751f57a1b9a1da368ede7c0c": "be8b01cfb3c3acf0",
     "939b04907ed747da133a988f8d9446d3": "e3a85ef071bf4240",
-    "9c89dd9f0fd991a526b632453ef0dae6": "4db9c33ae5702918"
+    "9c89dd9f0fd991a526b632453ef0dae6": "4db9c33ae5702918",
+    "dbc26b6cfcbbe70b628da9ad837d350d": "23c6566d39a804b1",
+    "116a52462d275750d6551a42eba64089": "16a67becc52236c6"
   }
 }
