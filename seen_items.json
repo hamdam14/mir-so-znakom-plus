@@ -109830,6 +109830,48 @@
       "published_at": "2026-12-31T18:35:42+00:00",
       "fetched_at": "2026-12-31T20:31:02+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "82f362b9735b64b5": {
+      "id": "82f362b9735b64b5",
+      "source_id": "cleantechnica",
+      "title": "Trump & Congress Ban Chinese Cars in USA",
+      "canonical_url": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa",
+      "content_hash": "e1c3644903cc0e61a2942923dd1ac466",
+      "simhash": 7501661267054082829,
+      "tokens": [
+        "trump",
+        "congres",
+        "ban",
+        "chinese",
+        "cars",
+        "usa",
+        "compete",
+        "major",
+        "product",
+        "very",
+        "popular",
+        "around",
+        "world",
+        "competi",
+        "one",
+        "top",
+        "cleante",
+        "stories",
+        "year",
+        "see",
+        "video",
+        "below",
+        "been",
+        "rapid",
+        "broad",
+        "adoptio",
+        "electri",
+        "vehicle"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T20:32:17+00:00",
+      "fetched_at": "2026-12-31T20:46:04+00:00",
+      "status": "rejected:Материал носит политический и протекционистский характер, содержит негативную окраску и критику правительственных решений, что не соответствует формату позитивного медиа."
     }
   },
   "url_index": {
@@ -112750,7 +112792,8 @@
     "https://github.com/pensarai/apex": "39e61a5355f5f5c9",
     "https://fastcompany.com/91664702/a-major-change-to-medicaid-takes-effect-tomorrow-millions-of-americans-could-be-affected": "cdb700491eb2ddfc",
     "https://fastcompany.com/91664651/why-the-best-growth-strategy-starts-like-a-3000-piece-puzzle": "1380f3a95002a90b",
-    "https://river.ai/river-1-base": "7044ff7fddc86b9e"
+    "https://river.ai/river-1-base": "7044ff7fddc86b9e",
+    "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa": "82f362b9735b64b5"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -115671,6 +115714,7 @@
     "9373919413a5400f4279694acf8eb10d": "39e61a5355f5f5c9",
     "8b7be4edcd70e85d8f55da849fbe0386": "cdb700491eb2ddfc",
     "5a9a612b29a5dd67d467a8455c473583": "1380f3a95002a90b",
-    "e2fef1312187e07a711afe77d0b1dd54": "7044ff7fddc86b9e"
+    "e2fef1312187e07a711afe77d0b1dd54": "7044ff7fddc86b9e",
+    "e1c3644903cc0e61a2942923dd1ac466": "82f362b9735b64b5"
   }
 }
