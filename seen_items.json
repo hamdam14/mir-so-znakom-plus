@@ -105172,6 +105172,50 @@
       "published_at": "2026-12-31T07:00:56+00:00",
       "fetched_at": "2026-12-31T07:16:08+00:00",
       "status": "rejected:Новость содержит много негативных описаний загрязнения (мертвые собаки, мусор, использованные подгузники) и подчеркивает нерешаемые проблемы, что противоречит формату позитивных новостей."
+    },
+    "ac93478bb0f8cd7b": {
+      "id": "ac93478bb0f8cd7b",
+      "source_id": "mongabay",
+      "title": "Officially declared extinct in 2026: A look back at some of the species we lost",
+      "canonical_url": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost",
+      "content_hash": "d0eac67cd125979522013052618a4569",
+      "simhash": 2049155501667492589,
+      "tokens": [
+        "officia",
+        "declare",
+        "extinct",
+        "2026",
+        "look",
+        "back",
+        "some",
+        "species",
+        "lost",
+        "across",
+        "world",
+        "disappe",
+        "been",
+        "long",
+        "gone",
+        "however",
+        "takes",
+        "decades",
+        "surveys",
+        "detaile",
+        "assessm",
+        "before",
+        "researc",
+        "label",
+        "iucn",
+        "red",
+        "list",
+        "conside",
+        "global",
+        "authori"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2026-12-31T07:46:24+00:00",
+      "fetched_at": "2026-12-31T08:01:06+00:00",
+      "status": "rejected:Негативная тема (вымирание видов), не подходит по критерию позитивных новостей медиа."
     }
   },
   "url_index": {
@@ -107971,7 +108015,8 @@
     "https://computerplease.dev/": "c2f30f531e9f9e23",
     "https://happyeconews.com/bamboo-as-a-low-carbon-transportation-fuel": "b6539236d007f7ba",
     "https://news.mongabay.com/short-article/2026/12/the-local-costs-of-mining-in-2026": "b26390f9c9cb4978",
-    "https://news.mongabay.com/2026/12/maasai-women-are-cleaning-up-a-kenyan-river-but-the-biggest-threats-lie-beyond-their-reach": "bfd639d41845e127"
+    "https://news.mongabay.com/2026/12/maasai-women-are-cleaning-up-a-kenyan-river-but-the-biggest-threats-lie-beyond-their-reach": "bfd639d41845e127",
+    "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost": "ac93478bb0f8cd7b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -110771,6 +110816,7 @@
     "50e0e4bb9ec688b19e646c00f891f141": "c2f30f531e9f9e23",
     "0e95d1fd42c6c6c4535eb2fc1a3c4784": "b6539236d007f7ba",
     "3ae0f8d611afb11bd44974fd44ae2c87": "b26390f9c9cb4978",
-    "a95db5ccf7d426b606d957512780f12e": "bfd639d41845e127"
+    "a95db5ccf7d426b606d957512780f12e": "bfd639d41845e127",
+    "d0eac67cd125979522013052618a4569": "ac93478bb0f8cd7b"
   }
 }

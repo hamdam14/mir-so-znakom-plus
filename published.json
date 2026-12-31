@@ -4176,6 +4176,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "df4e743437074876",
+      "idempotency_key": "a9c098be6ee97783ec496d5e",
+      "media_id": "18125652292989644",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhmv_VNEa3A",
+      "rubric": "business_idea",
+      "title": "Консьерж-сервис для культурного туризма",
+      "text": "💡 Бизнес-идея дня\n\nВ Нью-Дели начали строить крупнейший музей мира площадью почти 2 млн кв. футов, охватывающий 5 тысяч лет истории.\n\nБизнес-идея: агентство нишевых туров для путешественников с гидами-археологами. Доход идет с комиссии за организацию редких слотов.\n\nГлавный риск — сложная логистика, которую протестируем на первой продаже пяти поездок.\n\nИсточник: https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat",
+      "source_url": "https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat/",
+      "source_name": "New Atlas",
+      "published_at": "2026-12-31T08:01:21+00:00",
+      "published_local_hour": 11,
+      "format_name": "trend_hypothesis",
+      "content_hash": "ddd08a4d3cbd3537c8765d7e4726c2f1",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5107,6 +5127,12 @@
       "media_id": "18186642127431507",
       "published_at": "2026-12-31T07:16:22+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "a9c098be6ee97783ec496d5e": {
+      "media_id": "18125652292989644",
+      "published_at": "2026-12-31T08:01:21+00:00",
+      "rubric": "business_idea",
       "dry_run": false
     }
   }
