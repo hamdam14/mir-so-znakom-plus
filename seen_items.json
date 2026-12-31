@@ -109277,6 +109277,51 @@
       "published_at": "2026-12-31T17:22:05+00:00",
       "fetched_at": "2026-12-31T18:16:06+00:00",
       "status": "rejected:Новость носит излишне тревожный и дискуссионный характер («tracking you, and you cannot stop them»), что противоречит позитивной повестке медиа."
+    },
+    "e26d11b15d3df451": {
+      "id": "e26d11b15d3df451",
+      "source_id": "new_atlas",
+      "title": "Pocket ratchet screwdriver is back – in longer, locking, torquier form",
+      "canonical_url": "https://newatlas.com/knives-multitools/gripngo-pro-pocket-ratchet-screwdriver",
+      "content_hash": "9afdeb674cacb7d5812b57d9afd45367",
+      "simhash": 2296656668455883895,
+      "tokens": [
+        "pocket",
+        "ratchet",
+        "screwdr",
+        "back",
+        "longer",
+        "locking",
+        "torquie",
+        "form",
+        "timate",
+        "edc",
+        "everyda",
+        "carry",
+        "tool",
+        "company",
+        "hong",
+        "kong",
+        "previou",
+        "brought",
+        "some",
+        "pretty",
+        "useful",
+        "tools",
+        "generat",
+        "gripngo",
+        "time",
+        "pro",
+        "version",
+        "current",
+        "seeking",
+        "backers",
+        "kicksta"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2026-12-31T18:15:07+00:00",
+      "fetched_at": "2026-12-31T18:30:58+00:00",
+      "status": "rejected:Это краудфандинговая кампания (Kickstarter) и коммерческий промо-продукт, что нарушает правила отбора."
     }
   },
   "url_index": {
@@ -112182,7 +112227,8 @@
     "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa": "41b0d9304fffe3e1",
     "https://phys.org/news/2026-12-efficient-biofactories.html": "14c9b04c850ddf43",
     "https://fastcompany.com/91664706/gen-alpha-has-a-bizarre-reason-to-be-especially-excited-about-new-years-eve-this-year": "ef858eb0105535e7",
-    "https://awfulaitools.com/blog": "3bc2ef31d560e327"
+    "https://awfulaitools.com/blog": "3bc2ef31d560e327",
+    "https://newatlas.com/knives-multitools/gripngo-pro-pocket-ratchet-screwdriver": "e26d11b15d3df451"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -115088,6 +115134,7 @@
     "8435d6dc1dfa2b4a9d1117d1d7dd4d1c": "41b0d9304fffe3e1",
     "097d0b11ce46fe33baa87bef3791fadd": "14c9b04c850ddf43",
     "084b7c8b999f75fe572006dd871c5b4e": "ef858eb0105535e7",
-    "993e8476e15250f91fd168123e2e5622": "3bc2ef31d560e327"
+    "993e8476e15250f91fd168123e2e5622": "3bc2ef31d560e327",
+    "9afdeb674cacb7d5812b57d9afd45367": "e26d11b15d3df451"
   }
 }

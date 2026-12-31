@@ -1,103 +1,103 @@
 {
   "daily": {
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0
-    },
-    "2026-12-30": {
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374,
-      "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0
-    },
     "2026-12-25": {
-      "quota_pauses": 56,
+      "llm_requests": 180,
       "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
       "llm_output_tokens": 38988,
-      "llm_cache_hits": 6
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0
-    },
-    "2026-12-31": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 152590,
-      "llm_requests": 134,
-      "threads_publish_calls": 38,
-      "threads_read_calls": 192,
-      "llm_output_tokens": 29549,
-      "llm_cache_hits": 0
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12
-    },
-    "2026-12-27": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285
     },
     "2026-12-29": {
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
       "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 193,
+      "llm_input_tokens": 242923,
       "llm_output_tokens": 50886,
-      "llm_cache_hits": 2
+      "llm_cache_hits": 2,
+      "quota_pauses": 147,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "quota_pauses": 107,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 205
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177
     },
     "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
       "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
       "llm_output_tokens": 25930,
-      "llm_cache_hits": 274
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100
     },
     "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
       "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
-      "llm_cache_hits": 50
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38
+    },
+    "2026-12-31": {
+      "llm_requests": 135,
+      "llm_input_tokens": 153264,
+      "llm_output_tokens": 29672,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "threads_publish_calls": 38,
+      "threads_read_calls": 192
     }
   },
   "llm_cache": {
@@ -7296,12 +7296,16 @@
     "bae2fe2d7389cea8ef797b610ae417f6": {
       "value": "[\n  {\n    \"id\": \"ef858eb0105535e7\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал посвящен интернет-мемам и подростковым шуткам, не несет практической пользы или научной ценности для медиа.\"\n  },\n  {\n    \"id\": \"3bc2ef31d560e327\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость носит излишне тревожный и дискуссионный характер («tracking you, and you cannot stop them»), что противоречит позитивной повестке медиа.\"\n  },\n  {\n    \"id\": \"785456653b5ae050\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструмент для разработчиков, представленный в открытом доступе на GitHub.\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2026-12-31T18:16:13+00:00"
+    },
+    "05fd70bad5196fa4e63fc900f50552f0": {
+      "value": "[\n  {\n    \"id\": \"e26d11b15d3df451\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это краудфандинговая кампания (Kickstarter) и коммерческий промо-продукт, что нарушает правила отбора.\"\n  }\n]",
+      "cached_at": "2026-12-31T18:31:02+00:00"
     }
   },
   "gh_runs": {
     "2026-12": {
-      "runs": 981,
-      "estimated_minutes": 981
+      "runs": 982,
+      "estimated_minutes": 982
     }
   }
 }
