@@ -7739,6 +7739,36 @@
       "event_date": "2026-12-31",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "b2906431e39db080",
+      "idempotency_key": "90eee8dd59cd8537709a10eb",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nИндия за одиннадцать месяцев установила рекордные 44,7 ГВт солнечных мощностей, уже обогнав общие показатели прошлого года. Энергетики активно комбинируют станции с крупными накопителями энергии, решая проблему пиковых нагрузок в сети.\n\nИсточник: https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout",
+      "source_url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+      "source_name": "CleanTechnica",
+      "source_item_id": "ac9a97e63d74a14b",
+      "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+      "quality_score": 86.7,
+      "significance_score": 76.2,
+      "interest_score": 77.1,
+      "format_name": "future_shift",
+      "created_at": "2026-12-31T03:01:17+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "5787bb83f1192019c629edad40bd1575",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Энергетика",
+      "event_date": "2026-12-31",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }
