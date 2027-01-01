@@ -8729,6 +8729,36 @@
       "event_date": "2027-01-01",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "09eb5bb93379873a",
+      "idempotency_key": "3d1a3510424525885dd95bc8",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nРок-группа Evanescence собрала более 500 тысяч долларов на благотворительность во время своего гастрольного тура. Музыканты перечисляли часть средств с каждого проданного билета в фонды помощи людям с тяжелыми заболеваниями и пострадавшим от катастроф.\n\nИсточник: https://goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour",
+      "source_url": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+      "source_name": "Good News Network",
+      "source_item_id": "7dc35f4c5c89df4a",
+      "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+      "quality_score": 82.3,
+      "significance_score": 70.2,
+      "interest_score": 79.1,
+      "format_name": "fact_story",
+      "created_at": "2027-01-01T17:46:13+00:00",
+      "status": "container_created",
+      "creation_id": "18105054305139099",
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "691c966b25224211d083fca6cd37ec27",
+      "attempts": 1,
+      "last_error": "Threads API HTTP 400 (code=-1): Fatal",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Благотворительность",
+      "event_date": "2027-01-01",
+      "editorial_score": 8.23,
+      "editorial_notes": ""
     }
   ]
 }
