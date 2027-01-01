@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-30": {
-      "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 205,
-      "quota_pauses": 107,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 53514
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160
-    },
     "2026-12-24": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
       "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
       "quota_pauses": 129,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-31": {
-      "llm_requests": 164,
-      "llm_input_tokens": 186409,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 196,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 35300
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
       "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989
+      "llm_input_tokens": 233310
     },
     "2026-12-26": {
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
       "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
       "quota_pauses": 27,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 32054
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063
     },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924
-    },
-    "2027-01-01": {
-      "llm_requests": 79,
-      "llm_input_tokens": 84889,
-      "threads_publish_calls": 24,
-      "threads_read_calls": 172,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 13566
-    },
-    "2026-12-29": {
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 193,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 50886
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685
     },
     "2026-12-25": {
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
       "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
       "quota_pauses": 56,
       "llm_cache_hits": 6,
-      "llm_output_tokens": 38988
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-30": {
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798
+    },
+    "2027-01-01": {
+      "threads_read_calls": 174,
+      "llm_output_tokens": 14350,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 24,
+      "llm_input_tokens": 87019
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-31": {
+      "threads_read_calls": 196,
+      "llm_output_tokens": 35300,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 186409
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098
     }
   },
   "llm_cache": {
@@ -7741,16 +7741,24 @@
     "a2cbc80010ac5ee1f6aa088abe712ea5": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Китай полностью исключил машины с ДВС из национальной программы автосубсидий на 2027 год, оставив прямые скидки только для электрокаров. \\n\\nМемера нацелена на ускорение перехода на электромобили и поддержку местных производителей на крупнейшем рынке мира.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-01T13:01:21+00:00"
+    },
+    "0f72b5fb70ae501a81a06f236603d6d5": {
+      "value": "[\n  {\n    \"id\": \"abfe77f4989bf9e4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический материал для разработчиков программ.\"\n  },\n  {\n    \"id\": \"71e5f64550ef11b9\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рекламный/историйный материал про успех блогеров, не подходит по тематике.\"\n  },\n  {\n    \"id\": \"b730fbbe6b8e9c1e\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о лавине и изоляции деревни — негатив и трагедия.\"\n  },\n  {\n    \"id\": \"6f0244a2d4436d29\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ffcc88a6a2968d19\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 60,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e3add3cbc79df6c8\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Календарный список названий луны на 2027 год, не является значимым событием или технологией.\"\n  }\n]",
+      "cached_at": "2027-01-01T13:16:06+00:00"
+    },
+    "c0965fa96115bde71a59e27b7b3342c3": {
+      "value": "{\"text\": \"Ископаемый кальмар неожиданно развил гигантские размеры при переходе в новую экологическую нишу. Палеонтологи выяснили, что эта тупиковая ветвь эволюции адаптировалась к условиям открытого океана за счет рекордного набора массы. Образцы возрастом более 100 миллионов лет уже изучены в лаборатории.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Слишком академическая тема про палеонтологию без прямой привязки к современным технологиям или инновациям.\"}",
+      "cached_at": "2027-01-01T13:16:08+00:00"
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 53,
-      "estimated_minutes": 53
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 54,
+      "estimated_minutes": 54
     }
   }
 }
