@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180
-    },
-    "2026-12-29": {
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193,
-      "llm_input_tokens": 242923,
-      "llm_requests": 180
-    },
-    "2027-01-01": {
-      "threads_publish_calls": 20,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_output_tokens": 10569,
-      "threads_read_calls": 163,
-      "llm_input_tokens": 65950,
-      "llm_requests": 64
-    },
-    "2026-12-30": {
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
-      "quota_pauses": 107,
-      "llm_output_tokens": 53514,
-      "threads_read_calls": 205,
-      "llm_input_tokens": 241374,
-      "llm_requests": 180
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168
-    },
-    "2026-12-31": {
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_output_tokens": 35300,
-      "threads_read_calls": 196,
-      "llm_input_tokens": 186409,
-      "llm_requests": 164
-    },
     "2026-12-24": {
-      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
       "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
       "llm_requests": 180
     },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259
-    },
     "2026-12-28": {
-      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
       "llm_cache_hits": 0,
       "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_requests": 180
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_requests": 259
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_requests": 180
+    },
+    "2026-12-30": {
+      "llm_input_tokens": 241374,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "quota_pauses": 107,
+      "threads_publish_calls": 40,
       "llm_requests": 180
     },
     "2026-12-21": {
-      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
       "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
       "llm_requests": 151
+    },
+    "2026-12-31": {
+      "llm_input_tokens": 186409,
+      "threads_read_calls": 196,
+      "llm_output_tokens": 35300,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "threads_publish_calls": 40,
+      "llm_requests": 164
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_requests": 168
+    },
+    "2026-12-29": {
+      "llm_input_tokens": 242923,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "quota_pauses": 147,
+      "threads_publish_calls": 40,
+      "llm_requests": 180
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_requests": 164
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 81
+    },
+    "2027-01-01": {
+      "llm_input_tokens": 73805,
+      "threads_read_calls": 163,
+      "llm_output_tokens": 11908,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "threads_publish_calls": 20,
+      "llm_requests": 70
     }
   },
   "llm_cache": {
@@ -7681,16 +7681,40 @@
     "05ae8f0535260cf6dc4774d1d2d63c17": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"На GitHub вышел инструмент для аудита YouTube-каналов на базе Claude Code. Программа помогает собирать SEO для роликов, анализировать статистику, планировать сценарии и оптимизировать короткие видео.\\n\\nПроект написан на Python под лицензией MIT и доступен разработчикам бесплатно.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-01T11:31:10+00:00"
+    },
+    "bfc9e39c1bd9f800dc186d94b8210b11": {
+      "value": "[\n  {\n    \"id\": \"907bc2bf1875fcdb\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Фундаментальное научное исследование\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"54a77e7db29b473e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1e97405fc4196108\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b9aabe48550a1396\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 10,\n    \"interest\": 10,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Список часов работы магазинов не подходит по формат и тематику медиа.\"\n  },\n  {\n    \"id\": \"1b353cfd6ea6887f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Open-source инструмент для генерации текста\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T11:46:05+00:00"
+    },
+    "5435e7848bd0d3f0a0e6b539651b3c07": {
+      "value": "{\"text\": \"Раньше редкие осетры в Грузии не имели надежной защиты мест размножения. Теперь парламент создал Рионский заказник на 554 гектара.\\n\\nЗаповедник на реке Риони взял под охрану ключевые нерестилища критически уязвимых видов рыб. Новый статус территории заработал 1 января.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T11:46:07+00:00"
+    },
+    "6cc746918be256f7cf00697e3dc24a24": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"В Грузии заработал Рионский заказник площадью 554 гектара. Новая охраняемая территория на западе страны взяла под защиту ключевые нерестилища критически уязвимых видов осетровых рыб.\\n\\nЗаповедник в бассейне реки Риони призван сохранить популяцию редких рыб, чьи места размножения ранее оставались уязвимыми для антропогенного воздействия.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T11:46:10+00:00"
+    },
+    "f0c5b0d0488c152d2376cdaea499b8a5": {
+      "value": "{\"text\": \"Энтузиасты использовали ИИ Claude, чтобы вернуть поддержку Linux на рабочие станции Sun Microsystems из восьмидесятых. Старое железо на процессорах Motorola 68k снова заговорило с современным ядром системы.\\n\\nМодели помогли разобраться в архивной документации и старом коде, ускорив адаптацию системы для винтажного оборудования.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T11:46:13+00:00"
+    },
+    "2d0fcdc9c405dcb45b571edc09e85fd9": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Энтузиасты задействовали ИИ Claude, чтобы вернуть поддержку Linux на рабочие станции Sun Microsystems из восьмидесятых. Старое железо на процессорах Motorola 68k снова заработало с современным ядром системы.\\n\\nМодели помогли разобраться в архивной документации и старом ассемблерном коде, ускорив адаптацию Linux для винтажного оборудования.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T11:46:16+00:00"
+    },
+    "536665c67afe5654319dcbd880bbf5f8": {
+      "value": "{\"text\": \"Ученые выяснили, что кальмары создали сложную нервную систему совсем не так, как позвоночные. Природа пошла по альтернативному эволюционному пути, развивая интеллект у головоногих моллюсков.\\n\\nИсследование генома показало уникальные механизмы редактирования РНК, которые отсутствуют у человека и других млекопитающих. Это открывает новые модели для понимания биохимии мозга.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Тема относится к фундаментальной биологии, а не к инженерным инновациям или технологическим стартапам.\"}",
+      "cached_at": "2027-01-01T11:46:19+00:00"
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 47,
-      "estimated_minutes": 47
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 48,
+      "estimated_minutes": 48
     }
   }
 }
