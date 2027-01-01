@@ -112499,6 +112499,49 @@
       "published_at": "2027-01-01T10:47:20+00:00",
       "fetched_at": "2027-01-01T11:01:05+00:00",
       "status": "queued"
+    },
+    "81580a9e90d9a2f6": {
+      "id": "81580a9e90d9a2f6",
+      "source_id": "fast_company",
+      "title": "7 CEOs to watch in 2027",
+      "canonical_url": "https://fastcompany.com/91662998/7-ceos-to-watch-in-2027",
+      "content_hash": "2a9c4e5e76e57b1c6e8e3356ed095208",
+      "simhash": 15302792022701406210,
+      "tokens": [
+        "ceos",
+        "watch",
+        "2027",
+        "being",
+        "ceo",
+        "2026",
+        "wasn",
+        "faint",
+        "heart",
+        "executi",
+        "faced",
+        "pressur",
+        "sides",
+        "advance",
+        "record",
+        "speed",
+        "year",
+        "brought",
+        "fair",
+        "share",
+        "leaders",
+        "dramas",
+        "includi",
+        "controv",
+        "surroun",
+        "jensen",
+        "huang",
+        "nvidia",
+        "there"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2027-01-01T11:00:00+00:00",
+      "fetched_at": "2027-01-01T11:16:03+00:00",
+      "status": "rejected:Это подборка и прогноз на будущий год, содержащая элементы бизнес-сплетен и драмы, не подходит под формат позитивных и практичных новостей."
     }
   },
   "url_index": {
@@ -115493,7 +115536,8 @@
     "https://technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good": "fe4ff15b098e0fb9",
     "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop": "245b9d5d1a36222b",
     "https://producthunt.com/products/blober-io": "acf7ac700a2f72fc",
-    "https://habr.com/ru/articles/1127388": "0915412799223a0d"
+    "https://habr.com/ru/articles/1127388": "0915412799223a0d",
+    "https://fastcompany.com/91662998/7-ceos-to-watch-in-2027": "81580a9e90d9a2f6"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -118488,6 +118532,7 @@
     "a5d69e6cb1d16a3240f20114d4c9b516": "fe4ff15b098e0fb9",
     "550cb4cd852c7d0fbdbc8190bde300d1": "245b9d5d1a36222b",
     "262d9bd491ec64d7b1cab4a39db4fcac": "acf7ac700a2f72fc",
-    "9fc3ebaa4ae13dadd53ad5ee4e7ec85c": "0915412799223a0d"
+    "9fc3ebaa4ae13dadd53ad5ee4e7ec85c": "0915412799223a0d",
+    "2a9c4e5e76e57b1c6e8e3356ed095208": "81580a9e90d9a2f6"
   }
 }
