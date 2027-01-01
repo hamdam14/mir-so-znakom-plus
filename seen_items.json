@@ -113690,6 +113690,51 @@
       "published_at": "2027-01-01T15:31:11+00:00",
       "fetched_at": "2027-01-01T15:31:20+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "888b7f4c4fad649b": {
+      "id": "888b7f4c4fad649b",
+      "source_id": "habr_ai",
+      "title": "[Перевод] Маленькие модели, большие результаты: как извлекать намерения пользователя с помощью декомпозиции",
+      "canonical_url": "https://habr.com/ru/articles/1127452",
+      "content_hash": "d51c9b2453db5a56dda0093ef9614de8",
+      "simhash": 10207885192821314048,
+      "tokens": [
+        "перевод",
+        "маленьк",
+        "модели",
+        "большие",
+        "результ",
+        "извлека",
+        "намерен",
+        "пользов",
+        "помощью",
+        "декомпо",
+        "предста",
+        "подход",
+        "пониман",
+        "траекто",
+        "действи",
+        "интерфе",
+        "работае",
+        "малых",
+        "моделях",
+        "показыв",
+        "лучшие",
+        "чем",
+        "значите",
+        "более",
+        "крупные",
+        "мере",
+        "развити",
+        "настоящ",
+        "полезны",
+        "агенты",
+        "научатс"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T15:43:39+00:00",
+      "fetched_at": "2027-01-01T16:01:25+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -116713,7 +116758,8 @@
     "https://github.com/EXXETA/exxperts": "b438c6cd98449a74",
     "https://sciencedaily.com/releases/2026/12/261222040400.htm": "3a917bb08b91b049",
     "https://habr.com/ru/articles/1127450": "cd1c730658eddc80",
-    "https://github.com/gabotechs/MusicGPT": "ece3fd0c44bd32a3"
+    "https://github.com/gabotechs/MusicGPT": "ece3fd0c44bd32a3",
+    "https://habr.com/ru/articles/1127452": "888b7f4c4fad649b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -119737,6 +119783,7 @@
     "70f20706b944d06908407a86756e7fea": "b438c6cd98449a74",
     "54ad15b9caa8ffb601b85694995bcf1a": "3a917bb08b91b049",
     "5bb1b4521e6626ddfc9a3468b4ed6948": "cd1c730658eddc80",
-    "77f820fea5cbdc978dc7c96b315418e3": "ece3fd0c44bd32a3"
+    "77f820fea5cbdc978dc7c96b315418e3": "ece3fd0c44bd32a3",
+    "d51c9b2453db5a56dda0093ef9614de8": "888b7f4c4fad649b"
   }
 }
