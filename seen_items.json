@@ -112162,6 +112162,57 @@
       "published_at": "2027-01-01T08:58:23+00:00",
       "fetched_at": "2027-01-01T09:01:05+00:00",
       "status": "rejected:Содержит явно вымышленные или искаженные данные о будущих/несуществующих версиях моделей (GPT-6.3, Claude Opus 5.6) и вымышленных бенчмарках, является слухом или шуткой."
+    },
+    "0cd4509046611488": {
+      "id": "0cd4509046611488",
+      "source_id": "product_hunt",
+      "title": "mindmirror",
+      "canonical_url": "https://producthunt.com/products/mindmirror-4",
+      "content_hash": "4cdf63e196d352b425991b42a4f8e09f",
+      "simhash": 10525017136444169573,
+      "tokens": [
+        "mindmir",
+        "mac",
+        "notes",
+        "app",
+        "agent",
+        "answers",
+        "note",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T18:49:02+00:00",
+      "fetched_at": "2027-01-01T09:16:03+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "35379e055f6483cf": {
+      "id": "35379e055f6483cf",
+      "source_id": "hacker_news_api",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "canonical_url": "https://github.com/openai/codex/issues/71902",
+      "content_hash": "8b2f330e81353e5f54ec58978b95d1d3",
+      "simhash": 9984920754785416082,
+      "tokens": [
+        "codex",
+        "desktop",
+        "sends",
+        "raw",
+        "git",
+        "diffs",
+        "analyti",
+        "disable",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "144",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T07:21:10+00:00",
+      "fetched_at": "2027-01-01T09:16:02+00:00",
+      "status": "rejected:Это технический инцидент/баг с утечкой данных в аналитику, что относится к негативу и проблемам безопасности, а не к позитивным или научно-технологическим достижениям медиа."
     }
   },
   "url_index": {
@@ -115145,7 +115196,9 @@
     "https://producthunt.com/products/omi-teamup": "83c34a64a9588523",
     "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana": "76558c3eef8f53c2",
     "https://happyeconews.com/why-the-philippines-should-declare-a-national-climate-emergency-in-2027": "d5021f3e5e343d82",
-    "https://habr.com/ru/articles/1127370": "bcbab7fd0027925d"
+    "https://habr.com/ru/articles/1127370": "bcbab7fd0027925d",
+    "https://producthunt.com/products/mindmirror-4": "0cd4509046611488",
+    "https://github.com/openai/codex/issues/71902": "35379e055f6483cf"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -118129,6 +118182,8 @@
     "36e5b958e96029a364937b4f0f04cf2c": "83c34a64a9588523",
     "8dfba0827634e968e35885cbf3b6d9c1": "76558c3eef8f53c2",
     "177c027eb3687fe9099b76f39de3dd5b": "d5021f3e5e343d82",
-    "74fff5bfbc2111945e6c2aa364b0917d": "bcbab7fd0027925d"
+    "74fff5bfbc2111945e6c2aa364b0917d": "bcbab7fd0027925d",
+    "4cdf63e196d352b425991b42a4f8e09f": "0cd4509046611488",
+    "8b2f330e81353e5f54ec58978b95d1d3": "35379e055f6483cf"
   }
 }
