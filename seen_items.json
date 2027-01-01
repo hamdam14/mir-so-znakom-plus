@@ -115143,6 +115143,48 @@
       "published_at": "2027-01-01T21:08:31+00:00",
       "fetched_at": "2027-01-01T21:16:05+00:00",
       "status": "rejected:Это новость об утечке данных и киберинциденте (негатив/скандал), что противоречит формату позитивного медиа."
+    },
+    "c4f2ed48d86f683d": {
+      "id": "c4f2ed48d86f683d",
+      "source_id": "cleantechnica",
+      "title": "Kehua Tech Ranks No. 1 in Global PCS ()750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
+      "canonical_url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage",
+      "content_hash": "9f3a73b5c0b1c8144c13e05c53a8123a",
+      "simhash": 375788558550387332,
+      "tokens": [
+        "kehua",
+        "tech",
+        "ranks",
+        "global",
+        "pcs",
+        "750",
+        "shipmen",
+        "among",
+        "chinese",
+        "brands",
+        "reinfor",
+        "strengt",
+        "utility",
+        "scale",
+        "energy",
+        "storage",
+        "xiamen",
+        "china",
+        "accordi",
+        "inverte",
+        "2026",
+        "publish",
+        "globall",
+        "recogni",
+        "highlig",
+        "strong",
+        "positio",
+        "util"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T21:30:18+00:00",
+      "fetched_at": "2027-01-01T21:46:01+00:00",
+      "status": "rejected:Рекламный пресс-релиз компании о корпоративных достижениях и продажах, не представляющий широкого интереса для массовой аудитории"
     }
   },
   "url_index": {
@@ -118206,7 +118248,8 @@
     "https://github.com/kantord/SeaGOAT": "b63ee99ddac92c05",
     "https://medicalxpress.com/news/2027-01-law-free-generation-uk.html": "890f21ed7d666f57",
     "https://github.com/magicapple123/ResumeForge": "59bad12431e76b16",
-    "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "23c1b8286152eb71"
+    "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "23c1b8286152eb71",
+    "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage": "c4f2ed48d86f683d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121270,6 +121313,7 @@
     "2e493b7e1c2d43c699ef1eb7c758040d": "b63ee99ddac92c05",
     "aa925cff7c4437cef3596ec1b7bae88a": "890f21ed7d666f57",
     "99498a0a69f3ebbf19dfca8438aee1f9": "59bad12431e76b16",
-    "818f0511724430dbef27bdea068c0236": "23c1b8286152eb71"
+    "818f0511724430dbef27bdea068c0236": "23c1b8286152eb71",
+    "9f3a73b5c0b1c8144c13e05c53a8123a": "c4f2ed48d86f683d"
   }
 }
