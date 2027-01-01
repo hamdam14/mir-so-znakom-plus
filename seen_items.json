@@ -111948,6 +111948,71 @@
       "published_at": "2026-12-31T20:38:58+00:00",
       "fetched_at": "2027-01-01T08:31:01+00:00",
       "status": "rejected:реклама или промо-акция продукта на Product Hunt"
+    },
+    "4b9c9897a29c2c48": {
+      "id": "4b9c9897a29c2c48",
+      "source_id": "fast_company",
+      "title": "How to make a great first impression—according to science",
+      "canonical_url": "https://fastcompany.com/91661959/how-to-make-a-great-first-impression-according-to-science",
+      "content_hash": "d92edc213fb71ac1772011fef1a0b242",
+      "simhash": 13871714762175687906,
+      "tokens": [
+        "make",
+        "great",
+        "impress",
+        "accordi",
+        "science",
+        "say",
+        "shouldn",
+        "judge",
+        "book",
+        "cover",
+        "comes",
+        "most",
+        "guilty",
+        "doing",
+        "researc",
+        "virgini",
+        "tech",
+        "sheds",
+        "light",
+        "exactly",
+        "best",
+        "present",
+        "solid",
+        "even",
+        "while",
+        "working"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2027-01-01T08:00:00+00:00",
+      "fetched_at": "2027-01-01T08:46:04+00:00",
+      "status": "rejected:Материал слишком размытый и не содержит прорывного практического события"
+    },
+    "79ebe9db32eabc89": {
+      "id": "79ebe9db32eabc89",
+      "source_id": "product_hunt",
+      "title": "Audial Audio to MIDI",
+      "canonical_url": "https://producthunt.com/products/audialmusic-ai",
+      "content_hash": "feded847508f2ecbbb7f26f576f73b93",
+      "simhash": 12490954930074937709,
+      "tokens": [
+        "audial",
+        "audio",
+        "midi",
+        "turn",
+        "any",
+        "stem",
+        "drum",
+        "notes",
+        "right",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T15:37:45+00:00",
+      "fetched_at": "2027-01-01T08:46:03+00:00",
+      "status": "rejected:Похоже на промо-акцию или коммерческий запуск утилиты, недостаточно широкого интереса"
     }
   },
   "url_index": {
@@ -114924,7 +114989,9 @@
     "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes": "581fcf690b30eade",
     "https://fil-c.org/forks": "3a5ada85a2684aa1",
     "https://producthunt.com/products/vm-bridge": "7e61baa8b4a15399",
-    "https://producthunt.com/products/xiaomi": "fb7f45bcfa44f3ad"
+    "https://producthunt.com/products/xiaomi": "fb7f45bcfa44f3ad",
+    "https://fastcompany.com/91661959/how-to-make-a-great-first-impression-according-to-science": "4b9c9897a29c2c48",
+    "https://producthunt.com/products/audialmusic-ai": "79ebe9db32eabc89"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -117901,6 +117968,8 @@
     "a242af85de96a9dfca9efcac4b77990d": "581fcf690b30eade",
     "c531684cdb0da76a5c5150ac4822a665": "3a5ada85a2684aa1",
     "fb3ee1fa42f716fb728c020a18e09e06": "7e61baa8b4a15399",
-    "a6987bd1da661a4c73dd4639ead80ed3": "fb7f45bcfa44f3ad"
+    "a6987bd1da661a4c73dd4639ead80ed3": "fb7f45bcfa44f3ad",
+    "d92edc213fb71ac1772011fef1a0b242": "4b9c9897a29c2c48",
+    "feded847508f2ecbbb7f26f576f73b93": "79ebe9db32eabc89"
   }
 }
