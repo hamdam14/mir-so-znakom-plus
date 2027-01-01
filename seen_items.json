@@ -112378,6 +112378,71 @@
       "published_at": "2026-12-31T18:36:08+00:00",
       "fetched_at": "2027-01-01T10:01:05+00:00",
       "status": "rejected:Философское обсуждение на форуме, не содержащее практической новости или научного достижения."
+    },
+    "fe4ff15b098e0fb9": {
+      "id": "fe4ff15b098e0fb9",
+      "source_id": "mit_tech_review",
+      "title": "Until breathing feels good",
+      "canonical_url": "https://technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good",
+      "content_hash": "a5d69e6cb1d16a3240f20114d4c9b516",
+      "simhash": 6072975484278064018,
+      "tokens": [
+        "until",
+        "breathi",
+        "feels",
+        "good",
+        "potenti",
+        "homicid",
+        "farm",
+        "huxley",
+        "wallscr",
+        "three",
+        "suspect",
+        "still",
+        "site",
+        "come",
+        "fresh",
+        "air",
+        "signs",
+        "simulta",
+        "either",
+        "butter",
+        "her",
+        "because",
+        "his",
+        "daughte",
+        "week",
+        "hand"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T10:00:00+00:00",
+      "fetched_at": "2027-01-01T10:16:03+00:00",
+      "status": "rejected:negative_or_tragedy"
+    },
+    "245b9d5d1a36222b": {
+      "id": "245b9d5d1a36222b",
+      "source_id": "hacker_news_api",
+      "title": "Keeping SSH keys off my laptop",
+      "canonical_url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop",
+      "content_hash": "550cb4cd852c7d0fbdbc8190bde300d1",
+      "simhash": 1342794403031078434,
+      "tokens": [
+        "keeping",
+        "ssh",
+        "keys",
+        "off",
+        "laptop",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "122",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T01:13:03+00:00",
+      "fetched_at": "2027-01-01T10:16:04+00:00",
+      "status": "rejected:Слишком узкая техническая тема для широкой аудитории Threads"
     }
   },
   "url_index": {
@@ -115368,7 +115433,9 @@
     "https://producthunt.com/products/starvessel": "471dbe8a9baf9f08",
     "https://github.com/KnockOutEZ/wigolo": "984e561ba338ddbb",
     "https://habr.com/ru/articles/1127378": "693216f055d1a23f",
-    "https://henrikkarlsson.xyz/p/boredom": "6a72edb8cb303ac2"
+    "https://henrikkarlsson.xyz/p/boredom": "6a72edb8cb303ac2",
+    "https://technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good": "fe4ff15b098e0fb9",
+    "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop": "245b9d5d1a36222b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -118359,6 +118426,8 @@
     "148f9187e43434bc1ecde7aaa1c03716": "471dbe8a9baf9f08",
     "a2c4f3369bea2092c167a785b38bc0f3": "984e561ba338ddbb",
     "bdf6c79ef325659faddd78bf36bd913c": "693216f055d1a23f",
-    "50202d68a4d4c3ffc0e7cf5535c0850c": "6a72edb8cb303ac2"
+    "50202d68a4d4c3ffc0e7cf5535c0850c": "6a72edb8cb303ac2",
+    "a5d69e6cb1d16a3240f20114d4c9b516": "fe4ff15b098e0fb9",
+    "550cb4cd852c7d0fbdbc8190bde300d1": "245b9d5d1a36222b"
   }
 }
