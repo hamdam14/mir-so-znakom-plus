@@ -114520,6 +114520,27 @@
       "published_at": "2027-01-01T15:43:02+00:00",
       "fetched_at": "2027-01-01T18:31:08+00:00",
       "status": "rejected:Это дискуссия на форуме, а не конкретная новость или подтвержденный факт."
+    },
+    "4d45e43e23d79c7a": {
+      "id": "4d45e43e23d79c7a",
+      "source_id": "hacker_news_api",
+      "title": "TRELLIS.3",
+      "canonical_url": "https://microsoft.github.io/TRELLIS.3",
+      "content_hash": "8d535e8864ffb4928704e396333f62e5",
+      "simhash": 734250625053285888,
+      "tokens": [
+        "trellis",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "198",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T17:06:58+00:00",
+      "fetched_at": "2027-01-01T18:46:07+00:00",
+      "status": "rejected:title_too_short"
     }
   },
   "url_index": {
@@ -117564,7 +117585,8 @@
     "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl": "6af48bf0a8cb2816",
     "https://habr.com/ru/articles/1127480": "abd7c34be46b5beb",
     "https://habr.com/ru/articles/1127476": "75955c31e5707694",
-    "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply": "240a3e3c0e87a901"
+    "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply": "240a3e3c0e87a901",
+    "https://microsoft.github.io/TRELLIS.3": "4d45e43e23d79c7a"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -120609,6 +120631,7 @@
     "f720920a6ddf1a5bdad97fa4197de778": "6af48bf0a8cb2816",
     "4f4672f0974efb9ecda2e2db248796bf": "abd7c34be46b5beb",
     "d28389a02bf5e84de6d4dab959f19aa8": "75955c31e5707694",
-    "604c767cba94fa3c196bd3c8d6012335": "240a3e3c0e87a901"
+    "604c767cba94fa3c196bd3c8d6012335": "240a3e3c0e87a901",
+    "8d535e8864ffb4928704e396333f62e5": "4d45e43e23d79c7a"
   }
 }
