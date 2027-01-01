@@ -8849,6 +8849,36 @@
       "event_date": "2027-01-01",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "8a8f3c60a07edd09",
+      "idempotency_key": "4674d77419465e356b896d64",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nВпервые за более чем сто лет в дикой природе Англии родились европейские дикие кошки. Прошлогодний выпуск 36 особей в лесах Сомерсета принес результат: камеры зафиксировали котят.\n\nПопуляция успешно прижилась в Селвудском лесу и начала естественное расселение по региону.\n\nИсточник: https://goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century",
+      "source_url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+      "source_name": "Good News Network",
+      "source_item_id": "11f352a85ffffe97",
+      "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+      "quality_score": 91.7,
+      "significance_score": 77.0,
+      "interest_score": 83.6,
+      "format_name": "contrast_progress",
+      "created_at": "2027-01-01T19:46:07+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "34a3cd7b5a1662b4ec2375068b4de538",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2027-01-01",
+      "editorial_score": 9.17,
+      "editorial_notes": ""
     }
   ]
 }

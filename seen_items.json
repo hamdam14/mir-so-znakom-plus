@@ -114899,6 +114899,74 @@
       "published_at": "2027-01-01T19:25:00+00:00",
       "fetched_at": "2027-01-01T19:31:04+00:00",
       "status": "queued"
+    },
+    "cdebe62f8995b9fc": {
+      "id": "cdebe62f8995b9fc",
+      "source_id": "hacker_news_api",
+      "title": "OoOpsie: A new project from Matt Godbolt",
+      "canonical_url": "https://ooopsie.dev/",
+      "content_hash": "fcd47d61cb09c297e20892f7bdef3d9b",
+      "simhash": 14894782240606818954,
+      "tokens": [
+        "ooopsie",
+        "project",
+        "matt",
+        "godbolt",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "127",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T18:32:25+00:00",
+      "fetched_at": "2027-01-01T19:46:01+00:00",
+      "status": "rejected:Малоинформативный пост с обсуждением нишевого проекта без полноценного описания пользы."
+    },
+    "11f352a85ffffe97": {
+      "id": "11f352a85ffffe97",
+      "source_id": "goodnewsnetwork",
+      "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+      "canonical_url": "https://goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century",
+      "content_hash": "34a3cd7b5a1662b4ec2375068b4de538",
+      "simhash": 14203476937656418400,
+      "tokens": [
+        "these",
+        "little",
+        "balls",
+        "fur",
+        "fury",
+        "breedin",
+        "england",
+        "time",
+        "century",
+        "europea",
+        "wildcat",
+        "bred",
+        "english",
+        "country",
+        "produci",
+        "kittens",
+        "somerse",
+        "animals",
+        "release",
+        "local",
+        "woodlan",
+        "last",
+        "year",
+        "young",
+        "cats",
+        "spotted",
+        "trail",
+        "cameras",
+        "forest",
+        "selwood"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T19:30:23+00:00",
+      "fetched_at": "2027-01-01T19:45:59+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -117955,7 +118023,9 @@
     "https://nplus1.ru/news/2027/01/01/bacteria-driven-circadian-shift": "edcfd26457fec79d",
     "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking": "c2e51fa3b7224ef8",
     "https://shellzine.net/chongqing-on-cyberpunk-35mm": "51ba09ee4fb0d385",
-    "https://goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026": "2ff7e701719af0bd"
+    "https://goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026": "2ff7e701719af0bd",
+    "https://ooopsie.dev/": "cdebe62f8995b9fc",
+    "https://goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century": "11f352a85ffffe97"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121012,6 +121082,8 @@
     "0ee6e61283900d9f0fcded2165fcdd3f": "edcfd26457fec79d",
     "aa141868f1b0ea91d1ff72f297fe2562": "c2e51fa3b7224ef8",
     "9ccf834d05d726fab06baa9e5a301f13": "51ba09ee4fb0d385",
-    "89b1b4b34dfb21d69b0d65ae761c7d23": "2ff7e701719af0bd"
+    "89b1b4b34dfb21d69b0d65ae761c7d23": "2ff7e701719af0bd",
+    "fcd47d61cb09c297e20892f7bdef3d9b": "cdebe62f8995b9fc",
+    "34a3cd7b5a1662b4ec2375068b4de538": "11f352a85ffffe97"
   }
 }
