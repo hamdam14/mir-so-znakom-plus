@@ -113920,6 +113920,72 @@
       "published_at": "2027-01-01T16:21:15+00:00",
       "fetched_at": "2027-01-01T16:31:02+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "9194c09dd13d8e1d": {
+      "id": "9194c09dd13d8e1d",
+      "source_id": "hacker_news_api",
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "canonical_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "content_hash": "66ca8560d8cf4392d43ba511ec9ff02b",
+      "simhash": 867278880684261288,
+      "tokens": [
+        "silicon",
+        "valley",
+        "obsessi",
+        "looks",
+        "lot",
+        "like",
+        "religio",
+        "2024",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "157",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T15:04:49+00:00",
+      "fetched_at": "2027-01-01T16:46:02+00:00",
+      "status": "rejected:Это дискуссия и философское обсуждение, а не конкретная технологическая новость или позитивное достижение."
+    },
+    "43644443b0d1253b": {
+      "id": "43644443b0d1253b",
+      "source_id": "space_com",
+      "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+      "canonical_url": "https://space.com/space-exploration/on-this-day-in-space-january-1-2027",
+      "content_hash": "dc07d11649456df78fec46f2e5f16314",
+      "simhash": 18053607741506172970,
+      "tokens": [
+        "day",
+        "space",
+        "jan",
+        "1801",
+        "sicilia",
+        "astrono",
+        "giusepp",
+        "piazzi",
+        "discove",
+        "dwarf",
+        "planet",
+        "ceres",
+        "largest",
+        "asteroi",
+        "belt",
+        "january",
+        "named",
+        "orbitin",
+        "sun",
+        "between",
+        "mars",
+        "jupiter",
+        "here",
+        "mattere"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T16:33:36+00:00",
+      "fetched_at": "2027-01-01T16:46:01+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -116949,7 +117015,9 @@
     "https://space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them": "97d3ed349c01c520",
     "https://newatlas.com/space-systems/wood-based-satellites-iss": "99cf7ea2f90db9c2",
     "https://space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027": "19e6704db1b67faf",
-    "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code": "f61b46d27eed773c"
+    "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code": "f61b46d27eed773c",
+    "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion": "9194c09dd13d8e1d",
+    "https://space.com/space-exploration/on-this-day-in-space-january-1-2027": "43644443b0d1253b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -119979,6 +120047,8 @@
     "651541063da249fd539583f867600287": "97d3ed349c01c520",
     "1bb07928a5e8240b7e2b2c9fc72eb772": "99cf7ea2f90db9c2",
     "72227092011ec5c7403344754efcd5ec": "19e6704db1b67faf",
-    "72f911657b4256d9fff85778f95d27f0": "f61b46d27eed773c"
+    "72f911657b4256d9fff85778f95d27f0": "f61b46d27eed773c",
+    "66ca8560d8cf4392d43ba511ec9ff02b": "9194c09dd13d8e1d",
+    "dc07d11649456df78fec46f2e5f16314": "43644443b0d1253b"
   }
 }
