@@ -8489,6 +8489,36 @@
       "event_date": "2027-01-01",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "298063b43ccb8698",
+      "idempotency_key": "d09fe065b8e5009e25dc3d6e",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nНезависимый браузер Ladybird теперь работает на Windows в составе версии 2026.53.0. Команда написала движок с нуля, обойдясь без заимствований из Chromium или WebKit.\n\nСборка для Windows использует те же исходные компоненты, что версии для macOS и Linux. Проект развивается силами сообщества без спонсорства крупных корпораций.\n\nИсточник: https://habr.com/ru/articles/1127388",
+      "source_url": "https://habr.com/ru/articles/1127388/?utm_campaign=1127388&utm_source=habrahabr&utm_medium=rss",
+      "source_name": "Habr — Продукты и бизнес",
+      "source_item_id": "0915412799223a0d",
+      "title": "Браузер Ladybird стал доступен для Windows",
+      "quality_score": 86.7,
+      "significance_score": 68.0,
+      "interest_score": 74.3,
+      "format_name": "future_shift",
+      "created_at": "2027-01-01T11:01:09+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "9fc3ebaa4ae13dadd53ad5ee4e7ec85c",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Технологии",
+      "event_date": "2027-01-01",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }
