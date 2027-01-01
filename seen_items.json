@@ -115224,6 +115224,75 @@
       "published_at": "2027-01-01T21:40:05+00:00",
       "fetched_at": "2027-01-01T22:01:05+00:00",
       "status": "rejected:Дайджест с рекламой и солянкой тем, не подходит по формату под конкретное позитивное событие."
+    },
+    "3b6bc774ecac0e84": {
+      "id": "3b6bc774ecac0e84",
+      "source_id": "un_news",
+      "title": "The tour guides who open the UN’s doors to the world",
+      "canonical_url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+      "content_hash": "a1316bc00fab168d579da4516c1d57d1",
+      "simhash": 1277916216373916258,
+      "tokens": [
+        "tour",
+        "guides",
+        "open",
+        "doors",
+        "world",
+        "1962",
+        "visitor",
+        "headqua",
+        "named",
+        "ray",
+        "sent",
+        "postcar",
+        "york",
+        "freddie",
+        "harring",
+        "massach",
+        "writing",
+        "united",
+        "nations",
+        "people",
+        "come",
+        "togethe",
+        "keep",
+        "peace",
+        "good",
+        "needy",
+        "childre"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "fetched_at": "2027-01-01T22:31:16+00:00",
+      "status": "rejected:Архивная зарисовка без актуального новостного повода"
+    },
+    "2a204acf175d1be7": {
+      "id": "2a204acf175d1be7",
+      "source_id": "bbc_science_env",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "canonical_url": "https://bbc.co.uk/news/articles/c5x220xz21k4o?at_campaign=rss&at_medium=RSS",
+      "content_hash": "e38bd7158c0a3329a66c1467b5384684",
+      "simhash": 5056526604702062618,
+      "tokens": [
+        "kashmir",
+        "locals",
+        "become",
+        "lifelin",
+        "tourist",
+        "strande",
+        "snowfal",
+        "heavy",
+        "indian",
+        "adminis",
+        "say",
+        "found",
+        "kindnes",
+        "support"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T22:23:24+00:00",
+      "fetched_at": "2027-01-01T22:31:15+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -118289,7 +118358,9 @@
     "https://github.com/magicapple123/ResumeForge": "59bad12431e76b16",
     "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "23c1b8286152eb71",
     "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage": "c4f2ed48d86f683d",
-    "https://habr.com/ru/articles/1127502": "52d38e6887f6f97b"
+    "https://habr.com/ru/articles/1127502": "52d38e6887f6f97b",
+    "https://news.un.org/feed/view/en/story/2027/01/1169095": "3b6bc774ecac0e84",
+    "https://bbc.co.uk/news/articles/c5x220xz21k4o?at_campaign=rss&at_medium=RSS": "2a204acf175d1be7"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121355,6 +121426,8 @@
     "99498a0a69f3ebbf19dfca8438aee1f9": "59bad12431e76b16",
     "818f0511724430dbef27bdea068c0236": "23c1b8286152eb71",
     "9f3a73b5c0b1c8144c13e05c53a8123a": "c4f2ed48d86f683d",
-    "7200fabe058f28e8ae7173832d24f44c": "52d38e6887f6f97b"
+    "7200fabe058f28e8ae7173832d24f44c": "52d38e6887f6f97b",
+    "a1316bc00fab168d579da4516c1d57d1": "3b6bc774ecac0e84",
+    "e38bd7158c0a3329a66c1467b5384684": "2a204acf175d1be7"
   }
 }
