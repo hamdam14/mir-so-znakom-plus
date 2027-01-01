@@ -136,6 +136,9 @@ collection:
   verify_source_url_live: true
   max_items_per_source_per_run: 8
   max_candidates_per_run: 60
+  # Дочитываем статью первоисточника: из анонса RSS выходят сухие посты с домыслами
+  fetch_full_article: true
+  max_article_chars: 4000
   user_agent: "MirSoZnakomPlusBot/1.0 (+https://github.com/mir-so-znakom-plus)"
 
 filtering:

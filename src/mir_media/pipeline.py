@@ -11,7 +11,7 @@ import requests
 from mir_media.budget import BudgetGuard, QuotaExhaustedError
 from mir_media.collectors.manager import CollectorManager
 from mir_media.config import AppConfig
-from mir_media.filtering.classifier import filter_and_score_items, is_github_content
+from mir_media.filtering.classifier import NOT_SCORED_YET, filter_and_score_items, is_github_content
 from mir_media.filtering.dedup import DuplicateDetector
 from mir_media.filtering.quality import check_freshness, verify_source_url_live
 from mir_media.llm.gemini_client import GeminiClient
@@ -129,7 +129,8 @@ class MediaPipeline:
         # Сохраняем в seen_items ТОЛЬКО отклонённые фильтром новости.
         # Принятые кандидаты, до которых не дошла очередь из-за max_generate_per_run, НЕ сжигаем,
         # чтобы следующий 15-минутный цикл мог обработать их без потери свежих новостей!
-        rejected_items = [it for it, _ in rejected]
+        # Не прочитанные Gemini тоже не сжигаем: они дождутся своей пачки или устареют сами.
+        rejected_items = [it for it, fa in rejected if fa.reject_reason != NOT_SCORED_YET]
         rejected_statuses: Dict[str, str] = {
             it.id: f"rejected:{fa.reject_reason}" for it, fa in rejected
         }

@@ -355,6 +355,7 @@ def refine_batch_with_llm(
             break
 
         if not isinstance(raw_json, list):
+            logger.warning("Пакетная LLM-оценка вернула не список (%s)", type(raw_json).__name__)
             continue
 
         for entry in raw_json:
@@ -405,6 +406,44 @@ def refine_batch_with_llm(
     return updated
 
 
+NOT_SCORED_YET = "not_scored_yet"
+
+
+def pick_for_llm(
+    items: List[NewsItem],
+    assessments: Dict[str, FilterAssessment],
+    limit: int,
+) -> List[NewsItem]:
+    """Делит места в пачке поровну между рубриками, а внутри рубрики — между источниками.
+
+    Иначе первые места занимают один-два источника с высоким приоритетом, и Gemini
+    не видит остальные рубрики. Одна и та же ссылка или заголовок берётся один раз.
+    """
+    queues: Dict[str, Dict[str, List[NewsItem]]] = {}
+    seen: set = set()
+    for it in items:
+        keys = {(it.canonical_url or it.url or "").split("?")[0].rstrip("/"), (it.title or "").strip().lower()} - {""}
+        if keys & seen:
+            continue
+        seen |= keys
+        queues.setdefault(assessments[it.id].rubric, {}).setdefault(it.source_id, []).append(it)
+
+    picked: List[NewsItem] = []
+    while queues and len(picked) < limit:
+        for rubric in list(queues):
+            sources = queues[rubric]
+            source_id = next(iter(sources))
+            bucket = sources.pop(source_id)
+            picked.append(bucket.pop(0))
+            if bucket:
+                sources[source_id] = bucket  # источник уходит в конец очереди
+            if not sources:
+                del queues[rubric]
+            if len(picked) >= limit:
+                break
+    return picked
+
+
 def filter_and_score_items(
     items: List[NewsItem],
     config: AppConfig,
@@ -452,11 +491,21 @@ def filter_and_score_items(
         batch_size = max(1, int(config.filtering.get("llm_scoring_batch_size", 10)))
         max_batches = max(1, int(config.filtering.get("max_llm_scoring_batches_per_run", 1)))
         max_to_llm = batch_size * max_batches
-        refined = refine_batch_with_llm(prelim_passed[:max_to_llm], assessments, config, gemini_client)
+        shortlist = pick_for_llm(prelim_passed, assessments, max_to_llm)
+        refined = refine_batch_with_llm(shortlist, assessments, config, gemini_client)
+
+    gemini_ready = gemini_client is not None and bool(getattr(gemini_client, "is_configured", False))
+    scored_ids = {item_id for item_id, fa in refined.items() if fa is not assessments[item_id]}
 
     accepted: List[Tuple[NewsItem, FilterAssessment]] = []
     for item in prelim_passed:
         fa = refined[item.id]
+        # Gemini прочитал часть пачки: остальные ждут следующего цикла, а не отклоняются вслепую
+        if scored_ids and item.id not in scored_ids:
+            fa.accepted = False
+            fa.reject_reason = NOT_SCORED_YET
+            rejected.append((item, fa))
+            continue
         if (
             fa.accepted
             and fa.quality_score >= min_qual
@@ -466,7 +515,7 @@ def filter_and_score_items(
             accepted.append((item, fa))
         else:
             if not fa.reject_reason:
-                fa.reject_reason = f"below_threshold(q={fa.quality_score},s={fa.significance_score},i={fa.interest_score})"
+                fa.reject_reason = NOT_SCORED_YET if (skip_llm and gemini_ready) else f"below_threshold(q={fa.quality_score},s={fa.significance_score},i={fa.interest_score})"
             fa.accepted = False
             rejected.append((item, fa))
 

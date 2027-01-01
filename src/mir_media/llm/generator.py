@@ -10,6 +10,7 @@ from datetime import datetime, timedelta
 from typing import Any, Dict, List, Optional, Tuple
 from zoneinfo import ZoneInfo
 
+from mir_media.collectors.article import fetch_article_body
 from mir_media.config import AppConfig
 from mir_media.filtering.dedup import extract_semantic_tokens, jaccard_similarity, overlap_coefficient
 from mir_media.llm.gemini_client import GeminiClient
@@ -503,6 +504,16 @@ class PostGenerator:
         fmt = formats[0]
         return fmt, FORMAT_DESCRIPTIONS.get(fmt, fmt)
 
+    def _article_block(self, item: NewsItem) -> str:
+        """Полный текст статьи для автора и редактора; если страница недоступна — хватит анонса."""
+        if not self.config.collection.get("fetch_full_article", True):
+            return ""
+        body = fetch_article_body(
+            item.canonical_url or item.url or "",
+            max_chars=int(self.config.collection.get("max_article_chars", 4000)),
+        )
+        return f"\nТекст статьи: {body}" if body else ""
+
     def _voice_block(self) -> str:
         """Общий голос канала: добавляется и автору, и шеф-редактору."""
         prompt_file = self.config.style.get("voice_prompt_file", "config/prompts/voice.txt")
@@ -518,7 +529,8 @@ class PostGenerator:
         if ask_p > 0 and random.random() < ask_p:
             return (
                 "\n\nЗаверши пост одним коротким вопросом про конкретную деталь этой новости. "
-                "Если естественного вопроса нет, не задавай никакого."
+                "На него должно быть интересно ответить: не риторический и не «как такое возможно». "
+                "Если такого вопроса нет, не задавай никакого."
             )
         return "\n\nВопрос читателю в этом посте не задавай."
 
@@ -694,6 +706,7 @@ class PostGenerator:
                 f"Уровень доказательности: {assessment.evidence_level}{caution_block}\n"
                 f"Заголовок: {item.title}\n"
                 f"Краткое описание: {item.summary}"
+                f"{self._article_block(item)}"
             )
             user_prompt = wrap_untrusted_block("untrusted_source_data", raw_source)
             try:
@@ -889,6 +902,7 @@ class PostGenerator:
                     f"Дата: {trend_item.published_at}\n"
                     f"Заголовок: {trend_item.title}\n"
                     f"Описание: {trend_item.summary}"
+                    f"{self._article_block(trend_item)}"
                 )
                 trend_block = wrap_untrusted_block("untrusted_source_data", raw_trend)
                 cache_seed = f"biz:{date_str}:{trend_item.content_hash}"

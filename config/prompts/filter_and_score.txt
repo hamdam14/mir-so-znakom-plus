@@ -29,5 +29,5 @@
 
 Верни JSON-массив без markdown:
 [
-  {{"id": "...", "accept": true, "rubric": "viral_news", "significance": 70, "interest": 85, "evidence_level": "confirmed", "caution_note": "", "reject_reason": ""}}
+  {"id": "...", "accept": true, "rubric": "viral_news", "significance": 70, "interest": 85, "evidence_level": "confirmed", "caution_note": "", "reject_reason": ""}
 ]

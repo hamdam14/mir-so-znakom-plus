@@ -29,6 +29,8 @@ def app_config(tmp_state_dir: Path, monkeypatch: pytest.MonkeyPatch) -> AppConfi
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
     monkeypatch.delenv("THREADS_USER_ID", raising=False)
     monkeypatch.delenv("THREADS_ACCESS_TOKEN", raising=False)
+    # Тесты не ходят на сайты за полным текстом статьи
+    monkeypatch.setattr("mir_media.llm.generator.fetch_article_body", lambda *a, **k: "")
     cfg = load_config(root_dir=PROJECT_ROOT)
     raw_copy: Dict[str, Any] = copy.deepcopy(cfg.raw)
     raw_copy["storage"]["state_dir"] = str(tmp_state_dir)

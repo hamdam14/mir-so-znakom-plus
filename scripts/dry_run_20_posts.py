@@ -241,7 +241,7 @@ def main() -> None:
     cfg.raw["llm"]["free_tier_guards"]["max_requests_per_run"] = 120
     cfg.raw["llm"]["free_tier_guards"]["max_requests_per_day"] = shared_day_cap
     cfg.raw["llm"]["min_seconds_between_calls"] = 1.1
-    cfg.raw["filtering"]["max_llm_scoring_batches_per_run"] = 5
+    cfg.raw["filtering"]["max_llm_scoring_batches_per_run"] = 8
     cfg.raw["collection"]["max_candidates_per_run"] = 140
     cfg.raw["collection"]["max_article_age_hours"] = 48
 
@@ -295,6 +295,9 @@ def main() -> None:
             f"sources={stats.get('ok_sources')}/{stats.get('total_sources')}"
         )
 
+        filter_reasons = Counter(re.sub(r"[\d.]+", "N", fa.reject_reason or "?") for _, fa in rejected)
+        print(f"filter_reasons={dict(filter_reasons.most_common(25))}")
+
         buckets = {k: [] for k in TARGETS}
         for item, fa in accepted:
             if fa.rubric in buckets:
@@ -325,13 +328,12 @@ def main() -> None:
             made = 0
 
             if rubric == "business_idea":
-                for idx, (item, _fa) in enumerate(_biz_pool(buckets)):
+                for item, _fa in _biz_pool(buckets):
                     if made >= need:
                         break
                     attempts_by_rubric[rubric] += 1
-                    day = max(1, 20 - idx)
                     post = generator.generate_business_idea(
-                        local_date_str=f"2026-12-{day:02d}",
+                        local_date_str=_today_key(),
                         trend_item=item,
                     )
                     if post is None:
@@ -434,6 +436,7 @@ def main() -> None:
             },
             "bucket_sizes": {k: len(v) for k, v in buckets.items()},
             "attempts_by_rubric": dict(attempts_by_rubric),
+            "filter_reasons": dict(filter_reasons.most_common(40)),
             "reject_funnel": dict(reject_funnel.most_common()),
             "theme_counts": dict(theme_counts),
             "sources_active": len(sources_report["active"]),
