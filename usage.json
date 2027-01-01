@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-30": {
-      "threads_read_calls": 205,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
-      "llm_output_tokens": 53514,
-      "llm_requests": 180
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259
+    "2027-01-01": {
+      "llm_requests": 47,
+      "threads_publish_calls": 12,
+      "llm_input_tokens": 50025,
+      "threads_read_calls": 147,
+      "quota_pauses": 0,
+      "llm_output_tokens": 7837,
+      "llm_cache_hits": 0
     },
     "2026-12-28": {
-      "threads_read_calls": 206,
+      "llm_requests": 180,
       "threads_publish_calls": 44,
-      "llm_cache_hits": 0,
       "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
       "quota_pauses": 74,
       "llm_output_tokens": 51924,
-      "llm_requests": 180
+      "llm_cache_hits": 0
     },
-    "2026-12-31": {
-      "threads_read_calls": 196,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 186409,
-      "quota_pauses": 0,
-      "llm_output_tokens": 35300,
-      "llm_requests": 164
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 242923,
-      "quota_pauses": 147,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180
+    "2026-12-23": {
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12
     },
     "2026-12-25": {
-      "threads_read_calls": 285,
+      "llm_requests": 180,
       "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
       "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
       "quota_pauses": 56,
       "llm_output_tokens": 38988,
-      "llm_requests": 180
+      "llm_cache_hits": 6
     },
     "2026-12-21": {
-      "threads_read_calls": 38,
+      "llm_requests": 151,
       "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
       "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
       "quota_pauses": 33,
       "llm_output_tokens": 38160,
-      "llm_requests": 151
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164
-    },
-    "2027-01-01": {
-      "threads_read_calls": 143,
-      "threads_publish_calls": 10,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 44644,
-      "quota_pauses": 0,
-      "llm_output_tokens": 6998,
-      "llm_requests": 43
+      "llm_cache_hits": 50
     },
     "2026-12-26": {
-      "threads_read_calls": 239,
+      "llm_requests": 168,
       "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
       "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
       "quota_pauses": 27,
       "llm_output_tokens": 32054,
-      "llm_requests": 168
+      "llm_cache_hits": 0
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
+      "threads_read_calls": 205,
+      "quota_pauses": 107,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274
+    },
+    "2026-12-31": {
+      "llm_requests": 164,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 186409,
+      "threads_read_calls": 196,
+      "quota_pauses": 0,
+      "llm_output_tokens": 35300,
+      "llm_cache_hits": 0
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2
     }
   },
   "llm_cache": {
@@ -7597,12 +7597,28 @@
     "da07ae53307f5959a2766c1567707a83": {
       "value": "{\"text\": \"Раньше этот вид птиц считался утерянным для науки, а местные экологи лишь разводили руками.\\n\\nТеперь исследователи впервые зафиксировали его появление в новой стране, что подтверждает восстановление популяции редких животных.\\n\\nУченые уже задокументировали пять успешных возвращений.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 7}, \"reject_reason\": \"Это итоговый обзор за прошлый год (compilation), а не точечная свежая новость. Кроме того, текст слишком общий и неконкретный.\"}",
       "cached_at": "2027-01-01T08:02:03+00:00"
+    },
+    "6704e01ac865107fffc5ea43d063a4d6": {
+      "value": "[\n  {\n    \"id\": \"ac4cf6c3bb3edf1e\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b97d2dbba1d960a0\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком много негатива про браконьерство и торговлю редкими животными для позитивного медиа.\"\n  },\n  {\n    \"id\": \"581fcf690b30eade\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 70,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c47f9e8cbe908252\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T08:16:06+00:00"
+    },
+    "b6a6e9ccefd352696245ad75fd3966ef": {
+      "value": "{\"text\": \"На GitHub вышел бесплатный open-source проект AI-Novel-Writing-Assistant для создания длинных текстов.\\n\\nСистема объединяет агентов, базы знаний и рабочие процессы, чтобы превратить одну идею в готовые главы книги. Программа доступна в виде Windows-версии.\\n\\nДля работы требуется собственный API-ключ.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T08:16:08+00:00"
+    },
+    "a408288abbea56b11f0fa0499927972a": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"На GitHub вышел бесплатный open-source проект AI-Novel-Writing-Assistant для создания длинных текстов.\\n\\nСистема объединяет агентов и базы знаний, чтобы превратить идею в готовые главы книги. Программа получила Windows-версию и работает с собственными API-ключами.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T08:16:10+00:00"
+    },
+    "6064943b5944e8ddb24e57b69217b84f": {
+      "value": "{\"text\": \"Восьмилетняя Маррен Акейо из Кении уже выступила на климатической конференции ООН COP31 в Турции.\\n\\nУвидев горы пластика на озере Виктория, она начала собирать мусор и сажать деревья. Теперь ее инициативу поддержали на мировом уровне.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нет конкретного измеримого результата или решенной экологической проблемы, только выступление ребенка на конференции.\"}",
+      "cached_at": "2027-01-01T08:16:12+00:00"
     }
   },
   "gh_runs": {
     "2027-01": {
-      "runs": 33,
-      "estimated_minutes": 33
+      "runs": 34,
+      "estimated_minutes": 34
     },
     "2026-12": {
       "runs": 1004,

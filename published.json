@@ -4716,6 +4716,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "fea75610c3bad74a",
+      "idempotency_key": "91926f19344c18ea87cf5eea",
+      "media_id": "18137596519826733",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhpWgXkIW1A",
+      "rubric": "business_idea",
+      "title": "Разработка плагинов для агентских ОС",
+      "text": "💡 Бизнес-идея дня\n\nПоявление модульных фреймворков с микроядерной архитектурой для ИИ-агентов создает спрос на кастомные расширения и интеграции. Идея состоит в создании специализированных плагинов под конкретные отраслевые задачи для таких систем.\n\nЦелевая аудитория — малый бизнес, автоматизирующий рутину. Доход формируется за счет разовой разработки и технического сопровождения.\n\nИсточник: https://github.com/henrydaum/second-brain",
+      "source_url": "https://github.com/henrydaum/second-brain",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2027-01-01T08:16:22+00:00",
+      "published_local_hour": 11,
+      "format_name": "trend_hypothesis",
+      "content_hash": "b0b4d5815dbd99529a7ea9694b2bddf6",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5767,6 +5787,12 @@
       "media_id": "18093020957313493",
       "published_at": "2027-01-01T07:31:23+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "91926f19344c18ea87cf5eea": {
+      "media_id": "18137596519826733",
+      "published_at": "2027-01-01T08:16:22+00:00",
+      "rubric": "business_idea",
       "dry_run": false
     }
   }
