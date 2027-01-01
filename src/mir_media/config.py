@@ -75,6 +75,10 @@ class AppConfig:
         return self.raw["style"]
 
     @property
+    def media(self) -> Dict[str, Any]:
+        return self.raw.get("media", {})
+
+    @property
     def llm(self) -> Dict[str, Any]:
         return self.raw["llm"]
 

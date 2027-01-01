@@ -251,6 +251,131 @@ class ThreadsClient:
             raise ThreadsAPIError(f"Threads API не вернул creation_id: {res}")
         return creation_id
 
+    def _clean_topic_tag(self, topic_tag: Optional[str]) -> Optional[str]:
+        if not topic_tag or not self.config.style.get("enable_threads_topic_tag", True):
+            return None
+        clean = topic_tag.strip().lstrip("#").replace(".", "").replace("&", "").strip()[:50]
+        return clean or None
+
+    def create_media_container(
+        self,
+        media_type: str,
+        media_url: str,
+        text: Optional[str] = None,
+        topic_tag: Optional[str] = None,
+        is_carousel_item: bool = False,
+    ) -> str:
+        """Создаёт контейнер IMAGE или VIDEO. media_url обязан быть публичным HTTPS.
+
+        Для карусели элемент создаётся с is_carousel_item=true и без текста/topic_tag
+        (текст задаётся только на родительском контейнере CAROUSEL).
+        """
+        self._require_auth()
+        if media_type not in ("IMAGE", "VIDEO"):
+            raise ValueError(f"Неподдерживаемый media_type: {media_type}")
+        if not is_safe_http_url(media_url):
+            raise ValueError(f"Медиа URL должен быть публичным http(s): {media_url}")
+
+        url_field = "image_url" if media_type == "IMAGE" else "video_url"
+        payload: Dict[str, Any] = {"media_type": media_type, url_field: media_url}
+        if is_carousel_item:
+            payload["is_carousel_item"] = "true"
+        else:
+            if text:
+                self.validate_post_payload(text)
+                payload["text"] = text
+            clean_tag = self._clean_topic_tag(topic_tag)
+            if clean_tag:
+                payload["topic_tag"] = clean_tag
+
+        def _post(data: Dict[str, Any]) -> Dict[str, Any]:
+            return self._request(
+                "POST",
+                f"{self.base_url}/{self.user_id}/threads",
+                data=data,
+                is_publish=True,
+                retry_on_read_timeout=False,
+            )
+
+        try:
+            res = _post(payload)
+        except ThreadsAPIError as exc:
+            if "topic_tag" in payload and not isinstance(exc, (ThreadsAuthError, ThreadsRateLimitError)) and exc.status_code == 400:
+                logger.warning("Threads API отклонил topic_tag для %s — повтор без тега", media_type)
+                payload.pop("topic_tag", None)
+                res = _post(payload)
+            else:
+                raise
+        creation_id = str(res.get("id") or "").strip()
+        if not creation_id:
+            raise ThreadsAPIError(f"Threads API не вернул creation_id для {media_type}: {res}")
+        return creation_id
+
+    def create_carousel_container(
+        self,
+        children_ids: List[str],
+        text: str,
+        topic_tag: Optional[str] = None,
+    ) -> str:
+        """Создаёт родительский контейнер CAROUSEL из 2–20 готовых элементов."""
+        self._require_auth()
+        if not (2 <= len(children_ids) <= 20):
+            raise ValueError(f"Карусель требует от 2 до 20 элементов, получено {len(children_ids)}")
+        self.validate_post_payload(text)
+        payload: Dict[str, Any] = {
+            "media_type": "CAROUSEL",
+            "children": ",".join(children_ids),
+            "text": text,
+        }
+        clean_tag = self._clean_topic_tag(topic_tag)
+        if clean_tag:
+            payload["topic_tag"] = clean_tag
+        try:
+            res = self._request(
+                "POST",
+                f"{self.base_url}/{self.user_id}/threads",
+                data=payload,
+                is_publish=True,
+                retry_on_read_timeout=False,
+            )
+        except ThreadsAPIError as exc:
+            if "topic_tag" in payload and not isinstance(exc, (ThreadsAuthError, ThreadsRateLimitError)) and exc.status_code == 400:
+                payload.pop("topic_tag", None)
+                res = self._request(
+                    "POST",
+                    f"{self.base_url}/{self.user_id}/threads",
+                    data=payload,
+                    is_publish=True,
+                    retry_on_read_timeout=False,
+                )
+            else:
+                raise
+        creation_id = str(res.get("id") or "").strip()
+        if not creation_id:
+            raise ThreadsAPIError(f"Threads API не вернул creation_id карусели: {res}")
+        return creation_id
+
+    def wait_for_media_container(self, creation_id: str, media_type: str) -> str:
+        """Ожидает готовности контейнера. Видео обрабатывается дольше изображений."""
+        if media_type == "VIDEO":
+            interval = float(self.config.media.get("video_poll_interval_seconds", 5))
+            max_attempts = int(self.config.media.get("video_poll_max_attempts", 18))
+        else:
+            interval = float(self.config.threads.get("container_poll_interval_seconds", 3))
+            max_attempts = int(self.config.threads.get("container_poll_max_attempts", 10))
+        status = "IN_PROGRESS"
+        for attempt in range(max_attempts):
+            info = self.get_container_status(creation_id)
+            status = str(info.get("status") or "FINISHED").upper()
+            if status in ("FINISHED", "PUBLISHED"):
+                return status
+            if status in ("ERROR", "EXPIRED"):
+                err = info.get("error_message") or status
+                raise ThreadsAPIError(f"Медиа-контейнер {creation_id} завершился со статусом {status}: {err}")
+            if attempt < max_attempts - 1:
+                time.sleep(interval)
+        return status
+
     def get_container_status(self, creation_id: str) -> Dict[str, Any]:
         """Проверка готовности контейнера: IN_PROGRESS | FINISHED | PUBLISHED | ERROR | EXPIRED."""
         self._require_auth()
@@ -342,6 +467,14 @@ class ThreadsClient:
                 dry_run=True,
                 is_sponsored=post.is_sponsored,
                 partner_id=post.partner_id,
+                media_kind=post.media_kind,
+                media_items=list(post.media_items or []),
+                topic_tag=post.topic_tag,
+                has_discussion_question=post.has_discussion_question,
+                has_subscribe_cta=post.has_subscribe_cta,
+                unique_viewers=None,
+                follows_from_post=None,
+                non_follower_views=None,
             )
             self.store.record_published_post(rec)
             logger.info("[DRY_RUN] Симулирована публикация [%s] %s (%d симв.)", post.rubric, post.id, threads_char_count(post.text))
@@ -349,6 +482,23 @@ class ThreadsClient:
 
         # Реальная публикация через официальный API
         self._require_auth()
+
+        # Визуальные форматы M1R NEWS 2.0: при любой ошибке медиа публикуем текст
+        if post.media_kind in ("image", "video", "carousel") and post.media_items:
+            try:
+                return self._publish_media_post(post, link_attachment, local_hour)
+            except (ThreadsAuthError, ThreadsRateLimitError):
+                raise
+            except Exception as exc:
+                logger.warning(
+                    "Медиа-публикация поста %s не удалась (%s) — публикую текстом", post.id, exc
+                )
+                post.media_kind = "text"
+                post.media_items = []
+                post.creation_id = None
+                post.last_error = f"media_fallback_to_text: {exc}"
+                self.store.update_queued_post(post)
+
         limit_info = self.get_publishing_limit()
         hard_cap = min(
             int(limit_info.get("quota_total", 250)),
@@ -423,9 +573,117 @@ class ThreadsClient:
             dry_run=False,
             is_sponsored=post.is_sponsored,
             partner_id=post.partner_id,
+            media_kind=post.media_kind,
+            media_items=list(post.media_items or []),
+            topic_tag=post.topic_tag,
+            has_discussion_question=post.has_discussion_question,
+            has_subscribe_cta=post.has_subscribe_cta,
+            unique_viewers=None,
+            follows_from_post=None,
+            non_follower_views=None,
         )
         self.store.record_published_post(rec)
-        logger.info("Опубликован пост в Threads: media_id=%s rubric=%s", media_id, post.rubric)
+        logger.info("Опубликован пост в Threads: media_id=%s rubric=%s kind=%s", media_id, post.rubric, post.media_kind)
+        return rec
+
+    def _publish_media_post(
+        self,
+        post: QueuedPost,
+        link_attachment: Optional[str],
+        local_hour: int,
+    ) -> PublishedPostRecord:
+        """Публикует IMAGE, VIDEO или CAROUSEL. Бросает исключение при ошибке медиа —
+        вызывающий код откатывается на текстовую публикацию."""
+        limit_info = self.get_publishing_limit()
+        hard_cap = min(
+            int(limit_info.get("quota_total", 250)),
+            int(self.config.threads.get("hard_daily_api_cap", 20)),
+        )
+        if int(limit_info.get("quota_usage", 0)) >= hard_cap:
+            raise ThreadsRateLimitError(
+                f"Достигнут лимит публикаций Threads за 24 часа ({limit_info['quota_usage']}/{hard_cap})"
+            )
+
+        post.attempts += 1
+        items = [m for m in (post.media_items or []) if is_safe_http_url(str(m.get("url") or ""))]
+        if not items:
+            raise ThreadsAPIError("Нет публичных HTTPS URL медиа для публикации")
+
+        if post.media_kind == "carousel" and len(items) >= 2:
+            child_ids: List[str] = []
+            for item in items[:20]:
+                child_ids.append(
+                    self.create_media_container("IMAGE", str(item["url"]), is_carousel_item=True)
+                )
+            for cid in child_ids:
+                self.wait_for_media_container(cid, "IMAGE")
+            creation_id = self.create_carousel_container(child_ids, post.text, topic_tag=post.topic_tag)
+            ready_type = "IMAGE"
+        else:
+            first = items[0]
+            mtype = "VIDEO" if post.media_kind == "video" else "IMAGE"
+            creation_id = self.create_media_container(
+                mtype,
+                str(first["url"]),
+                text=post.text,
+                topic_tag=post.topic_tag,
+            )
+            ready_type = mtype
+
+        post.creation_id = creation_id
+        post.status = "container_created"
+        self.store.update_queued_post(post)
+
+        status = self.wait_for_media_container(creation_id, ready_type)
+        if status == "IN_PROGRESS":
+            raise ThreadsAPIError(
+                f"Медиа-контейнер {creation_id} ещё обрабатывается — публикация продолжится на следующем запуске"
+            )
+
+        media_id = self.publish_container(creation_id)
+        permalink = ""
+        try:
+            verified = self.verify_published_post(media_id)
+            permalink = str(verified.get("permalink") or "")
+        except Exception as exc:
+            logger.warning("Пост %s опубликован, но permalink недоступен: %s", media_id, exc)
+
+        pub_iso = utc_now_iso()
+        post.status = "published"
+        post.published_media_id = media_id
+        post.permalink = permalink
+        post.published_at = pub_iso
+        post.last_error = ""
+        self.store.update_queued_post(post)
+
+        rec = PublishedPostRecord(
+            id=post.id,
+            idempotency_key=post.idempotency_key,
+            media_id=media_id,
+            permalink=permalink,
+            rubric=post.rubric,
+            title=post.title,
+            text=post.text,
+            source_url=post.source_url,
+            source_name=post.source_name,
+            published_at=pub_iso,
+            published_local_hour=local_hour,
+            format_name=post.format_name,
+            content_hash=post.content_hash,
+            dry_run=False,
+            is_sponsored=post.is_sponsored,
+            partner_id=post.partner_id,
+            media_kind=post.media_kind,
+            media_items=list(post.media_items or []),
+            topic_tag=post.topic_tag,
+            has_discussion_question=post.has_discussion_question,
+            has_subscribe_cta=post.has_subscribe_cta,
+            unique_viewers=None,
+            follows_from_post=None,
+            non_follower_views=None,
+        )
+        self.store.record_published_post(rec)
+        logger.info("Опубликован %s-пост в Threads: media_id=%s", post.media_kind, media_id)
         return rec
 
     # ---- Обновление долгоживущего 60-дневного токена ----

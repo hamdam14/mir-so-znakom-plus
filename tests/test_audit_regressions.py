@@ -70,10 +70,16 @@ def test_24h_15min_cron_simulation_reaches_20_posts_with_strict_40min_spacing(ap
     app_config.raw["project"]["dry_run"] = False
     day_start_utc = datetime(2026, 12, 21, 4, 0, tzinfo=timezone.utc)  # 07:00 MSK
 
-    # Заполняем очередь с запасом по всем 4 рубрикам (7 + 5 + 7 + 1 = 20)
+    # Заполняем очередь с запасом по квотам эксперимента (3+2+2+2+1 = 10)
     queued = []
     idx = 0
-    for rubric, cnt in [("good_news", 8), ("innovations", 6), ("ai_news", 8), ("business_idea", 1)]:
+    for rubric, cnt in [
+        ("ai_news", 4),
+        ("ai_tools", 3),
+        ("innovations", 3),
+        ("good_news", 3),
+        ("business_idea", 1),
+    ]:
         for _ in range(cnt):
             idx += 1
             queued.append(
@@ -129,11 +135,12 @@ def test_24h_15min_cron_simulation_reaches_20_posts_with_strict_40min_spacing(ap
             published_times.append(now_utc)
             rubric_counts[post.rubric] = rubric_counts.get(post.rubric, 0) + 1
 
-    assert len(published_times) == 20
+    assert len(published_times) == 10
     assert rubric_counts["business_idea"] == 1
-    assert rubric_counts["good_news"] <= 7
-    assert rubric_counts["innovations"] <= 5
-    assert rubric_counts["ai_news"] <= 7
+    assert rubric_counts.get("good_news", 0) <= 2
+    assert rubric_counts.get("innovations", 0) <= 2
+    assert rubric_counts.get("ai_news", 0) <= 3
+    assert rubric_counts.get("ai_tools", 0) <= 2
 
     # Строгая проверка: все посты в окне 07:00-23:00 МСК и все интервалы >= 40 минут
     for t in published_times:
@@ -451,6 +458,7 @@ def test_rubric_headers_event_date_and_500_char_limit(app_config) -> None:
     from mir_media.security import threads_char_count
 
     assert get_rubric_header(app_config, "good_news") == "🌍 Хорошие новости"
+    assert get_rubric_header(app_config, "ai_tools") == "🛠 Полезные ИИ-инструменты"
     assert get_rubric_header(app_config, "innovations") == "🚀 Инновации"
     assert get_rubric_header(app_config, "ai_news") == "🤖 Новости ИИ"
     assert get_rubric_header(app_config, "business_idea") == "💡 Бизнес-идея дня"

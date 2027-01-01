@@ -392,7 +392,7 @@ sources:
     name: "Hugging Face Blog"
     type: rss
     url: "https://huggingface.co/blog/feed.xml"
-    rubric_hint: ai_news
+    rubric_hint: ai_tools
     language: en
     priority: 10
     is_primary_source: true
@@ -402,7 +402,7 @@ sources:
     name: "Ollama Blog"
     type: rss
     url: "https://ollama.com/blog/rss.xml"
-    rubric_hint: ai_news
+    rubric_hint: ai_tools
     language: en
     priority: 9
     is_primary_source: true
@@ -502,9 +502,42 @@ sources:
     name: "Product Hunt"
     type: rss
     url: "https://www.producthunt.com/feed"
-    rubric_hint: ai_news
+    rubric_hint: ai_tools
     language: en
     priority: 7
+    is_primary_source: false
+    enabled: true
+
+  # --------------------------------------------------------------------------
+  # РУБРИКА: ПОЛЕЗНЫЕ ИИ-ИНСТРУМЕНТЫ (ai_tools)
+  # --------------------------------------------------------------------------
+  - id: theresanaiforthat
+    name: "There's An AI For That"
+    type: rss
+    url: "https://theresanaiforthat.com/feed/"
+    rubric_hint: ai_tools
+    language: en
+    priority: 7
+    is_primary_source: false
+    enabled: true
+
+  - id: futurepedia
+    name: "Futurepedia"
+    type: rss
+    url: "https://www.futurepedia.io/rss.xml"
+    rubric_hint: ai_tools
+    language: en
+    priority: 6
+    is_primary_source: false
+    enabled: true
+
+  - id: toolify_ai
+    name: "Toolify.ai"
+    type: rss
+    url: "https://www.toolify.ai/rss.xml"
+    rubric_hint: ai_tools
+    language: en
+    priority: 5
     is_primary_source: false
     enabled: true
 

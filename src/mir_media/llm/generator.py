@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import logging
+import random
 import re
 from datetime import datetime, timedelta
 from typing import Any, Dict, List, Optional, Tuple
@@ -12,6 +13,7 @@ from zoneinfo import ZoneInfo
 from mir_media.config import AppConfig
 from mir_media.filtering.dedup import extract_semantic_tokens, jaccard_similarity, overlap_coefficient
 from mir_media.llm.gemini_client import GeminiClient
+from mir_media.media.composer import MediaComposer
 from mir_media.models import FilterAssessment, NewsItem, QueuedPost
 from mir_media.security import (
     threads_char_count,
@@ -36,6 +38,10 @@ FORMAT_DESCRIPTIONS: Dict[str, str] = {
     "release_brief": "лаконичный разбор релиза: главное нововведение и кому стоит попробовать",
     "workflow_change": "как это упрощает повседневную работу, учёбу или вайбкодинг",
     "open_source_spotlight": "обзор открытого проекта/модели: что умеет и почему к нему приковано внимание",
+    "tool_howto": "практический разбор инструмента: название, что умеет, кому полезен, что бесплатно",
+    "free_alternative": "бесплатная или open-source альтернатива платному сервису без кликбейта",
+    "automation_scenario": "конкретный сценарий автоматизации быта или бизнеса одним инструментом",
+    "open_source_tool": "открытый инструмент: установка или запуск, польза и ограничения",
     "structured_hypothesis": "структурированная карточка бизнес-гипотезы с 6 обязательными блоками",
 }
 
@@ -92,6 +98,7 @@ RUBRIC_HEADERS: Dict[str, str] = {
     "good_news": "🌍 Хорошие новости",
     "innovations": "🚀 Инновации",
     "ai_news": "🤖 Новости ИИ",
+    "ai_tools": "🛠 Полезные ИИ-инструменты",
     "business_idea": "💡 Бизнес-идея дня",
 }
 
@@ -306,6 +313,7 @@ class PostGenerator:
         self.config = config
         self.store = store
         self.gemini = gemini
+        self.media = MediaComposer(config)
 
     def _pick_format(self, rubric: str) -> Tuple[str, str]:
         rubric_cfg = self.config.rubrics.get(rubric, {})
@@ -317,6 +325,36 @@ class PostGenerator:
                 return fmt, FORMAT_DESCRIPTIONS.get(fmt, fmt)
         fmt = formats[0]
         return fmt, FORMAT_DESCRIPTIONS.get(fmt, fmt)
+
+    def _maybe_add_engagement_hooks(self, body: str, rubric: str) -> Tuple[str, bool, bool]:
+        """Редко добавляет естественный вопрос или мягкий призыв подписаться без кликбейта."""
+        text = (body or "").strip()
+        has_q = "?" in text
+        has_cta = "@m1r_news" in text.lower() and "подпис" in text.lower()
+        if not text:
+            return text, has_q, has_cta
+        max_body = min(420, int(self.config.style.get("max_post_length", 485)) - 40)
+        ask_p = float(self.config.style.get("discussion_question_probability", 0.0))
+        cta_p = float(self.config.style.get("soft_subscribe_cta_probability", 0.0))
+        questions = {
+            "ai_tools": "Какой задачей вы бы это проверили в первую очередь?",
+            "ai_news": "Что из этого реально пригодилось бы вам на этой неделе?",
+            "innovations": "Где вы видите пользу от такой разработки?",
+            "good_news": "Какая деталь в этой истории кажется вам самой важной?",
+            "business_idea": "Для кого эта идея сработала бы быстрее всего?",
+        }
+        if ask_p > 0 and random.random() < ask_p and "?" not in text:
+            candidate = f"{text}\n\n{questions.get(rubric, 'Что думаете об этом?')}"
+            if threads_char_count(candidate) <= max_body:
+                text = candidate
+                has_q = True
+        cta = str(self.config.style.get("soft_subscribe_cta") or "").strip()
+        if cta and cta_p > 0 and random.random() < cta_p and "@m1r_news" not in text.lower():
+            candidate = f"{text}\n\n{cta}"
+            if threads_char_count(candidate) <= max_body:
+                text = candidate
+                has_cta = True
+        return text, has_q, has_cta
 
     def _offline_preview_news_post(
         self,
@@ -530,12 +568,33 @@ class PostGenerator:
                 return None
             generated_text = self._offline_preview_news_post(item, assessment, format_name)
 
+        if rubric == "ai_tools":
+            from mir_media.media.pricing import verify_tool_pricing
+
+            pricing = verify_tool_pricing(item.url)
+            if not pricing.allowed and pricing.reason in (
+                "trial_is_not_free_tier",
+                "paid_only_product",
+                "aggregator_without_official_site",
+            ):
+                logger.warning("ai_tools отклонён по тарифу (%s): %s", pricing.reason, item.url)
+                return None
+            if pricing.free_claim == "trial_only" or (
+                "бесплат" in generated_text.lower() and pricing.free_claim not in ("free_tier",)
+            ):
+                # Не выпускаем пост, где «бесплатно» не подтверждено официальным сайтом
+                if "бесплат" in generated_text.lower() and pricing.free_claim != "free_tier":
+                    logger.warning("ai_tools: убираем неподтверждённое «бесплатно» (%s)", pricing.free_claim)
+                    generated_text = re.sub(r"(?i)полностью\s+бесплатн\w*", "с ограниченным доступом", generated_text)
+                    generated_text = re.sub(r"(?i)бесплатн\w*\s+навсегда", "с открытым тарифом (уточняйте на сайте)", generated_text)
+
+        generated_text, has_q, has_cta = self._maybe_add_engagement_hooks(generated_text, rubric)
         generated_text = assemble_post_text(header, generated_text, link_suffix, max_total=498)
 
         idem_key = hashlib.sha256(f"news:{item.canonical_url}".encode("utf-8")).hexdigest()[:24]
         post_id = hashlib.sha256(f"{idem_key}:{utc_now_iso()}".encode("utf-8")).hexdigest()[:16]
 
-        return QueuedPost(
+        post = QueuedPost(
             id=post_id,
             idempotency_key=idem_key,
             rubric=rubric,
@@ -553,7 +612,10 @@ class PostGenerator:
             topic_tag=topic_tag,
             event_date=event_date,
             editorial_score=ed_score,
+            has_discussion_question=has_q,
+            has_subscribe_cta=has_cta,
         )
+        return self.media.attach_media(post, item)
 
     def generate_business_idea(
         self,
@@ -712,7 +774,7 @@ class PostGenerator:
         post_id = hashlib.sha256(f"{idem_key}:{utc_now_iso()}".encode("utf-8")).hexdigest()[:16]
         content_hash = hashlib.sha256(text.encode("utf-8")).hexdigest()[:32]
 
-        return QueuedPost(
+        post = QueuedPost(
             id=post_id,
             idempotency_key=idem_key,
             rubric="business_idea",
@@ -731,3 +793,4 @@ class PostGenerator:
             event_date=event_date,
             editorial_score=ed_score,
         )
+        return self.media.attach_media(post, trend_item)

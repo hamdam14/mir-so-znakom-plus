@@ -13,7 +13,8 @@ project:
   dry_run: true
 
 schedule:
-  max_posts_per_day: 20
+  # Эксперимент роста M1R NEWS 2.0: максимум 10 качественных публикаций в сутки
+  max_posts_per_day: 10
   active_window_start: "07:00"
   active_window_end: "23:00"
   min_interval_minutes: 40
@@ -24,45 +25,17 @@ schedule:
   # Предпочтительное окно публикации «Бизнес-идеи дня» (Europe/Moscow)
   business_idea_window_start: "11:00"
   business_idea_window_end: "15:00"
-  # Равномерное распределение: целевой шаг при 20 постах за 16 часов ~ 48 минут
+  # При 10 постах за 16 часов целевой шаг ~ 96 минут; интервал не ниже 40 минут
   even_distribution: true
 
 rubrics:
-  good_news:
-    title: "Хорошие новости мира"
-    header: "🌍 Хорошие новости"
-    enabled: true
-    daily_limit: 7
-    min_daily_limit: 4
-    max_daily_limit: 9
-    prompt_file: "config/prompts/good_news.txt"
-    require_source_link: true
-    formats:
-      - "fact_story"
-      - "human_impact"
-      - "contrast_progress"
-      - "short_digest"
-  innovations:
-    title: "Инновации"
-    header: "🚀 Инновации"
-    enabled: true
-    daily_limit: 5
-    min_daily_limit: 3
-    max_daily_limit: 7
-    prompt_file: "config/prompts/innovations.txt"
-    require_source_link: true
-    formats:
-      - "how_it_works"
-      - "future_shift"
-      - "problem_solution"
-      - "micro_breakdown"
   ai_news:
     title: "Новости искусственного интеллекта"
     header: "🤖 Новости ИИ"
     enabled: true
-    daily_limit: 7
-    min_daily_limit: 4
-    max_daily_limit: 9
+    daily_limit: 3
+    min_daily_limit: 2
+    max_daily_limit: 3
     prompt_file: "config/prompts/ai_news.txt"
     require_source_link: true
     formats:
@@ -70,6 +43,48 @@ rubrics:
       - "release_brief"
       - "workflow_change"
       - "open_source_spotlight"
+  ai_tools:
+    title: "Полезные ИИ-инструменты"
+    header: "🛠 Полезные ИИ-инструменты"
+    enabled: true
+    daily_limit: 2
+    min_daily_limit: 1
+    max_daily_limit: 2
+    prompt_file: "config/prompts/ai_tools.txt"
+    require_source_link: true
+    formats:
+      - "tool_howto"
+      - "free_alternative"
+      - "automation_scenario"
+      - "open_source_tool"
+  innovations:
+    title: "Инновации"
+    header: "🚀 Инновации"
+    enabled: true
+    daily_limit: 2
+    min_daily_limit: 1
+    max_daily_limit: 2
+    prompt_file: "config/prompts/innovations.txt"
+    require_source_link: true
+    formats:
+      - "how_it_works"
+      - "future_shift"
+      - "problem_solution"
+      - "micro_breakdown"
+  good_news:
+    title: "Хорошие новости мира"
+    header: "🌍 Хорошие новости"
+    enabled: true
+    daily_limit: 2
+    min_daily_limit: 1
+    max_daily_limit: 2
+    prompt_file: "config/prompts/good_news.txt"
+    require_source_link: true
+    formats:
+      - "fact_story"
+      - "human_impact"
+      - "contrast_progress"
+      - "short_digest"
   business_idea:
     title: "Бизнес-идея дня"
     header: "💡 Бизнес-идея дня"
@@ -125,6 +140,11 @@ style:
   # Тематический тег Threads API (topic_tag) и строгая политика изображений (только при подтверждённой лицензии)
   enable_threads_topic_tag: true
   enable_images_only_with_verified_license: true
+  # Доля публикаций с уместным вопросом для обсуждения (только если вопрос естественный)
+  discussion_question_probability: 0.25
+  # Ненавязчивый призыв подписаться (редко, без «ставьте лайк»)
+  soft_subscribe_cta_probability: 0.15
+  soft_subscribe_cta: "Если полезно — подпишись на @m1r_news"
   # Вставляем чистую каноническую ссылку на первоисточник в текст + нативную карточку link_attachment
   include_link_in_text: true
   use_link_attachment: true
@@ -137,6 +157,8 @@ style:
     - "Вы не поверите"
     - "Срочная новость"
     - "Шок"
+    - "В этой статье"
+    - "Давайте разберём"
 
 llm:
   provider: "gemini"
@@ -163,6 +185,31 @@ llm:
     enable_response_cache: true
     pause_on_quota_exhausted: true
 
+media:
+  # M1R NEWS 2.0: визуальные публикации (фото, видео, карусели, фирменные карточки Pillow — 0 €)
+  enabled: true
+  # Размер фирменных карточек: "1080x1350" (4:5 портрет) или "1080x1080" (1:1 квадрат)
+  default_card_format: "1080x1350"
+  business_idea_card_format: "1080x1080"
+  # Карусель только из реальных лицензированных фото (без текстовых карточек)
+  allow_image_carousel: true
+  max_carousel_images: 5
+  # Проверять HTML первоисточника на наличие разрешённых пресс-материалов / CC-лицензий
+  inspect_source_page_metadata: true
+  # Бесплатный публичный HTTPS-хостинг сгенерированных карточек через отдельную ветку `media` в public-репозитории
+  public_media_repo: "hamdam14/mir-so-znakom-plus"
+  public_media_branch: "media"
+  keep_media_days: 7
+  # Технические ограничения Threads API v1.0 (проверено в декабре 2026)
+  max_image_bytes: 8388608          # 8 MB
+  min_image_width: 320
+  preferred_image_width: 600
+  max_video_bytes: 104857600        # 100 MB (лимит Threads API — 1 GB)
+  max_video_duration_seconds: 300   # 5 минут
+  video_poll_interval_seconds: 5
+  video_poll_max_attempts: 18
+  request_timeout_seconds: 12
+
 threads:
   api_base_url: "https://graph.threads.net/v1.0"
   refresh_base_url: "https://graph.threads.net"
@@ -170,8 +217,8 @@ threads:
   max_retries: 3
   container_poll_interval_seconds: 3
   container_poll_max_attempts: 10
-  # Официальный лимит Threads API: 250 постов / 24 часа; ставим защитный потолок проекта
-  hard_daily_api_cap: 20
+  # Официальный лимит Threads API: 250 постов / 24 часа; потолок совпадает с экспериментом роста
+  hard_daily_api_cap: 10
   # Предупреждать о скором истечении 60-дневного токена за N дней
   token_refresh_warning_days: 14
   token_lifetime_days: 60
@@ -184,13 +231,40 @@ storage:
 
 analytics:
   enabled: true
-  # Минимум постов на рубрику перед адаптацией квот (защита от выводов по малой выборке)
+  # Семидневный эксперимент органического роста: квоты фиксированы, выводы только после окна
+  growth_experiment:
+    enabled: true
+    name: "m1r_news_2_0_organic_growth_v1"
+    duration_days: 7
+    freeze_quota_adaptation: true
+    # Исходная статистика аккаунта до эксперимента (из приложения Threads, 2026-12-22)
+    baseline:
+      captured_at: "2026-12-22T00:00:00+03:00"
+      views: 81
+      unique_viewers: 33
+      non_followers_viewers: 32
+      new_followers: 0
+      interactions: 0
+      first_business_idea_views: 58
+    # Окна снимков метрик после публикации (часы)
+    snapshot_hours: [24, 48, 72]
+    compare_same_age_hours: 48
+    # В API Threads нет unique viewers / follows с поста
+    note: "Уникальные зрители и подписки с поста — только в приложении; в API — null."
+  metric_keys:
+    - views
+    - likes
+    - replies
+    - reposts
+    - quotes
+    - shares
+  # Минимум постов на рубрику перед адаптацией квот (после эксперимента)
   min_posts_per_rubric_for_adaptation: 10
   # Максимальный сдвиг квоты одной рубрики за неделю (+/- 1 пост/сутки)
   max_weekly_quota_delta: 1
   # Количество дней в окне недельного анализа
   lookback_days: 7
-  # Веса метрик вовлечённости
+  # Веса метрик вовлечённости (официальный Threads Insights API)
   weights:
     views: 0.05
     likes: 1.0
