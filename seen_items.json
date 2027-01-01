@@ -114119,6 +114119,86 @@
       "published_at": "2027-01-01T16:55:47+00:00",
       "fetched_at": "2027-01-01T17:01:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "158f553b73702ae5": {
+      "id": "158f553b73702ae5",
+      "source_id": "habr_ai",
+      "title": "Повесил три нейросети на один движок в Android и поймал трёхкратное замедление от «правильной» настройки потоков",
+      "canonical_url": "https://habr.com/ru/articles/1127436",
+      "content_hash": "892a1c76b6d48fa177a8f6fea74a458c",
+      "simhash": 11516086877235304863,
+      "tokens": [
+        "повесил",
+        "три",
+        "нейросе",
+        "один",
+        "движок",
+        "android",
+        "поймал",
+        "трёхкра",
+        "замедле",
+        "правиль",
+        "настрой",
+        "потоков",
+        "когда",
+        "добавля",
+        "своё",
+        "офлайн",
+        "приложе",
+        "русскую",
+        "пунктуа",
+        "разделе",
+        "спикеро",
+        "детекто",
+        "конца",
+        "фразы",
+        "рядом",
+        "распозн",
+        "лежала",
+        "готовая",
+        "библиот",
+        "libonnx",
+        "внутри",
+        "sherpa",
+        "onnx",
+        "тащить",
+        "ради",
+        "трёх",
+        "небольш",
+        "моделей",
+        "второй",
+        "рантайм"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T17:08:06+00:00",
+      "fetched_at": "2027-01-01T17:16:03+00:00",
+      "status": "rejected:Слишком узкоспециализированная техническая статья (гайд/опыт разработки под Android)"
+    },
+    "a8caf9c17e94b308": {
+      "id": "a8caf9c17e94b308",
+      "source_id": "ars_science",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "canonical_url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
+      "content_hash": "86e86b7c1fc9eb7cca0623231143e7c7",
+      "simhash": 12614904449128251084,
+      "tokens": [
+        "bacteri",
+        "debris",
+        "reset",
+        "cells",
+        "interna",
+        "clocks",
+        "differe",
+        "respond",
+        "don",
+        "know",
+        "mediate",
+        "effect"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T17:01:02+00:00",
+      "fetched_at": "2027-01-01T17:16:01+00:00",
+      "status": "rejected:Слишком короткое описание, предварительные лабораторные результаты без практического применения"
     }
   },
   "url_index": {
@@ -117153,7 +117233,9 @@
     "https://space.com/space-exploration/on-this-day-in-space-january-1-2027": "43644443b0d1253b",
     "https://naked-science.ru/article/sci-fi/voyager-grand-tour": "9ea48ccfe197eb26",
     "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "a4951b4c97b50db0",
-    "https://naked-science.ru/article/video/moon-2027": "123bf283fde51eb4"
+    "https://naked-science.ru/article/video/moon-2027": "123bf283fde51eb4",
+    "https://habr.com/ru/articles/1127436": "158f553b73702ae5",
+    "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks": "a8caf9c17e94b308"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -120188,6 +120270,8 @@
     "dc07d11649456df78fec46f2e5f16314": "43644443b0d1253b",
     "795c8a7707b518be528b457a61c60f59": "9ea48ccfe197eb26",
     "73c8a92ba916e6a64e90791d0b4870db": "a4951b4c97b50db0",
-    "083f235d241fd955ef2913670db9a721": "123bf283fde51eb4"
+    "083f235d241fd955ef2913670db9a721": "123bf283fde51eb4",
+    "892a1c76b6d48fa177a8f6fea74a458c": "158f553b73702ae5",
+    "86e86b7c1fc9eb7cca0623231143e7c7": "a8caf9c17e94b308"
   }
 }
