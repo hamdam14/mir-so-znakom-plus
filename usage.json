@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
+    "2026-12-30": {
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
       "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205
     },
     "2026-12-21": {
       "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-29": {
-      "threads_publish_calls": 40,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38
     },
     "2027-01-01": {
-      "threads_publish_calls": 26,
-      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 92090,
       "llm_cache_hits": 0,
-      "threads_read_calls": 178,
-      "llm_requests": 81,
-      "llm_input_tokens": 87019,
-      "llm_output_tokens": 14350
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988
+      "llm_requests": 85,
+      "quota_pauses": 0,
+      "llm_output_tokens": 15256,
+      "threads_read_calls": 181
     },
     "2026-12-28": {
       "threads_publish_calls": 44,
-      "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "llm_requests": 180,
       "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924
-    },
-    "2026-12-30": {
-      "threads_publish_calls": 40,
-      "quota_pauses": 107,
       "llm_cache_hits": 0,
-      "threads_read_calls": 205,
       "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "llm_output_tokens": 53514
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206
     },
     "2026-12-24": {
       "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_requests": 180,
       "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177
     },
     "2026-12-31": {
       "threads_publish_calls": 40,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 196,
-      "llm_requests": 164,
       "llm_input_tokens": 186409,
-      "llm_output_tokens": 35300
+      "llm_cache_hits": 0,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_output_tokens": 35300,
+      "threads_read_calls": 196
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100
     }
   },
   "llm_cache": {
@@ -7749,16 +7749,32 @@
     "c0965fa96115bde71a59e27b7b3342c3": {
       "value": "{\"text\": \"Ископаемый кальмар неожиданно развил гигантские размеры при переходе в новую экологическую нишу. Палеонтологи выяснили, что эта тупиковая ветвь эволюции адаптировалась к условиям открытого океана за счет рекордного набора массы. Образцы возрастом более 100 миллионов лет уже изучены в лаборатории.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Слишком академическая тема про палеонтологию без прямой привязки к современным технологиям или инновациям.\"}",
       "cached_at": "2027-01-01T13:16:08+00:00"
+    },
+    "403b97cd9ed567a48f27aa30f9bc70c9": {
+      "value": "[\n  {\n    \"id\": \"ec6b4af4cca5d5a5\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"d69571da5f26df11\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"метод разработан в лаборатории, предстоит масштабирование\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"b2528607d8e531c5\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"3a4a5492c65161b5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"технический опенсорс-репозиторий без законченного пользовательского продукта или значимого прорыва\"\n  }\n]",
+      "cached_at": "2027-01-01T14:16:10+00:00"
+    },
+    "8561b64c71b55086b3bfddb2295a2002": {
+      "value": "{\"text\": \"Шестнадцатилетний школьник из США самостоятельно научился ремонтировать музыкальные инструменты и вернул к жизни старинный орган в местной церкви.\\n\\nИнструмент возрастом 136 лет молчал несколько лет, пока подросток не изучил его устройство и не организовал ремонт. Теперь прихожане снова слушают живую музыку.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T14:16:11+00:00"
+    },
+    "15c87e1fcc21f3c712b14ae63f2be5d9": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Общество\", \"corrected_text\": \"Шестнадцатилетний школьник из США самостоятельно научился ремонтировать музыкальные инструменты и вернул к жизни старинный орган в местной церкви.\\n\\nИнструмент возрастом 136 лет молчал несколько лет, пока подросток не изучил его устройство и не организовал ремонт. Теперь прихожане снова слушают живую музыку.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T14:16:13+00:00"
+    },
+    "212632ee7b7f46c6cf430b4cf8b6c656": {
+      "value": "{\"text\": \"Астрономические календари на январь 2027 года обещают сразу три заметных события: яркое утреннее появление Венеры, максимум метеорного потока Квадрантиды и крупную полную Луну. \\n\\nВсе эти явления можно будет наблюдать невооруженным глазом при условии ясной погоды. Пик активности Квадрантид ожидается в ночь на 4 января, когда количество падающих звезд может достигнуть ста двадцати в час.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 6, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Слишком академическая и календарная тема без инженерных инноваций или новых технологий.\"}",
+      "cached_at": "2027-01-01T14:16:19+00:00"
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 57,
-      "estimated_minutes": 57
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 58,
+      "estimated_minutes": 58
     }
   }
 }

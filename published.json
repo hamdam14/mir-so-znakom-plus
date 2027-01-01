@@ -4856,6 +4856,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "b6d0469b68591114",
+      "idempotency_key": "362d3a4fa26becb2690b1a67",
+      "media_id": "18010795011033184",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhp_uFdDWGw",
+      "rubric": "good_news",
+      "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
+      "text": "🌍 Хорошие новости\n\nШестнадцатилетний школьник из США самостоятельно научился ремонтировать музыкальные инструменты и вернул к жизни старинный орган в местной церкви.\n\nИнструмент возрастом 136 лет молчал несколько лет, пока подросток не изучил его устройство и не организовал ремонт. Теперь прихожане снова слушают живую музыку.\n\nИсточник: https://goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ",
+      "source_url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+      "source_name": "Good News Network",
+      "published_at": "2027-01-01T14:16:32+00:00",
+      "published_local_hour": 17,
+      "format_name": "human_impact",
+      "content_hash": "27226021cd956ce97df8d5ba7a7c7f50",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5949,6 +5969,12 @@
       "media_id": "18156383782556983",
       "published_at": "2027-01-01T13:31:15+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "362d3a4fa26becb2690b1a67": {
+      "media_id": "18010795011033184",
+      "published_at": "2027-01-01T14:16:32+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
