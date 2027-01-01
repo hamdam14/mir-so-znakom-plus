@@ -114318,6 +114318,83 @@
       "published_at": "2027-01-01T17:30:40+00:00",
       "fetched_at": "2027-01-01T17:46:03+00:00",
       "status": "queued"
+    },
+    "bfa6f055795e8b43": {
+      "id": "bfa6f055795e8b43",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Yasine8710/orbit: Orbit: an AI helper at your cursor for Windows, built in Rust. Source and installers.",
+      "canonical_url": "https://github.com/Yasine8710/orbit",
+      "content_hash": "676cca2974e34fec553c17b90a01d88f",
+      "simhash": 3641652826606761228,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "yasine8",
+        "orbit",
+        "helper",
+        "cursor",
+        "windows",
+        "built",
+        "rust",
+        "install",
+        "репозит",
+        "github",
+        "306",
+        "звёзд",
+        "язык",
+        "лицензи",
+        "mit",
+        "описани",
+        "темы",
+        "desktop",
+        "app",
+        "gemini",
+        "linux",
+        "llm"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T17:47:51+00:00",
+      "fetched_at": "2027-01-01T17:50:16+00:00",
+      "status": "rejected:Слишком нишевый открытый проект с небольтным количеством звезд, интересен только узкому кругу разработчиков"
+    },
+    "6af48bf0a8cb2816": {
+      "id": "6af48bf0a8cb2816",
+      "source_id": "cleantechnica",
+      "title": "US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft",
+      "canonical_url": "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl",
+      "content_hash": "f720920a6ddf1a5bdad97fa4197de778",
+      "simhash": 11686081437539025712,
+      "tokens": [
+        "dod",
+        "banks",
+        "crewed",
+        "fully",
+        "solar",
+        "powered",
+        "electri",
+        "aircraf",
+        "army",
+        "taking",
+        "another",
+        "step",
+        "journey",
+        "air",
+        "force",
+        "navy",
+        "marine",
+        "corps",
+        "also",
+        "board",
+        "zero",
+        "emissio",
+        "flight",
+        "post"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T17:38:24+00:00",
+      "fetched_at": "2027-01-01T17:50:15+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -117357,7 +117434,9 @@
     "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks": "a8caf9c17e94b308",
     "https://timjansen.id/p/feed/post/21": "f155124a7157a1e4",
     "https://habr.com/ru/articles/1127474": "1902245ffd3e8b7f",
-    "https://goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour": "7dc35f4c5c89df4a"
+    "https://goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour": "7dc35f4c5c89df4a",
+    "https://github.com/Yasine8710/orbit": "bfa6f055795e8b43",
+    "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl": "6af48bf0a8cb2816"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -120397,6 +120476,8 @@
     "86e86b7c1fc9eb7cca0623231143e7c7": "a8caf9c17e94b308",
     "497b35f6bccd38c12d4552c51084557c": "f155124a7157a1e4",
     "f8ed46dab660b2971198d0d086bef812": "1902245ffd3e8b7f",
-    "691c966b25224211d083fca6cd37ec27": "7dc35f4c5c89df4a"
+    "691c966b25224211d083fca6cd37ec27": "7dc35f4c5c89df4a",
+    "676cca2974e34fec553c17b90a01d88f": "bfa6f055795e8b43",
+    "f720920a6ddf1a5bdad97fa4197de778": "6af48bf0a8cb2816"
   }
 }
