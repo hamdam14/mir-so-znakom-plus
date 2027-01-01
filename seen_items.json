@@ -113563,6 +113563,47 @@
       "published_at": "2027-01-01T15:00:00+00:00",
       "fetched_at": "2027-01-01T15:01:05+00:00",
       "status": "rejected:Просто карточка репозитория на GitHub без полноценного новостного повода или прорывного релиза."
+    },
+    "3a917bb08b91b049": {
+      "id": "3a917bb08b91b049",
+      "source_id": "sciencedaily_health",
+      "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "canonical_url": "https://sciencedaily.com/releases/2026/12/261222040400.htm",
+      "content_hash": "54ad15b9caa8ffb601b85694995bcf1a",
+      "simhash": 5958163709606884669,
+      "tokens": [
+        "time",
+        "scienti",
+        "pinpoin",
+        "two",
+        "types",
+        "brain",
+        "cells",
+        "linked",
+        "depress",
+        "identif",
+        "altered",
+        "gene",
+        "activit",
+        "people",
+        "reveali",
+        "disrupt",
+        "systems",
+        "regulat",
+        "mood",
+        "stress",
+        "inflamm",
+        "breakth",
+        "open",
+        "door",
+        "entirel",
+        "approac",
+        "treatin"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T12:53:41+00:00",
+      "fetched_at": "2027-01-01T15:16:03+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -116583,7 +116624,8 @@
     "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost": "546f6ff77373c760",
     "https://medicalxpress.com/news/2026-12-molecular-flexibility-good-cholesterol-clues.html": "04c0537257191b7f",
     "https://habr.com/ru/articles/1127374": "7cc9a1320a1f87b6",
-    "https://github.com/EXXETA/exxperts": "b438c6cd98449a74"
+    "https://github.com/EXXETA/exxperts": "b438c6cd98449a74",
+    "https://sciencedaily.com/releases/2026/12/261222040400.htm": "3a917bb08b91b049"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -119604,6 +119646,7 @@
     "101726ef2e04d22259be8d3ac19b23d7": "546f6ff77373c760",
     "0e3875d9c25b909a8d9a0ee2998fc5fa": "04c0537257191b7f",
     "d18f40331157b4d172c56920caabf511": "7cc9a1320a1f87b6",
-    "70f20706b944d06908407a86756e7fea": "b438c6cd98449a74"
+    "70f20706b944d06908407a86756e7fea": "b438c6cd98449a74",
+    "54ad15b9caa8ffb601b85694995bcf1a": "3a917bb08b91b049"
   }
 }

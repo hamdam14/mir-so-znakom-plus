@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-25": {
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-31": {
-      "llm_requests": 164,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 196,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 35300,
+    "2026-12-27": {
       "quota_pauses": 0,
-      "llm_input_tokens": 186409
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42
     },
     "2026-12-30": {
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 53514,
       "quota_pauses": 107,
-      "llm_input_tokens": 241374
-    },
-    "2026-12-28": {
+      "llm_input_tokens": 241374,
       "llm_requests": 180,
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
       "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685
+      "threads_publish_calls": 40
     },
     "2026-12-22": {
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
       "quota_pauses": 0,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28
     },
     "2026-12-29": {
-      "llm_requests": 180,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
       "quota_pauses": 147,
-      "llm_input_tokens": 242923
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40
     },
     "2027-01-01": {
-      "llm_requests": 88,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 187,
-      "threads_publish_calls": 30,
-      "llm_output_tokens": 15831,
       "quota_pauses": 0,
-      "llm_input_tokens": 94971
+      "llm_input_tokens": 96809,
+      "llm_requests": 90,
+      "llm_output_tokens": 16071,
+      "threads_read_calls": 187,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 30
+    },
+    "2026-12-31": {
+      "quota_pauses": 0,
+      "llm_input_tokens": 186409,
+      "llm_requests": 164,
+      "llm_output_tokens": 35300,
+      "threads_read_calls": 196,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32
+    },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42
     }
   },
   "llm_cache": {
@@ -7777,16 +7777,24 @@
     "cea4b70e61af8ee1d2368d4b130a32dd": {
       "value": "[\n  {\n    \"id\": \"7cc9a1320a1f87b6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективный пользовательский обзор конкретного софта для разработчиков, а не широкая новость.\"\n  },\n  {\n    \"id\": \"b438c6cd98449a74\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Просто карточка репозитория на GitHub без полноценного новостного повода или прорывного релиза.\"\n  }\n]",
       "cached_at": "2027-01-01T15:01:08+00:00"
+    },
+    "8b8df5ab74bca5aa959a6a47822ca9b7": {
+      "value": "[\n  {\n    \"id\": \"3a917bb08b91b049\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"клинические применения появятся еще нескоро\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T15:16:09+00:00"
+    },
+    "b1f3892bf67c1231025cee52b88fc6e8": {
+      "value": "{\"text\": \"Ученые впервые нашли два типа клеток мозга, у которых нарушена работа генов из-за депрессии. Исследование показало сбои в системах регуляции стресса и воспаления.\\n\\nЭто помогает точнее понять биологические механизмы расстройства.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нет конкретного положительного результата, только раннее исследование на клеточном уровне без лечения или улучшения качества жизни пациентов.\"}",
+      "cached_at": "2027-01-01T15:16:10+00:00"
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 61,
-      "estimated_minutes": 61
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 62,
+      "estimated_minutes": 62
     }
   }
 }
