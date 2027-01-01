@@ -110352,6 +110352,43 @@
       "published_at": "2026-12-31T23:33:36+00:00",
       "fetched_at": "2026-12-31T23:46:02+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "a531739d172dd2b5": {
+      "id": "a531739d172dd2b5",
+      "source_id": "simon_willison",
+      "title": "unkernel",
+      "canonical_url": "https://simonwillison.net/2026/Dec/31/unkernel",
+      "content_hash": "9d381c91ca6b5bff82b5fb2feec3a37f",
+      "simhash": 2192806294064175864,
+      "tokens": [
+        "unkerne",
+        "describ",
+        "itself",
+        "real",
+        "linux",
+        "kernel",
+        "compile",
+        "webasse",
+        "project",
+        "pooya",
+        "parsa",
+        "serious",
+        "open",
+        "source",
+        "credent",
+        "maintai",
+        "creator",
+        "nitro",
+        "unjs",
+        "previou",
+        "experim",
+        "v86",
+        "runni"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T23:47:39+00:00",
+      "fetched_at": "2027-01-01T00:01:02+00:00",
+      "status": "rejected:title_too_short"
     }
   },
   "url_index": {
@@ -113286,7 +113323,8 @@
     "https://twitter.com/thdxr/status/2138493207973376212": "7f4721d6040d8dc0",
     "https://github.com/AnnenkovLabs/girl-agent": "6c9214848935ad2c",
     "https://github.com/henrydaum/second-brain": "0a6f9e969e36d633",
-    "https://simonwillison.net/2026/Dec/31/grok-5-river-1": "8c75eda32440d4c1"
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1": "8c75eda32440d4c1",
+    "https://simonwillison.net/2026/Dec/31/unkernel": "a531739d172dd2b5"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116221,6 +116259,7 @@
     "b4152a7bfae8cde2c5e0ac86e3589a81": "7f4721d6040d8dc0",
     "5ed0945c1bb0d66dda82408b33cd2520": "6c9214848935ad2c",
     "945c5d2df4eb8de7ede0f06baf29cfa1": "0a6f9e969e36d633",
-    "d2610dfa9d5e010f0c9f108461114bbc": "8c75eda32440d4c1"
+    "d2610dfa9d5e010f0c9f108461114bbc": "8c75eda32440d4c1",
+    "9d381c91ca6b5bff82b5fb2feec3a37f": "a531739d172dd2b5"
   }
 }
