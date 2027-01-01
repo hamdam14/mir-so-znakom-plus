@@ -8789,6 +8789,36 @@
       "event_date": "2027-01-01",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "63c9abc54645eaff",
+      "idempotency_key": "5e1fb0c53503faccd6481e24",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nУченые из Северо-Западного университета выяснили, как повысить точность противораковых вакцин. С помощью структурной наномедицины они замедлили доставку компонентов к иммунным клеткам. Это позволило вырастить более сильные Т-клетки в лабораторных моделях. Впереди клинические испытания.\n\nИсточник: https://medicalxpress.com/news/2026-12-cancer-vaccine.html",
+      "source_url": "https://medicalxpress.com/news/2026-12-cancer-vaccine.html",
+      "source_name": "Medical Xpress",
+      "source_item_id": "5f35d7904a4573a2",
+      "title": "Timing is everything in new cancer vaccine design",
+      "quality_score": 82.3,
+      "significance_score": 82.7,
+      "interest_score": 81.9,
+      "format_name": "fact_story",
+      "created_at": "2027-01-01T19:01:13+00:00",
+      "status": "published",
+      "creation_id": "18105069992139099",
+      "published_media_id": "18032514314931379",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhqgV9bCSlg",
+      "published_at": "2027-01-01T19:01:32+00:00",
+      "content_hash": "34a30e0dd6180bffcf789f5e253b68c8",
+      "attempts": 1,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Медицина",
+      "event_date": "2027-01-01",
+      "editorial_score": 8.23,
+      "editorial_notes": ""
     }
   ]
 }

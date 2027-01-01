@@ -1,112 +1,112 @@
 {
   "daily": {
     "2026-12-27": {
-      "llm_output_tokens": 32989,
       "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
       "quota_pauses": 0,
       "threads_read_calls": 287,
-      "threads_publish_calls": 42
-    },
-    "2026-12-31": {
-      "llm_output_tokens": 35300,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 186409,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
       "llm_requests": 164,
-      "quota_pauses": 0,
-      "threads_read_calls": 196,
-      "threads_publish_calls": 40
-    },
-    "2026-12-30": {
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 241374,
-      "llm_requests": 180,
-      "quota_pauses": 107,
-      "threads_read_calls": 205,
-      "threads_publish_calls": 40
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14
-    },
-    "2027-01-01": {
-      "llm_output_tokens": 20548,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 123205,
-      "llm_requests": 115,
-      "quota_pauses": 0,
-      "threads_read_calls": 202,
-      "threads_publish_calls": 36
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 242923,
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "threads_read_calls": 193,
-      "threads_publish_calls": 40
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32
+      "llm_output_tokens": 32989
     },
     "2026-12-25": {
-      "llm_output_tokens": 38988,
       "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
       "quota_pauses": 56,
       "threads_read_calls": 285,
-      "threads_publish_calls": 45
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-31": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "threads_read_calls": 196,
+      "llm_input_tokens": 186409,
+      "threads_publish_calls": 40,
+      "llm_requests": 164,
+      "llm_output_tokens": 35300
+    },
+    "2027-01-01": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "threads_read_calls": 205,
+      "llm_input_tokens": 130803,
+      "threads_publish_calls": 38,
+      "llm_requests": 121,
+      "llm_output_tokens": 21779
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-26": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "quota_pauses": 147,
+      "threads_read_calls": 193,
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "llm_output_tokens": 50886
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
       "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
       "quota_pauses": 466,
       "threads_read_calls": 100,
-      "threads_publish_calls": 26
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924
+    },
+    "2026-12-30": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 107,
+      "threads_read_calls": 205,
+      "llm_input_tokens": 241374,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "llm_output_tokens": 53514
     }
   },
   "llm_cache": {
@@ -7885,16 +7885,40 @@
     "23499ebf80852a7c87e770745fca2a37": {
       "value": "[\n  {\n    \"id\": \"240a3e3c0e87a901\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это дискуссия на форуме, а не конкретная новость или подтвержденный факт.\"\n  }\n]",
       "cached_at": "2027-01-01T18:31:10+00:00"
+    },
+    "92a5caef171281165671c67e839732e9": {
+      "value": "[\n  {\n    \"id\": \"66e18a97e628c09b\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 82,\n    \"interest\": 75,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока это фундаментальное исследование, до создания лекарств пройдет время\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5f35d7904a4573a2\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 88,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"метод протестирован на лабораторных моделях, требуются клинические испытания\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"e484c7a81d5dbe51\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 76,\n    \"interest\": 79,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"исследование на клеточных моделях, влияние на весь организм человека еще предстоит изучить\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"7c0513b6ba5b75d9\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 74,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T19:01:08+00:00"
+    },
+    "45edf20cc5ea5bf186221a03febc388d": {
+      "value": "{\"text\": \"Ученые из Северо-Западного университета выяснили, как заставить вакцину от рака работать точнее. Они применили наномедицину, чтобы замедлить доставку компонентов к клеткам иммунитета.\\n\\nЭто помогло вырастить более сильные Т-клетки для борьбы с опухолями на лабораторных моделях. Впереди клинические испытания.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T19:01:09+00:00"
+    },
+    "e510590f1692189054c40c9c591a42f2": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"Ученые из Северо-Западного университета выяснили, как повысить точность противораковых вакцин. С помощью структурной наномедицины они замедлили доставку компонентов к иммунным клеткам. Это позволило вырастить более сильные Т-клетки в лабораторных моделях. Впереди клинические испытания.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T19:01:13+00:00"
+    },
+    "c744f2dfd02be8e98d9c36cce4cf49c5": {
+      "value": "{\"text\": \"Ученые выяснили, что кальцификация в почках, сердце и молочной железе начинается одинаково — с крошечных капель аморфного фосфата кальция.\\n\\nЭто первое комплексное исследование общих путей образования отложений в разных тканях.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Фундаментальное исследование без конкретного позитивного результата (нет лечения или лекарства, ранний этап).\"}",
+      "cached_at": "2027-01-01T19:01:17+00:00"
+    },
+    "2d0c69e01e4df070fd4ede988b0527b4": {
+      "value": "{\"text\": \"Обычные бактерии способны сдвигать наши биологические часы на несколько часов. К такому выводу пришли ученые из Калифорнийского университета в Санта-Крус. \\n\\nОни выяснили, что растворимые компоненты бактерий напрямую влияют на циркадные ритмы клеток млекопитающих. Правда, пока это раннее исследование на клеточных моделях.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Нейтральное научное исследование без конкретного позитивного результата для человека, ранний этап на клетках. Не подходит под критерии хороших новостей.\"}",
+      "cached_at": "2027-01-01T19:01:20+00:00"
+    },
+    "3176576b2c319398ddd9e2aac062dab7": {
+      "value": "{\"text\": \"Ученые создали новую технологию визуализации, которая позволяет находить гены, формирующие мощную корневую систему сои. Метод помогает быстрее выводить засухоустойчивые сорта, способные выживать при нехватке воды.\\n\\nПервые испытания уже помогли выделить перспективные образцы для селекции.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нейтральная научная новость без конкретного завершенного результата улучшения жизни или спасения, фокус на технологии поиска генов, а не на готовом продукте.\"}",
+      "cached_at": "2027-01-01T19:01:24+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 78,
+      "estimated_minutes": 78
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 77,
-      "estimated_minutes": 77
     }
   }
 }
