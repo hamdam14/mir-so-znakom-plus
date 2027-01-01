@@ -8819,6 +8819,36 @@
       "event_date": "2027-01-01",
       "editorial_score": 8.23,
       "editorial_notes": ""
+    },
+    {
+      "id": "66ea85c9ce610552",
+      "idempotency_key": "37e525688e551bfe00ea8024",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nКраудфандинг-платформа GoFundMe опубликовала ежегодный отчет об оказанной помощи. За год пользователи по всему миру совершили 84 миллиона пожертвований.\n\nОбщая сумма сборов на благотворительность и поддержку людей в трудной ситуации превысила 50 миллиардов долларов.\n\nИсточник: https://goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026",
+      "source_url": "https://www.goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026",
+      "source_name": "Good Good Good",
+      "source_item_id": "2ff7e701719af0bd",
+      "title": "GoFundMe released its ‘Year in Help’ report, celebrating 84 million donations to people and nonprofits",
+      "quality_score": 88.3,
+      "significance_score": 72.4,
+      "interest_score": 79.2,
+      "format_name": "contrast_progress",
+      "created_at": "2027-01-01T19:31:12+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "89b1b4b34dfb21d69b0d65ae761c7d23",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Благотворительность",
+      "event_date": "2027-01-01",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

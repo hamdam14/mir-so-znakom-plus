@@ -114820,6 +114820,85 @@
       "published_at": "2027-01-01T19:00:00+00:00",
       "fetched_at": "2027-01-01T19:16:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "c2e51fa3b7224ef8": {
+      "id": "c2e51fa3b7224ef8",
+      "source_id": "hacker_news_api",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "canonical_url": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "content_hash": "aa141868f1b0ea91d1ff72f297fe2562",
+      "simhash": 10281930109991185426,
+      "tokens": [
+        "newer",
+        "claude",
+        "seems",
+        "willing",
+        "impleme",
+        "user",
+        "trackin",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "128",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T16:38:30+00:00",
+      "fetched_at": "2027-01-01T19:31:05+00:00",
+      "status": "rejected:Обсуждение пользовательских предпочтений и спорных функций в процессе разработки без официального подтверждения"
+    },
+    "51ba09ee4fb0d385": {
+      "id": "51ba09ee4fb0d385",
+      "source_id": "hacker_news_api",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "canonical_url": "https://shellzine.net/chongqing-on-cyberpunk-35mm",
+      "content_hash": "9ccf834d05d726fab06baa9e5a301f13",
+      "simhash": 14571112154329440010,
+      "tokens": [
+        "chongqi",
+        "cyberpu",
+        "35mm",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T16:32:13+00:00",
+      "fetched_at": "2027-01-01T19:31:05+00:00",
+      "status": "rejected:Фотогалерея или эстетический пост, не содержащий практической ценности или технологической новости"
+    },
+    "2ff7e701719af0bd": {
+      "id": "2ff7e701719af0bd",
+      "source_id": "goodgoodgood",
+      "title": "GoFundMe released its ‘Year in Help’ report, celebrating 84 million donations to people and nonprofits",
+      "canonical_url": "https://goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026",
+      "content_hash": "89b1b4b34dfb21d69b0d65ae761c7d23",
+      "simhash": 10447694102973565947,
+      "tokens": [
+        "gofundm",
+        "release",
+        "year",
+        "help",
+        "celebra",
+        "million",
+        "donatio",
+        "people",
+        "nonprof",
+        "comes",
+        "few",
+        "months",
+        "billion",
+        "raised",
+        "individ"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T19:25:00+00:00",
+      "fetched_at": "2027-01-01T19:31:04+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -117873,7 +117952,10 @@
     "https://newatlas.com/automotive/review-2026-toyota-rav4-plug-in-hybrid-sport-vs-woodland": "8149297408c5ac09",
     "https://nplus1.ru/news/2027/01/01/3d-roots": "f702be156784d33b",
     "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles": "cfb69cd6137bec02",
-    "https://nplus1.ru/news/2027/01/01/bacteria-driven-circadian-shift": "edcfd26457fec79d"
+    "https://nplus1.ru/news/2027/01/01/bacteria-driven-circadian-shift": "edcfd26457fec79d",
+    "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking": "c2e51fa3b7224ef8",
+    "https://shellzine.net/chongqing-on-cyberpunk-35mm": "51ba09ee4fb0d385",
+    "https://goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026": "2ff7e701719af0bd"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -120927,6 +121009,9 @@
     "b9b4c38ec842a9eec619a57df44ce154": "8149297408c5ac09",
     "7dbaa939609358eccc2661a7adaee259": "f702be156784d33b",
     "a67fb5c30185df276499869c36638f5a": "cfb69cd6137bec02",
-    "0ee6e61283900d9f0fcded2165fcdd3f": "edcfd26457fec79d"
+    "0ee6e61283900d9f0fcded2165fcdd3f": "edcfd26457fec79d",
+    "aa141868f1b0ea91d1ff72f297fe2562": "c2e51fa3b7224ef8",
+    "9ccf834d05d726fab06baa9e5a301f13": "51ba09ee4fb0d385",
+    "89b1b4b34dfb21d69b0d65ae761c7d23": "2ff7e701719af0bd"
   }
 }
