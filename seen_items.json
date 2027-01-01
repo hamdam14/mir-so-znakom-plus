@@ -112239,6 +112239,74 @@
       "published_at": "2026-12-31T19:00:02+00:00",
       "fetched_at": "2027-01-01T09:31:09+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "471dbe8a9baf9f08": {
+      "id": "471dbe8a9baf9f08",
+      "source_id": "product_hunt",
+      "title": "StarVessel",
+      "canonical_url": "https://producthunt.com/products/starvessel",
+      "content_hash": "148f9187e43434bc1ecde7aaa1c03716",
+      "simhash": 1166795172611956803,
+      "tokens": [
+        "starves",
+        "coding",
+        "agent",
+        "shows",
+        "went",
+        "each",
+        "model",
+        "request",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T14:08:46+00:00",
+      "fetched_at": "2027-01-01T09:41:36+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "984e561ba338ddbb": {
+      "id": "984e561ba338ddbb",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект KnockOutEZ/wigolo: The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0",
+      "canonical_url": "https://github.com/KnockOutEZ/wigolo",
+      "content_hash": "a2c4f3369bea2092c167a785b38bc0f3",
+      "simhash": 3772195016059024250,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "knockou",
+        "wigolo",
+        "web",
+        "coding",
+        "agent",
+        "local",
+        "search",
+        "fetch",
+        "crawl",
+        "researc",
+        "mcp",
+        "api",
+        "keys",
+        "cloud",
+        "репозит",
+        "github",
+        "5760",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "noasser",
+        "описани",
+        "query",
+        "public",
+        "beta",
+        "темы"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T09:41:30+00:00",
+      "fetched_at": "2027-01-01T09:41:37+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -115225,7 +115293,9 @@
     "https://habr.com/ru/articles/1127370": "bcbab7fd0027925d",
     "https://producthunt.com/products/mindmirror-4": "0cd4509046611488",
     "https://github.com/openai/codex/issues/71902": "35379e055f6483cf",
-    "https://youtube.com/watch?v=QdqXwaX1sqg": "c4360013aead571d"
+    "https://youtube.com/watch?v=QdqXwaX1sqg": "c4360013aead571d",
+    "https://producthunt.com/products/starvessel": "471dbe8a9baf9f08",
+    "https://github.com/KnockOutEZ/wigolo": "984e561ba338ddbb"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -118212,6 +118282,8 @@
     "74fff5bfbc2111945e6c2aa364b0917d": "bcbab7fd0027925d",
     "4cdf63e196d352b425991b42a4f8e09f": "0cd4509046611488",
     "8b2f330e81353e5f54ec58978b95d1d3": "35379e055f6483cf",
-    "2f16b6d9f31ca907c7532af02462967d": "c4360013aead571d"
+    "2f16b6d9f31ca907c7532af02462967d": "c4360013aead571d",
+    "148f9187e43434bc1ecde7aaa1c03716": "471dbe8a9baf9f08",
+    "a2c4f3369bea2092c167a785b38bc0f3": "984e561ba338ddbb"
   }
 }
