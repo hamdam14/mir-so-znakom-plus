@@ -4776,6 +4776,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "6e295e2dd1fd4ec9",
+      "idempotency_key": "5ad77badf00182eebd8d85a6",
+      "media_id": "17960644419310457",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhpl8VImxIr",
+      "rubric": "ai_news",
+      "title": "Open-source проект KnockOutEZ/wigolo: The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0",
+      "text": "🤖 Новости ИИ\n\nВышел проект wigolo — локальный поисковый инструмент для ИИ-агентов, работающий через протокол MCP без облачных серверов и API-ключей. Утилита собирает данные, ищет и парсит веб-страницы прямо на устройстве.\n\nСейчас проект доступен в режиме публичной бета-версии на GitHub бесплатно.\n\nИсточник: https://github.com/KnockOutEZ/wigolo",
+      "source_url": "https://github.com/KnockOutEZ/wigolo",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2027-01-01T10:31:16+00:00",
+      "published_local_hour": 13,
+      "format_name": "release_brief",
+      "content_hash": "a2c4f3369bea2092c167a785b38bc0f3",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5845,6 +5865,12 @@
       "media_id": "18141397759740240",
       "published_at": "2027-01-01T09:41:55+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "5ad77badf00182eebd8d85a6": {
+      "media_id": "17960644419310457",
+      "published_at": "2027-01-01T10:31:16+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
