@@ -115335,6 +115335,47 @@
       "published_at": "2027-01-01T23:27:57+00:00",
       "fetched_at": "2027-01-01T23:31:24+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "6479c045e34b74a7": {
+      "id": "6479c045e34b74a7",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект chthollyphile/folia-major: 专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming",
+      "canonical_url": "https://github.com/chthollyphile/folia-major",
+      "content_hash": "f5c0845e0d678451d263f19f1bd86045",
+      "simhash": 13081536339323012428,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "chtholl",
+        "folia",
+        "major",
+        "navidro",
+        "multi",
+        "platfor",
+        "music",
+        "player",
+        "local",
+        "files",
+        "online",
+        "streami",
+        "репозит",
+        "github",
+        "15197",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "agpl",
+        "описани",
+        "service",
+        "featuri",
+        "stunnin"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T23:43:45+00:00",
+      "fetched_at": "2027-01-01T23:46:05+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -118403,7 +118444,8 @@
     "https://habr.com/ru/articles/1127502": "52d38e6887f6f97b",
     "https://news.un.org/feed/view/en/story/2027/01/1169095": "3b6bc774ecac0e84",
     "https://bbc.co.uk/news/articles/c5x220xz21k4o?at_campaign=rss&at_medium=RSS": "2a204acf175d1be7",
-    "https://github.com/guy-hartstein/company-research-agent": "1211bf9790f58990"
+    "https://github.com/guy-hartstein/company-research-agent": "1211bf9790f58990",
+    "https://github.com/chthollyphile/folia-major": "6479c045e34b74a7"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121472,6 +121514,7 @@
     "7200fabe058f28e8ae7173832d24f44c": "52d38e6887f6f97b",
     "a1316bc00fab168d579da4516c1d57d1": "3b6bc774ecac0e84",
     "e38bd7158c0a3329a66c1467b5384684": "2a204acf175d1be7",
-    "aba48c5fab704944e59f74d1b8ac9639": "1211bf9790f58990"
+    "aba48c5fab704944e59f74d1b8ac9639": "1211bf9790f58990",
+    "f5c0845e0d678451d263f19f1bd86045": "6479c045e34b74a7"
   }
 }
