@@ -115185,6 +115185,45 @@
       "published_at": "2027-01-01T21:30:18+00:00",
       "fetched_at": "2027-01-01T21:46:01+00:00",
       "status": "rejected:Рекламный пресс-релиз компании о корпоративных достижениях и продажах, не представляющий широкого интереса для массовой аудитории"
+    },
+    "52d38e6887f6f97b": {
+      "id": "52d38e6887f6f97b",
+      "source_id": "habr_ai",
+      "title": "Новости и курьёзы ИИ, поиска и маркетинга, 1 января 2027",
+      "canonical_url": "https://habr.com/ru/articles/1127502",
+      "content_hash": "7200fabe058f28e8ae7173832d24f44c",
+      "simhash": 9205465747842844498,
+      "tokens": [
+        "новости",
+        "курьёзы",
+        "поиска",
+        "маркети",
+        "января",
+        "2027",
+        "убрать",
+        "сайта",
+        "100",
+        "тысяч",
+        "страниц",
+        "grok",
+        "цены",
+        "gemini",
+        "продажи",
+        "через",
+        "алису",
+        "реклама",
+        "max",
+        "geo",
+        "инструм",
+        "ценами",
+        "выпуск",
+        "читать",
+        "далее"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T21:40:05+00:00",
+      "fetched_at": "2027-01-01T22:01:05+00:00",
+      "status": "rejected:Дайджест с рекламой и солянкой тем, не подходит по формату под конкретное позитивное событие."
     }
   },
   "url_index": {
@@ -118249,7 +118288,8 @@
     "https://medicalxpress.com/news/2027-01-law-free-generation-uk.html": "890f21ed7d666f57",
     "https://github.com/magicapple123/ResumeForge": "59bad12431e76b16",
     "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "23c1b8286152eb71",
-    "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage": "c4f2ed48d86f683d"
+    "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage": "c4f2ed48d86f683d",
+    "https://habr.com/ru/articles/1127502": "52d38e6887f6f97b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121314,6 +121354,7 @@
     "aa925cff7c4437cef3596ec1b7bae88a": "890f21ed7d666f57",
     "99498a0a69f3ebbf19dfca8438aee1f9": "59bad12431e76b16",
     "818f0511724430dbef27bdea068c0236": "23c1b8286152eb71",
-    "9f3a73b5c0b1c8144c13e05c53a8123a": "c4f2ed48d86f683d"
+    "9f3a73b5c0b1c8144c13e05c53a8123a": "c4f2ed48d86f683d",
+    "7200fabe058f28e8ae7173832d24f44c": "52d38e6887f6f97b"
   }
 }

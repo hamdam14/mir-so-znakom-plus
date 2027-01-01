@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_cache_hits": 274,
+    "2027-01-01": {
+      "llm_requests": 141,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 26328,
       "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "threads_read_calls": 193,
-      "llm_input_tokens": 242923
+      "llm_input_tokens": 153656,
+      "threads_publish_calls": 38,
+      "threads_read_calls": 205
     },
     "2026-12-23": {
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
       "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100
     },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063
-    },
-    "2027-01-01": {
-      "llm_cache_hits": 0,
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
       "quota_pauses": 0,
-      "llm_output_tokens": 26206,
-      "threads_publish_calls": 38,
-      "llm_requests": 140,
-      "threads_read_calls": 205,
-      "llm_input_tokens": 152970
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-31": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_output_tokens": 35300,
-      "threads_publish_calls": 40,
-      "llm_requests": 164,
-      "threads_read_calls": 196,
-      "llm_input_tokens": 186409
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85
     },
     "2026-12-27": {
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
       "llm_requests": 164,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287
     },
-    "2026-12-30": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 107,
-      "llm_output_tokens": 53514,
-      "threads_publish_calls": 40,
+    "2026-12-29": {
       "llm_requests": 180,
-      "threads_read_calls": 205,
-      "llm_input_tokens": 241374
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 50886,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193
+    },
+    "2026-12-31": {
+      "llm_requests": 164,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 35300,
+      "quota_pauses": 0,
+      "llm_input_tokens": 186409,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 196
     },
     "2026-12-28": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
       "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 53514,
+      "quota_pauses": 107,
+      "llm_input_tokens": 241374,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 205
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177
     }
   },
   "llm_cache": {
@@ -7985,6 +7985,10 @@
     "6383747fcc50fd122c1e1476ab7e7056": {
       "value": "[\n  {\n    \"id\": \"c4f2ed48d86f683d\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Рекламный пресс-релиз компании о корпоративных достижениях и продажах, не представляющий широкого интереса для массовой аудитории\"\n  }\n]",
       "cached_at": "2027-01-01T21:46:04+00:00"
+    },
+    "b260c60e7e00c66c63cc2ae5805f4ffb": {
+      "value": "[\n  {\n    \"id\": \"52d38e6887f6f97b\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Дайджест с рекламой и солянкой тем, не подходит по формату под конкретное позитивное событие.\"\n  }\n]",
+      "cached_at": "2027-01-01T22:01:08+00:00"
     }
   },
   "gh_runs": {
@@ -7993,8 +7997,8 @@
       "estimated_minutes": 1004
     },
     "2027-01": {
-      "runs": 89,
-      "estimated_minutes": 89
+      "runs": 90,
+      "estimated_minutes": 90
     }
   }
 }
