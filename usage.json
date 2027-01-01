@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164
-    },
-    "2026-12-31": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 35300,
-      "quota_pauses": 0,
-      "threads_read_calls": 196,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 186409,
-      "llm_requests": 164
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151
-    },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259
-    },
-    "2027-01-01": {
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 9252,
-      "quota_pauses": 0,
-      "threads_read_calls": 155,
-      "threads_publish_calls": 16,
-      "llm_input_tokens": 57125,
-      "llm_requests": 55
-    },
     "2026-12-30": {
-      "llm_cache_hits": 0,
+      "llm_input_tokens": 241374,
+      "llm_requests": 180,
       "llm_output_tokens": 53514,
       "quota_pauses": 107,
       "threads_read_calls": 205,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 241374,
-      "llm_requests": 180
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81
-    },
-    "2026-12-28": {
       "llm_cache_hits": 0,
-      "llm_output_tokens": 51924,
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180
+      "threads_publish_calls": 40
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32
     },
     "2026-12-29": {
-      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
       "llm_output_tokens": 50886,
       "quota_pauses": 147,
       "threads_read_calls": 193,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
-      "llm_requests": 180
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40
+    },
+    "2026-12-31": {
+      "llm_input_tokens": 186409,
+      "llm_requests": 164,
+      "llm_output_tokens": 35300,
+      "quota_pauses": 0,
+      "threads_read_calls": 196,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "threads_read_calls": 287,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42
     },
     "2026-12-24": {
-      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
       "llm_output_tokens": 52380,
       "quota_pauses": 129,
       "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44
+    },
+    "2027-01-01": {
+      "llm_input_tokens": 57930,
+      "llm_requests": 56,
+      "llm_output_tokens": 9481,
+      "quota_pauses": 0,
+      "threads_read_calls": 155,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 16
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26
     }
   },
   "llm_cache": {
@@ -7645,16 +7645,20 @@
     "96bd06b95c2998e542d384ba1a27d2d3": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел проект wigolo — локальный поисковый инструмент для ИИ-агентов, работающий через протокол MCP без облачных серверов и API-ключей. Утилита собирает данные, ищет и парсит веб-страницы прямо на устройстве.\\n\\nСейчас проект доступен в режиме публичной бета-версии на GitHub бесплатно.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-01T09:41:46+00:00"
+    },
+    "13f5695c39c2a1a56d6a7de9b9d9e81f": {
+      "value": "[\n  {\n    \"id\": \"693216f055d1a23f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированная статья для разработчиков на Flutter, малоинтересна широкой аудитории.\"\n  },\n  {\n    \"id\": \"6a72edb8cb303ac2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Философское обсуждение на форуме, не содержащее практической новости или научного достижения.\"\n  }\n]",
+      "cached_at": "2027-01-01T10:01:08+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 41,
+      "estimated_minutes": 41
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 40,
-      "estimated_minutes": 40
     }
   }
 }

@@ -112307,6 +112307,77 @@
       "published_at": "2027-01-01T09:41:30+00:00",
       "fetched_at": "2027-01-01T09:41:37+00:00",
       "status": "queued"
+    },
+    "693216f055d1a23f": {
+      "id": "693216f055d1a23f",
+      "source_id": "habr_ai",
+      "title": "Модульная архитектура, за которой следит агент",
+      "canonical_url": "https://habr.com/ru/articles/1127378",
+      "content_hash": "bdf6c79ef325659faddd78bf36bd913c",
+      "simhash": 15043202535613738907,
+      "tokens": [
+        "модульн",
+        "архитек",
+        "которой",
+        "следит",
+        "агент",
+        "традици",
+        "остаётс",
+        "одной",
+        "самых",
+        "сложных",
+        "сторон",
+        "разрабо",
+        "отсюда",
+        "такое",
+        "количес",
+        "паттерн",
+        "подходо",
+        "ней",
+        "flutter",
+        "которым",
+        "работаю",
+        "больше",
+        "всего",
+        "здесь",
+        "исключе",
+        "тому",
+        "фреймво",
+        "довольн",
+        "молодой",
+        "хороших",
+        "материа",
+        "орган"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T09:49:16+00:00",
+      "fetched_at": "2027-01-01T10:01:06+00:00",
+      "status": "rejected:Узкоспециализированная статья для разработчиков на Flutter, малоинтересна широкой аудитории."
+    },
+    "6a72edb8cb303ac2": {
+      "id": "6a72edb8cb303ac2",
+      "source_id": "hacker_news_api",
+      "title": "Bliss lies on the other side of boredom",
+      "canonical_url": "https://henrikkarlsson.xyz/p/boredom",
+      "content_hash": "50202d68a4d4c3ffc0e7cf5535c0850c",
+      "simhash": 2176361241286054922,
+      "tokens": [
+        "bliss",
+        "lies",
+        "other",
+        "side",
+        "boredom",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T18:36:08+00:00",
+      "fetched_at": "2027-01-01T10:01:05+00:00",
+      "status": "rejected:Философское обсуждение на форуме, не содержащее практической новости или научного достижения."
     }
   },
   "url_index": {
@@ -115295,7 +115366,9 @@
     "https://github.com/openai/codex/issues/71902": "35379e055f6483cf",
     "https://youtube.com/watch?v=QdqXwaX1sqg": "c4360013aead571d",
     "https://producthunt.com/products/starvessel": "471dbe8a9baf9f08",
-    "https://github.com/KnockOutEZ/wigolo": "984e561ba338ddbb"
+    "https://github.com/KnockOutEZ/wigolo": "984e561ba338ddbb",
+    "https://habr.com/ru/articles/1127378": "693216f055d1a23f",
+    "https://henrikkarlsson.xyz/p/boredom": "6a72edb8cb303ac2"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -118284,6 +118357,8 @@
     "8b2f330e81353e5f54ec58978b95d1d3": "35379e055f6483cf",
     "2f16b6d9f31ca907c7532af02462967d": "c4360013aead571d",
     "148f9187e43434bc1ecde7aaa1c03716": "471dbe8a9baf9f08",
-    "a2c4f3369bea2092c167a785b38bc0f3": "984e561ba338ddbb"
+    "a2c4f3369bea2092c167a785b38bc0f3": "984e561ba338ddbb",
+    "bdf6c79ef325659faddd78bf36bd913c": "693216f055d1a23f",
+    "50202d68a4d4c3ffc0e7cf5535c0850c": "6a72edb8cb303ac2"
   }
 }
