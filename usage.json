@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2027-01-01": {
-      "quota_pauses": 0,
-      "llm_requests": 76,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 22,
-      "threads_read_calls": 167,
-      "llm_input_tokens": 81310,
-      "llm_output_tokens": 12934
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-29": {
-      "quota_pauses": 147,
-      "llm_requests": 180,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 193,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886
-    },
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924
-    },
-    "2026-12-30": {
-      "quota_pauses": 107,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 205,
-      "llm_input_tokens": 241374,
-      "llm_output_tokens": 53514
-    },
-    "2026-12-23": {
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-27": {
-      "quota_pauses": 0,
+    "2026-12-31": {
       "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989
+      "llm_input_tokens": 186409,
+      "llm_output_tokens": 35300,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 196,
+      "quota_pauses": 0
     },
     "2026-12-25": {
-      "quota_pauses": 56,
       "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
       "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-31": {
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 196,
-      "llm_input_tokens": 186409,
-      "llm_output_tokens": 35300
-    },
-    "2026-12-24": {
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "quota_pauses": 56
     },
     "2026-12-26": {
-      "quota_pauses": 27,
       "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
       "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "quota_pauses": 27
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206,
+      "quota_pauses": 74
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 205,
+      "quota_pauses": 107
+    },
+    "2027-01-01": {
+      "llm_requests": 76,
+      "llm_input_tokens": 81310,
+      "llm_output_tokens": 12934,
+      "threads_publish_calls": 24,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 170,
+      "quota_pauses": 0
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "quota_pauses": 466
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "quota_pauses": 0
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193,
+      "quota_pauses": 147
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "quota_pauses": 129
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "quota_pauses": 33
     }
   },
   "llm_cache": {
@@ -7732,13 +7732,13 @@
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 51,
-      "estimated_minutes": 51
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 52,
+      "estimated_minutes": 52
     }
   }
 }
