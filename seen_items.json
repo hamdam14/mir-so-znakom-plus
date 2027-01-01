@@ -111070,6 +111070,54 @@
       "published_at": "2027-01-01T04:03:00+00:00",
       "fetched_at": "2027-01-01T04:16:04+00:00",
       "status": "rejected:Это потребительский обзор гаджета (рекламный или субъективный отзыв), а не прорывное технологическое событие."
+    },
+    "c26bf4bd92f85c1d": {
+      "id": "c26bf4bd92f85c1d",
+      "source_id": "hacker_news_api",
+      "title": "Open Problems in History",
+      "canonical_url": "https://historyproblems.com/about",
+      "content_hash": "6ee237e551c3e34c88270e3d2479a571",
+      "simhash": 896705942073702168,
+      "tokens": [
+        "open",
+        "problem",
+        "history",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T22:28:34+00:00",
+      "fetched_at": "2027-01-01T05:01:06+00:00",
+      "status": "rejected:Это обсуждение исторических вопросов, а не конкретная новость или прорыв."
+    },
+    "21dbde7e9299c10b": {
+      "id": "21dbde7e9299c10b",
+      "source_id": "hacker_news_api",
+      "title": "Home Assistant, beyond the light switch",
+      "canonical_url": "https://dr-knz.net/ha",
+      "content_hash": "5203786194d5c1254cdbd7862085f518",
+      "simhash": 9954772278925383328,
+      "tokens": [
+        "home",
+        "assista",
+        "beyond",
+        "light",
+        "switch",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "145",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T14:51:14+00:00",
+      "fetched_at": "2027-01-01T05:01:06+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -114022,7 +114070,9 @@
     "https://nasa.gov/news-release/nasa": "792cb675a99da80f",
     "https://github.com/codedogQBY/ReadAny": "d5b696c82ec3b006",
     "https://github.com/OWASP/wrongsecrets": "3903033ce1862930",
-    "https://newatlas.com/consumer-tech/xteink-x3-x4pro-review-ereader": "5b87d30fd9f13811"
+    "https://newatlas.com/consumer-tech/xteink-x3-x4pro-review-ereader": "5b87d30fd9f13811",
+    "https://historyproblems.com/about": "c26bf4bd92f85c1d",
+    "https://dr-knz.net/ha": "21dbde7e9299c10b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116975,6 +117025,8 @@
     "5776a4daed79ee00b32b9d72200661cf": "792cb675a99da80f",
     "4b1d03808c08ddc9e770c86332fb957d": "d5b696c82ec3b006",
     "0dc6c34c40ce8a00d152a4bc2f7eed7a": "3903033ce1862930",
-    "d345ed386beec0275883d630f81b5830": "5b87d30fd9f13811"
+    "d345ed386beec0275883d630f81b5830": "5b87d30fd9f13811",
+    "6ee237e551c3e34c88270e3d2479a571": "c26bf4bd92f85c1d",
+    "5203786194d5c1254cdbd7862085f518": "21dbde7e9299c10b"
   }
 }
