@@ -503,30 +503,34 @@ class PostGenerator:
         fmt = formats[0]
         return fmt, FORMAT_DESCRIPTIONS.get(fmt, fmt)
 
+    def _voice_block(self) -> str:
+        """Общий голос канала: добавляется и автору, и шеф-редактору."""
+        prompt_file = self.config.style.get("voice_prompt_file", "config/prompts/voice.txt")
+        try:
+            return "\n\n" + self.config.read_prompt(prompt_file).strip()
+        except OSError as exc:
+            logger.warning("Не прочитан голос канала %s: %s", prompt_file, exc)
+            return ""
+
+    def _question_hint(self) -> str:
+        """Для части постов просим вопрос по самой новости вместо готовой фразы."""
+        ask_p = float(self.config.style.get("discussion_question_probability", 0.0))
+        if ask_p > 0 and random.random() < ask_p:
+            return (
+                "\n\nЗаверши пост одним коротким вопросом про конкретную деталь этой новости. "
+                "Если естественного вопроса нет, не задавай никакого."
+            )
+        return "\n\nВопрос читателю в этом посте не задавай."
+
     def _maybe_add_engagement_hooks(self, body: str, rubric: str) -> Tuple[str, bool, bool]:
-        """Редко добавляет естественный вопрос или мягкий призыв подписаться без кликбейта."""
+        """Отмечает вопрос, написанный моделью, и редко добавляет мягкий призыв подписаться."""
         text = (body or "").strip()
         has_q = "?" in text
         has_cta = "@m1r_news" in text.lower() and "подпис" in text.lower()
         if not text:
             return text, has_q, has_cta
         max_body = min(420, int(self.config.style.get("max_post_length", 485)) - 40)
-        ask_p = float(self.config.style.get("discussion_question_probability", 0.0))
         cta_p = float(self.config.style.get("soft_subscribe_cta_probability", 0.0))
-        questions = {
-            "viral_news": "Вы бы это переслали другу?",
-            "ai_tools": "Какой задачей вы бы это проверили в первую очередь?",
-            "ai_news": "Что из этого реально пригодилось бы вам на этой неделе?",
-            "business_news": "Какой ход бренда вас сильнее всего удивил?",
-            "entertainment": "Вы уже видели это или только сейчас узнали?",
-            "good_news": "Какая деталь в этой истории кажется вам самой важной?",
-            "business_idea": "Для кого эта идея сработала бы быстрее всего?",
-        }
-        if ask_p > 0 and random.random() < ask_p and "?" not in text:
-            candidate = f"{text}\n\n{questions.get(rubric, 'Что думаете об этом?')}"
-            if threads_char_count(candidate) <= max_body:
-                text = candidate
-                has_q = True
         cta = str(self.config.style.get("soft_subscribe_cta") or "").strip()
         if cta and cta_p > 0 and random.random() < cta_p and "@m1r_news" not in text.lower():
             candidate = f"{text}\n\n{cta}"
@@ -577,7 +581,7 @@ class PostGenerator:
         except Exception:
             return True, draft_text, 8.5, None, None, ""
 
-        system_prompt = prompt_template.format(max_chars=max_chars)
+        system_prompt = prompt_template.format(max_chars=max_chars) + self._voice_block()
         user_prompt = (
             f"Рубрика: {rubric}\n\n"
             f"{wrap_untrusted_block('untrusted_source_data', raw_source)}\n\n"
@@ -678,7 +682,7 @@ class PostGenerator:
                 format_hint=format_hint,
                 format_name=format_name,
                 max_chars=max_chars,
-            )
+            ) + self._voice_block() + self._question_hint()
             caution_block = (
                 f"\nПометка фактчекера: {assessment.caution_note}"
                 if assessment.caution_note
@@ -877,7 +881,7 @@ class PostGenerator:
         event_date: Optional[str] = normalize_event_date(trend_item.published_at) if trend_item else None
         if self.gemini is not None and self.gemini.is_configured:
             prompt_template = self.config.read_prompt(rubric_cfg["prompt_file"])
-            system_prompt = prompt_template.format(max_chars=max_chars)
+            system_prompt = prompt_template.format(max_chars=max_chars) + self._voice_block()
             past_block = "\n".join(f"- {t}" for t in past_titles[-40:]) if past_titles else "пока нет"
             if trend_item is not None:
                 raw_trend = (

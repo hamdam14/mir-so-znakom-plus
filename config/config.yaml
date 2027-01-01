@@ -172,6 +172,8 @@ style:
   # Независимая проверка главным редактором (орфография, достоверность, дата события, отсутствие штампов)
   enable_independent_editor_review: true
   editor_review_prompt_file: "config/prompts/editor_review.txt"
+  # Общий голос канала с примерами: получают и автор, и шеф-редактор
+  voice_prompt_file: "config/prompts/voice.txt"
   # Максимум 15% GitHub-проектов в рубрике ai_news (не более 1 в сутки при квоте 7)
   max_github_share_in_ai_news: 0.15
   # Разнообразие ленты: не более N постов с одного source_id за сутки
