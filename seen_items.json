@@ -110725,6 +110725,53 @@
       "published_at": "2027-01-01T01:37:52+00:00",
       "fetched_at": "2027-01-01T01:46:09+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "b9edcab164858c71": {
+      "id": "b9edcab164858c71",
+      "source_id": "mongabay",
+      "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+      "canonical_url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees",
+      "content_hash": "2e213c0ccfa1cbf0ab99902adc40c326",
+      "simhash": 12532889731715347167,
+      "tokens": [
+        "comoros",
+        "refores",
+        "takes",
+        "root",
+        "farmers",
+        "pick",
+        "trees",
+        "steep",
+        "slopes",
+        "above",
+        "ngandza",
+        "village",
+        "island",
+        "anjouan",
+        "heavy",
+        "rains",
+        "used",
+        "carry",
+        "away",
+        "ahmed",
+        "attouma",
+        "soil",
+        "tree",
+        "roots",
+        "hold",
+        "place",
+        "gained",
+        "land",
+        "because",
+        "erosion",
+        "been",
+        "carryin",
+        "told"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T01:56:32+00:00",
+      "fetched_at": "2027-01-01T02:16:06+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -113669,7 +113716,8 @@
     "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day": "9bac0d28f1da4427",
     "https://github.com/shiwenwen/hope-agent": "c2885161ee2f28c2",
     "https://simonwillison.net/2027/Jan/1/ben-collins": "9cf654b3f455447f",
-    "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority": "5713a135a7c3c598"
+    "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority": "5713a135a7c3c598",
+    "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees": "b9edcab164858c71"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116614,6 +116662,7 @@
     "1c0c2aed953dbd58ef50458bf2527873": "9bac0d28f1da4427",
     "473f3d33dd9ce7787a9f916e5e243f50": "c2885161ee2f28c2",
     "e36f69a20a5469a77e9f31a1072fbcfb": "9cf654b3f455447f",
-    "d3807b9280c822449face115f4120157": "5713a135a7c3c598"
+    "d3807b9280c822449face115f4120157": "5713a135a7c3c598",
+    "2e213c0ccfa1cbf0ab99902adc40c326": "b9edcab164858c71"
   }
 }

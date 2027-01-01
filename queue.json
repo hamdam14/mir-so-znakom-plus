@@ -8339,6 +8339,36 @@
       "event_date": "2026-12-31",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "f894c383e57daa45",
+      "idempotency_key": "552a93386171deb4c7a4b3c6",
+      "rubric": "good_news",
+      "text": "🌍 Хорошие новости\n\nНа Коморских островах местные фермеры остановили эрозию почв с помощью высадки деревьев. Жители сами выбирали подходящие породы для крутых склонов.\n\nКорни укрепили землю и вернули крестьянам участки, которые раньше смывали дожди.\n\nИсточник: https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees",
+      "source_url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+      "source_name": "Mongabay Conservation News",
+      "source_item_id": "b9edcab164858c71",
+      "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+      "quality_score": 88.3,
+      "significance_score": 70.1,
+      "interest_score": 77.8,
+      "format_name": "fact_story",
+      "created_at": "2027-01-01T02:16:15+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "2e213c0ccfa1cbf0ab99902adc40c326",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Экология",
+      "event_date": "2027-01-01",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
