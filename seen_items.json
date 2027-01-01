@@ -111306,6 +111306,50 @@
       "published_at": "2027-01-01T05:05:00+00:00",
       "fetched_at": "2027-01-01T06:01:12+00:00",
       "status": "rejected:Это ежедневная рубрика Astronomy Picture of the Day, а не отдельная прорывная или практическая новость."
+    },
+    "5d3cf329c9460d23": {
+      "id": "5d3cf329c9460d23",
+      "source_id": "mongabay",
+      "title": "From tulips to giant water lilies: four stories of threatened plants from 2026",
+      "canonical_url": "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026",
+      "content_hash": "b714f0c57d3791b9ebcb20af763f107a",
+      "simhash": 2029604042914421930,
+      "tokens": [
+        "tulips",
+        "giant",
+        "water",
+        "lilies",
+        "four",
+        "stories",
+        "threate",
+        "plants",
+        "2026",
+        "produce",
+        "oxygen",
+        "breathe",
+        "base",
+        "food",
+        "chains",
+        "many",
+        "also",
+        "disappe",
+        "rapidly",
+        "mongaba",
+        "reporte",
+        "several",
+        "such",
+        "imperil",
+        "globall",
+        "people",
+        "doing",
+        "help",
+        "tracing",
+        "ori"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T06:41:31+00:00",
+      "fetched_at": "2027-01-01T06:46:01+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -114265,7 +114309,8 @@
     "https://thelastshelf.org/": "dea5f094dc242d31",
     "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans": "ba20c2f684eda121",
     "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting": "5e8e49578581bcfd",
-    "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky": "7d5763bf3e2b7730"
+    "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky": "7d5763bf3e2b7730",
+    "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026": "5d3cf329c9460d23"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -117225,6 +117270,7 @@
     "95fbaa373fb2d7a685c237e8ae1d7c8d": "dea5f094dc242d31",
     "7669efe11278796adc127677d353195d": "ba20c2f684eda121",
     "9c1477812edf37cc2364943498516b62": "5e8e49578581bcfd",
-    "5407bce3f47d02c813bb4c4e6cbc8d30": "7d5763bf3e2b7730"
+    "5407bce3f47d02c813bb4c4e6cbc8d30": "7d5763bf3e2b7730",
+    "b714f0c57d3791b9ebcb20af763f107a": "5d3cf329c9460d23"
   }
 }
