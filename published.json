@@ -4836,6 +4836,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "16b660a325e064df",
+      "idempotency_key": "79579ccb1280ea7777c64fd5",
+      "media_id": "18156383782556983",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhp6ikioS-n",
+      "rubric": "innovations",
+      "title": "Strengthened concrete puts astoundingly common fibers to use",
+      "text": "🚀 Инновации\n\nИсследователи из Австралии нашли способ защитить бетон от трещин с помощью волокон из старой одежды и текстильного мусора.\n\nКоманда применила технологию на практике и построила в городе Джилонг общественную пешеходную дорожку длиной 50 метров.\n\nИсточник: https://newatlas.com/materials/old-carpet-fibers-stronger-concrete",
+      "source_url": "https://newatlas.com/materials/old-carpet-fibers-stronger-concrete/",
+      "source_name": "New Atlas",
+      "published_at": "2027-01-01T13:31:15+00:00",
+      "published_local_hour": 16,
+      "format_name": "future_shift",
+      "content_hash": "be429aaf257089f7950cda40367f4d3b",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5923,6 +5943,12 @@
       "media_id": "18135322520478221",
       "published_at": "2027-01-01T12:01:13+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "79579ccb1280ea7777c64fd5": {
+      "media_id": "18156383782556983",
+      "published_at": "2027-01-01T13:31:15+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
