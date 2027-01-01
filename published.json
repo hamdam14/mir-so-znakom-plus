@@ -4816,6 +4816,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "12a26a798068e849",
+      "idempotency_key": "276957c9d370626c752811e1",
+      "media_id": "18135322520478221",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhpwPdjIIgB",
+      "rubric": "good_news",
+      "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
+      "text": "🌍 Хорошие новости\n\nВ Грузии заработал Рионский заказник площадью 554 гектара. Новая охраняемая территория на западе страны взяла под защиту ключевые нерестилища критически уязвимых видов осетровых рыб.\n\nЗаповедник в бассейне реки Риони призван сохранить популяцию редких рыб, чьи места размножения ранее оставались уязвимыми для антропогенного воздействия.\n\nИсточник: https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river",
+      "source_url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+      "source_name": "Mongabay Conservation News",
+      "published_at": "2027-01-01T12:01:13+00:00",
+      "published_local_hour": 15,
+      "format_name": "contrast_progress",
+      "content_hash": "f18c4396047e9db18d25ca61dc6f8d57",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5896,6 +5916,12 @@
     "bd5f911222a326705687b581": {
       "media_id": "18006749859019147",
       "published_at": "2027-01-01T11:16:13+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "276957c9d370626c752811e1": {
+      "media_id": "18135322520478221",
+      "published_at": "2027-01-01T12:01:13+00:00",
       "rubric": "good_news",
       "dry_run": false
     }

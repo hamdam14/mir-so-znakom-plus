@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_requests": 180
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "llm_requests": 180
-    },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
       "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
       "quota_pauses": 466,
       "threads_publish_calls": 26,
-      "llm_requests": 259
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_requests": 180
-    },
-    "2026-12-30": {
-      "llm_input_tokens": 241374,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0,
-      "quota_pauses": 107,
-      "threads_publish_calls": 40,
-      "llm_requests": 180
+      "llm_requests": 259,
+      "llm_input_tokens": 305685
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
       "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "llm_requests": 151
+      "llm_requests": 151,
+      "llm_input_tokens": 201798
     },
-    "2026-12-31": {
-      "llm_input_tokens": 186409,
-      "threads_read_calls": 196,
-      "llm_output_tokens": 35300,
+    "2026-12-28": {
       "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "threads_publish_calls": 40,
-      "llm_requests": 164
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098
     },
     "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
       "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
       "quota_pauses": 27,
       "threads_publish_calls": 32,
-      "llm_requests": 168
-    },
-    "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "threads_publish_calls": 40,
-      "llm_requests": 180
+      "llm_requests": 168,
+      "llm_input_tokens": 196063
     },
     "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
       "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
       "quota_pauses": 0,
       "threads_publish_calls": 42,
-      "llm_requests": 164
+      "llm_requests": 164,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-30": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
+      "quota_pauses": 107,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "llm_input_tokens": 241374
+    },
+    "2026-12-31": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 35300,
+      "threads_read_calls": 196,
+      "quota_pauses": 0,
+      "threads_publish_calls": 40,
+      "llm_requests": 164,
+      "llm_input_tokens": 186409
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
       "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
       "quota_pauses": 0,
       "threads_publish_calls": 28,
-      "llm_requests": 81
+      "llm_requests": 81,
+      "llm_input_tokens": 118275
     },
     "2027-01-01": {
-      "llm_input_tokens": 73805,
-      "threads_read_calls": 163,
-      "llm_output_tokens": 11908,
       "llm_cache_hits": 0,
+      "llm_output_tokens": 12145,
+      "threads_read_calls": 166,
       "quota_pauses": 0,
-      "threads_publish_calls": 20,
-      "llm_requests": 70
+      "threads_publish_calls": 22,
+      "llm_requests": 71,
+      "llm_input_tokens": 74712
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "llm_input_tokens": 242923
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310
     }
   },
   "llm_cache": {
@@ -7705,16 +7705,20 @@
     "536665c67afe5654319dcbd880bbf5f8": {
       "value": "{\"text\": \"Ученые выяснили, что кальмары создали сложную нервную систему совсем не так, как позвоночные. Природа пошла по альтернативному эволюционному пути, развивая интеллект у головоногих моллюсков.\\n\\nИсследование генома показало уникальные механизмы редактирования РНК, которые отсутствуют у человека и других млекопитающих. Это открывает новые модели для понимания биохимии мозга.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Тема относится к фундаментальной биологии, а не к инженерным инновациям или технологическим стартапам.\"}",
       "cached_at": "2027-01-01T11:46:19+00:00"
+    },
+    "a06712f995b9cfa9707455fe2d2ace10": {
+      "value": "[\n  {\n    \"id\": \"a90bfe2b3b7a79a2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это личный опыт и хобби-проект одного автора, а не масштабное технологическое событие для широкой аудитории.\"\n  },\n  {\n    \"id\": \"54c43ae2a0a2f643\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 25,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Чисто технический релиз репозитория для разработчиков, малоинтересный широкой аудитории медиа.\"\n  }\n]",
+      "cached_at": "2027-01-01T12:01:05+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 49,
+      "estimated_minutes": 49
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 48,
-      "estimated_minutes": 48
     }
   }
 }
