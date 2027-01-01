@@ -110987,6 +110987,45 @@
       "published_at": "2027-01-01T03:26:39+00:00",
       "fetched_at": "2027-01-01T03:31:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "3903033ce1862930": {
+      "id": "3903033ce1862930",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект OWASP/wrongsecrets: Vulnerable app with examples showing how to not use secrets",
+      "canonical_url": "https://github.com/OWASP/wrongsecrets",
+      "content_hash": "0dc6c34c40ce8a00d152a4bc2f7eed7a",
+      "simhash": 9089864897066660812,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "owasp",
+        "wrongse",
+        "vulnera",
+        "app",
+        "example",
+        "showing",
+        "use",
+        "secrets",
+        "репозит",
+        "github",
+        "1490",
+        "звёзд",
+        "язык",
+        "html",
+        "лицензи",
+        "agpl",
+        "описани",
+        "темы",
+        "agents",
+        "appsec",
+        "aws",
+        "azure"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T04:00:59+00:00",
+      "fetched_at": "2027-01-01T04:01:04+00:00",
+      "status": "rejected:Техническая документация и учебное приложение по уязвимостям, не является потребительской новостью или прорывом для широкой аудитории."
     }
   },
   "url_index": {
@@ -113937,7 +113976,8 @@
     "https://bbc.co.uk/news/articles/cw622g1xkmn2o?at_campaign=rss&at_medium=RSS": "bfa5c9d81885aa3d",
     "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos": "7475bba17a71f0a8",
     "https://nasa.gov/news-release/nasa": "792cb675a99da80f",
-    "https://github.com/codedogQBY/ReadAny": "d5b696c82ec3b006"
+    "https://github.com/codedogQBY/ReadAny": "d5b696c82ec3b006",
+    "https://github.com/OWASP/wrongsecrets": "3903033ce1862930"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116888,6 +116928,7 @@
     "8eabbb2b0e1809ff2cdc42dee73113d1": "bfa5c9d81885aa3d",
     "5e3565c9ab1c6d349a04d1e798e35b2c": "7475bba17a71f0a8",
     "5776a4daed79ee00b32b9d72200661cf": "792cb675a99da80f",
-    "4b1d03808c08ddc9e770c86332fb957d": "d5b696c82ec3b006"
+    "4b1d03808c08ddc9e770c86332fb957d": "d5b696c82ec3b006",
+    "0dc6c34c40ce8a00d152a4bc2f7eed7a": "3903033ce1862930"
   }
 }

@@ -1,13 +1,6 @@
 {
   "errors": [
     {
-      "timestamp": "2026-12-27T19:31:12+00:00",
-      "component": "collector",
-      "severity": "warning",
-      "message": "Источник robot_report (The Robot Report) недоступен 104 раз(а) подряд: HTTP 403",
-      "details": {}
-    },
-    {
       "timestamp": "2026-12-27T19:31:14+00:00",
       "component": "collector",
       "severity": "warning",
@@ -2098,6 +2091,13 @@
       "component": "threads_api",
       "severity": "error",
       "message": "Ошибка публикации 21b0367273c24451: Контейнер 18104443634139099 завершился со статусом ERROR: ERROR",
+      "details": {}
+    },
+    {
+      "timestamp": "2027-01-01T04:01:10+00:00",
+      "component": "threads_api",
+      "severity": "warning",
+      "message": "Достигнут лимит публикаций Threads за 24 часа (20/20)",
       "details": {}
     }
   ]
