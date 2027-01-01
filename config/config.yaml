@@ -231,7 +231,7 @@ llm:
     - "gemini-3.1-flash-lite"
     - "gemini-3.8-flash"
   temperature: 0.55
-  max_output_tokens: 1200
+  max_output_tokens: 2000
   request_timeout_seconds: 30
   max_retries: 3
   min_seconds_between_calls: 2.0
@@ -259,6 +259,8 @@ media:
   # Fallback: поиск PD/CC на Wikimedia Commons по теме новости (с проверкой лицензии файла)
   wikimedia_commons_search: true
   wikimedia_commons_search_limit: 5
+  # Видео для космических тем из открытой библиотеки NASA (mp4, без ключа)
+  nasa_video_search: true
   # Бесплатный публичный HTTPS-хостинг сгенерированных карточек через отдельную ветку `media` в public-репозитории
   public_media_repo: "hamdam14/mir-so-znakom-plus"
   public_media_branch: "media"

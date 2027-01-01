@@ -10,7 +10,7 @@ from typing import Optional, Tuple
 import requests
 
 from mir_media.models import NewsItem
-from mir_media.security import is_safe_http_url
+from mir_media.security import is_safe_http_url, is_x_url
 
 logger = logging.getLogger("mir_media.filtering.quality")
 
@@ -169,6 +169,8 @@ def verify_source_url_live(
     """Проверяет фактическую доступность ссылки первоисточника (не 404/410/5xx)."""
     if not is_safe_http_url(url):
         return False, "unsafe_url"
+    if is_x_url(url):
+        return True, "x_oembed_checked"
     own_session = session is None
     sess = session or requests.Session()
     headers = {"User-Agent": "Mozilla/5.0 (compatible; MirSoZnakomPlusBot/1.0)"}

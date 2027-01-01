@@ -1792,3 +1792,78 @@ sources:
   is_primary_source: true
   params: {}
   terms_notes: 'NASA IOTD — сильный кандидат на PD-визуалы после asset-level check.'
+- id: bsky_ap
+  name: AP News
+  type: bluesky
+  url: https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=apnews.com&limit=40&filter=posts_no_replies
+  rubric_hint: viral_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: bluesky
+  topics: [social]
+  reliability: 0.85
+  is_primary_source: false
+  params: {min_likes: 100}
+  terms_notes: 'Публичный Bluesky AppView без ключа. Берём заголовок и ссылку; факты — из статьи, медиа поста не копируем.'
+- id: bsky_npr
+  name: NPR
+  type: bluesky
+  url: https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=npr.org&limit=40&filter=posts_no_replies
+  rubric_hint: viral_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: bluesky
+  topics: [social]
+  reliability: 0.85
+  is_primary_source: false
+  params: {min_likes: 50}
+  terms_notes: 'Публичный Bluesky AppView без ключа. Берём заголовок и ссылку; факты — из статьи, медиа поста не копируем.'
+- id: bsky_polygon
+  name: Polygon
+  type: bluesky
+  url: https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=polygon.com&limit=40&filter=posts_no_replies
+  rubric_hint: entertainment
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: bluesky
+  topics: [social]
+  reliability: 0.85
+  is_primary_source: false
+  params: {min_likes: 10}
+  terms_notes: 'Публичный Bluesky AppView без ключа. Берём заголовок и ссылку; факты — из статьи, медиа поста не копируем.'
+- id: bsky_404media
+  name: 404 Media
+  type: bluesky
+  url: https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=404media.co&limit=40&filter=posts_no_replies
+  rubric_hint: ai_news
+  language: en
+  priority: 7
+  enabled: true
+  availability: active
+  fetch_method: bluesky
+  topics: [social]
+  reliability: 0.85
+  is_primary_source: false
+  params: {min_likes: 50}
+  terms_notes: 'Публичный Bluesky AppView без ключа. Берём заголовок и ссылку; факты — из статьи, медиа поста не копируем.'
+- id: x_links
+  name: X
+  type: x_links
+  url: https://publish.twitter.com/oembed
+  rubric_hint: viral_news
+  language: en
+  priority: 8
+  enabled: true
+  availability: active
+  fetch_method: x_links
+  topics: [social]
+  reliability: 0.5
+  is_primary_source: false
+  params: {links_file: config/x_posts.txt}
+  terms_notes: 'Только посты, ссылки на которые добавил владелец; официальный oEmbed. Страницы X не обходим. Нужен второй источник.'

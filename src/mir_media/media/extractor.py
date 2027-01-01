@@ -14,14 +14,16 @@ from __future__ import annotations
 import io
 import logging
 import re
+import time
+from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
-from urllib.parse import unquote, urljoin, urlparse
+from urllib.parse import quote, unquote, urljoin, urlparse
 
 import requests
 from PIL import Image
 
 from mir_media.models import MediaAsset, NewsItem
-from mir_media.security import is_safe_http_url
+from mir_media.security import is_safe_http_url, is_x_url
 
 logger = logging.getLogger("mir_media.media.extractor")
 
@@ -428,29 +430,16 @@ def _extract_page_media_urls(page_url: str, html: str) -> Tuple[List[str], List[
     return images, videos
 
 
+SPACE_RE = re.compile(r"(?i)\b(nasa|artemis|hubble|webb|curiosity|perseverance|orion|iss|mars|moon|lunar|марс\w*|лун\w*|космо\w*)\b")
+API_HEADERS = {"User-Agent": "MirSoZnakomPlusBot/2.0 (+https://github.com/hamdam14/mir-so-znakom-plus)"}
+
+
 def _commons_search_query(item: NewsItem) -> str:
-    """Короткий поисковый запрос по заголовку (латиница/цифры предпочтительнее для Commons)."""
-    raw = f"{item.title or ''} {item.source_name or ''}"
-    # Известные сущности — усиливаем точность поиска
-    boosts = []
-    low = raw.lower()
-    for token, boost in (
-        ("nasa", "NASA"),
-        ("artemis", "Artemis"),
-        ("spacex", "SpaceX Starship"),
-        ("starship", "Starship"),
-        ("esa", "ESA"),
-        ("hera", "Hera ESA asteroid"),
-        ("figure", "Figure robot"),
-        ("openai", "OpenAI"),
-        ("chatgpt", "ChatGPT"),
-        ("roman", "Nancy Grace Roman Space Telescope"),
-    ):
-        if token in low and boost not in boosts:
-            boosts.append(boost)
-    if boosts:
-        return " ".join(boosts[:3])
-    words = re.findall(r"[A-Za-z][A-Za-z0-9\-]{2,}", raw)
+    """Запрос составляет шеф-редактор (что должно быть в кадре). Без него ищем по заголовку."""
+    if "media_query" in item.extra:
+        words = re.findall(r"[A-Za-z0-9][A-Za-z0-9\-]*", str(item.extra.get("media_query") or ""))
+        return " ".join(words[:5])
+    words = re.findall(r"[A-Za-z][A-Za-z0-9\-]{2,}", item.title or "")
     return " ".join(words[:6])
 
 
@@ -460,47 +449,116 @@ def search_wikimedia_commons(
     timeout: int = 10,
     limit: int = 5,
 ) -> List[str]:
-    """Ищет файлы на Wikimedia Commons и возвращает URL оригиналов (upload.wikimedia.org)."""
+    """Ищет фото на Wikimedia Commons по релевантности, возвращает URL оригиналов."""
     q = (query or "").strip()
     if len(q) < 3:
         return []
     sess = session or requests.Session()
-    headers = {"User-Agent": "MirSoZnakomPlusBot/2.0 (+https://github.com/hamdam14/mir-so-znakom-plus)"}
+    params = {
+        "action": "query", "format": "json", "generator": "search",
+        "gsrsearch": f"filetype:bitmap {q}", "gsrlimit": limit, "gsrnamespace": 6,
+        "prop": "imageinfo", "iiprop": "url|mime|size|extmetadata",
+    }
+    data: Dict[str, Any] = {}
+    try:
+        for attempt in range(4):
+            resp = sess.get("https://commons.wikimedia.org/w/api.php", params=params, headers=API_HEADERS, timeout=timeout)
+            data = resp.json() if resp.status_code == 200 else {}
+            # «Search is currently too busy» приходит с HTTP 200 и не значит, что фото нет
+            if data and not data.get("error"):
+                break
+            if attempt < 3:
+                time.sleep(2.0 * (attempt + 1))
+        pages = sorted(((data.get("query") or {}).get("pages") or {}).values(), key=lambda p: p.get("index", 999))
+    except Exception as exc:
+        logger.warning("Поиск Commons не удался для %r: %s", q, exc)
+        return []
+    urls: List[str] = []
+    for page in pages:
+        info = (page.get("imageinfo") or [{}])[0]
+        url = str(info.get("url") or "").strip()
+        if str(info.get("mime") or "").lower() in ALLOWED_IMAGE_MIMES and is_safe_http_url(url) and url not in urls:
+            urls.append(url)
+    return urls
+
+
+def search_wikipedia_photo(query: str, session: Optional[requests.Session] = None, timeout: int = 10) -> List[str]:
+    """Главное фото статьи Википедии, если её название совпадает с запросом: точнее поиска по файлам."""
+    q = (query or "").strip()
+    if len(q) < 3:
+        return []
+    sess = session or requests.Session()
     try:
         resp = sess.get(
-            "https://commons.wikimedia.org/w/api.php",
-            params={
-                "action": "query",
-                "format": "json",
-                "generator": "search",
-                "gsrsearch": f"filetype:bitmap|drawing {q}",
-                "gsrlimit": limit,
-                "gsrnamespace": 6,
-                "prop": "imageinfo",
-                "iiprop": "url|mime|size|extmetadata",
-            },
-            headers=headers,
-            timeout=timeout,
+            "https://en.wikipedia.org/w/api.php",
+            params={"action": "query", "format": "json", "titles": q[:1].upper() + q[1:], "redirects": 1,
+                    "prop": "pageimages", "piprop": "original", "pilicense": "free"},
+            headers=API_HEADERS, timeout=timeout,
         )
-        if resp.status_code != 200:
-            return []
-        pages = ((resp.json().get("query") or {}).get("pages") or {})
-        urls: List[str] = []
-        for page in pages.values():
-            infos = page.get("imageinfo") or []
-            if not infos:
-                continue
-            info = infos[0]
-            mime = str(info.get("mime") or "").lower()
-            if mime not in ("image/jpeg", "image/png"):
-                continue
-            url = str(info.get("url") or "").strip()
-            if url and is_safe_http_url(url) and url not in urls:
-                urls.append(url)
-        return urls
+        pages = ((resp.json().get("query") or {}).get("pages") or {}) if resp.status_code == 200 else {}
+        urls = [str((page.get("original") or {}).get("source") or "") for page in pages.values()]
     except Exception as exc:
-        logger.debug("Commons search failed for %r: %s", q, exc)
+        logger.warning("Фото из Википедии не получено для %r: %s", q, exc)
         return []
+    # Логотипы и файлы вне Commons не берём
+    return [
+        u for u in urls
+        if "/wikipedia/commons/" in u and u.lower().split("?")[0].endswith((".jpg", ".jpeg", ".png")) and "logo" not in u.lower()
+    ]
+
+
+def _duration_seconds(raw: str) -> Optional[float]:
+    """Понимает «0:10:34» и «34.5 s» из метаданных NASA."""
+    text = str(raw or "").strip()
+    try:
+        if ":" in text:
+            total = 0.0
+            for part in text.split(":"):
+                total = total * 60 + float(part)
+            return total
+        return float(text.split()[0]) if text else None
+    except ValueError:
+        return None
+
+
+def search_nasa_video(
+    query: str,
+    session: Optional[requests.Session] = None,
+    timeout: int = 12,
+    max_duration: float = 300.0,
+) -> Optional[Tuple[str, float]]:
+    """Короткий mp4 из открытой библиотеки NASA за последний год: (url, длительность)."""
+    sess = session or requests.Session()
+    try:
+        resp = sess.get(
+            "https://images-api.nasa.gov/search",
+            params={"q": query, "media_type": "video", "page_size": 6,
+                    "year_start": str(datetime.now(timezone.utc).year - 1)},
+            headers=API_HEADERS, timeout=timeout,
+        )
+        rows = resp.json()["collection"]["items"] if resp.status_code == 200 else []
+        for row in rows:
+            info = row["data"][0]
+            title = str(info.get("title") or "").lower()
+            if not all(word in title for word in query.lower().split()):
+                continue
+            # Права проверяем у ролика, а не у домена: партнёрские кадры пропускаем
+            if re.search(r"(?i)courtesy|copyright|\u00a9|all rights reserved|used with permission|getty", str(info)):
+                continue
+            nasa_id = quote(str(info["nasa_id"]))
+            base = f"https://images-assets.nasa.gov/video/{nasa_id}"
+            meta = sess.get(f"{base}/metadata.json", headers=API_HEADERS, timeout=timeout)
+            if meta.status_code != 200:
+                continue
+            fields = meta.json()
+            duration = _duration_seconds(fields.get("QuickTime:Duration") or "")
+            owner = " ".join(str(v) for k, v in fields.items() if "opyright" in k or "Rights" in k)
+            if not duration or duration > max_duration or "\u00a9" in owner:
+                continue
+            return f"{base}/{nasa_id}~medium.mp4", duration
+    except Exception as exc:
+        logger.warning("Поиск видео NASA не удался для %r: %s", query, exc)
+    return None
 
 
 def extract_and_verify_media_for_item(
@@ -540,7 +598,7 @@ def extract_and_verify_media_for_item(
                 image_urls.append(u)
 
     page_html = ""
-    if media_config.get("inspect_source_page_metadata", True) and is_safe_http_url(item.url):
+    if media_config.get("inspect_source_page_metadata", True) and is_safe_http_url(item.url) and not is_x_url(item.url):
         try:
             r = sess.get(
                 item.url,
@@ -597,6 +655,25 @@ def extract_and_verify_media_for_item(
             break
         audit_log.append({"url": vurl, "kind": "video", "status": "rejected", "reason": "technical_validation_failed"})
 
+    nasa_query = _commons_search_query(item)
+    if (
+        video_asset is None
+        and media_config.get("nasa_video_search", True)
+        and nasa_query
+        and SPACE_RE.search(f"{item.title} {nasa_query}")
+    ):
+        found = search_nasa_video(nasa_query, session=sess, timeout=timeout, max_duration=max_vid_dur)
+        if found:
+            lic_name, lic_url = PUBLIC_DOMAIN_DOMAINS["nasa.gov"]
+            video_asset = validate_video_candidate(
+                found[0], license_name=lic_name, license_url=lic_url, source_credit="NASA", session=sess,
+                max_bytes=max_vid_bytes, max_duration_seconds=max_vid_dur, duration_hint=found[1], timeout=timeout,
+            )
+        audit_log.append({
+            "status": "nasa_video_search", "query": nasa_query,
+            "url": found[0] if found else "", "hits": "1" if video_asset else "0",
+        })
+
     # Приоритет 2: все подтверждённые фото (для одиночного кадра или карусели реальных снимков)
     for iurl in image_urls[:8]:
         ok_lic, lic_name, lic_url, credit, reason = verify_media_license(
@@ -624,7 +701,9 @@ def extract_and_verify_media_for_item(
     # Приоритет 3: Wikimedia Commons search по теме (только после проверки лицензии файла)
     if not video_asset and not image_assets and commons_enabled:
         query = _commons_search_query(item)
-        commons_urls = search_wikimedia_commons(query, session=sess, timeout=timeout, limit=commons_limit)
+        commons_urls = search_wikipedia_photo(query, session=sess, timeout=timeout)
+        if not commons_urls:
+            commons_urls = search_wikimedia_commons(query, session=sess, timeout=timeout, limit=commons_limit)
         audit_log.append({"status": "commons_search", "query": query, "hits": str(len(commons_urls))})
         for iurl in commons_urls:
             ok_lic, lic_name, lic_url, credit, reason = verify_media_license(
@@ -646,8 +725,8 @@ def extract_and_verify_media_for_item(
             if asset is not None:
                 audit_log.append({"url": iurl, "kind": "image", "status": "accepted", "license": lic_name, "via": "commons"})
                 image_assets.append(asset)
-                if len(image_assets) >= int(media_config.get("max_carousel_images", 5)):
-                    break
+                # Из поиска берём один самый подходящий кадр: пять похожих — это уже не про событие
+                break
             else:
                 audit_log.append({"url": iurl, "kind": "image", "status": "rejected", "reason": "technical_validation_failed"})
 

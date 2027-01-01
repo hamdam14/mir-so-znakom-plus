@@ -9,7 +9,7 @@ from typing import Optional
 
 import requests
 
-from mir_media.security import is_safe_http_url, strip_html
+from mir_media.security import is_safe_http_url, is_x_url, strip_html
 
 logger = logging.getLogger("mir_media.collectors.article")
 
@@ -57,7 +57,7 @@ def fetch_article_body(
     session: Optional[requests.Session] = None,
 ) -> str:
     """Возвращает текст статьи или пустую строку. Платный доступ и блокировки не обходим."""
-    if not is_safe_http_url(url):
+    if not is_safe_http_url(url) or is_x_url(url):
         return ""
     try:
         with (session or requests).get(

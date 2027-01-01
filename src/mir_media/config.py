@@ -175,7 +175,7 @@ def validate_config(raw: Dict[str, Any], sources: List[SourceConfig]) -> List[st
         if src.id in seen_ids:
             errors.append(f"Дублирующийся id источника: {src.id}")
         seen_ids.add(src.id)
-        if src.type not in ("rss", "hn_api", "github_api", "telegram_candidate"):
+        if src.type not in ("rss", "hn_api", "github_api", "bluesky", "x_links", "telegram_candidate"):
             errors.append(f"Неизвестный тип источника {src.id}: {src.type}")
         # Каталожные unavailable-кандидаты могут иметь placeholder URL
         if src.availability != "unavailable" and not is_safe_http_url(src.url):

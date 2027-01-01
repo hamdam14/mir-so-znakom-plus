@@ -73,6 +73,8 @@ def requires_corroboration(item: NewsItem, assessment: FilterAssessment) -> bool
         return False
     if assessment.evidence_level in ("early_research", "unverified"):
         return True
+    if item.extra.get("needs_corroboration"):
+        return True
     combined = f"{item.title} {item.summary[:400]}"
     return bool(SENSITIVE_CORROBORATION_RE.search(combined))
 
@@ -265,6 +267,8 @@ def score_item_heuristic(item: NewsItem) -> FilterAssessment:
         significance += 4.0
     if item.source_id == "github_trending_ai":
         significance -= 6.0
+    if int(item.extra.get("bluesky_likes", 0) or 0) >= 300:
+        significance += 6.0
 
     # Оценка интереса аудитории (строже к скучному, выше бонус первичным релизам)
     interest = 48.0 + min(10, max(1, item.source_priority)) * 2.2

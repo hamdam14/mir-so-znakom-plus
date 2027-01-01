@@ -477,6 +477,34 @@ def validate_generated_post(text: str, rubric: str, max_chars: int = 500) -> Tup
     return True, ""
 
 
+def _plain(text: str) -> str:
+    return " ".join(re.findall(r"[a-zа-яё0-9]+", (text or "").lower()))
+
+
+def _numbers(text: str) -> set:
+    """Числа от двух знаков: 6,3 и 6.3, 10 000 и 10,000 считаются одинаковыми."""
+    joined = re.sub(r"(?<=\d)[\s\u00a0,](?=\d{3}(?!\d))", "", text or "")
+    found = re.findall(r"\d+(?:[.,]\d+)?", joined)
+    return {n.replace(",", ".") for n in found if len(n) >= 2}
+
+
+def check_facts_against_source(text: str, evidence: object, source: str, rubric: str) -> Tuple[bool, str]:
+    """Цитаты редактора должны дословно быть в источнике, а числа поста — встречаться в нём."""
+    plain_source = _plain(source)
+    quotes = [
+        _plain(str(row.get("quote") or "")) for row in (evidence if isinstance(evidence, list) else [])
+        if isinstance(row, dict)
+    ]
+    for quote_text in quotes:
+        if not quote_text or quote_text not in plain_source:
+            return False, f"fact_not_in_source({quote_text[:60]})"
+    if rubric != "business_idea":
+        missing = _numbers(re.sub(r"https?://\S+", "", text)) - _numbers(source)
+        if missing:
+            return False, f"number_not_in_source({','.join(sorted(missing))})"
+    return True, ""
+
+
 class PostGenerator:
     """Генерирует русскоязычные публикации через Gemini API (с безопасным DRY_RUN превью без ключа)."""
 
@@ -492,6 +520,7 @@ class PostGenerator:
         self.media = MediaComposer(config)
         # Последняя причина отклонения (funnel dry-run); не влияет на production-логику
         self.last_reject_reason: str = ""
+        self.last_media_query: Optional[str] = None
 
     def _pick_format(self, rubric: str) -> Tuple[str, str]:
         rubric_cfg = self.config.rubrics.get(rubric, {})
@@ -503,6 +532,10 @@ class PostGenerator:
                 return fmt, FORMAT_DESCRIPTIONS.get(fmt, fmt)
         fmt = formats[0]
         return fmt, FORMAT_DESCRIPTIONS.get(fmt, fmt)
+
+    def _remember_media_query(self, item: Optional[NewsItem]) -> None:
+        if item is not None and self.last_media_query is not None:
+            item.extra["media_query"] = self.last_media_query
 
     def _article_block(self, item: NewsItem) -> str:
         """Полный текст статьи для автора и редактора; если страница недоступна — хватит анонса."""
@@ -614,6 +647,7 @@ class PostGenerator:
             return False, draft_text, 0.0, None, None, "invalid_editor_review_json"
 
         parsed_event_date = normalize_event_date(review.get("event_date"))
+        self.last_media_query = str(review.get("media_query") or "") if "media_query" in review else None
 
         if not bool(review.get("approved", False)):
             return False, draft_text, 0.0, None, parsed_event_date, str(review.get("reject_reason") or "editor_rejected")
@@ -639,6 +673,10 @@ class PostGenerator:
         if not valid:
             return False, final_text, 0.0, None, parsed_event_date, v_err
 
+        facts_ok, facts_err = check_facts_against_source(final_text, review.get("evidence"), raw_source, rubric)
+        if not facts_ok:
+            return False, final_text, 0.0, None, parsed_event_date, facts_err
+
         # Ровно один проход редактора: повторной генерации/переписывания нет.
         min_score = float(self.config.style.get("min_editorial_score", 8.5))
         ed_ok, ed_score, ed_err = evaluate_editorial_quality(
@@ -662,6 +700,7 @@ class PostGenerator:
     ) -> Optional[QueuedPost]:
         """Генерирует готовый к очереди пост по отобранной новости."""
         self.last_reject_reason = ""
+        self.last_media_query = None
         rubric = assessment.rubric
         rubric_cfg = self.config.rubrics.get(rubric)
         if not rubric_cfg or not rubric_cfg.get("enabled", True):
@@ -841,6 +880,7 @@ class PostGenerator:
             has_discussion_question=has_q,
             has_subscribe_cta=has_cta,
         )
+        self._remember_media_query(item)
         return self.media.attach_media(post, item)
 
     def generate_business_idea(
@@ -1035,4 +1075,5 @@ class PostGenerator:
             editorial_score=ed_score,
             editorial_notes=biz_notes,
         )
+        self._remember_media_query(trend_item)
         return self.media.attach_media(post, trend_item)

@@ -14,6 +14,7 @@ from typing import List, Optional
 from mir_media.config import AppConfig
 from mir_media.media.extractor import extract_and_verify_media_for_item
 from mir_media.models import MediaAsset, NewsItem, QueuedPost
+from mir_media.security import threads_char_count
 
 logger = logging.getLogger("mir_media.media.composer")
 
@@ -29,12 +30,41 @@ class MediaComposer:
         if not self.media_cfg.get("enabled", True):
             return post
         try:
-            return self._attach(post, item)
+            post = self._attach(post, item)
+            return self._add_credit(post)
         except Exception as exc:
             logger.warning("Медиа для поста %s пропущено (остаётся текст): %s", post.id, exc)
             post.media_kind = "text"
             post.media_items = []
             return post
+
+    @staticmethod
+    def _add_credit(post: QueuedPost) -> QueuedPost:
+        """Лицензии CC BY требуют указать автора. Не помещается подпись — публикуем без медиа."""
+        if not post.media_items:
+            return post
+        credits: List[str] = []
+        for media in post.media_items:
+            lic = str(media.get("license_name") or "")
+            credit = " ".join(str(media.get("source_credit") or "").split())[:70].strip()
+            if "nasa" in lic.lower():
+                line = "NASA"
+            elif lic.lower().startswith("cc") and "cc0" not in lic.lower():
+                line = f"{credit or 'Wikimedia Commons'}, {lic}"
+            else:
+                continue
+            if line not in credits:
+                credits.append(line)
+        if not credits:
+            return post
+        label = "Видео" if post.media_kind == "video" else "Фото"
+        text = f"{post.text}\n{label}: {'; '.join(credits)}"
+        if threads_char_count(text) > 500:
+            post.media_kind = "text"
+            post.media_items = []
+            return post
+        post.text = text
+        return post
 
     def _attach(self, post: QueuedPost, item: Optional[NewsItem]) -> QueuedPost:
         verified: Optional[MediaAsset] = None
