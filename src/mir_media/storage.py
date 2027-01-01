@@ -263,7 +263,13 @@ class StateStore:
                 meta["recent_formats"] = recent_formats
             self._write_json_atomic("meta.json", meta)
 
-    def update_published_metrics(self, media_id: str, metrics: Dict[str, int]) -> bool:
+    def update_published_metrics(
+        self,
+        media_id: str,
+        metrics: Dict[str, Any],
+        snapshot_key: Optional[str] = None,
+        snapshot_payload: Optional[Dict[str, Any]] = None,
+    ) -> bool:
         with self.locked():
             data = self._read_json("published.json")
             changed = False
@@ -271,6 +277,16 @@ class StateStore:
                 if raw.get("media_id") == media_id and not raw.get("dry_run", False):
                     raw["metrics"] = metrics
                     raw["metrics_updated_at"] = utc_now_iso()
+                    # Метрики только из приложения Threads — явно null
+                    raw["unique_viewers"] = None
+                    raw["follows_from_post"] = None
+                    raw["non_follower_views"] = None
+                    if snapshot_key and snapshot_payload:
+                        snaps = dict(raw.get("metric_snapshots") or {})
+                        # Не перезаписываем уже снятый снимок того же окна
+                        if snapshot_key not in snaps:
+                            snaps[snapshot_key] = snapshot_payload
+                            raw["metric_snapshots"] = snaps
                     changed = True
                     break
             if changed:

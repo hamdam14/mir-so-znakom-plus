@@ -35,7 +35,7 @@ def _source() -> SourceConfig:
         name="Test Science RSS",
         type="rss",
         url="https://example.org/feed.xml",
-        rubric_hint="innovations",
+        rubric_hint="viral_news",
         priority=9,
         is_primary_source=True,
     )

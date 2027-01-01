@@ -73,6 +73,8 @@ def requires_corroboration(item: NewsItem, assessment: FilterAssessment) -> bool
         return False
     if assessment.evidence_level in ("early_research", "unverified"):
         return True
+    if item.extra.get("needs_corroboration"):
+        return True
     combined = f"{item.title} {item.summary[:400]}"
     return bool(SENSITIVE_CORROBORATION_RE.search(combined))
 
@@ -122,19 +124,36 @@ def apply_corroboration_gate(
 
 
 RUBRIC_KEYWORDS: Dict[str, List[str]] = {
+    "viral_news": [
+        "viral", "meme", "goes viral", "internet reacts", "odd", "weird", "bizarre", "guinness",
+        "world record", "absurd", "funny", "unexpected", "strange", "caught on camera",
+        "вирусн", "мем", "абсурд", "необычн", "странн", "рекорд", "угарал", "тренды",
+        "robot", "drone", "gadget", "invention", "design",
+    ],
     "ai_news": [
         "llm", "gpt", "claude", "gemini", "openai", "anthropic", "deepmind", "hugging face",
         "huggingface", "ai agent", "agents", "open-source model", "open weights", "neural",
         "machine learning", "transformer", "diffusion", "vibe coding", "copilot", "cursor",
         "ollama", "pytorch", "inference", "benchmark", "multimodal", "нейросет", "искусственн",
-        "ии-агент", "вайбкодинг", "языков", "модел", "bedrock", "nemotron", "mistral", "llama",
+        "ии-агент", "вайбкодинг", "модел", "mistral", "llama", "nvidia", "chip", "semiconductor",
     ],
-    "innovations": [
-        "robot", "robotic", "humanoid", "nasa", "esa", "space", "rocket", "satellite", "orbit",
-        "mars", "moon", "telescope", "fusion", "battery", "solid-state", "solar", "wind power",
-        "clean energy", "electric vehicle", "ev ", "quantum", "chip", "semiconductor", "drone",
-        "hyperloop", "autonomous", "startup", "invention", "engineering", "material", "ammonia",
-        "робот", "космос", "ракет", "энергетик", "аккумулятор", "квантов", "изобрет", "транспорт",
+    "business_news": [
+        "brand", "marketing", "ipo", "funding", "raises", "acquisition", "billion", "million",
+        "revenue", "valuation", "startup", "campaign", "collab", "adidas", "nike", "mcdonald",
+        "бренд", "маркетинг", "сделк", "инвестиц", "выручк", "реклам", "коллаб", "деньг",
+        "forbes", "unicorn", "series a", "series b",
+    ],
+    "ai_tools": [
+        "free tool", "free alternative", "open source tool", "open-source tool", "self-host",
+        "how to use", "tutorial", "workflow", "automate", "automation", "no-code", "low-code",
+        "prompt library", "image generator", "video generator", "text-to-speech", "tts",
+        "transcription", "note-taking", "productivity", "бесплатн", "альтернатив", "инструмент",
+        "автоматиз", "open source", "open-source", "self hosted", "no code", "app store",
+    ],
+    "entertainment": [
+        "movie", "film", "trailer", "netflix", "disney", "game", "gaming", "steam", "playstation",
+        "xbox", "nintendo", "esports", "anime", "series", "box office", "кино", "игр", "трейлер",
+        "сериал", "мем", "стример", "tiktok trend", "youtube",
     ],
     "good_news": [
         "breakthrough", "cure", "vaccine", "therapy", "patients", "medical", "health", "hospital",
@@ -156,14 +175,26 @@ def classify_rubric_heuristic(item: NewsItem) -> str:
     """Определяет наиболее подходящую рубрику по ключевым словам и подсказке источника."""
     if item.rubric_hint == "business_idea":
         return "business_idea"
-    # GitHub-репозитории (по домену ИЛИ содержанию) не должны попадать в рубрику «Инновации»
     if is_github_content(f"{item.title} {item.summary[:400]}", item.canonical_url or item.url or "", item.source_id):
+        blob = f"{item.title} {item.summary[:400]}".lower()
+        if any(k in blob for k in ("tool", "cli", "library", "plugin", "extension", "app", "framework", "sdk")):
+            return "ai_tools"
         return "ai_news"
     text = f"{item.title} {item.summary[:400]}".lower()
-    scores = {"good_news": 0.0, "innovations": 0.0, "ai_news": 0.0}
+    scores = {
+        "viral_news": 0.0,
+        "ai_news": 0.0,
+        "business_news": 0.0,
+        "ai_tools": 0.0,
+        "entertainment": 0.0,
+        "good_news": 0.0,
+    }
 
     if item.rubric_hint in scores:
         scores[item.rubric_hint] += 2.2
+    # Legacy hint from older sources.yaml
+    if item.rubric_hint == "innovations":
+        scores["viral_news"] += 1.8
 
     for rubric, keywords in RUBRIC_KEYWORDS.items():
         for kw in keywords:
@@ -236,15 +267,24 @@ def score_item_heuristic(item: NewsItem) -> FilterAssessment:
         significance += 4.0
     if item.source_id == "github_trending_ai":
         significance -= 6.0
+    if int(item.extra.get("bluesky_likes", 0) or 0) >= 300:
+        significance += 6.0
 
-    # Оценка интереса аудитории
+    # Оценка интереса аудитории (строже к скучному, выше бонус первичным релизам)
     interest = 48.0 + min(10, max(1, item.source_priority)) * 2.2
+    if item.is_primary_source:
+        interest += 6.0
     if len(item.summary) >= 120:
         interest += 7.0
     if re.search(r"\b\d+(?:[.,]\d+)?\s*(%|million|billion|млн|млрд|km|mw|gw|years|лет)\b", text_lower):
         interest += 6.0
     if signal_hits > 0:
         interest += min(12.0, signal_hits * 3.5)
+    # Штраф за узкие/скучные маркеры
+    boring = ("cfo", "appoints", "hires", "layoff", "patch notes", "changelog", "weekly roundup", "qa with")
+    if any(b in text_lower for b in boring):
+        interest -= 14.0
+        significance -= 10.0
 
     # Для good_news требуем явный позитивный или созидательный контекст, если источник общий
     if rubric == "good_news" and item.source_id in ("nature_news", "medicalxpress", "phys_biology"):
@@ -319,6 +359,7 @@ def refine_batch_with_llm(
             break
 
         if not isinstance(raw_json, list):
+            logger.warning("Пакетная LLM-оценка вернула не список (%s)", type(raw_json).__name__)
             continue
 
         for entry in raw_json:
@@ -330,7 +371,14 @@ def refine_batch_with_llm(
             base = updated[item_id]
             accept = bool(entry.get("accept", base.accepted))
             rubric = str(entry.get("rubric") or base.rubric)
-            if rubric not in ("good_news", "innovations", "ai_news"):
+            if rubric not in (
+                "viral_news",
+                "ai_news",
+                "business_news",
+                "ai_tools",
+                "entertainment",
+                "good_news",
+            ):
                 rubric = base.rubric
             sig = float(entry.get("significance", base.significance_score))
             intr = float(entry.get("interest", base.interest_score))
@@ -360,6 +408,44 @@ def refine_batch_with_llm(
             )
 
     return updated
+
+
+NOT_SCORED_YET = "not_scored_yet"
+
+
+def pick_for_llm(
+    items: List[NewsItem],
+    assessments: Dict[str, FilterAssessment],
+    limit: int,
+) -> List[NewsItem]:
+    """Делит места в пачке поровну между рубриками, а внутри рубрики — между источниками.
+
+    Иначе первые места занимают один-два источника с высоким приоритетом, и Gemini
+    не видит остальные рубрики. Одна и та же ссылка или заголовок берётся один раз.
+    """
+    queues: Dict[str, Dict[str, List[NewsItem]]] = {}
+    seen: set = set()
+    for it in items:
+        keys = {(it.canonical_url or it.url or "").split("?")[0].rstrip("/"), (it.title or "").strip().lower()} - {""}
+        if keys & seen:
+            continue
+        seen |= keys
+        queues.setdefault(assessments[it.id].rubric, {}).setdefault(it.source_id, []).append(it)
+
+    picked: List[NewsItem] = []
+    while queues and len(picked) < limit:
+        for rubric in list(queues):
+            sources = queues[rubric]
+            source_id = next(iter(sources))
+            bucket = sources.pop(source_id)
+            picked.append(bucket.pop(0))
+            if bucket:
+                sources[source_id] = bucket  # источник уходит в конец очереди
+            if not sources:
+                del queues[rubric]
+            if len(picked) >= limit:
+                break
+    return picked
 
 
 def filter_and_score_items(
@@ -409,11 +495,21 @@ def filter_and_score_items(
         batch_size = max(1, int(config.filtering.get("llm_scoring_batch_size", 10)))
         max_batches = max(1, int(config.filtering.get("max_llm_scoring_batches_per_run", 1)))
         max_to_llm = batch_size * max_batches
-        refined = refine_batch_with_llm(prelim_passed[:max_to_llm], assessments, config, gemini_client)
+        shortlist = pick_for_llm(prelim_passed, assessments, max_to_llm)
+        refined = refine_batch_with_llm(shortlist, assessments, config, gemini_client)
+
+    gemini_ready = gemini_client is not None and bool(getattr(gemini_client, "is_configured", False))
+    scored_ids = {item_id for item_id, fa in refined.items() if fa is not assessments[item_id]}
 
     accepted: List[Tuple[NewsItem, FilterAssessment]] = []
     for item in prelim_passed:
         fa = refined[item.id]
+        # Gemini прочитал часть пачки: остальные ждут следующего цикла, а не отклоняются вслепую
+        if scored_ids and item.id not in scored_ids:
+            fa.accepted = False
+            fa.reject_reason = NOT_SCORED_YET
+            rejected.append((item, fa))
+            continue
         if (
             fa.accepted
             and fa.quality_score >= min_qual
@@ -423,7 +519,7 @@ def filter_and_score_items(
             accepted.append((item, fa))
         else:
             if not fa.reject_reason:
-                fa.reject_reason = f"below_threshold(q={fa.quality_score},s={fa.significance_score},i={fa.interest_score})"
+                fa.reject_reason = NOT_SCORED_YET if (skip_llm and gemini_ready) else f"below_threshold(q={fa.quality_score},s={fa.significance_score},i={fa.interest_score})"
             fa.accepted = False
             rejected.append((item, fa))
 

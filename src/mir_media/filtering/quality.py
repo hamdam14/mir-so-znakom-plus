@@ -10,7 +10,7 @@ from typing import Optional, Tuple
 import requests
 
 from mir_media.models import NewsItem
-from mir_media.security import is_safe_http_url
+from mir_media.security import is_safe_http_url, is_x_url
 
 logger = logging.getLogger("mir_media.filtering.quality")
 
@@ -47,6 +47,21 @@ DOOM_PATTERNS = [
     re.compile(r"(?i)\bgenocide\b|\bmurder\b|\bhomicide\b|\bsuicide\b|\bfamine\s+threatens\b"),
     re.compile(r"(?i)\bwar\s+crimes?\b|\bmissile\s+strike\b|\bcatastrophic\s+collapse\b"),
     re.compile(r"(?i)теракт|обстрел|погибли\s+люди|массовое\s+убийство"),
+]
+
+# Малозначимые инфоповоды: обычные сбои сервисов, routine outage/restored
+TRIVIAL_NEWS_PATTERNS = [
+    re.compile(
+        r"(?i)\b(xbox\s*live|playstation\s*network|psn|steam|discord|instagram|facebook|"
+        r"whatsapp|icloud|aws|azure|gcp|google\s+cloud|cloudflare)\b.{0,80}\b"
+        r"(outage|down|restored|back\s+online|is\s+back|service\s+disruption|not\s+working)\b"
+    ),
+    re.compile(
+        r"(?i)\b(outage|downtime|service\s+disruption)\b.{0,60}\b"
+        r"(restored|resolved|back\s+online|fixed|mitigated)\b"
+    ),
+    re.compile(r"(?i)(сбой|недоступн\w*|упал[аи]?)\s+.{0,40}(восстановлен|снова\s+в\s+строю|заработал)"),
+    re.compile(r"(?i)(xbox\s*live|playstation|steam|discord).{0,60}(сбой|недоступ|восстанов)"),
 ]
 
 EARLY_RESEARCH_PATTERNS = [
@@ -139,6 +154,10 @@ def check_content_safety_and_quality(item: NewsItem) -> Tuple[bool, str]:
         if pat.search(text):
             return False, "negative_or_tragedy"
 
+    for pat in TRIVIAL_NEWS_PATTERNS:
+        if pat.search(text):
+            return False, "trivial_service_outage_or_routine"
+
     return True, ""
 
 
@@ -150,6 +169,8 @@ def verify_source_url_live(
     """Проверяет фактическую доступность ссылки первоисточника (не 404/410/5xx)."""
     if not is_safe_http_url(url):
         return False, "unsafe_url"
+    if is_x_url(url):
+        return True, "x_oembed_checked"
     own_session = session is None
     sess = session or requests.Session()
     headers = {"User-Agent": "Mozilla/5.0 (compatible; MirSoZnakomPlusBot/1.0)"}

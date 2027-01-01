@@ -11,6 +11,7 @@ import requests
 from mir_media.collectors.github_trending import fetch_github_source
 from mir_media.collectors.hackernews import fetch_hackernews_source
 from mir_media.collectors.rss import fetch_rss_source
+from mir_media.collectors.social import fetch_bluesky_source, fetch_x_links_source
 from mir_media.config import AppConfig
 from mir_media.models import NewsItem, SourceConfig
 from mir_media.storage import StateStore, utc_now_iso
@@ -68,6 +69,12 @@ class CollectorManager:
                     session=session,
                     timeout=timeout,
                     max_items=max_items,
+                )
+            elif source.type == "bluesky":
+                items, meta = fetch_bluesky_source(source, session, timeout=timeout, max_items=max_items)
+            elif source.type == "x_links":
+                items, meta = fetch_x_links_source(
+                    source, session, self.config.root_dir, timeout=timeout, max_items=max_items
                 )
             else:
                 items, meta = [], {"ok": False, "error": f"Unknown source type: {source.type}"}

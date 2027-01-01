@@ -79,6 +79,50 @@ def parse_feed_bytes(
         pub_dt = parse_entry_datetime(entry)
         published_iso = pub_dt.replace(microsecond=0).isoformat() if pub_dt else ""
 
+        # Извлекаем кандидатов медиа из RSS (media:content, media:thumbnail, enclosure)
+        # ВАЖНО: само наличие URL в RSS не даёт права на публикацию — лицензия проверяется отдельно в media/extractor.py!
+        media_candidates: List[Dict[str, Any]] = []
+        seen_media_urls = set()
+
+        def _add_media_cand(u: str, mtype: str = "", origin: str = "rss", width: int = 0, height: int = 0) -> None:
+            clean_u = (u or "").strip()
+            if not clean_u or clean_u in seen_media_urls or not is_safe_http_url(clean_u):
+                return
+            seen_media_urls.add(clean_u)
+            media_candidates.append({
+                "url": clean_u,
+                "mime_type": (mtype or "").lower().strip(),
+                "origin": origin,
+                "width": int(width or 0),
+                "height": int(height or 0),
+            })
+
+        for mc in entry.get("media_content") or []:
+            if isinstance(mc, dict):
+                _add_media_cand(
+                    str(mc.get("url") or ""),
+                    str(mc.get("type") or mc.get("medium") or ""),
+                    origin="rss_media_content",
+                    width=int(mc.get("width") or 0) if str(mc.get("width") or "").isdigit() else 0,
+                    height=int(mc.get("height") or 0) if str(mc.get("height") or "").isdigit() else 0,
+                )
+        for mt in entry.get("media_thumbnail") or []:
+            if isinstance(mt, dict):
+                _add_media_cand(
+                    str(mt.get("url") or ""),
+                    "image",
+                    origin="rss_media_thumbnail",
+                    width=int(mt.get("width") or 0) if str(mt.get("width") or "").isdigit() else 0,
+                    height=int(mt.get("height") or 0) if str(mt.get("height") or "").isdigit() else 0,
+                )
+        for enc in entry.get("enclosures") or []:
+            if isinstance(enc, dict):
+                _add_media_cand(
+                    str(enc.get("href") or enc.get("url") or ""),
+                    str(enc.get("type") or ""),
+                    origin="rss_enclosure",
+                )
+
         item_id = hashlib.sha256(f"{source.id}:{raw_link}".encode("utf-8")).hexdigest()[:16]
         item = NewsItem(
             id=item_id,
@@ -94,6 +138,7 @@ def parse_feed_bytes(
             language=source.language,
             source_priority=source.priority,
             is_primary_source=source.is_primary_source,
+            extra={"media_candidates": media_candidates} if media_candidates else {},
         )
         enrich_dedup_fields(item)
         items.append(item)

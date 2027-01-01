@@ -11,7 +11,9 @@ from mir_media.pipeline import MediaPipeline
 
 
 def test_full_pipeline_cycle_dry_run_no_double_publish_on_restart(app_config, store) -> None:
-    now_utc = datetime(2026, 12, 21, 9, 0, tzinfo=timezone.utc)  # 12:00 MSK
+    now_utc = datetime.now(timezone.utc).replace(hour=9, minute=0, second=0, microsecond=0)
+    published_at = (now_utc.replace(hour=7)).isoformat()
+    fetched_at = (now_utc.replace(hour=8, minute=55)).isoformat()
     fake_items = [
         enrich_dedup_fields(
             NewsItem(
@@ -22,9 +24,9 @@ def test_full_pipeline_cycle_dry_run_no_double_publish_on_restart(app_config, st
                 summary="Engineers tested a durable solar power array designed to operate through harsh lunar conditions.",
                 url="https://www.nasa.gov/lunar-solar-test",
                 canonical_url="",
-                published_at="2026-12-21T07:00:00+00:00",
-                fetched_at="2026-12-21T08:55:00+00:00",
-                rubric_hint="innovations",
+                published_at=published_at,
+                fetched_at=fetched_at,
+                rubric_hint="viral_news",
                 source_priority=10,
                 is_primary_source=True,
             )

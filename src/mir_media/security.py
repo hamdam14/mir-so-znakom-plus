@@ -138,6 +138,11 @@ def setup_safe_logging(level: int = logging.INFO) -> logging.Logger:
     return root
 
 
+def is_x_url(url: str) -> bool:
+    """Страницы X автоматически не открываем: правила X запрещают сбор без разрешения."""
+    return bool(re.match(r"(?i)https?://(?:[\w-]+\.)?(?:x|twitter)\.com(?:/|$)", url or ""))
+
+
 def is_safe_http_url(url: str) -> bool:
     """Проверяет, что URL использует безопасный http/https и не ведёт на локальную сеть."""
     if not url or not isinstance(url, str):

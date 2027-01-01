@@ -70,10 +70,18 @@ def test_24h_15min_cron_simulation_reaches_20_posts_with_strict_40min_spacing(ap
     app_config.raw["project"]["dry_run"] = False
     day_start_utc = datetime(2026, 12, 21, 4, 0, tzinfo=timezone.utc)  # 07:00 MSK
 
-    # Заполняем очередь с запасом по всем 4 рубрикам (7 + 5 + 7 + 1 = 20)
+    # Заполняем очередь по квотам M1R NEWS 2.0 (6+4+3+2+2+2+1 = 20)
     queued = []
     idx = 0
-    for rubric, cnt in [("good_news", 8), ("innovations", 6), ("ai_news", 8), ("business_idea", 1)]:
+    for rubric, cnt in [
+        ("viral_news", 7),
+        ("ai_news", 5),
+        ("business_news", 4),
+        ("ai_tools", 3),
+        ("entertainment", 3),
+        ("good_news", 3),
+        ("business_idea", 1),
+    ]:
         for _ in range(cnt):
             idx += 1
             queued.append(
@@ -131,9 +139,12 @@ def test_24h_15min_cron_simulation_reaches_20_posts_with_strict_40min_spacing(ap
 
     assert len(published_times) == 20
     assert rubric_counts["business_idea"] == 1
-    assert rubric_counts["good_news"] <= 7
-    assert rubric_counts["innovations"] <= 5
-    assert rubric_counts["ai_news"] <= 7
+    assert rubric_counts.get("good_news", 0) <= 2
+    assert rubric_counts.get("viral_news", 0) <= 6
+    assert rubric_counts.get("ai_news", 0) <= 4
+    assert rubric_counts.get("business_news", 0) <= 3
+    assert rubric_counts.get("ai_tools", 0) <= 2
+    assert rubric_counts.get("entertainment", 0) <= 2
 
     # Строгая проверка: все посты в окне 07:00-23:00 МСК и все интервалы >= 40 минут
     for t in published_times:
@@ -247,7 +258,7 @@ def test_classifier_skips_llm_when_queues_already_stocked(app_config, store) -> 
             canonical_url="https://nasa.gov/climate-sat",
             published_at=datetime.now(timezone.utc).isoformat(),
             fetched_at=datetime.now(timezone.utc).isoformat(),
-            rubric_hint="innovations",
+            rubric_hint="viral_news",
             source_priority=9,
             is_primary_source=True,
         )
@@ -378,14 +389,14 @@ def test_news_post_always_includes_canonical_source_link_within_500_chars(app_co
         canonical_url=long_url,
         published_at=datetime.now(timezone.utc).isoformat(),
         fetched_at=datetime.now(timezone.utc).isoformat(),
-        rubric_hint="innovations",
+        rubric_hint="viral_news",
         source_priority=9,
         is_primary_source=True,
     )
     assessment = FilterAssessment(
         item_id=item.id,
         accepted=True,
-        rubric="innovations",
+        rubric="viral_news",
         significance_score=85.0,
         interest_score=85.0,
         quality_score=85.0,
@@ -399,7 +410,7 @@ def test_news_post_always_includes_canonical_source_link_within_500_chars(app_co
 
 
 def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> None:
-    """Новая редакционная политика: отклоняет оценки < 8/10, ИИ-штампы и старый шаблон бизнес-идеи."""
+    """Редакционная политика: порог 8.5, ИИ-штампы и старый шаблон бизнес-идеи."""
     from mir_media.llm.generator import evaluate_editorial_quality
 
     ok_low, score_low, _ = evaluate_editorial_quality(
@@ -408,7 +419,7 @@ def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> N
         payload_scores={"relevance": 7, "credibility": 8, "interest": 7, "usefulness": 7, "naturalness": 8},
     )
     assert ok_low is False
-    assert score_low < 8.0
+    assert score_low < 8.5
 
     ok_tpl, _, reason_tpl = evaluate_editorial_quality(
         "Проблема: сложно.\nАудитория: все.\nMVP: бот.\nМонетизация: подписка.\nСложность: низкая.",
@@ -422,11 +433,11 @@ def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> N
         "В Испании запустили плавучую солнечную электростанцию на водохранилище.\n\n"
         "Панели охлаждаются водой и одновременно уменьшают испарение в засушливый сезон.\n\n"
         "Станция уже подключена к локальной сети.",
-        rubric="innovations",
+        rubric="viral_news",
         payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 8, "naturalness": 9, "grammar": 10},
     )
     assert ok_good is True
-    assert score_good >= 8.0
+    assert score_good >= 8.5
 
     ok_med, _, reason_med = evaluate_editorial_quality(
         "Обычный сок свеклы защитит будущих мамочек от тяжелых осложнений.\n\nПейте каждый день.",
@@ -440,20 +451,134 @@ def test_editorial_quality_gate_rejects_below_8_and_old_business_template() -> N
         "Искусственный научился оценивать риск смерти по фото.\n\nШстнадцать клиник уже тестируют систему.",
         rubric="good_news",
         payload_scores={"relevance": 9, "credibility": 9, "interest": 9, "usefulness": 9, "naturalness": 9, "grammar": 9},
+        stage="final",
     )
     assert ok_typo is False
     assert reason_typo == "russian_grammar_or_typo_detected"
 
 
+def test_credibility_vs_interest_and_salvage_path() -> None:
+    """Достоверность — hard; интерес soft до редактора; ≥7.5 → salvage; фильтр не zero-out."""
+    from mir_media.llm.generator import (
+        SALVAGE_MIN_SCORE,
+        evaluate_editorial_quality,
+        infer_theme_cluster,
+        is_hard_editorial_reject,
+    )
+
+    body = (
+        "SpaceX впервые вернула на башню и ускоритель, и корабль после 16-го полёта Starship.\n\n"
+        "Обе ступени сели на одну площадку Starbase."
+    )
+    scores_near = {
+        "relevance": 8,
+        "credibility": 9,
+        "interest": 7.4,
+        "usefulness": 7.5,
+        "naturalness": 8,
+        "grammar": 8,
+    }
+    ok_pre, score_pre, reason_pre = evaluate_editorial_quality(
+        body, rubric="viral_news", payload_scores=scores_near, min_score=8.5, stage="pre_editor"
+    )
+    assert ok_pre is False
+    assert score_pre >= SALVAGE_MIN_SCORE
+    assert reason_pre.startswith("soft_needs_editor")
+    assert is_hard_editorial_reject(reason_pre, stage="pre_editor") is False
+
+    ok_cred, _, reason_cred = evaluate_editorial_quality(
+        body,
+        rubric="viral_news",
+        payload_scores={**scores_near, "credibility": 7.0, "interest": 9},
+        stage="pre_editor",
+    )
+    assert ok_cred is False
+    assert "low_credibility" in reason_cred
+    assert is_hard_editorial_reject(reason_cred, stage="pre_editor") is True
+
+    # После правки: credibility/interest hard; средний пол 8.0 (Gemini часто даёт ровные 8.0–8.2)
+    ok_final, score_final, _ = evaluate_editorial_quality(
+        body,
+        rubric="viral_news",
+        payload_scores={
+            "relevance": 8,
+            "credibility": 9,
+            "interest": 7.6,
+            "usefulness": 8,
+            "naturalness": 8,
+            "grammar": 8,
+        },
+        min_score=8.5,
+        stage="final",
+    )
+    assert ok_final is True
+    assert score_final >= 8.0
+
+    # Ровно тот паттерн, что сжёг dry-run: editor approved + avg 8.0
+    ok_flat, score_flat, _ = evaluate_editorial_quality(
+        body,
+        rubric="viral_news",
+        payload_scores={
+            "relevance": 8,
+            "credibility": 8.5,
+            "interest": 8,
+            "usefulness": 8,
+            "naturalness": 8,
+            "grammar": 8,
+        },
+        min_score=8.5,
+        stage="final",
+    )
+    assert ok_flat is True
+    assert score_flat >= 8.0
+
+    # Локальный набор: hard-гейты не блокируют все «хорошие» тексты
+    samples = [
+        (
+            "OpenAI обновила ChatGPT for Financial Services моделью GPT-6.3 Astra.\n\n"
+            "Компания добавила Company Screeners и поиск по финансовым документам.",
+            "ai_news",
+            {"relevance": 9, "credibility": 9, "interest": 8.5, "usefulness": 8, "naturalness": 9, "grammar": 9},
+        ),
+        (
+            "В Индонезии проект восстановления кораллов удвоил популяцию рыб на участке рифа.\n\n"
+            "Биологи сравнили данные до и после высадки кораллов за два сезона.",
+            "good_news",
+            {"relevance": 9, "credibility": 9, "interest": 8, "usefulness": 8, "naturalness": 9, "grammar": 9},
+        ),
+        (
+            "Netflix показал тизер нового сезона популярного сериала с датой релиза.\n\n"
+            "Студия подтвердила дату на официальной странице проекта.",
+            "entertainment",
+            {"relevance": 9, "credibility": 9, "interest": 8.5, "usefulness": 8, "naturalness": 9, "grammar": 9},
+        ),
+    ]
+    passed = 0
+    for text, rubric, scores in samples:
+        ok, sc, _ = evaluate_editorial_quality(
+            text, rubric=rubric, payload_scores=scores, min_score=8.5, stage="final"
+        )
+        if ok and sc >= 8.5:
+            passed += 1
+    assert passed == len(samples), "редакционный фильтр не должен zero-out сильные тексты"
+
+    assert infer_theme_cluster("SpaceX Starship Flight 16 double catch", "Космос") == "space"
+    assert infer_theme_cluster("Xbox Live outage restored", "Игры") == "gaming"
+    assert infer_theme_cluster("OpenAI GPT-6.3 Astra for finance", "ИИ") == "ai_models"
+
+
 def test_rubric_headers_event_date_and_500_char_limit(app_config) -> None:
-    """Постоянные шапки рубрик + строгий лимит 500 символов Threads + запрет подстановки сегодняшней даты."""
+    """Шапка рубрики — внутренняя метка; в публикуемый текст не входит. Лимит Threads 500 + дата события."""
     from mir_media.llm.generator import assemble_post_text, get_rubric_header, normalize_event_date
     from mir_media.security import threads_char_count
 
     assert get_rubric_header(app_config, "good_news") == "🌍 Хорошие новости"
-    assert get_rubric_header(app_config, "innovations") == "🚀 Инновации"
-    assert get_rubric_header(app_config, "ai_news") == "🤖 Новости ИИ"
-    assert get_rubric_header(app_config, "business_idea") == "💡 Бизнес-идея дня"
+    assert get_rubric_header(app_config, "ai_tools") == "🛠 Полезный сервис"
+    assert get_rubric_header(app_config, "viral_news") == "🔥 Вирусное"
+    assert get_rubric_header(app_config, "ai_news") == "🤖 ИИ и технологии"
+    assert get_rubric_header(app_config, "business_news") == "💼 Бизнес и бренды"
+    assert get_rubric_header(app_config, "entertainment") == "🎮 Кино и игры"
+    assert get_rubric_header(app_config, "business_idea") == "💡 Бизнес-идея"
 
     assert normalize_event_date("unknown") is None
     assert normalize_event_date("") is None
@@ -461,14 +586,75 @@ def test_rubric_headers_event_date_and_500_char_limit(app_config) -> None:
 
     long_body = ("Первый абзац с важными фактами о новом открытии. " * 6) + "\n\n" + ("Второй абзац с деталями. " * 6)
     assembled = assemble_post_text(
-        "🚀 Инновации",
+        "🔥 Вирусное",
         long_body,
         "\n\nИсточник: https://example.com/very-long-article-slug-2026",
         max_total=498,
     )
-    assert assembled.startswith("🚀 Инновации\n\n")
+    assert not assembled.startswith("🔥")
+    assert "Вирусное" not in assembled[:40]
+    assert assembled.startswith("Первый абзац")
     assert "Источник: https://example.com/very-long-article-slug-2026" in assembled
     assert threads_char_count(assembled) <= 500
+
+
+def test_banned_ai_cliches_and_min_editorial_score_85(app_config) -> None:
+    from mir_media.llm.generator import evaluate_editorial_quality
+
+    min_ed = float(app_config.style.get("min_editorial_score", 8.5))
+    assert min_ed == 8.5
+
+    ok, score, reason = evaluate_editorial_quality(
+        "SpaceX поймала обе ступени Starship.\n\nБудущее уже здесь — и это только начало.",
+        rubric="viral_news",
+        payload_scores={
+            "relevance": 9,
+            "credibility": 9,
+            "interest": 9,
+            "usefulness": 8,
+            "naturalness": 9,
+        },
+        min_score=min_ed,
+    )
+    assert ok is False
+    assert "banned_ai_cliche" in reason
+
+    ok2, score2, _ = evaluate_editorial_quality(
+        "SpaceX впервые вернула на башню и ускоритель, и корабль после 16-го полёта Starship.\n\n"
+        "Обе ступени сели на одну площадку Starbase — следующий шаг, по словам компании, повторный полёт уже летавших аппаратов.",
+        rubric="viral_news",
+        payload_scores={
+            "relevance": 9,
+            "credibility": 9,
+            "interest": 9,
+            "usefulness": 8,
+            "naturalness": 9,
+        },
+        min_score=min_ed,
+    )
+    assert ok2 is True
+    assert score2 >= 8.5
+
+
+def test_trivial_xbox_outage_rejected() -> None:
+    from mir_media.filtering.quality import check_content_safety_and_quality
+    from mir_media.models import NewsItem
+
+    item = NewsItem(
+        id="xb1",
+        source_id="the_verge",
+        source_name="The Verge",
+        rubric_hint="entertainment",
+        title="Xbox Live is back online after a global outage",
+        url="https://www.theverge.com/example-xbox-outage",
+        canonical_url="https://www.theverge.com/example-xbox-outage",
+        summary="Microsoft restored Xbox Live sign-in after hours of downtime.",
+        published_at="2026-12-22T10:00:00+00:00",
+        fetched_at="2026-12-22T10:05:00+00:00",
+    )
+    ok, reason = check_content_safety_and_quality(item)
+    assert ok is False
+    assert reason == "trivial_service_outage_or_routine"
 
 
 def test_opinion_qa_and_content_github_detection() -> None:
@@ -651,7 +837,7 @@ def test_pipeline_does_not_burn_deferred_accepted_items_in_seen_store(app_config
             id=f"it{i}",
             source_id="mit_news",
             source_name="MIT News",
-            rubric_hint="innovations",
+            rubric_hint="viral_news",
             title=f"MIT engineers unveil battery breakthrough prototype number {i} with 300% longer cycle life",
             url=f"https://news.mit.edu/2026/battery-breakthrough-{i}",
             canonical_url=f"https://news.mit.edu/2026/battery-breakthrough-{i}",

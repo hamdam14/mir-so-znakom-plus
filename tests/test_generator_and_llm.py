@@ -55,11 +55,10 @@ def test_post_generator_with_mocked_gemini_news_and_business_idea(app_config, st
         {
             "title": "Проверка договоров для фрилансеров",
             "text": (
-                "Всё больше дизайнеров и разработчиков работают напрямую с зарубежными и локальными заказчиками без юриста, "
-                "из-за чего регулярно попадают на скрытые штрафы в договорах.\n\n"
-                "Гипотеза: простой сервис предварительной проверки контракта перед подписью, который подсвечивает "
-                "рискованные пункты понятным языком с честной пометкой, что это не юридическая консультация.\n\n"
-                "Спрос легко проверить вручную на 20 знакомых исполнителях до написания кода."
+                "Фрилансеры без юриста часто ловят скрытые штрафы в договорах с заказчиками.\n\n"
+                "Гипотеза: сервис, который перед подписью подсвечивает рискованные пункты простым языком "
+                "(с пометкой, что это не юрконсультация).\n\n"
+                "Спрос можно проверить вручную на 20 знакомых исполнителях до написания кода."
             ),
             "format": "trend_hypothesis",
             "scores": {
@@ -68,6 +67,7 @@ def test_post_generator_with_mocked_gemini_news_and_business_idea(app_config, st
                 "interest": 9,
                 "usefulness": 9,
                 "naturalness": 9,
+                "grammar": 10,
             },
         },
         ensure_ascii=False,
@@ -101,13 +101,13 @@ def test_post_generator_with_mocked_gemini_news_and_business_idea(app_config, st
             canonical_url="",
             published_at="2026-12-21T08:00:00+00:00",
             fetched_at="2026-12-21T09:00:00+00:00",
-            rubric_hint="innovations",
+            rubric_hint="viral_news",
         )
     )
     assessment = FilterAssessment(
         item_id="n1",
         accepted=True,
-        rubric="innovations",
+        rubric="viral_news",
         significance_score=84,
         interest_score=82,
         quality_score=83,
@@ -117,7 +117,7 @@ def test_post_generator_with_mocked_gemini_news_and_business_idea(app_config, st
 
     post = gen.generate_news_post(item, assessment)
     assert post is not None
-    assert post.rubric == "innovations"
+    assert post.rubric == "viral_news"
     assert threads_char_count(post.text) <= 500
     assert post.source_url == "https://news.mit.edu/filter"
 

@@ -119,6 +119,36 @@ class PublicationScheduler:
             self.store.save_queue(queue)
         return expired_count
 
+    def expire_auth_blocked_queue_items(self, now_utc: Optional[datetime] = None) -> int:
+        """Снимает зависшие посты после Threads auth block, чтобы очередь не блокировала новую генерацию.
+
+        Не публикует ничего: только помечает queued→expired, если last_error указывает на блокировку API
+        и пост старше короткого окна (по умолчанию 6 ч). Свежие посты сохраняются на случай быстрого восстановления токена.
+        """
+        ref = now_utc or datetime.now(timezone.utc)
+        grace_h = int(self.config.schedule.get("auth_block_queue_grace_hours", 6))
+        cutoff = ref - timedelta(hours=grace_h)
+        markers = ("API access blocked", "threads_auth", "Invalid OAuth", "code=190", "code=200")
+        queue = self.store.load_queue()
+        expired_count = 0
+        changed = False
+        for post in queue:
+            if post.status != "queued":
+                continue
+            err = post.last_error or ""
+            if not any(m.lower() in err.lower() for m in markers):
+                continue
+            dt = parse_iso_utc(post.created_at)
+            if dt is not None and dt > cutoff:
+                continue
+            post.status = "expired"
+            post.last_error = f"Снят из очереди после блокировки Threads API (> {grace_h} ч)"
+            expired_count += 1
+            changed = True
+        if changed:
+            self.store.save_queue(queue)
+        return expired_count
+
     def needs_business_idea_today(self, now_utc: Optional[datetime] = None) -> bool:
         """Проверяет, нужно ли сгенерировать сегодняшнюю «Бизнес-идею дня»."""
         if not self.config.rubrics.get("business_idea", {}).get("enabled", True):

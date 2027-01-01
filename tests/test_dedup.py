@@ -18,7 +18,7 @@ def _item(iid: str, title: str, url: str, summary: str = "") -> NewsItem:
             canonical_url="",
             published_at="2026-12-21T08:00:00+00:00",
             fetched_at="2026-12-21T09:00:00+00:00",
-            rubric_hint="innovations",
+            rubric_hint="viral_news",
         )
     )
 

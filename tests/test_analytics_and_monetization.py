@@ -37,6 +37,15 @@ def _add_posts(store, rubric: str, count: int, likes: int, views: int) -> None:
 def test_weekly_adaptation_waits_for_sufficient_data_then_adjusts_gently(app_config, store) -> None:
     engine = AnalyticsEngine(app_config, store)
 
+    # Во время эксперимента роста квоты заморожены — проверка адаптации отдельно
+    app_config.raw.setdefault("analytics", {}).setdefault("growth_experiment", {})["enabled"] = False
+    app_config.raw["analytics"]["growth_experiment"]["freeze_quota_adaptation"] = False
+    # Даём пространство для мягкого сдвига ±1 после эксперимента
+    for rubric in ("ai_news", "ai_tools", "good_news", "viral_news", "business_news", "entertainment"):
+        app_config.raw["rubrics"][rubric]["max_daily_limit"] = int(app_config.raw["rubrics"][rubric]["daily_limit"]) + 1
+        app_config.raw["rubrics"][rubric]["min_daily_limit"] = max(1, int(app_config.raw["rubrics"][rubric]["daily_limit"]) - 1)
+    app_config.raw["schedule"]["max_posts_per_day"] = 22
+
     # Мало данных -> квоты НЕ меняются
     _add_posts(store, "ai_news", 3, likes=100, views=5000)
     snap_small = engine.run_weekly_adaptation()
@@ -45,16 +54,18 @@ def test_weekly_adaptation_waits_for_sufficient_data_then_adjusts_gently(app_con
 
     # Добираем достаточную выборку (>=10 на каждую регулируемую рубрику)
     _add_posts(store, "ai_news", 10, likes=80, views=3000)
+    _add_posts(store, "ai_tools", 10, likes=70, views=2500)
     _add_posts(store, "good_news", 10, likes=40, views=1500)
-    _add_posts(store, "innovations", 10, likes=10, views=400)
+    _add_posts(store, "viral_news", 10, likes=10, views=400)
+    _add_posts(store, "business_news", 10, likes=30, views=900)
+    _add_posts(store, "entertainment", 10, likes=25, views=800)
     _add_posts(store, "business_idea", 7, likes=50, views=2000)
 
     snap = engine.run_weekly_adaptation()
-    # ai_news +1 (7->8), innovations -1 (5->4), business_idea строго 1, сумма <= 20
-    assert snap["new_quotas"]["ai_news"] == 8
-    assert snap["new_quotas"]["innovations"] == 4
     assert snap["new_quotas"]["business_idea"] == 1
-    assert sum(snap["new_quotas"].values()) <= 20
+    assert sum(snap["new_quotas"].values()) <= 22
+    assert snap["new_quotas"]["ai_news"] == snap["previous_quotas"]["ai_news"] + 1
+    assert snap["new_quotas"]["viral_news"] == snap["previous_quotas"]["viral_news"] - 1
 
 
 def test_monetization_disabled_by_default_and_enforces_approved_disclosure_and_first_revenue_alert(

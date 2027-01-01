@@ -2,11 +2,13 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
 import os
 import re
 import time
+from datetime import datetime, timezone
 from typing import Any, List, Optional
 
 import requests
@@ -31,7 +33,8 @@ def extract_json_payload(raw_text: str) -> Any:
         text = m.group(1).strip()
 
     try:
-        return json.loads(text)
+        # strict=False: модель иногда ставит в строке настоящий перенос вместо \n
+        return json.loads(text, strict=False)
     except json.JSONDecodeError:
         pass
 
@@ -43,7 +46,7 @@ def extract_json_payload(raw_text: str) -> Any:
         end_arr = text.rfind("]")
         end = max(end_obj, end_arr)
         if end > start:
-            return json.loads(text[start : end + 1])
+            return json.loads(text[start : end + 1], strict=False)
 
     raise ValueError(f"Не удалось распарсить JSON из ответа модели: {text[:160]}")
 
@@ -99,10 +102,17 @@ class GeminiClient:
             raise RuntimeError("GEMINI_API_KEY не задан")
 
         seed = cache_key_seed or f"{system_prompt}\n---\n{user_prompt}"
-        cache_key = self.budget.make_cache_key(cache_namespace, seed)
+        # Хэш промпта в ключе: после правки промпта старые ответы из кэша не возвращаются
+        prompt_hash = hashlib.sha256(system_prompt.encode("utf-8")).hexdigest()[:12]
+        cache_key = self.budget.make_cache_key(cache_namespace, f"{prompt_hash}:{seed}")
         cached = self.budget.get_cached_llm(cache_key)
         if cached is not None:
             return cached
+
+        # Без этого модель считает текущие даты будущим и отклоняет свежие новости.
+        # Дата добавляется после ключа кэша, чтобы не сбрасывать его каждый день.
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        system_prompt = f"Сегодня {today} (UTC). Даты не позже этой — не будущее.\n\n{system_prompt}"
 
         est_tokens = max(100, (len(system_prompt) + len(user_prompt)) // 3)
         allowed, reason = self.budget.can_call_llm(estimated_input_tokens=est_tokens)

@@ -1,0 +1,54 @@
+# Единственный актуальный Gemini dry-run M1R NEWS 2.0 (SPEC §24).
+# Только ручной запуск. Общий usage.json с production; редакционный state не смешивается.
+name: M1R NEWS 2.0 — dry-run 20 posts (manual, NO publish)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Сериализация с pipeline: не жечь Gemini параллельно
+concurrency:
+  group: mir-media-state
+  cancel-in-progress: false
+
+jobs:
+  dry-run-20:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          pip install --no-deps -e .
+
+      - name: Restore shared usage (state branch)
+        run: bash scripts/sync_state.sh pull
+
+      - name: Generate up to 20 posts via Gemini (DRY_RUN, no Threads)
+        env:
+          DRY_RUN: "true"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 scripts/dry_run_20_posts.py
+
+      - name: Persist shared Gemini usage only
+        if: always()
+        run: bash scripts/sync_state.sh push
+
+      - name: Upload preview artifact
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: m1r-news-2-0-dry-run-20
+          path: state/media_preview/
+          if-no-files-found: warn
