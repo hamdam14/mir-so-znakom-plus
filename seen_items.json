@@ -114708,6 +114708,118 @@
       "published_at": "2027-01-01T19:00:04+00:00",
       "fetched_at": "2027-01-01T19:01:03+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "8149297408c5ac09": {
+      "id": "8149297408c5ac09",
+      "source_id": "new_atlas",
+      "title": "2026 Toyota RAV4 Plug-in Hybrid review: Sport vs. Woodland",
+      "canonical_url": "https://newatlas.com/automotive/review-2026-toyota-rav4-plug-in-hybrid-sport-vs-woodland",
+      "content_hash": "b9b4c38ec842a9eec619a57df44ce154",
+      "simhash": 8458462085802644203,
+      "tokens": [
+        "2026",
+        "toyota",
+        "rav4",
+        "plug",
+        "hybrid",
+        "review",
+        "sport",
+        "woodlan",
+        "makes",
+        "conside",
+        "stronge",
+        "case",
+        "itself",
+        "predece",
+        "there",
+        "questio",
+        "prospec",
+        "buyers",
+        "ask",
+        "before",
+        "signing",
+        "paperwo",
+        "continu",
+        "reading",
+        "categor",
+        "automot",
+        "transpo",
+        "tags",
+        "suv"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T19:03:00+00:00",
+      "fetched_at": "2027-01-01T19:16:05+00:00",
+      "status": "rejected:Автомобильный обзор конкретной модели, не подходит по формату."
+    },
+    "f702be156784d33b": {
+      "id": "f702be156784d33b",
+      "source_id": "nplus1",
+      "title": "Особенности корневой архитектуры сои связали с генетикой",
+      "canonical_url": "https://nplus1.ru/news/2027/01/01/3d-roots",
+      "content_hash": "7dbaa939609358eccc2661a7adaee259",
+      "simhash": 3422785068324687074,
+      "tokens": [
+        "особенн",
+        "корнево",
+        "архитек",
+        "сои",
+        "связали",
+        "генетик"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T19:00:00+00:00",
+      "fetched_at": "2027-01-01T19:16:05+00:00",
+      "status": "rejected:below_threshold(q=60.2,s=64.2,i=55.3)"
+    },
+    "cfb69cd6137bec02": {
+      "id": "cfb69cd6137bec02",
+      "source_id": "ars_science",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "canonical_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+      "content_hash": "a67fb5c30185df276499869c36638f5a",
+      "simhash": 4495947057704470355,
+      "tokens": [
+        "exotic",
+        "quantum",
+        "vortexe",
+        "modeled",
+        "soap",
+        "bubbles",
+        "math",
+        "describ",
+        "solutio",
+        "flowing",
+        "past",
+        "obstacl",
+        "matches",
+        "behavio"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T19:01:50+00:00",
+      "fetched_at": "2027-01-01T19:16:05+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "edcfd26457fec79d": {
+      "id": "edcfd26457fec79d",
+      "source_id": "nplus1",
+      "title": "Встреча с компонентами бактерий передвинула циркадные часы эукариот",
+      "canonical_url": "https://nplus1.ru/news/2027/01/01/bacteria-driven-circadian-shift",
+      "content_hash": "0ee6e61283900d9f0fcded2165fcdd3f",
+      "simhash": 15207264553531918652,
+      "tokens": [
+        "встреча",
+        "компоне",
+        "бактери",
+        "передви",
+        "циркадн",
+        "часы",
+        "эукарио"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T19:00:00+00:00",
+      "fetched_at": "2027-01-01T19:16:05+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -117757,7 +117869,11 @@
     "https://medicalxpress.com/news/2026-12-cancer-vaccine.html": "5f35d7904a4573a2",
     "https://medicalxpress.com/news/2026-12-calcifications-body-tissues-driven-universal.html": "66e18a97e628c09b",
     "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html": "e484c7a81d5dbe51",
-    "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html": "7c0513b6ba5b75d9"
+    "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html": "7c0513b6ba5b75d9",
+    "https://newatlas.com/automotive/review-2026-toyota-rav4-plug-in-hybrid-sport-vs-woodland": "8149297408c5ac09",
+    "https://nplus1.ru/news/2027/01/01/3d-roots": "f702be156784d33b",
+    "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles": "cfb69cd6137bec02",
+    "https://nplus1.ru/news/2027/01/01/bacteria-driven-circadian-shift": "edcfd26457fec79d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -120807,6 +120923,10 @@
     "34a30e0dd6180bffcf789f5e253b68c8": "5f35d7904a4573a2",
     "17f5250e61b3303eae107ea8d42a8553": "66e18a97e628c09b",
     "7567518b2ee59365713823fcf2d27148": "e484c7a81d5dbe51",
-    "4a3b7fee73c789229df6ec84cf856e2a": "7c0513b6ba5b75d9"
+    "4a3b7fee73c789229df6ec84cf856e2a": "7c0513b6ba5b75d9",
+    "b9b4c38ec842a9eec619a57df44ce154": "8149297408c5ac09",
+    "7dbaa939609358eccc2661a7adaee259": "f702be156784d33b",
+    "a67fb5c30185df276499869c36638f5a": "cfb69cd6137bec02",
+    "0ee6e61283900d9f0fcded2165fcdd3f": "edcfd26457fec79d"
   }
 }

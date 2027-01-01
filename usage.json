@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-31": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "threads_read_calls": 196,
-      "llm_input_tokens": 186409,
-      "threads_publish_calls": 40,
-      "llm_requests": 164,
-      "llm_output_tokens": 35300
-    },
     "2027-01-01": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
       "threads_read_calls": 205,
-      "llm_input_tokens": 130803,
-      "threads_publish_calls": 38,
-      "llm_requests": 121,
-      "llm_output_tokens": 21779
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
+      "llm_output_tokens": 22508,
       "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160
+      "llm_input_tokens": 134266,
+      "threads_publish_calls": 38,
+      "llm_requests": 124,
+      "llm_cache_hits": 0
     },
     "2026-12-29": {
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
       "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "quota_pauses": 147,
       "llm_input_tokens": 242923,
       "threads_publish_calls": 40,
       "llm_requests": 180,
-      "llm_output_tokens": 50886
+      "llm_cache_hits": 2
     },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "llm_cache_hits": 4
+    },
+    "2026-12-31": {
+      "threads_read_calls": 196,
+      "llm_output_tokens": 35300,
+      "quota_pauses": 0,
+      "llm_input_tokens": 186409,
+      "threads_publish_calls": 40,
+      "llm_requests": 164,
+      "llm_cache_hits": 0
     },
     "2026-12-28": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
       "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
       "llm_input_tokens": 233098,
       "threads_publish_calls": 44,
       "llm_requests": 180,
-      "llm_output_tokens": 51924
+      "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_cache_hits": 6
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_cache_hits": 12
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_cache_hits": 50
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274
     },
     "2026-12-30": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 107,
       "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "quota_pauses": 107,
       "llm_input_tokens": 241374,
       "threads_publish_calls": 40,
       "llm_requests": 180,
-      "llm_output_tokens": 53514
+      "llm_cache_hits": 0
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_cache_hits": 0
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -7909,16 +7909,28 @@
     "3176576b2c319398ddd9e2aac062dab7": {
       "value": "{\"text\": \"Ученые создали новую технологию визуализации, которая позволяет находить гены, формирующие мощную корневую систему сои. Метод помогает быстрее выводить засухоустойчивые сорта, способные выживать при нехватке воды.\\n\\nПервые испытания уже помогли выделить перспективные образцы для селекции.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Нейтральная научная новость без конкретного завершенного результата улучшения жизни или спасения, фокус на технологии поиска генов, а не на готовом продукте.\"}",
       "cached_at": "2027-01-01T19:01:24+00:00"
+    },
+    "9c8bc3333697654d2a21314f9802f1e3": {
+      "value": "[\n  {\n    \"id\": \"8149297408c5ac09\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Автомобильный обзор конкретной модели, не подходит по формату.\"\n  },\n  {\n    \"id\": \"f702be156784d33b\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"edcfd26457fec79d\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 70,\n    \"interest\": 55,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"cfb69cd6137bec02\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"лабораторное моделирование квантовых эффектов на мыльных пузырях\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T19:16:09+00:00"
+    },
+    "06f51f1e4ce04ca31fe789a2cb3d4637": {
+      "value": "{\"text\": \"Клетки организма умеют подстраивать внутренние часы под сигналы опасности. Биологи выяснили, что при контакте с компонентами бактерий клеточные ритмы сдвигаются.\\n\\nЭукариоты используют белковые датчики, которые улавливают чужеродные молекулы и напрямую влияют на молекулярный механизм суточных ритмов. Открытие сделали на клеточных культурах в лабораторных условиях.\\n\\nЭксперимент показал сдвиг фазы активности на два часа.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T19:16:11+00:00"
+    },
+    "3487e935f3cfb66e472608071cabefdf": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Наука\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 6}, \"reject_reason\": \"Тема является сугубо фундаментальным биологическим исследованием на клеточных культурах без немедленной практической пользы для широкой аудитории или конкретного прикладного инновационного продукта, что не подходит под строгие критерии ценности и интереса для массового медиа.\"}",
+      "cached_at": "2027-01-01T19:16:13+00:00"
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 78,
-      "estimated_minutes": 78
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 79,
+      "estimated_minutes": 79
     }
   }
 }
