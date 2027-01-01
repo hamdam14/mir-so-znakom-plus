@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100
-    },
     "2026-12-31": {
+      "quota_pauses": 0,
       "threads_publish_calls": 40,
       "llm_requests": 164,
-      "quota_pauses": 0,
       "llm_input_tokens": 186409,
-      "llm_cache_hits": 0,
       "llm_output_tokens": 35300,
+      "llm_cache_hits": 0,
       "threads_read_calls": 196
     },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285
-    },
-    "2026-12-30": {
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 53514,
-      "threads_read_calls": 205
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38
-    },
-    "2026-12-29": {
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
     },
     "2026-12-28": {
+      "quota_pauses": 74,
       "threads_publish_calls": 44,
       "llm_requests": 180,
-      "quota_pauses": 74,
       "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
       "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
       "threads_read_calls": 206
     },
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239
+    },
+    "2026-12-30": {
+      "quota_pauses": 107,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 205
+    },
+    "2026-12-29": {
+      "quota_pauses": 147,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193
+    },
+    "2027-01-01": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 32,
+      "llm_requests": 99,
+      "llm_input_tokens": 107766,
+      "llm_output_tokens": 17709,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 191
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
+    },
     "2026-12-24": {
+      "quota_pauses": 129,
       "threads_publish_calls": 42,
       "llm_requests": 180,
-      "quota_pauses": 129,
       "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
       "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
       "threads_read_calls": 177
     },
     "2026-12-27": {
+      "quota_pauses": 0,
       "threads_publish_calls": 42,
       "llm_requests": 164,
-      "quota_pauses": 0,
       "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
       "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
       "threads_read_calls": 287
-    },
-    "2027-01-01": {
-      "threads_publish_calls": 32,
-      "llm_requests": 96,
-      "quota_pauses": 0,
-      "llm_input_tokens": 104188,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 16989,
-      "threads_read_calls": 191
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239
     }
   },
   "llm_cache": {
@@ -7809,16 +7809,28 @@
     "0affbd8f74260dd5b82d05d7ab2d2990": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2025-12-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Представлен подход к анализу действий в интерфейсе с помощью малых мультимодальных моделей на самом устройстве. Метод разбивает задачу распознавания намерений на части, обходясь без отправки конфиденциальных данных на удаленные серверы.\\n\\nРазработка опубликована в материалах конференции EMNLP.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-01T16:01:31+00:00"
+    },
+    "7925973d44c351b83a96b91d85de15fd": {
+      "value": "[\n  {\n    \"id\": \"99cf7ea2f90db9c2\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока на этапе первых испытаний и концепта\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"dce5d7aa986777bf\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Просто красивая фотография дня без глубокого научного или практического события\"\n  },\n  {\n    \"id\": \"97d3ed349c01c520\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обычный астрономический календарь/прогноз видимости планет, не новость об инновациях или прорывах\"\n  },\n  {\n    \"id\": \"19e6704db1b67faf\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T16:16:07+00:00"
+    },
+    "a1f6ee8b45e23fd7d270664396880b1a": {
+      "value": "{\"text\": \"В 2027 году космическая индустрия готовится к запуску пилотируемой миссии Artemis III и испытаниям новых лунных посадочных модулей от частных компаний.\\n\\nИнженеры тестируют системы жизнеобеспечения и стыковки для возвращения астронавтов на поверхность Луны после многолетнего перерыва.\\n\\nПервый беспилотный тест посадочного модуля запланирован на осень.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T16:16:18+00:00"
+    },
+    "4cc354824678ff5baedfdc25939dbcc1": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Источник является обзорной подборкой планов на год вперед (даты будущие, конкретного свершившегося события нет), что противоречит требованию о наличии свежего свершившегося факта.\"}",
+      "cached_at": "2027-01-01T16:16:20+00:00"
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 65,
-      "estimated_minutes": 65
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 66,
+      "estimated_minutes": 66
     }
   }
 }
