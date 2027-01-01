@@ -111350,6 +111350,85 @@
       "published_at": "2027-01-01T06:41:31+00:00",
       "fetched_at": "2027-01-01T06:46:01+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "74795b676cd1c50b": {
+      "id": "74795b676cd1c50b",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект SnowLeopard-Elysia/SnowLeopard-Vision: SnowLeopard Vision - local AI image and video enhancement tool",
+      "canonical_url": "https://github.com/SnowLeopard-Elysia/SnowLeopard-Vision",
+      "content_hash": "eb1db48884604f3a2f8e8655ed66db4c",
+      "simhash": 8992448097642071644,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "snowleo",
+        "elysia",
+        "vision",
+        "local",
+        "image",
+        "video",
+        "enhance",
+        "tool",
+        "репозит",
+        "github",
+        "315",
+        "звёзд",
+        "язык",
+        "html",
+        "лицензи",
+        "noasser",
+        "описани",
+        "темы",
+        "ffmpeg",
+        "frame",
+        "interpo",
+        "real",
+        "cugan",
+        "esrgan"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T06:57:13+00:00",
+      "fetched_at": "2027-01-01T07:01:05+00:00",
+      "status": "rejected_by_quality_gate"
+    },
+    "781102b412f4018f": {
+      "id": "781102b412f4018f",
+      "source_id": "happy_eco_news",
+      "title": "Progress at COP31 Despite No Deal: From Methane Cuts to Cooler Cities",
+      "canonical_url": "https://happyeconews.com/progress-at-cop31-despite-no-deal",
+      "content_hash": "04395b304035a8cb537dec50db0bcb29",
+      "simhash": 10679935875403089425,
+      "tokens": [
+        "progres",
+        "cop31",
+        "despite",
+        "deal",
+        "methane",
+        "cuts",
+        "cooler",
+        "cities",
+        "happy",
+        "eco",
+        "antalya",
+        "ended",
+        "without",
+        "final",
+        "agreeme",
+        "include",
+        "480",
+        "million",
+        "cooling",
+        "roadmap",
+        "pledge",
+        "energy",
+        "efficie",
+        "buildin"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T07:00:00+00:00",
+      "fetched_at": "2027-01-01T07:01:04+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -114310,7 +114389,9 @@
     "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans": "ba20c2f684eda121",
     "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting": "5e8e49578581bcfd",
     "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky": "7d5763bf3e2b7730",
-    "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026": "5d3cf329c9460d23"
+    "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026": "5d3cf329c9460d23",
+    "https://github.com/SnowLeopard-Elysia/SnowLeopard-Vision": "74795b676cd1c50b",
+    "https://happyeconews.com/progress-at-cop31-despite-no-deal": "781102b412f4018f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -117271,6 +117352,8 @@
     "7669efe11278796adc127677d353195d": "ba20c2f684eda121",
     "9c1477812edf37cc2364943498516b62": "5e8e49578581bcfd",
     "5407bce3f47d02c813bb4c4e6cbc8d30": "7d5763bf3e2b7730",
-    "b714f0c57d3791b9ebcb20af763f107a": "5d3cf329c9460d23"
+    "b714f0c57d3791b9ebcb20af763f107a": "5d3cf329c9460d23",
+    "eb1db48884604f3a2f8e8655ed66db4c": "74795b676cd1c50b",
+    "04395b304035a8cb537dec50db0bcb29": "781102b412f4018f"
   }
 }

@@ -2,111 +2,111 @@
   "daily": {
     "2026-12-27": {
       "threads_read_calls": 287,
+      "llm_cache_hits": 4,
       "llm_requests": 164,
-      "quota_pauses": 0,
+      "threads_publish_calls": 42,
       "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
       "llm_output_tokens": 32989,
-      "llm_cache_hits": 4
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0
-    },
-    "2026-12-30": {
-      "threads_read_calls": 205,
-      "llm_requests": 180,
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12
+      "quota_pauses": 0
     },
     "2027-01-01": {
       "threads_read_calls": 139,
-      "llm_requests": 31,
-      "quota_pauses": 0,
-      "llm_input_tokens": 30911,
+      "llm_cache_hits": 0,
+      "llm_requests": 35,
       "threads_publish_calls": 8,
-      "llm_output_tokens": 5185,
-      "llm_cache_hits": 0
-    },
-    "2026-12-31": {
-      "threads_read_calls": 196,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_input_tokens": 186409,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 35300,
-      "llm_cache_hits": 0
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274
+      "llm_input_tokens": 35687,
+      "llm_output_tokens": 5818,
+      "quota_pauses": 0
     },
     "2026-12-21": {
       "threads_read_calls": 38,
+      "llm_cache_hits": 50,
       "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
       "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
-      "llm_cache_hits": 50
+      "quota_pauses": 33
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74
+    },
+    "2026-12-31": {
+      "threads_read_calls": 196,
+      "llm_cache_hits": 0,
+      "llm_requests": 164,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 186409,
+      "llm_output_tokens": 35300,
+      "quota_pauses": 0
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0
+    },
+    "2026-12-30": {
+      "threads_read_calls": 205,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
+      "quota_pauses": 107
     },
     "2026-12-26": {
       "threads_read_calls": 239,
+      "llm_cache_hits": 0,
       "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
       "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
       "llm_output_tokens": 32054,
-      "llm_cache_hits": 0
+      "quota_pauses": 27
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "llm_cache_hits": 2,
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "quota_pauses": 147
     }
   },
   "llm_cache": {
@@ -7549,6 +7549,22 @@
     "68fad81d70b0308d94fdcbfe148bfbdc": {
       "value": "{\"text\": \"В 2026 году экологи со всего мира спасли от исчезновения редкие виды диких тюльпанов и гигантских водяных лилий.\\n\\nУченые и местные волонтеры восстановили природные экосистемы и создали защищенные зоны для редких растений в четырех регионах планеты.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Сводный материал-итог за прошлый год без конкретного единого инфоповода и свежих метрик в источнике\"}",
       "cached_at": "2027-01-01T06:46:06+00:00"
+    },
+    "aaae8aa9464eb66d4953246a8af7dd5f": {
+      "value": "[\n  {\n    \"id\": \"781102b412f4018f\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"74795b676cd1c50b\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока небольшой open-source проект на GitHub\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T07:01:07+00:00"
+    },
+    "f9d8906340f6c11dfa06e8b7eae249a0": {
+      "value": "{\"text\": \"На GitHub выложили проект SnowLeopard Vision для локального улучшения качества фото и видео с помощью нейросетей.\\n\\nИнструмент объединяет ffmpeg, модули интерполяции кадров и апскейлеры Real-ESRGAN и Real-CUGAN для работы на вашем железе без отправки файлов в облако.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T07:01:09+00:00"
+    },
+    "606ce8e342e92f113b3bdda66d8653b6": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 7, \"naturalness\": 8, \"grammar\": 9}, \"reject_reason\": \"Малоизвестный репозиторий с минимальной активностью (315 звезд) не тянет на значимое событие для новостной ленты об AI.\"}",
+      "cached_at": "2027-01-01T07:01:11+00:00"
+    },
+    "d315acc7e739f07765cebc8a6ca22065": {
+      "value": "{\"text\": \"На климатическом саммите COP31 в Анталье участники привлекли более 480 миллионов долларов на сокращение выбросов метана.\\n\\nПомимо этого, стороны разработали дорожную карту для охлаждения городов и утвердили обязательства по повышению энергоэффективности зданий.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 5, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Саммит завершился без итогового соглашения, конкретные результаты размыты, новость о будущем документе без однозначного успешного завершения крупной сделки.\"}",
+      "cached_at": "2027-01-01T07:01:13+00:00"
     }
   },
   "gh_runs": {
@@ -7557,8 +7573,8 @@
       "estimated_minutes": 1004
     },
     "2027-01": {
-      "runs": 28,
-      "estimated_minutes": 28
+      "runs": 29,
+      "estimated_minutes": 29
     }
   }
 }
