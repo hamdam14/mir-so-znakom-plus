@@ -552,6 +552,41 @@
       "url": "https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss",
       "rubric_hint": "viral_news",
       "method": "rss"
+    },
+    {
+      "id": "bsky_ap",
+      "name": "AP News",
+      "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=apnews.com&limit=40&filter=posts_no_replies",
+      "rubric_hint": "viral_news",
+      "method": "bluesky"
+    },
+    {
+      "id": "bsky_npr",
+      "name": "NPR",
+      "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=npr.org&limit=40&filter=posts_no_replies",
+      "rubric_hint": "viral_news",
+      "method": "bluesky"
+    },
+    {
+      "id": "bsky_polygon",
+      "name": "Polygon",
+      "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=polygon.com&limit=40&filter=posts_no_replies",
+      "rubric_hint": "entertainment",
+      "method": "bluesky"
+    },
+    {
+      "id": "bsky_404media",
+      "name": "404 Media",
+      "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=404media.co&limit=40&filter=posts_no_replies",
+      "rubric_hint": "ai_news",
+      "method": "bluesky"
+    },
+    {
+      "id": "x_links",
+      "name": "X",
+      "url": "https://publish.twitter.com/oembed",
+      "rubric_hint": "viral_news",
+      "method": "x_links"
     }
   ],
   "unavailable": [
