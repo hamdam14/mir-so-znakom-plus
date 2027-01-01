@@ -110851,6 +110851,53 @@
       "published_at": "2027-01-01T02:52:11+00:00",
       "fetched_at": "2027-01-01T03:01:04+00:00",
       "status": "rejected:Негативная новость о природных катаклизмах и штормах не подходит для позитивного медиа."
+    },
+    "7475bba17a71f0a8": {
+      "id": "7475bba17a71f0a8",
+      "source_id": "mongabay",
+      "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+      "canonical_url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos",
+      "content_hash": "5e3565c9ab1c6d349a04d1e798e35b2c",
+      "simhash": 14814242816236487144,
+      "tokens": [
+        "cites",
+        "deeply",
+        "concern",
+        "shift",
+        "subsist",
+        "commerc",
+        "wildlif",
+        "hunting",
+        "laos",
+        "little",
+        "known",
+        "even",
+        "data",
+        "suggest",
+        "many",
+        "species",
+        "decline",
+        "across",
+        "country",
+        "effort",
+        "fill",
+        "gap",
+        "recent",
+        "survey",
+        "three",
+        "rural",
+        "provinc",
+        "shed",
+        "light",
+        "levels",
+        "poachin",
+        "drawn",
+        "fro"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T03:03:51+00:00",
+      "fetched_at": "2027-01-01T03:16:02+00:00",
+      "status": "rejected:Новость содержит негативную информацию о браконьерстве и сокращении популяции диких животных, что противоречит концепции позитивного медиа."
     }
   },
   "url_index": {
@@ -113798,7 +113845,8 @@
     "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority": "5713a135a7c3c598",
     "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees": "b9edcab164858c71",
     "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update": "9a41298ca5574902",
-    "https://bbc.co.uk/news/articles/cw622g1xkmn2o?at_campaign=rss&at_medium=RSS": "bfa5c9d81885aa3d"
+    "https://bbc.co.uk/news/articles/cw622g1xkmn2o?at_campaign=rss&at_medium=RSS": "bfa5c9d81885aa3d",
+    "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos": "7475bba17a71f0a8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116746,6 +116794,7 @@
     "d3807b9280c822449face115f4120157": "5713a135a7c3c598",
     "2e213c0ccfa1cbf0ab99902adc40c326": "b9edcab164858c71",
     "b22e7123eab190d7c456fe1923883062": "9a41298ca5574902",
-    "8eabbb2b0e1809ff2cdc42dee73113d1": "bfa5c9d81885aa3d"
+    "8eabbb2b0e1809ff2cdc42dee73113d1": "bfa5c9d81885aa3d",
+    "5e3565c9ab1c6d349a04d1e798e35b2c": "7475bba17a71f0a8"
   }
 }
