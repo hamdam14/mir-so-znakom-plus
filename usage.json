@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-30": {
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 241374,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
-      "quota_pauses": 107
-    },
-    "2026-12-31": {
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 186409,
-      "llm_requests": 164,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 196,
-      "llm_output_tokens": 35300,
-      "quota_pauses": 0
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56
-    },
-    "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "quota_pauses": 74
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27
-    },
     "2026-12-29": {
-      "threads_publish_calls": 40,
       "llm_input_tokens": 242923,
-      "llm_requests": 180,
-      "llm_cache_hits": 2,
       "threads_read_calls": 193,
       "llm_output_tokens": 50886,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "llm_requests": 180,
       "quota_pauses": 147
     },
     "2027-01-01": {
-      "threads_publish_calls": 38,
-      "llm_input_tokens": 141633,
-      "llm_requests": 130,
-      "llm_cache_hits": 0,
+      "llm_input_tokens": 147998,
       "threads_read_calls": 205,
-      "llm_output_tokens": 23668,
+      "llm_output_tokens": 25497,
+      "threads_publish_calls": 38,
+      "llm_cache_hits": 0,
+      "llm_requests": 135,
       "quota_pauses": 0
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "quota_pauses": 0
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_requests": 168,
+      "quota_pauses": 27
+    },
+    "2026-12-30": {
+      "llm_input_tokens": 241374,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "quota_pauses": 107
+    },
+    "2026-12-31": {
+      "llm_input_tokens": 186409,
+      "threads_read_calls": 196,
+      "llm_output_tokens": 35300,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "llm_requests": 164,
+      "quota_pauses": 0
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "quota_pauses": 33
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "quota_pauses": 129
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "quota_pauses": 466
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "quota_pauses": 56
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "quota_pauses": 74
     }
   },
   "llm_cache": {
@@ -7945,16 +7945,36 @@
     "d739fbc5aa0b3db8e59f58a467669ca2": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Экология\", \"corrected_text\": \"Впервые за более чем сто лет в дикой природе Англии родились европейские дикие кошки. Прошлогодний выпуск 36 особей в лесах Сомерсета принес результат: камеры зафиксировали котят.\\n\\nПопуляция успешно прижилась в Селвудском лесу и начала естественное расселение по региону.\", \"scores\": {\"relevance\": 10, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-01T19:46:07+00:00"
+    },
+    "8ace261d1e8a97a9adba55029d0a2e49": {
+      "value": "[\n  {\n    \"id\": \"890f21ed7d666f57\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 85,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a2fc70d53f773daf\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Юридические и судебные скандалы не подходят под формат позитивного медиа.\"\n  },\n  {\n    \"id\": \"b63ee99ddac92c05\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный open-source инструмент для разработчиков.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T20:31:29+00:00"
+    },
+    "63ee5597883bdeb3c126484cd9675580": {
+      "value": "{\"text\": \"Появился локальный поисковик SeaGOAT для кодовой базы, который ищет нужные фрагменты по смыслу, а не по точному совпадению строк. Инструмент полностью работает на вашем компьютере без отправки данных на удаленные серверы.\\n\\nПроект написан на Python под свободной лицензией MIT и доступен для установки на GitHub.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T20:31:31+00:00"
+    },
+    "2cf68c1ba4ed9c5bc8b08eed835a71f2": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Проект является давним open-source инструментом на GitHub (более 1300 звезд), а не конкретным свежим релизом или прорывом. Описание носит справочный характера без привязки к дате нового релиза, что не соответствует строгим критериям свежего события для рубрики ИИ-новостей.\"}",
+      "cached_at": "2027-01-01T20:31:35+00:00"
+    },
+    "656abd6978d56273e3fbd94440823c5e": {
+      "value": "{\"text\": \"Раньше табак был доступен каждому подростку, а теперь в Великобритании официально стартовала программа «поколения без дыма». Новый закон навсегда запрещает продажу сигарет тем, кто родился после 1 января 2009 года.\\n\\nЦель — полностью оградить молодежь от табачной зависимости на законодательном уровне. Первые граждане нового поколения достигнут совершеннолетия к 2027 году.\", \"format\": \"contrast_progress\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T20:31:39+00:00"
+    },
+    "0996e891f4529a07cf7f30217e1ad960": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Медицина\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 8, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"\\u0421\\u043e\\u0431\\u044b\\u0442\\u0438\\u0435 \\u043d\\u043e\\u0441\\u0438\\u0442 \\u0437\\u0430\\u043a\\u043e\\u043d\\u043e\\u0434\\u0430\\u0442\\u0435\\u043b\\u044c\\u043d\\u044b\\u0439 \\u0438 \\u0437\\u0430\\u043f\\u0440\\u0435\\u0442\\u0438\\u0442\\u0435\\u043b\\u044c\\u043d\\u044b\\u0439 \\u0445\\u0430\\u0440\\u0430\\u043a\\u0442\\u0435\\u0440 (\\u0437\\u0430\\u043f\\u0440\\u0435\\u0442 \\u043d\\u0430 \\u043f\\u0440\\u043e\\u0434\\u0430\\u0436\\u0443), \\u0447\\u0442\\u043e \\u043d\\u0435 \\u0441\\u043e\\u0432\\u0441\\u0435\\u043c \\u043e\\u0442\\u0432\\u0435\\u0447\\u0430\\u0435\\u0442 \\u043a\\u0440\\u0438\\u0442\\u0435\\u0440\\u0438\\u044f\\u043c \\u0440\\u0443\\u0431\\u0440\\u0438\\u043a\\u0438 good_news \\u043e\\u0442\\u043d\\u043e\\u0441\\u0438\\u0442\\u0435\\u043b\\u044c\\u043d\\u043e \\u043a\\u043e\\u043d\\u043a\\u0440\\u0435\\u0442\\u043d\\u044b\\u0445 \\u043f\\u043e\\u0437\\u0438\\u0442\\u0438\\u0432\\u043d\\u044b\\u0445 \\u0440\\u0435\\u0437\\u0443\\u043b\\u044c\\u0442\\u0430\\u0442\\u043e\\u0432 / \\u043d\\u043e\\u0432\\u044b\\u0445 \\u043e\\u0442\\u043a\\u0440\\u044b\\u0442\\u0438\\u0439.\"}",
+      "cached_at": "2027-01-01T20:31:43+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 84,
+      "estimated_minutes": 84
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 83,
-      "estimated_minutes": 83
     }
   }
 }
