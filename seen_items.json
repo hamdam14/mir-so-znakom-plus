@@ -111517,6 +111517,53 @@
       "published_at": "2027-01-01T07:03:00+00:00",
       "fetched_at": "2027-01-01T07:16:05+00:00",
       "status": "queued"
+    },
+    "3ecbddfe3c9465f7": {
+      "id": "3ecbddfe3c9465f7",
+      "source_id": "habr_ai",
+      "title": "Как я запустил модель весом 32 ГБ на Mac с 16 ГБ памяти и получил 40 токенов в секунду",
+      "canonical_url": "https://habr.com/ru/articles/1127348",
+      "content_hash": "5b8f2aacfecc6846970548e87418fcad",
+      "simhash": 9883300622905057098,
+      "tokens": [
+        "запусти",
+        "модель",
+        "весом",
+        "mac",
+        "памяти",
+        "получил",
+        "токенов",
+        "секунду",
+        "первая",
+        "версия",
+        "нашего",
+        "движка",
+        "секунд",
+        "могла",
+        "прочита",
+        "примерн",
+        "тысяч",
+        "написат",
+        "пятнадц",
+        "следующ",
+        "день",
+        "том",
+        "маке",
+        "писала",
+        "код",
+        "python",
+        "скорост",
+        "около",
+        "причём",
+        "одном",
+        "опытов",
+        "ускорил",
+        "генерац"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T07:28:47+00:00",
+      "fetched_at": "2027-01-01T07:31:04+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -114481,7 +114528,8 @@
     "https://github.com/SnowLeopard-Elysia/SnowLeopard-Vision": "74795b676cd1c50b",
     "https://happyeconews.com/progress-at-cop31-despite-no-deal": "781102b412f4018f",
     "https://habr.com/ru/articles/1127366": "650a84e637e1e591",
-    "https://newatlas.com/biology/rare-black-parrot-chick": "339c0de5182b1c7f"
+    "https://newatlas.com/biology/rare-black-parrot-chick": "339c0de5182b1c7f",
+    "https://habr.com/ru/articles/1127348": "3ecbddfe3c9465f7"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -117446,6 +117494,7 @@
     "eb1db48884604f3a2f8e8655ed66db4c": "74795b676cd1c50b",
     "04395b304035a8cb537dec50db0bcb29": "781102b412f4018f",
     "70f27963a64097a61570466f1ff18f8c": "650a84e637e1e591",
-    "e6bb34d8c74cbeed177e80e936157e27": "339c0de5182b1c7f"
+    "e6bb34d8c74cbeed177e80e936157e27": "339c0de5182b1c7f",
+    "5b8f2aacfecc6846970548e87418fcad": "3ecbddfe3c9465f7"
   }
 }

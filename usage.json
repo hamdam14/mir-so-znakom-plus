@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
-      "quota_pauses": 33
-    },
-    "2026-12-31": {
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 35300,
-      "llm_input_tokens": 186409,
-      "llm_cache_hits": 0,
-      "llm_requests": 164,
-      "threads_read_calls": 196,
-      "quota_pauses": 0
-    },
-    "2027-01-01": {
-      "threads_publish_calls": 8,
-      "llm_output_tokens": 6362,
-      "llm_input_tokens": 39351,
-      "llm_cache_hits": 0,
-      "llm_requests": 38,
-      "threads_read_calls": 139,
-      "quota_pauses": 0
-    },
     "2026-12-29": {
       "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
       "llm_input_tokens": 242923,
       "llm_cache_hits": 2,
-      "llm_requests": 180,
+      "quota_pauses": 147,
+      "llm_output_tokens": 50886,
       "threads_read_calls": 193,
-      "quota_pauses": 147
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "quota_pauses": 466
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
-      "quota_pauses": 0
-    },
-    "2026-12-30": {
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 53514,
-      "llm_input_tokens": 241374,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_read_calls": 205,
-      "quota_pauses": 107
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "quota_pauses": 27
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "quota_pauses": 129
+      "llm_requests": 180
     },
     "2026-12-22": {
       "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
       "llm_cache_hits": 274,
-      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
       "threads_read_calls": 85,
-      "quota_pauses": 0
+      "llm_requests": 81
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_requests": 180
+    },
+    "2026-12-30": {
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
+      "llm_cache_hits": 0,
+      "quota_pauses": 107,
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
+      "llm_requests": 180
+    },
+    "2027-01-01": {
+      "threads_publish_calls": 10,
+      "llm_input_tokens": 42777,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_output_tokens": 6744,
+      "threads_read_calls": 143,
+      "llm_requests": 41
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_requests": 259
+    },
+    "2026-12-31": {
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 186409,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_output_tokens": 35300,
+      "threads_read_calls": 196,
+      "llm_requests": 164
     },
     "2026-12-28": {
       "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
       "llm_input_tokens": 233098,
       "llm_cache_hits": 0,
-      "llm_requests": 180,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
       "threads_read_calls": 206,
-      "quota_pauses": 74
+      "llm_requests": 180
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_requests": 164
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_requests": 168
     },
     "2026-12-25": {
       "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
       "llm_input_tokens": 238960,
       "llm_cache_hits": 6,
-      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_output_tokens": 38988,
       "threads_read_calls": 285,
-      "quota_pauses": 56
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -7577,6 +7577,18 @@
     "2727bb24bda48e0f6fde971945647cca": {
       "value": "{\n  \"approved\": true,\n  \"is_fresh_event\": true,\n  \"event_date\": \"2027-01-01\",\n  \"medical_safe\": true,\n  \"grammar_ok\": true,\n  \"topic_tag\": \"Экология\",\n  \"corrected_text\": \"Редкие лесные краснохвостые черные какаду в Австралии получили шанс на спасение. Ученые впервые надели защитное кольцо на птенца этого вида для отслеживания популяции.\\n\\nПтицы официально вошли в национальную программу наблюдения.\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 9,\n    \"interest\": 8,\n    \"usefulness\": 8,\n    \"naturalness\": 9,\n    \"grammar\": 10\n  },\n  \"reject_reason\": \"\"\n}",
       "cached_at": "2027-01-01T07:16:15+00:00"
+    },
+    "33d5208fc5f4881d7e19a37380fd9108": {
+      "value": "[\n  {\n    \"id\": \"3ecbddfe3c9465f7\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T07:31:05+00:00"
+    },
+    "f141964b6f2bd454922c2e74743d4984": {
+      "value": "{\"text\": \"Выпущен новый движок, который позволяет запускать тяжелые языковые модели на обычных ноутбуках с дефицитом оперативной памяти.\\n\\nСистема распределяет нагрузку так, что модель весом 32 гигабайта выдает до 40 токенов в секунду на Mac с 16 гигабайтами памяти.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T07:31:09+00:00"
+    },
+    "e98b7ecaeb9d4c9c4fdf12ea83201a64": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Источник представляет собой личный опыт (авторскую статью на Хабре «Как я запустил...»), а не официальный релиз продукта, компании или научного института с подтвержденными независимыми данными. По правилам аудита, личные эксперименты и колонки отклоняются.\"}",
+      "cached_at": "2027-01-01T07:31:12+00:00"
     }
   },
   "gh_runs": {
@@ -7585,8 +7597,8 @@
       "estimated_minutes": 1004
     },
     "2027-01": {
-      "runs": 30,
-      "estimated_minutes": 30
+      "runs": 31,
+      "estimated_minutes": 31
     }
   }
 }

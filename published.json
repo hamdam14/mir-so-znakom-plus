@@ -4696,6 +4696,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "eba14c2a22393868",
+      "idempotency_key": "c319e99b698e53cabe3c81e7",
+      "media_id": "18093020957313493",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhpRWxQEX8G",
+      "rubric": "good_news",
+      "title": "A tiny band could help save Australia's rare black cockatoos",
+      "text": "🌍 Хорошие новости\n\nРедкие лесные краснохвостые черные какаду в Австралии получили шанс на спасение. Ученые впервые надели защитное кольцо на птенца этого вида для отслеживания популяции.\n\nПтицы официально вошли в национальную программу наблюдения.\n\nИсточник: https://newatlas.com/biology/rare-black-parrot-chick",
+      "source_url": "https://newatlas.com/biology/rare-black-parrot-chick/",
+      "source_name": "New Atlas",
+      "published_at": "2027-01-01T07:31:23+00:00",
+      "published_local_hour": 10,
+      "format_name": "human_impact",
+      "content_hash": "e6bb34d8c74cbeed177e80e936157e27",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5740,6 +5760,12 @@
     "552a93386171deb4c7a4b3c6": {
       "media_id": "18104939675427306",
       "published_at": "2027-01-01T06:46:14+00:00",
+      "rubric": "good_news",
+      "dry_run": false
+    },
+    "c319e99b698e53cabe3c81e7": {
+      "media_id": "18093020957313493",
+      "published_at": "2027-01-01T07:31:23+00:00",
       "rubric": "good_news",
       "dry_run": false
     }
