@@ -115067,6 +115067,48 @@
       "published_at": "2027-01-01T20:25:20+00:00",
       "fetched_at": "2027-01-01T20:31:23+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "59bad12431e76b16": {
+      "id": "59bad12431e76b16",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект magicapple123/ResumeForge: 简历通ResumeForge: a professional resume editor with a local AI workbench — fine-grained layout and typography control, a f",
+      "canonical_url": "https://github.com/magicapple123/ResumeForge",
+      "content_hash": "99498a0a69f3ebbf19dfca8438aee1f9",
+      "simhash": 2651643495591756744,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "magicap",
+        "resumef",
+        "profess",
+        "resume",
+        "editor",
+        "local",
+        "workben",
+        "fine",
+        "grained",
+        "layout",
+        "typogra",
+        "control",
+        "репозит",
+        "github",
+        "498",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "apache",
+        "описани",
+        "fact",
+        "ledger",
+        "blocks",
+        "fabric"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T20:40:38+00:00",
+      "fetched_at": "2027-01-01T20:46:04+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -118128,7 +118170,8 @@
     "https://goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century": "11f352a85ffffe97",
     "https://techxplore.com/news/2027-01-meta-pay-texas-million-cambridge.html": "a2fc70d53f773daf",
     "https://github.com/kantord/SeaGOAT": "b63ee99ddac92c05",
-    "https://medicalxpress.com/news/2027-01-law-free-generation-uk.html": "890f21ed7d666f57"
+    "https://medicalxpress.com/news/2027-01-law-free-generation-uk.html": "890f21ed7d666f57",
+    "https://github.com/magicapple123/ResumeForge": "59bad12431e76b16"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121190,6 +121233,7 @@
     "34a3cd7b5a1662b4ec2375068b4de538": "11f352a85ffffe97",
     "32130bc28421bd3efcd5d16b4b941e73": "a2fc70d53f773daf",
     "2e493b7e1c2d43c699ef1eb7c758040d": "b63ee99ddac92c05",
-    "aa925cff7c4437cef3596ec1b7bae88a": "890f21ed7d666f57"
+    "aa925cff7c4437cef3596ec1b7bae88a": "890f21ed7d666f57",
+    "99498a0a69f3ebbf19dfca8438aee1f9": "59bad12431e76b16"
   }
 }
