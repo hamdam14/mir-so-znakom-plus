@@ -111026,6 +111026,50 @@
       "published_at": "2027-01-01T04:00:59+00:00",
       "fetched_at": "2027-01-01T04:01:04+00:00",
       "status": "rejected:Техническая документация и учебное приложение по уязвимостям, не является потребительской новостью или прорывом для широкой аудитории."
+    },
+    "5b87d30fd9f13811": {
+      "id": "5b87d30fd9f13811",
+      "source_id": "new_atlas",
+      "title": "Xteink X3 and X4 Pro review: Tiny e-readers jumpstarted my reading habit",
+      "canonical_url": "https://newatlas.com/consumer-tech/xteink-x3-x4pro-review-ereader",
+      "content_hash": "d345ed386beec0275883d630f81b5830",
+      "simhash": 18312522374011562336,
+      "tokens": [
+        "xteink",
+        "pro",
+        "review",
+        "tiny",
+        "readers",
+        "jumpsta",
+        "reading",
+        "habit",
+        "got",
+        "several",
+        "ebooks",
+        "loaded",
+        "desktop",
+        "phone",
+        "kindle",
+        "admit",
+        "hardly",
+        "ever",
+        "open",
+        "certain",
+        "didn",
+        "think",
+        "yet",
+        "another",
+        "gadget",
+        "get",
+        "back",
+        "turns",
+        "pocket",
+        "did"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T04:03:00+00:00",
+      "fetched_at": "2027-01-01T04:16:04+00:00",
+      "status": "rejected:Это потребительский обзор гаджета (рекламный или субъективный отзыв), а не прорывное технологическое событие."
     }
   },
   "url_index": {
@@ -113977,7 +114021,8 @@
     "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos": "7475bba17a71f0a8",
     "https://nasa.gov/news-release/nasa": "792cb675a99da80f",
     "https://github.com/codedogQBY/ReadAny": "d5b696c82ec3b006",
-    "https://github.com/OWASP/wrongsecrets": "3903033ce1862930"
+    "https://github.com/OWASP/wrongsecrets": "3903033ce1862930",
+    "https://newatlas.com/consumer-tech/xteink-x3-x4pro-review-ereader": "5b87d30fd9f13811"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116929,6 +116974,7 @@
     "5e3565c9ab1c6d349a04d1e798e35b2c": "7475bba17a71f0a8",
     "5776a4daed79ee00b32b9d72200661cf": "792cb675a99da80f",
     "4b1d03808c08ddc9e770c86332fb957d": "d5b696c82ec3b006",
-    "0dc6c34c40ce8a00d152a4bc2f7eed7a": "3903033ce1862930"
+    "0dc6c34c40ce8a00d152a4bc2f7eed7a": "3903033ce1862930",
+    "d345ed386beec0275883d630f81b5830": "5b87d30fd9f13811"
   }
 }

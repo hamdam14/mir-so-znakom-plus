@@ -4616,6 +4616,26 @@
         "shares": 0
       },
       "metrics_updated_at": "2027-01-01T01:20:39+00:00"
+    },
+    {
+      "id": "5e6e6eaf4c6eb03e",
+      "idempotency_key": "aae570cd79ba8f756a6e99d7",
+      "media_id": "18086129852470945",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dho7CTfjUWr",
+      "rubric": "innovations",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "text": "🚀 Инновации\n\nИнженеры из MIT создали метод компьютерного моделирования микродефектов в сверхпроводящих магнитах для компактных термоядерных реакторов.\n\nТехнология позволяет предсказать влияние дефектов на магнитное поле до создания реального образца. Следующим этапом станут испытания на физических прототипах.\n\nИсточник: https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source_url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source_name": "MIT News",
+      "published_at": "2027-01-01T04:16:21+00:00",
+      "published_local_hour": 7,
+      "format_name": "how_it_works",
+      "content_hash": "8527ceb30db5c6e1943670cc0728699f",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5637,6 +5657,12 @@
       "media_id": "18237952558335645",
       "published_at": "2026-12-31T19:01:22+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "aae570cd79ba8f756a6e99d7": {
+      "media_id": "18086129852470945",
+      "published_at": "2027-01-01T04:16:21+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
