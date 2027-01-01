@@ -110820,6 +110820,37 @@
       "published_at": "2027-01-01T02:33:52+00:00",
       "fetched_at": "2027-01-01T02:46:06+00:00",
       "status": "queued"
+    },
+    "bfa5c9d81885aa3d": {
+      "id": "bfa5c9d81885aa3d",
+      "source_id": "bbc_science_env",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "canonical_url": "https://bbc.co.uk/news/articles/cw622g1xkmn2o?at_campaign=rss&at_medium=RSS",
+      "content_hash": "8eabbb2b0e1809ff2cdc42dee73113d1",
+      "simhash": 9263894318243650475,
+      "tokens": [
+        "tornado",
+        "hits",
+        "powerfu",
+        "storm",
+        "upends",
+        "califor",
+        "year",
+        "celebra",
+        "souther",
+        "bracing",
+        "continu",
+        "excessi",
+        "rainfal",
+        "high",
+        "winds",
+        "potenti",
+        "floodin"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T02:52:11+00:00",
+      "fetched_at": "2027-01-01T03:01:04+00:00",
+      "status": "rejected:Негативная новость о природных катаклизмах и штормах не подходит для позитивного медиа."
     }
   },
   "url_index": {
@@ -113766,7 +113797,8 @@
     "https://simonwillison.net/2027/Jan/1/ben-collins": "9cf654b3f455447f",
     "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority": "5713a135a7c3c598",
     "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees": "b9edcab164858c71",
-    "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update": "9a41298ca5574902"
+    "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update": "9a41298ca5574902",
+    "https://bbc.co.uk/news/articles/cw622g1xkmn2o?at_campaign=rss&at_medium=RSS": "bfa5c9d81885aa3d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116713,6 +116745,7 @@
     "e36f69a20a5469a77e9f31a1072fbcfb": "9cf654b3f455447f",
     "d3807b9280c822449face115f4120157": "5713a135a7c3c598",
     "2e213c0ccfa1cbf0ab99902adc40c326": "b9edcab164858c71",
-    "b22e7123eab190d7c456fe1923883062": "9a41298ca5574902"
+    "b22e7123eab190d7c456fe1923883062": "9a41298ca5574902",
+    "8eabbb2b0e1809ff2cdc42dee73113d1": "bfa5c9d81885aa3d"
   }
 }
