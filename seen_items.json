@@ -113888,6 +113888,38 @@
       "published_at": "2027-01-01T16:00:00+00:00",
       "fetched_at": "2027-01-01T16:16:05+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "f61b46d27eed773c": {
+      "id": "f61b46d27eed773c",
+      "source_id": "ars_science",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "canonical_url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
+      "content_hash": "72f911657b4256d9fff85778f95d27f0",
+      "simhash": 13979757874815298300,
+      "tokens": [
+        "meet",
+        "nsa",
+        "top",
+        "secret",
+        "hidden",
+        "figures",
+        "queens",
+        "code",
+        "eileen",
+        "buckhol",
+        "book",
+        "tells",
+        "stories",
+        "computi",
+        "women",
+        "60s",
+        "70s",
+        "80s"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T16:21:15+00:00",
+      "fetched_at": "2027-01-01T16:31:02+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -116916,7 +116948,8 @@
     "https://space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027": "dce5d7aa986777bf",
     "https://space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them": "97d3ed349c01c520",
     "https://newatlas.com/space-systems/wood-based-satellites-iss": "99cf7ea2f90db9c2",
-    "https://space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027": "19e6704db1b67faf"
+    "https://space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027": "19e6704db1b67faf",
+    "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code": "f61b46d27eed773c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -119945,6 +119978,7 @@
     "3637ccaa44d79d1188359b8e0c900afa": "dce5d7aa986777bf",
     "651541063da249fd539583f867600287": "97d3ed349c01c520",
     "1bb07928a5e8240b7e2b2c9fc72eb772": "99cf7ea2f90db9c2",
-    "72227092011ec5c7403344754efcd5ec": "19e6704db1b67faf"
+    "72227092011ec5c7403344754efcd5ec": "19e6704db1b67faf",
+    "72f911657b4256d9fff85778f95d27f0": "f61b46d27eed773c"
   }
 }

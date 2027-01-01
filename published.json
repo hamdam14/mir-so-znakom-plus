@@ -4916,6 +4916,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "62b3aeba3980241e",
+      "idempotency_key": "6c63ce6c82485e57b449bc94",
+      "media_id": "18238263286327323",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhqPJUOEQfX",
+      "rubric": "good_news",
+      "title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+      "text": "🌍 Хорошие новости\n\nШкольники из США отправили в плавание крошечную парусную лодку длиной всего в метр. Судно провело в Атлантике 197 дней и успешно добралось до берегов Англии, где его случайно нашла местная семья на пляже в Корнуолле.\n\nИсточник: https://goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england",
+      "source_url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+      "source_name": "Good News Network",
+      "published_at": "2027-01-01T16:31:19+00:00",
+      "published_local_hour": 19,
+      "format_name": "human_impact",
+      "content_hash": "b13d4c07297a0b3f46eda87f0a196762",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6027,6 +6047,12 @@
       "media_id": "18159377578553052",
       "published_at": "2027-01-01T15:46:16+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "6c63ce6c82485e57b449bc94": {
+      "media_id": "18238263286327323",
+      "published_at": "2027-01-01T16:31:19+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
