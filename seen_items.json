@@ -111235,6 +111235,77 @@
       "published_at": "2027-01-01T05:28:17+00:00",
       "fetched_at": "2027-01-01T05:46:09+00:00",
       "status": "rejected:Материал содержит социальный конфликт и недовольство местных жителей планами добычи ископаемых, что противоречит формату позитивных новостей."
+    },
+    "5e8e49578581bcfd": {
+      "id": "5e8e49578581bcfd",
+      "source_id": "nasa_news",
+      "title": "2027 and Still Counting",
+      "canonical_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+      "content_hash": "9c1477812edf37cc2364943498516b62",
+      "simhash": 15948923096809168646,
+      "tokens": [
+        "2027",
+        "still",
+        "countin",
+        "cyclone",
+        "rock",
+        "sedimen",
+        "snow",
+        "spell",
+        "year",
+        "which",
+        "brings",
+        "few",
+        "milesto",
+        "numbers",
+        "own"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "fetched_at": "2027-01-01T06:01:12+00:00",
+      "status": "rejected:Слишком абстрактный и неинформативный заголовок/описание, отсутствие конкретной новости."
+    },
+    "7d5763bf3e2b7730": {
+      "id": "7d5763bf3e2b7730",
+      "source_id": "nasa_news",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "canonical_url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+      "content_hash": "5407bce3f47d02c813bb4c4e6cbc8d30",
+      "simhash": 5334648047602448937,
+      "tokens": [
+        "apod",
+        "2027",
+        "january",
+        "atlas",
+        "souther",
+        "summer",
+        "sky",
+        "science",
+        "today",
+        "archive",
+        "submiss",
+        "search",
+        "calenda",
+        "rss",
+        "educati",
+        "discuss",
+        "astrono",
+        "picture",
+        "day",
+        "discove",
+        "cosmos",
+        "each",
+        "differe",
+        "image",
+        "photogr",
+        "fascina",
+        "univers",
+        "featur"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T05:05:00+00:00",
+      "fetched_at": "2027-01-01T06:01:12+00:00",
+      "status": "rejected:Это ежедневная рубрика Astronomy Picture of the Day, а не отдельная прорывная или практическая новость."
     }
   },
   "url_index": {
@@ -114192,7 +114263,9 @@
     "https://dr-knz.net/ha": "21dbde7e9299c10b",
     "https://github.com/ThinkInAIXYZ/deepchat": "a0e1d04071ad37a0",
     "https://thelastshelf.org/": "dea5f094dc242d31",
-    "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans": "ba20c2f684eda121"
+    "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans": "ba20c2f684eda121",
+    "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting": "5e8e49578581bcfd",
+    "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky": "7d5763bf3e2b7730"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -117150,6 +117223,8 @@
     "5203786194d5c1254cdbd7862085f518": "21dbde7e9299c10b",
     "f7a1181315ccf40e63b58db77dfe9209": "a0e1d04071ad37a0",
     "95fbaa373fb2d7a685c237e8ae1d7c8d": "dea5f094dc242d31",
-    "7669efe11278796adc127677d353195d": "ba20c2f684eda121"
+    "7669efe11278796adc127677d353195d": "ba20c2f684eda121",
+    "9c1477812edf37cc2364943498516b62": "5e8e49578581bcfd",
+    "5407bce3f47d02c813bb4c4e6cbc8d30": "7d5763bf3e2b7730"
   }
 }

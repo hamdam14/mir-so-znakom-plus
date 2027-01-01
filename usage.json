@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-30": {
-      "threads_read_calls": 205,
+    "2026-12-25": {
       "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "llm_cache_hits": 0,
-      "quota_pauses": 107,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 53514
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "quota_pauses": 56
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
       "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
       "threads_publish_calls": 26,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924
-    },
-    "2026-12-31": {
-      "threads_read_calls": 196,
-      "llm_requests": 164,
-      "llm_input_tokens": 186409,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 35300
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "quota_pauses": 466
     },
     "2026-12-26": {
-      "threads_read_calls": 239,
       "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
       "threads_publish_calls": 32,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "quota_pauses": 27
     },
     "2027-01-01": {
-      "threads_read_calls": 135,
-      "llm_requests": 28,
-      "llm_input_tokens": 28287,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
+      "llm_requests": 29,
       "threads_publish_calls": 6,
-      "llm_output_tokens": 4703
+      "llm_output_tokens": 4933,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 29039,
+      "threads_read_calls": 135,
+      "quota_pauses": 0
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "quota_pauses": 0
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
+      "quota_pauses": 74
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "quota_pauses": 33
+    },
+    "2026-12-31": {
+      "llm_requests": 164,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 35300,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 186409,
+      "threads_read_calls": 196,
+      "quota_pauses": 0
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "threads_read_calls": 193,
+      "quota_pauses": 147
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "threads_read_calls": 287,
+      "quota_pauses": 0
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 241374,
+      "threads_read_calls": 205,
+      "quota_pauses": 107
     },
     "2026-12-24": {
-      "threads_read_calls": 177,
       "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
       "threads_publish_calls": 42,
-      "llm_output_tokens": 52380
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "quota_pauses": 129
     }
   },
   "llm_cache": {
@@ -7537,16 +7537,20 @@
     "d129eaeb04efbba2bfde5d8f3b18f625": {
       "value": "[\n  {\n    \"id\": \"dea5f094dc242d31\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Тематика пиратских архивов и децентрализации библиотек не подходит для позитивного научно-технологического медиа.\"\n  },\n  {\n    \"id\": \"ba20c2f684eda121\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 35,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал содержит социальный конфликт и недовольство местных жителей планами добычи ископаемых, что противоречит формату позитивных новостей.\"\n  }\n]",
       "cached_at": "2027-01-01T05:46:16+00:00"
+    },
+    "8392d5c11aa7e1c3e7e65fa4461c5331": {
+      "value": "[\n  {\n    \"id\": \"5e8e49578581bcfd\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактный и неинформативный заголовок/описание, отсутствие конкретной новости.\"\n  },\n  {\n    \"id\": \"7d5763bf3e2b7730\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это ежедневная рубрика Astronomy Picture of the Day, а не отдельная прорывная или практическая новость.\"\n  }\n]",
+      "cached_at": "2027-01-01T06:01:14+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 25,
+      "estimated_minutes": 25
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 24,
-      "estimated_minutes": 24
     }
   }
 }
