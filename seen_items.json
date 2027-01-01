@@ -112213,6 +112213,32 @@
       "published_at": "2027-01-01T07:21:10+00:00",
       "fetched_at": "2027-01-01T09:16:02+00:00",
       "status": "rejected:Это технический инцидент/баг с утечкой данных в аналитику, что относится к негативу и проблемам безопасности, а не к позитивным или научно-технологическим достижениям медиа."
+    },
+    "c4360013aead571d": {
+      "id": "c4360013aead571d",
+      "source_id": "hacker_news_api",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "canonical_url": "https://youtube.com/watch?v=QdqXwaX1sqg",
+      "content_hash": "2f16b6d9f31ca907c7532af02462967d",
+      "simhash": 14557384613616997888,
+      "tokens": [
+        "optimus",
+        "gen",
+        "plays",
+        "soccer",
+        "video",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "124",
+        "коммент",
+        "108",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T19:00:02+00:00",
+      "fetched_at": "2027-01-01T09:31:09+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -115198,7 +115224,8 @@
     "https://happyeconews.com/why-the-philippines-should-declare-a-national-climate-emergency-in-2027": "d5021f3e5e343d82",
     "https://habr.com/ru/articles/1127370": "bcbab7fd0027925d",
     "https://producthunt.com/products/mindmirror-4": "0cd4509046611488",
-    "https://github.com/openai/codex/issues/71902": "35379e055f6483cf"
+    "https://github.com/openai/codex/issues/71902": "35379e055f6483cf",
+    "https://youtube.com/watch?v=QdqXwaX1sqg": "c4360013aead571d"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -118184,6 +118211,7 @@
     "177c027eb3687fe9099b76f39de3dd5b": "d5021f3e5e343d82",
     "74fff5bfbc2111945e6c2aa364b0917d": "bcbab7fd0027925d",
     "4cdf63e196d352b425991b42a4f8e09f": "0cd4509046611488",
-    "8b2f330e81353e5f54ec58978b95d1d3": "35379e055f6483cf"
+    "8b2f330e81353e5f54ec58978b95d1d3": "35379e055f6483cf",
+    "2f16b6d9f31ca907c7532af02462967d": "c4360013aead571d"
   }
 }
