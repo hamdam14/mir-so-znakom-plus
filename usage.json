@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
+    "2027-01-01": {
+      "threads_publish_calls": 0,
       "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098
+      "llm_output_tokens": 1012,
+      "threads_read_calls": 0,
+      "quota_pauses": 0,
+      "llm_input_tokens": 4649,
+      "llm_requests": 5
     },
     "2026-12-30": {
       "threads_publish_calls": 40,
-      "llm_output_tokens": 53514,
       "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 107,
+      "llm_output_tokens": 53514,
       "threads_read_calls": 205,
-      "llm_input_tokens": 241374
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-29": {
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "threads_read_calls": 193,
-      "llm_input_tokens": 242923
+      "quota_pauses": 107,
+      "llm_input_tokens": 241374,
+      "llm_requests": 180
     },
     "2026-12-27": {
       "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
       "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
       "threads_read_calls": 287,
-      "llm_input_tokens": 184652
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
       "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275
+      "llm_input_tokens": 184652,
+      "llm_requests": 164
     },
     "2026-12-21": {
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
       "threads_read_calls": 38,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-31": {
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 35300,
-      "llm_cache_hits": 0,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "threads_read_calls": 196,
-      "llm_input_tokens": 186409
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685
-    },
-    "2027-01-01": {
-      "threads_publish_calls": 0,
-      "llm_output_tokens": 765,
-      "llm_cache_hits": 0,
-      "llm_requests": 3,
-      "quota_pauses": 0,
-      "threads_read_calls": 0,
-      "llm_input_tokens": 3085
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
     },
     "2026-12-24": {
       "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
       "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
       "threads_read_calls": 177,
-      "llm_input_tokens": 233310
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259
+    },
+    "2026-12-31": {
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 35300,
+      "threads_read_calls": 196,
+      "quota_pauses": 0,
+      "llm_input_tokens": 186409,
+      "llm_requests": 164
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180
     }
   },
   "llm_cache": {
@@ -7437,16 +7437,24 @@
     "7c4cc1701e3fd2563d33d13cbdb284c2": {
       "value": "{\"text\": \"Итоги архитектурного года показали взлет необычных зданий, бросающих вызов привычной гравитации. Инженеры со всего мира активно экспериментируют со сложными формами и масштабами, используя компьютерное моделирование.\\n\\nСамые смелые проекты теперь строятся в Китае.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Слишком общий обзорный материал без конкретного технологического прорыва, старая или обобщенная тема дизайна вместо инженерии.\"}",
       "cached_at": "2027-01-01T00:16:19+00:00"
+    },
+    "9cf96d89c0ad74cb50e8b2c01a925339": {
+      "value": "[\n  {\n    \"id\": \"428cda2cc77e2f7f\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Затрагивает сложную тему научной этики и применения ИИ для аудита\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T01:16:07+00:00"
+    },
+    "f571fce11fa8072bf872c924204b4dc8": {
+      "value": "{\"text\": \"ИИ начали применять для массового аудита научных публикаций на предмет фальсификации данных и ошибок. Инструменты автоматической проверки анализируют графики и статистику в статьях до их публикации. Практика вызывает споры среди ученых о границах допустимых погрешностей.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Обсуждение этики без конкретного ИИ-инструмента или релиза\"}",
+      "cached_at": "2027-01-01T01:16:09+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 6,
+      "estimated_minutes": 6
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 5,
-      "estimated_minutes": 5
     }
   }
 }

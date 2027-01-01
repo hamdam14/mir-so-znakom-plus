@@ -110548,6 +110548,35 @@
       "published_at": "2027-01-01T00:03:00+00:00",
       "fetched_at": "2027-01-01T00:16:09+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "428cda2cc77e2f7f": {
+      "id": "428cda2cc77e2f7f",
+      "source_id": "hacker_news_api",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "canonical_url": "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "content_hash": "e4e7df73c7bd956161a3906716dc9188",
+      "simhash": 14853990086414054154,
+      "tokens": [
+        "honest",
+        "errors",
+        "fraud",
+        "audits",
+        "scienti",
+        "papers",
+        "raise",
+        "host",
+        "questio",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "121",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T22:05:10+00:00",
+      "fetched_at": "2027-01-01T01:16:04+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -113487,7 +113516,8 @@
     "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review": "ca74d083ac913f36",
     "https://github.com/huangwb8/ChineseResearchLaTeX": "c34f05ea36e64fad",
     "https://github.com/yologdev/yoagent": "a101167f52c09eec",
-    "https://newatlas.com/architecture/2026-amazing-buildings": "ab92314714df091a"
+    "https://newatlas.com/architecture/2026-amazing-buildings": "ab92314714df091a",
+    "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": "428cda2cc77e2f7f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116427,6 +116457,7 @@
     "430db3998338980139cab3df7dc7c084": "ca74d083ac913f36",
     "f140a8db5af0a771f23b8b0f04c31522": "c34f05ea36e64fad",
     "82737f29230f0af8faf0d7defb6aeedc": "a101167f52c09eec",
-    "f7b695a02a7e39eda9d432c522808a64": "ab92314714df091a"
+    "f7b695a02a7e39eda9d432c522808a64": "ab92314714df091a",
+    "e4e7df73c7bd956161a3906716dc9188": "428cda2cc77e2f7f"
   }
 }
