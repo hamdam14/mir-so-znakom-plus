@@ -4656,6 +4656,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "32f17ff3b139e07f",
+      "idempotency_key": "ff246046f84bc675627153da",
+      "media_id": "17984943113918363",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhpFWMwjnTl",
+      "rubric": "innovations",
+      "title": "Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update",
+      "text": "🚀 Инновации\n\nЭлектромобили в Европе заняли 34% рынка новых машин за месяц, обогнав классические гибриды. В ноябре в регионе зарегистрировали 395 тысяч полностью электрических авто, что на 50% превысило показатели прошлого года.\n\nЛидерами продаж на европейском рынке остаются модели Tesla и BYD.\n\nИсточник: https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update",
+      "source_url": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/",
+      "source_name": "CleanTechnica",
+      "published_at": "2027-01-01T05:46:26+00:00",
+      "published_local_hour": 8,
+      "format_name": "how_it_works",
+      "content_hash": "b22e7123eab190d7c456fe1923883062",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5689,6 +5709,12 @@
       "media_id": "18661917163002437",
       "published_at": "2027-01-01T05:01:21+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "ff246046f84bc675627153da": {
+      "media_id": "17984943113918363",
+      "published_at": "2027-01-01T05:46:26+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
