@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "threads_read_calls": 239
-    },
     "2027-01-01": {
-      "llm_output_tokens": 1012,
+      "threads_read_calls": 121,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 11063,
+      "llm_requests": 10,
+      "quota_pauses": 0,
       "threads_publish_calls": 0,
-      "llm_cache_hits": 0,
-      "llm_requests": 5,
-      "llm_input_tokens": 4649,
-      "quota_pauses": 0,
-      "threads_read_calls": 121
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_read_calls": 177
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "threads_read_calls": 287
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "threads_read_calls": 206
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "quota_pauses": 147,
-      "threads_read_calls": 193
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_read_calls": 285
+      "llm_output_tokens": 2005
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
       "llm_cache_hits": 274,
-      "llm_requests": 81,
       "llm_input_tokens": 118275,
+      "llm_requests": 81,
       "quota_pauses": 0,
-      "threads_read_calls": 85
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_read_calls": 38
-    },
-    "2026-12-31": {
-      "llm_output_tokens": 35300,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
-      "llm_requests": 164,
-      "llm_input_tokens": 186409,
-      "quota_pauses": 0,
-      "threads_read_calls": 196
-    },
-    "2026-12-30": {
-      "llm_output_tokens": 53514,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
-      "threads_read_calls": 205
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
       "llm_cache_hits": 12,
-      "llm_requests": 259,
       "llm_input_tokens": 305685,
+      "llm_requests": 259,
       "quota_pauses": 466,
-      "threads_read_calls": 100
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-31": {
+      "threads_read_calls": 196,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 186409,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 35300
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 50886
+    },
+    "2026-12-30": {
+      "threads_read_calls": 205,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 241374,
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 53514
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160
     }
   },
   "llm_cache": {
@@ -7445,16 +7445,36 @@
     "f571fce11fa8072bf872c924204b4dc8": {
       "value": "{\"text\": \"ИИ начали применять для массового аудита научных публикаций на предмет фальсификации данных и ошибок. Инструменты автоматической проверки анализируют графики и статистику в статьях до их публикации. Практика вызывает споры среди ученых о границах допустимых погрешностей.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 7, \"credibility\": 8, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Обсуждение этики без конкретного ИИ-инструмента или релиза\"}",
       "cached_at": "2027-01-01T01:16:09+00:00"
+    },
+    "b28d7b6456311fd380d1eb216d291efd": {
+      "value": "[\n  {\n    \"id\": \"9cf654b3f455447f\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"5713a135a7c3c598\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 72,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока на стадии подготовки регулирования.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"9bac0d28f1da4427\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обсуждение общего характера на форуме без конкретного технологического прорыва или новости.\"\n  },\n  {\n    \"id\": \"c2885161ee2f28c2\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 78,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект с открытым исходным кодом, находится в активной разработке.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T01:46:14+00:00"
+    },
+    "11cec885e044ae7e1f61f8526247993c": {
+      "value": "{\"text\": \"Вышел open-source проект hope-agent на Rust. Это кроссплатформенный десктопный ИИ-ассистент с долгосрочной памятью, автономным достижением целей и поддержкой нескольких агентов.\\n\\nСистему можно запускать локально на ПК или развернуть на NAS и в облаке в headless-режиме. Проект распространяется по лицензии MIT.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T01:46:16+00:00"
+    },
+    "b2264315bb9d5db1a056d27a8d099c26": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Проект на GitHub без конкретного релиза, прорывного обновления или измеримого результата не является свежим новостным событием для рубрики ai_news.\"}",
+      "cached_at": "2027-01-01T01:46:18+00:00"
+    },
+    "15910ef0f100b24916d1978e214d2667": {
+      "value": "{\"text\": \"Писатель Бен Коллинз поделился лучшим новогодним обещанием: говорить авторам книг, музыки и фильмов о том, как их работы тронули его душу.\\n\\nМногие создатели контента ответили ему, отметив, что искренняя благодарность помогает им не бросать творчество в трудные моменты.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 4, \"credibility\": 9, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Это субъективная цитата и личный совет, а не конкретное событие или новость с измеримым положительным результатом.\"}",
+      "cached_at": "2027-01-01T01:46:20+00:00"
+    },
+    "e264738892298189935cf3abb67a7d19": {
+      "value": "{\"text\": \"Индонезия готовит новые правила для бизнеса, которые обяжут компании собирать и перерабатывать упаковку после продажи товаров. Документ также вводит стимулы для перехода на многоразовую тару. Новые нормы вступят в силу в ближайшие месяцы.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 5, \"credibility\": 9, \"interest\": 6, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Новость находится на стадии подготовки регулирования и еще не принесла конкретного измеримого результата.\"}",
+      "cached_at": "2027-01-01T01:46:22+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 8,
+      "estimated_minutes": 8
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 7,
-      "estimated_minutes": 7
     }
   }
 }
