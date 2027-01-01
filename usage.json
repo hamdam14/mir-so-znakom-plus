@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-31": {
-      "llm_requests": 164,
-      "llm_input_tokens": 186409,
-      "llm_output_tokens": 35300,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 196,
-      "quota_pauses": 0
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "quota_pauses": 56
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "quota_pauses": 27
-    },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 206,
-      "quota_pauses": 74
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590
     },
     "2026-12-30": {
       "llm_requests": 180,
       "llm_input_tokens": 241374,
-      "llm_output_tokens": 53514,
       "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
       "threads_read_calls": 205,
-      "quota_pauses": 107
-    },
-    "2027-01-01": {
-      "llm_requests": 76,
-      "llm_input_tokens": 81310,
-      "llm_output_tokens": 12934,
-      "threads_publish_calls": 24,
+      "quota_pauses": 107,
       "llm_cache_hits": 0,
-      "threads_read_calls": 170,
-      "quota_pauses": 0
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "quota_pauses": 0
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "quota_pauses": 466
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "quota_pauses": 0
-    },
-    "2026-12-29": {
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 2,
-      "threads_read_calls": 193,
-      "quota_pauses": 147
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "quota_pauses": 129
+      "llm_output_tokens": 53514
     },
     "2026-12-21": {
       "llm_requests": 151,
       "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
       "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
       "threads_read_calls": 38,
-      "quota_pauses": 33
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-31": {
+      "llm_requests": 164,
+      "llm_input_tokens": 186409,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 196,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 35300
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924
+    },
+    "2027-01-01": {
+      "llm_requests": 79,
+      "llm_input_tokens": 84889,
+      "threads_publish_calls": 24,
+      "threads_read_calls": 172,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 13566
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 50886
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988
     }
   },
   "llm_cache": {
@@ -7729,16 +7729,28 @@
     "e09803e1f3c9327f4bfe7e38ab090b34": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Строительство\", \"corrected_text\": \"Исследователи из Австралии нашли способ защитить бетон от трещин с помощью волокон из старой одежды и текстильного мусора.\\n\\nКоманда применила технологию на практике и построила в городе Джилонг общественную пешеходную дорожку длиной 50 метров.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-01T12:16:18+00:00"
+    },
+    "076086b1ca95c59c9750ad4407dc08d6": {
+      "value": "[\n  {\n    \"id\": \"98ba6e1d2c6402af\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативная новость о вредоносном ПО в детской игрушке, не подходит по концепции позитивного медиа.\"\n  },\n  {\n    \"id\": \"13804d93acee21fa\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"edd3857edc1fbba0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал сфокусирован на законах, запретах и ограничениях, что противоречит формату позитивного медиа.\"\n  }\n]",
+      "cached_at": "2027-01-01T13:01:12+00:00"
+    },
+    "7503dfbd3de7b0996671f19f77ccdf79": {
+      "value": "{\"text\": \"Китай полностью исключил машины с ДВС из национальной программы субсидий на 2027 год, оставив господдержку только для электрокаров. Такой шаг окончательно лишает классический автопром шансов на конкуренцию с батарейными моделями на крупнейшем рынке мира. Субсидирование коснется только сделок с электромобилями.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T13:01:16+00:00"
+    },
+    "a2cbc80010ac5ee1f6aa088abe712ea5": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Китай полностью исключил машины с ДВС из национальной программы автосубсидий на 2027 год, оставив прямые скидки только для электрокаров. \\n\\nМемера нацелена на ускорение перехода на электромобили и поддержку местных производителей на крупнейшем рынке мира.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T13:01:21+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 53,
+      "estimated_minutes": 53
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 52,
-      "estimated_minutes": 52
     }
   }
 }
