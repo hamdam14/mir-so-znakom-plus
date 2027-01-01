@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_publish_calls": 14
-    },
-    "2027-01-01": {
-      "threads_read_calls": 205,
-      "llm_output_tokens": 26830,
-      "llm_input_tokens": 157173,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_requests": 144,
-      "threads_publish_calls": 38
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "threads_publish_calls": 28
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0
     },
     "2026-12-31": {
       "threads_read_calls": 196,
       "llm_output_tokens": 35300,
+      "quota_pauses": 0,
+      "llm_requests": 164,
       "llm_input_tokens": 186409,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_requests": 164,
-      "threads_publish_calls": 40
-    },
-    "2026-12-30": {
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 40
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_input_tokens": 242923,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "threads_publish_calls": 40
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_publish_calls": 26
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 42
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "threads_publish_calls": 42
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 44
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "threads_publish_calls": 45
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0
     },
     "2026-12-26": {
       "threads_read_calls": 239,
       "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
       "quota_pauses": 27,
-      "llm_cache_hits": 0,
       "llm_requests": 168,
-      "threads_publish_calls": 32
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0
+    },
+    "2027-01-01": {
+      "threads_read_calls": 205,
+      "llm_output_tokens": 37257,
+      "quota_pauses": 0,
+      "llm_requests": 177,
+      "llm_input_tokens": 204198,
+      "threads_publish_calls": 38,
+      "llm_cache_hits": 1
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4
+    },
+    "2026-12-30": {
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "quota_pauses": 107,
+      "llm_requests": 180,
+      "llm_input_tokens": 241374,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "quota_pauses": 147,
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50
     }
   },
   "llm_cache": {
@@ -8001,16 +8001,20 @@
     "8af5cf0bd96f25dd87d2c12b680ecd9b": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Общество\", \"corrected_text\": \"В Кашмире из-за сильного снегопада туристы застряли на заблокированных дорогах без связи и теплой одежды.\\n\\nМестные жители бесплатно разместили путешественников в своих домах, накормили горячей едой и обеспечили теплой одеждой до расчистки трасс.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-01T22:31:22+00:00"
+    },
+    "f79acc7ca0567037c25247b8b2fa26df": {
+      "value": "{\n  \"title\": \"Апсайклинг-витрины для коллекционеров\",\n  \"text\": \"Mattel снова выпускает кучу фигурок DC, и полки фанатов скоро лопнут от пластиковых героев. Взрослые коллекционеры тратят на фигурки целые состояния, но хранят их либо в пыльных коробках, либо в скучных заводских шкафах.\\n\\nЗаймись производством кастомных диорам-витрин с подсветкой под конкретные размеры фигурок. Клиенты — гики, которые хотят видеть своих героев не как товар в упаковке, а как часть интерьера. \\n\\nПроверь спрос просто: сделай один прототип под популярную серию, выложи в профильные чаты или на Авито и посмотри, сколько людей спросят цену. Главное — не делай это «как на заводе», добавь индивидуальности, которую не купить в магазине игрушек.\",\n  \"format\": \"structured_hypothesis\",\n  \"scores\": {\n    \"relevance\": 9,\n    \"credibility\": 8.5,\n    \"interest\": 9,\n    \"usefulness\": 9,\n    \"naturalness\": 9\n  },\n  \"reject_reason\": \"\"\n}",
+      "cached_at": "2027-01-01T23:20:14+00:00"
     }
   },
   "gh_runs": {
-    "2026-12": {
-      "runs": 1004,
-      "estimated_minutes": 1004
-    },
     "2027-01": {
       "runs": 95,
       "estimated_minutes": 95
+    },
+    "2026-12": {
+      "runs": 1004,
+      "estimated_minutes": 1004
     }
   }
 }

@@ -1,0 +1,268 @@
+[
+  {
+    "id": "54c98ebb8d8b9d24",
+    "rubric": "good_news",
+    "media_kind": "text",
+    "format": "fact_story",
+    "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+    "event_date": "2026-12-31",
+    "chars": 366,
+    "text": "Деревья со всего мира стали впитывать на 25% больше углекислого газа, чем сто лет назад. \n\nУченые поняли это, изучив годовые кольца 144 видов деревьев из 500 лесов планеты. Растения просто ускорились.\n\nА вы говорите, что природа не адаптируется?\n\nИсточник: https://goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows",
+    "source_url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+    "source_name": "Good News Network",
+    "topic_tag": "Экология",
+    "editorial_score": 8.67,
+    "why_interesting": "Неожиданный и вдохновляющий факт о том, что природа сама борется с изменениями климата.",
+    "interest_score": 78.9,
+    "significance_score": 69.1,
+    "fact_check_note": "Сгенерировано из первоисточника; факты не выдуманы генератором сверх текста источника.",
+    "has_discussion_question": true,
+    "has_subscribe_cta": false,
+    "media": [],
+    "media_audit_sample": [
+      {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "unverified_copyright_license"
+      },
+      {
+        "status": "commons_search",
+        "query": "Trees Are Absorbing More Carbon Now",
+        "hits": "1"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Canadian_forest_industries_1882_%281882%29_%2820523343445%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "wikimedia_license_not_allowed(No restrictions)"
+      }
+    ],
+    "media_rights_status": "text_only_no_verified_license"
+  },
+  {
+    "id": "e9701984c96fabd9",
+    "rubric": "good_news",
+    "media_kind": "text",
+    "format": "fact_story",
+    "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+    "event_date": "2027-01-01",
+    "chars": 337,
+    "text": "Дикие европейские кошки впервые за сто лет родили котят в Англии. Малышей случайно сняли камеры в лесах Сомерсета.\n\nГод назад туда выпустили 36 редких животных. Теперь они успешно осваивают новые территории.\n\nИсточник: https://goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century",
+    "source_url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+    "source_name": "Good News Network",
+    "topic_tag": "Животные",
+    "editorial_score": 8.83,
+    "why_interesting": "Редкие дикие кошки вернулись в дикую природу Англии и впервые за век дали потомство.",
+    "interest_score": 81.7,
+    "significance_score": 63.3,
+    "fact_check_note": "Сгенерировано из первоисточника; факты не выдуманы генератором сверх текста источника.",
+    "has_discussion_question": false,
+    "has_subscribe_cta": false,
+    "media": [],
+    "media_audit_sample": [
+      {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/A-European-wildcat-kitten-in-Rodnei-Romania-credit-Lucian-via-Unsplash.jpg",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "unverified_copyright_license"
+      },
+      {
+        "status": "commons_search",
+        "query": "These Little Balls Fur and Fury",
+        "hits": "0"
+      }
+    ],
+    "media_rights_status": "text_only_no_verified_license"
+  },
+  {
+    "id": "a0e2e47280b063fd",
+    "rubric": "entertainment",
+    "media_kind": "text",
+    "format": "trailer_drop",
+    "title": "Skyblivion — фанатский ремейк Oblivion на базе Skyrim — выйдет 20 марта 2027 года",
+    "event_date": "2027-01-01",
+    "chars": 318,
+    "text": "Фанаты ждали этот мод почти столько же, сколько шестую часть TES. Масштабный ремейк Oblivion на движке Skyrim выйдет 20 марта 2027 года.\n\nЗа годы разработки команда пересобрала старый мир с нуля.\n\nИсточник: https://igromania.ru/news/171118/skyblivion-fanatskij-remejk-oblivion-na-baze-skyrim-vyijdet-20-marta-2027-goda",
+    "source_url": "https://www.igromania.ru/news/171118/skyblivion-fanatskij-remejk-oblivion-na-baze-skyrim-vyijdet-20-marta-2027-goda/",
+    "source_name": "Игромания (RSS, alt для t.me/igromania)",
+    "topic_tag": "Игры",
+    "editorial_score": 8.83,
+    "why_interesting": "Долгострой по культовой игре наконец получил точную дату выхода, которую ждали годами.",
+    "interest_score": 86.6,
+    "significance_score": 72.5,
+    "fact_check_note": "Сгенерировано из первоисточника; факты не выдуманы генератором сверх текста источника.",
+    "has_discussion_question": false,
+    "has_subscribe_cta": false,
+    "media": [],
+    "media_audit_sample": [
+      {
+        "url": "https://newcdn.igromania.ru//r/848ce4ae9ecf74dd11fbb0ec99b68df0/510x-/newcdn.igromania.ru/articles/pics/tmp/images/2027/1/1/79ea0543-7e09-4bee-9b2b-ab54b17e396d.jpg",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "unverified_copyright_license"
+      },
+      {
+        "status": "commons_search",
+        "query": "Nancy Grace Roman Space Telescope",
+        "hits": "5"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Carina_Nebula_Complex_%281532284_-_50-Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "technical_validation_failed"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Dr._Nancy_Roman_-_GPN-2002-000212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "kind": "image",
+        "status": "accepted",
+        "license": "Public domain",
+        "via": "commons"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Dr._Nancy_Roman_-_GPN-2002-000212_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "kind": "image",
+        "status": "accepted",
+        "license": "Public domain",
+        "via": "commons"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Galactic_Center_%281532620%29_by_Nancy_Grace_Roman_Space_Telescope%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "technical_validation_failed"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Running_Man_Nebula_%28Sh_2-279%29_by_Nancy_Grace_Roman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "technical_validation_failed"
+      },
+      {
+        "status": "bundle",
+        "kind": "images",
+        "count": "2",
+        "urls": "https://upload.wikimedia.org/wikipedia/commons/0/06/Dr._Nancy_Roman_-_GPN-2002-000212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original,https://upload.wikimedia.org/wikipedia/commons/b/b1/Dr._Nancy_Roman_-_GPN-2002-000212_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      }
+    ],
+    "media_rights_status": "text_only_no_verified_license"
+  },
+  {
+    "id": "771f7bbd97f34917",
+    "rubric": "entertainment",
+    "media_kind": "text",
+    "format": "trailer_drop",
+    "title": "Mattel Reveals an Epic Lineup of DC Comics Figures for 2027",
+    "event_date": "2027-01-01",
+    "chars": 270,
+    "text": "Mattel снова забрала права на героев DC и выкатила огромную линейку фигурок на 2027 год. Внутри — персонажи вообще отовсюду, от свежей Absolute Universe до киновселенной DCU.\n\nИсточник: https://ign.com/articles/mattel-reveals-an-epic-lineup-of-dc-comics-figures-for-2027",
+    "source_url": "https://www.ign.com/articles/mattel-reveals-an-epic-lineup-of-dc-comics-figures-for-2027",
+    "source_name": "IGN",
+    "topic_tag": "Игрушки",
+    "editorial_score": 8.67,
+    "why_interesting": "Возвращение легендарного бренда игрушек к комиксам DC всегда вызывает ажиотаж у фанатов.",
+    "interest_score": 74.3,
+    "significance_score": 63.1,
+    "fact_check_note": "Сгенерировано из первоисточника; факты не выдуманы генератором сверх текста источника.",
+    "has_discussion_question": false,
+    "has_subscribe_cta": false,
+    "media": [],
+    "media_audit_sample": [
+      {
+        "url": "https://assets-prd.ignimgs.com/2027/01/01/dc-figures-mattel-blogroll-1798811386150.jpg",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "unverified_copyright_license"
+      },
+      {
+        "url": "https://assets-prd.ignimgs.com/2027/01/01/dc-figures-mattel-blogroll-1798811386150.jpg?width=1280&amp;format=jpg&amp;auto=webp&amp;quality=80",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "unverified_copyright_license"
+      },
+      {
+        "status": "commons_search",
+        "query": "Figure robot",
+        "hits": "0"
+      }
+    ],
+    "media_rights_status": "text_only_no_verified_license"
+  },
+  {
+    "id": "ef3c7c08f6427176",
+    "rubric": "business_news",
+    "media_kind": "text",
+    "format": "brand_move",
+    "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+    "event_date": "2026-12-31",
+    "chars": 312,
+    "text": "Хакеры увели рекордные 9,1 миллиарда долларов из криптопроектов за один 2026 год. Сумма взлетела больше чем в три раза.\n\nБольше всех потеряла биржа Binance, хотя взломы штурмуют и другие площадки. Как вообще можно незаметно утащить такие суммы?\n\nИсточник: https://cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+    "source_url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+    "source_name": "CNBC Tech",
+    "topic_tag": "Криптовалюта",
+    "editorial_score": 9.0,
+    "why_interesting": "Астрономическая сумма краж в крипте за год бьет все рекорды и заставляет задуматься о безопасности.",
+    "interest_score": 79.3,
+    "significance_score": 69.2,
+    "fact_check_note": "Сгенерировано из первоисточника; факты не выдуманы генератором сверх текста источника.",
+    "has_discussion_question": true,
+    "has_subscribe_cta": false,
+    "media": [],
+    "media_audit_sample": [
+      {
+        "url": "https://image.cnbcfm.com/api/v1/image/107099481-1659689318796-gettyimages-1234739536-porzycki-internet210817_nppzM.jpeg?v=1752678714&amp;w=1920&amp;h=1080",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "blocked_stock_watermark_or_icon"
+      },
+      {
+        "status": "commons_search",
+        "query": "Crypto hack losses more than tripled",
+        "hits": "0"
+      }
+    ],
+    "media_rights_status": "text_only_no_verified_license"
+  },
+  {
+    "id": "b646f3a9bc021048",
+    "rubric": "business_idea",
+    "media_kind": "text",
+    "format": "trend_hypothesis",
+    "title": "Апсайклинг-витрины для коллекционеров",
+    "event_date": "2027-01-01",
+    "chars": 337,
+    "text": "Mattel снова получила права на фигурки DC, и полки фанатов скоро забьют пластиковыми супергероями. Коллекционерам надоели скучные коробки, они хотят нормальный интерьер для героев. Делай кастомные диорамы-витрины с подсветкой под их размеры.\n\nИсточник: https://ign.com/articles/mattel-reveals-an-epic-lineup-of-dc-comics-figures-for-2027",
+    "source_url": "https://www.ign.com/articles/mattel-reveals-an-epic-lineup-of-dc-comics-figures-for-2027",
+    "source_name": "IGN",
+    "topic_tag": "Фигурки",
+    "editorial_score": 8.0,
+    "why_interesting": "Отличная бизнес-идея на волне возвращения культовых фигурок, которую легко продать гикам.",
+    "interest_score": 80.0,
+    "significance_score": 85.0,
+    "fact_check_note": "Сгенерировано из первоисточника; факты не выдуманы генератором сверх текста источника.",
+    "has_discussion_question": false,
+    "has_subscribe_cta": false,
+    "media": [],
+    "media_audit_sample": [
+      {
+        "url": "https://assets-prd.ignimgs.com/2027/01/01/dc-figures-mattel-blogroll-1798811386150.jpg",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "unverified_copyright_license"
+      },
+      {
+        "url": "https://assets-prd.ignimgs.com/2027/01/01/dc-figures-mattel-blogroll-1798811386150.jpg?width=1280&amp;format=jpg&amp;auto=webp&amp;quality=80",
+        "kind": "image",
+        "status": "rejected",
+        "reason": "unverified_copyright_license"
+      },
+      {
+        "status": "commons_search",
+        "query": "Figure robot",
+        "hits": "0"
+      }
+    ],
+    "media_rights_status": "text_only_no_verified_license"
+  }
+]
