@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-26": {
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
+    "2026-12-25": {
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 196063
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-31": {
+      "llm_requests": 164,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 196,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 35300,
+      "quota_pauses": 0,
+      "llm_input_tokens": 186409
     },
     "2026-12-30": {
       "llm_requests": 180,
-      "quota_pauses": 107,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 241374
-    },
-    "2026-12-29": {
-      "llm_requests": 180,
-      "quota_pauses": 147,
+      "threads_read_calls": 205,
       "threads_publish_calls": 40,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 242923
+      "llm_output_tokens": 53514,
+      "quota_pauses": 107,
+      "llm_input_tokens": 241374
     },
     "2026-12-28": {
       "llm_requests": 180,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
       "llm_cache_hits": 0,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
       "llm_input_tokens": 233098
     },
     "2026-12-27": {
       "llm_requests": 164,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
       "llm_cache_hits": 4,
-      "llm_input_tokens": 184652
-    },
-    "2027-01-01": {
-      "llm_requests": 87,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
       "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 183,
-      "llm_output_tokens": 15602,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 94035
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960
+      "llm_input_tokens": 184652
     },
     "2026-12-23": {
       "llm_requests": 259,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
       "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
       "llm_input_tokens": 305685
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-31": {
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 196,
-      "llm_output_tokens": 35300,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 186409
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798
     },
     "2026-12-22": {
       "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
       "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
       "llm_input_tokens": 118275
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 50886,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923
+    },
+    "2027-01-01": {
+      "llm_requests": 88,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 187,
+      "threads_publish_calls": 30,
+      "llm_output_tokens": 15831,
+      "quota_pauses": 0,
+      "llm_input_tokens": 94971
     }
   },
   "llm_cache": {
@@ -7773,16 +7773,20 @@
     "c5a1a5e72c1313fd68ecd7547825083c": {
       "value": "{\"text\": \"Высокий уровень «хорошего» холестерина не всегда защищает сосуды от болезней.\\n\\nУченые выяснили: важнее количества частиц важна их способность выполнять свою работу. Это открытие поможет точнее оценивать риски для здоровья.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 3, \"credibility\": 8, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 7}, \"reject_reason\": \"Нейтральное научное исследование без конкретного положительного результата, до клинического применения далеко.\"}",
       "cached_at": "2027-01-01T14:31:11+00:00"
+    },
+    "cea4b70e61af8ee1d2368d4b130a32dd": {
+      "value": "[\n  {\n    \"id\": \"7cc9a1320a1f87b6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это субъективный пользовательский обзор конкретного софта для разработчиков, а не широкая новость.\"\n  },\n  {\n    \"id\": \"b438c6cd98449a74\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 35,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Просто карточка репозитория на GitHub без полноценного новостного повода или прорывного релиза.\"\n  }\n]",
+      "cached_at": "2027-01-01T15:01:08+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 61,
+      "estimated_minutes": 61
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 60,
-      "estimated_minutes": 60
     }
   }
 }

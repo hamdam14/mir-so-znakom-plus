@@ -4876,6 +4876,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "031f8cd4282a1933",
+      "idempotency_key": "aa7f30ecc9bad4f1f197e73a",
+      "media_id": "18671616316027357",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhqE2LTJYbO",
+      "rubric": "ai_news",
+      "title": "Open-source проект AgriciDaniel/claude-youtube: Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Sho",
+      "text": "🤖 Новости ИИ\n\nНа GitHub вышел инструмент для аудита YouTube-каналов на базе Claude Code. Программа помогает собирать SEO для роликов, анализировать статистику, планировать сценарии и оптимизировать короткие видео.\n\nПроект написан на Python под лицензией MIT и доступен разработчикам бесплатно.\n\nИсточник: https://github.com/AgriciDaniel/claude-youtube",
+      "source_url": "https://github.com/AgriciDaniel/claude-youtube",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2027-01-01T15:01:19+00:00",
+      "published_local_hour": 18,
+      "format_name": "practical_takeaway",
+      "content_hash": "34d23a0a2218863b10e0d4de93877afc",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -5975,6 +5995,12 @@
       "media_id": "18010795011033184",
       "published_at": "2027-01-01T14:16:32+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "aa7f30ecc9bad4f1f197e73a": {
+      "media_id": "18671616316027357",
+      "published_at": "2027-01-01T15:01:19+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
