@@ -111564,6 +111564,80 @@
       "published_at": "2027-01-01T07:28:47+00:00",
       "fetched_at": "2027-01-01T07:31:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "8a9ee082d87f9026": {
+      "id": "8a9ee082d87f9026",
+      "source_id": "bbc_science_env",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "canonical_url": "https://bbc.co.uk/news/articles/cw0778394981o?at_campaign=rss&at_medium=RSS",
+      "content_hash": "d70b375ff0d37f151eb942c8a7511b33",
+      "simhash": 2344731174304120377,
+      "tokens": [
+        "dead",
+        "dozens",
+        "missing",
+        "kashmir",
+        "avalanc",
+        "buried",
+        "village",
+        "death",
+        "toll",
+        "expecte",
+        "rescue",
+        "operati",
+        "remote",
+        "gurez",
+        "valley",
+        "enter",
+        "second",
+        "day"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T07:50:49+00:00",
+      "fetched_at": "2027-01-01T08:01:19+00:00",
+      "status": "rejected:negative_or_tragedy"
+    },
+    "22fb078f9141e542": {
+      "id": "22fb078f9141e542",
+      "source_id": "mongabay",
+      "title": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
+      "canonical_url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026",
+      "content_hash": "1aa86142950ebcd7a062ea3eb92bc165",
+      "simhash": 9253983869236350533,
+      "tokens": [
+        "snapsho",
+        "hope",
+        "wildlif",
+        "sightin",
+        "researc",
+        "celebra",
+        "2026",
+        "every",
+        "year",
+        "mongaba",
+        "reports",
+        "brought",
+        "conserv",
+        "animal",
+        "spotted",
+        "been",
+        "seen",
+        "decades",
+        "bird",
+        "documen",
+        "country",
+        "time",
+        "success",
+        "photogr",
+        "species",
+        "only",
+        "recorde",
+        "handful"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T07:50:59+00:00",
+      "fetched_at": "2027-01-01T08:01:18+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -114529,7 +114603,9 @@
     "https://happyeconews.com/progress-at-cop31-despite-no-deal": "781102b412f4018f",
     "https://habr.com/ru/articles/1127366": "650a84e637e1e591",
     "https://newatlas.com/biology/rare-black-parrot-chick": "339c0de5182b1c7f",
-    "https://habr.com/ru/articles/1127348": "3ecbddfe3c9465f7"
+    "https://habr.com/ru/articles/1127348": "3ecbddfe3c9465f7",
+    "https://bbc.co.uk/news/articles/cw0778394981o?at_campaign=rss&at_medium=RSS": "8a9ee082d87f9026",
+    "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026": "22fb078f9141e542"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -117495,6 +117571,8 @@
     "04395b304035a8cb537dec50db0bcb29": "781102b412f4018f",
     "70f27963a64097a61570466f1ff18f8c": "650a84e637e1e591",
     "e6bb34d8c74cbeed177e80e936157e27": "339c0de5182b1c7f",
-    "5b8f2aacfecc6846970548e87418fcad": "3ecbddfe3c9465f7"
+    "5b8f2aacfecc6846970548e87418fcad": "3ecbddfe3c9465f7",
+    "d70b375ff0d37f151eb942c8a7511b33": "8a9ee082d87f9026",
+    "1aa86142950ebcd7a062ea3eb92bc165": "22fb078f9141e542"
   }
 }
