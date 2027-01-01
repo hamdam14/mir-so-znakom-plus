@@ -115293,6 +115293,48 @@
       "published_at": "2027-01-01T22:23:24+00:00",
       "fetched_at": "2027-01-01T22:31:15+00:00",
       "status": "queued"
+    },
+    "1211bf9790f58990": {
+      "id": "1211bf9790f58990",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект guy-hartstein/company-research-agent: An agentic company research tool powered by LangGraph and Tavily that conducts deep diligence on companies using a multi",
+      "canonical_url": "https://github.com/guy-hartstein/company-research-agent",
+      "content_hash": "aba48c5fab704944e59f74d1b8ac9639",
+      "simhash": 3949401200540284909,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "guy",
+        "hartste",
+        "company",
+        "researc",
+        "agent",
+        "agentic",
+        "tool",
+        "powered",
+        "langgra",
+        "tavily",
+        "conduct",
+        "deep",
+        "diligen",
+        "compani",
+        "multi",
+        "репозит",
+        "github",
+        "2338",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "apache",
+        "описани",
+        "framewo"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T23:27:57+00:00",
+      "fetched_at": "2027-01-01T23:31:24+00:00",
+      "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
     }
   },
   "url_index": {
@@ -118360,7 +118402,8 @@
     "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage": "c4f2ed48d86f683d",
     "https://habr.com/ru/articles/1127502": "52d38e6887f6f97b",
     "https://news.un.org/feed/view/en/story/2027/01/1169095": "3b6bc774ecac0e84",
-    "https://bbc.co.uk/news/articles/c5x220xz21k4o?at_campaign=rss&at_medium=RSS": "2a204acf175d1be7"
+    "https://bbc.co.uk/news/articles/c5x220xz21k4o?at_campaign=rss&at_medium=RSS": "2a204acf175d1be7",
+    "https://github.com/guy-hartstein/company-research-agent": "1211bf9790f58990"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121428,6 +121471,7 @@
     "9f3a73b5c0b1c8144c13e05c53a8123a": "c4f2ed48d86f683d",
     "7200fabe058f28e8ae7173832d24f44c": "52d38e6887f6f97b",
     "a1316bc00fab168d579da4516c1d57d1": "3b6bc774ecac0e84",
-    "e38bd7158c0a3329a66c1467b5384684": "2a204acf175d1be7"
+    "e38bd7158c0a3329a66c1467b5384684": "2a204acf175d1be7",
+    "aba48c5fab704944e59f74d1b8ac9639": "1211bf9790f58990"
   }
 }
