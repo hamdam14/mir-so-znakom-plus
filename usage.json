@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-30": {
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 241374,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 107,
-      "llm_output_tokens": 53514,
-      "threads_read_calls": 205
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38
-    },
-    "2027-01-01": {
+    "2026-12-22": {
       "threads_publish_calls": 28,
-      "llm_input_tokens": 92090,
-      "llm_cache_hits": 0,
-      "llm_requests": 85,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
       "quota_pauses": 0,
-      "llm_output_tokens": 15256,
-      "threads_read_calls": 181
-    },
-    "2026-12-28": {
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206
-    },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177
-    },
-    "2026-12-31": {
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 186409,
-      "llm_cache_hits": 0,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_output_tokens": 35300,
-      "threads_read_calls": 196
-    },
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285
-    },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
     },
     "2026-12-29": {
       "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "quota_pauses": 147,
+      "threads_read_calls": 193,
       "llm_output_tokens": 50886,
-      "threads_read_calls": 193
+      "quota_pauses": 147,
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180
     },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85
+    "2026-12-30": {
+      "threads_publish_calls": 40,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "quota_pauses": 107,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 241374,
+      "llm_requests": 180
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180
     },
     "2026-12-26": {
       "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "quota_pauses": 27,
+      "threads_read_calls": 239,
       "llm_output_tokens": 32054,
-      "threads_read_calls": 239
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168
+    },
+    "2026-12-31": {
+      "threads_publish_calls": 40,
+      "threads_read_calls": 196,
+      "llm_output_tokens": 35300,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 186409,
+      "llm_requests": 164
+    },
+    "2027-01-01": {
+      "threads_publish_calls": 28,
+      "threads_read_calls": 181,
+      "llm_output_tokens": 15602,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 94035,
+      "llm_requests": 87
     },
     "2026-12-23": {
       "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "quota_pauses": 466,
+      "threads_read_calls": 100,
       "llm_output_tokens": 79590,
-      "threads_read_calls": 100
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164
     }
   },
   "llm_cache": {
@@ -7765,16 +7765,24 @@
     "212632ee7b7f46c6cf430b4cf8b6c656": {
       "value": "{\"text\": \"Астрономические календари на январь 2027 года обещают сразу три заметных события: яркое утреннее появление Венеры, максимум метеорного потока Квадрантиды и крупную полную Луну. \\n\\nВсе эти явления можно будет наблюдать невооруженным глазом при условии ясной погоды. Пик активности Квадрантид ожидается в ночь на 4 января, когда количество падающих звезд может достигнуть ста двадцати в час.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 6, \"credibility\": 9, \"interest\": 7, \"usefulness\": 6, \"naturalness\": 8}, \"reject_reason\": \"Слишком академическая и календарная тема без инженерных инноваций или новых технологий.\"}",
       "cached_at": "2027-01-01T14:16:19+00:00"
+    },
+    "dfd7746cafb235b17ac65da9b5737a5e": {
+      "value": "[\n  {\n    \"id\": \"04c0537257191b7f\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 75,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"исследование на молекулярном уровне, до клинических применений далеко\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"546f6ff77373c760\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"слишком узкая техническая тема для широкой аудитории\"\n  }\n]",
+      "cached_at": "2027-01-01T14:31:09+00:00"
+    },
+    "c5a1a5e72c1313fd68ecd7547825083c": {
+      "value": "{\"text\": \"Высокий уровень «хорошего» холестерина не всегда защищает сосуды от болезней.\\n\\nУченые выяснили: важнее количества частиц важна их способность выполнять свою работу. Это открытие поможет точнее оценивать риски для здоровья.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 3, \"credibility\": 8, \"interest\": 4, \"usefulness\": 3, \"naturalness\": 7}, \"reject_reason\": \"Нейтральное научное исследование без конкретного положительного результата, до клинического применения далеко.\"}",
+      "cached_at": "2027-01-01T14:31:11+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 59,
+      "estimated_minutes": 59
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 58,
-      "estimated_minutes": 58
     }
   }
 }

@@ -113403,6 +113403,74 @@
       "published_at": "2027-01-01T14:00:00+00:00",
       "fetched_at": "2027-01-01T14:16:04+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "546f6ff77373c760": {
+      "id": "546f6ff77373c760",
+      "source_id": "hacker_news_api",
+      "title": "localhost has automatic subdomains",
+      "canonical_url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+      "content_hash": "101726ef2e04d22259be8d3ac19b23d7",
+      "simhash": 10962594021618359946,
+      "tokens": [
+        "localho",
+        "automat",
+        "subdoma",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "143",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T12:46:10+00:00",
+      "fetched_at": "2027-01-01T14:31:04+00:00",
+      "status": "rejected:слишком узкая техническая тема для широкой аудитории"
+    },
+    "04c0537257191b7f": {
+      "id": "04c0537257191b7f",
+      "source_id": "medicalxpress",
+      "title": "The molecular flexibility of 'good' cholesterol offers new clues about its function in familial hypercholesterolemia",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-molecular-flexibility-good-cholesterol-clues.html",
+      "content_hash": "0e3875d9c25b909a8d9a0ee2998fc5fa",
+      "simhash": 4259428480503126378,
+      "tokens": [
+        "molecul",
+        "flexibi",
+        "good",
+        "cholest",
+        "offers",
+        "clues",
+        "functio",
+        "familia",
+        "hyperch",
+        "having",
+        "high",
+        "blood",
+        "levels",
+        "does",
+        "necessa",
+        "imply",
+        "greater",
+        "protect",
+        "against",
+        "cardiov",
+        "disease",
+        "importa",
+        "amount",
+        "transpo",
+        "density",
+        "lipopro",
+        "hdl",
+        "ability",
+        "these",
+        "particl",
+        "perf"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-01T14:20:02+00:00",
+      "fetched_at": "2027-01-01T14:31:02+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -116419,7 +116487,9 @@
     "https://github.com/miaixzo/bus": "3a4a5492c65161b5",
     "https://newatlas.com/environment/old-tires-steelmaking": "d69571da5f26df11",
     "https://goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ": "ec6b4af4cca5d5a5",
-    "https://nplus1.ru/blog/2027/01/01/astrocast-january": "b2528607d8e531c5"
+    "https://nplus1.ru/blog/2027/01/01/astrocast-january": "b2528607d8e531c5",
+    "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost": "546f6ff77373c760",
+    "https://medicalxpress.com/news/2026-12-molecular-flexibility-good-cholesterol-clues.html": "04c0537257191b7f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -119436,6 +119506,8 @@
     "acd3dedc7a68da498dc04737dce77d85": "3a4a5492c65161b5",
     "a47ebeb1467a11e975fa2614dfeeba3b": "d69571da5f26df11",
     "27226021cd956ce97df8d5ba7a7c7f50": "ec6b4af4cca5d5a5",
-    "972062b3566d31ed8581febce818283f": "b2528607d8e531c5"
+    "972062b3566d31ed8581febce818283f": "b2528607d8e531c5",
+    "101726ef2e04d22259be8d3ac19b23d7": "546f6ff77373c760",
+    "0e3875d9c25b909a8d9a0ee2998fc5fa": "04c0537257191b7f"
   }
 }
