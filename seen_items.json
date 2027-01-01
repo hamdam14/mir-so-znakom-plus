@@ -111877,6 +111877,77 @@
       "published_at": "2027-01-01T08:00:59+00:00",
       "fetched_at": "2027-01-01T08:16:02+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "3a5ada85a2684aa1": {
+      "id": "3a5ada85a2684aa1",
+      "source_id": "hacker_news_api",
+      "title": "Fil-C Forks",
+      "canonical_url": "https://fil-c.org/forks",
+      "content_hash": "c531684cdb0da76a5c5150ac4822a665",
+      "simhash": 14426636306526426248,
+      "tokens": [
+        "fil",
+        "forks",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "127",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T21:41:33+00:00",
+      "fetched_at": "2027-01-01T08:31:01+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "7e61baa8b4a15399": {
+      "id": "7e61baa8b4a15399",
+      "source_id": "product_hunt",
+      "title": "VM Bridge",
+      "canonical_url": "https://producthunt.com/products/vm-bridge",
+      "content_hash": "fb3ee1fa42f716fb728c020a18e09e06",
+      "simhash": 12114693112413776301,
+      "tokens": [
+        "bridge",
+        "run",
+        "google",
+        "antigra",
+        "cloud",
+        "vms",
+        "sleep",
+        "idle",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T22:59:05+00:00",
+      "fetched_at": "2027-01-01T08:31:01+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "fb7f45bcfa44f3ad": {
+      "id": "fb7f45bcfa44f3ad",
+      "source_id": "product_hunt",
+      "title": "Xiaomi-Robotics-2",
+      "canonical_url": "https://producthunt.com/products/xiaomi",
+      "content_hash": "a6987bd1da661a4c73dd4639ead80ed3",
+      "simhash": 8030320777646565851,
+      "tokens": [
+        "xiaomi",
+        "robotic",
+        "one",
+        "model",
+        "200",
+        "real",
+        "world",
+        "robot",
+        "tasks",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2026-12-31T20:38:58+00:00",
+      "fetched_at": "2027-01-01T08:31:01+00:00",
+      "status": "rejected:реклама или промо-акция продукта на Product Hunt"
     }
   },
   "url_index": {
@@ -114850,7 +114921,10 @@
     "https://news.mongabay.com/2027/01/why-saving-south-asias-pangolins-requires-cross-border-action-interview-with-priyan-perera": "b97d2dbba1d960a0",
     "https://reasonstobecheerful.world/gen-z-doulas": "ac4cf6c3bb3edf1e",
     "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant": "c47f9e8cbe908252",
-    "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes": "581fcf690b30eade"
+    "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes": "581fcf690b30eade",
+    "https://fil-c.org/forks": "3a5ada85a2684aa1",
+    "https://producthunt.com/products/vm-bridge": "7e61baa8b4a15399",
+    "https://producthunt.com/products/xiaomi": "fb7f45bcfa44f3ad"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -117824,6 +117898,9 @@
     "cd8bcef85eda874c0c51052a79e8eb4d": "b97d2dbba1d960a0",
     "bb84c4e8f521788cc1f0b162d6476dcf": "ac4cf6c3bb3edf1e",
     "8104caba91f5c463956809d4da382d36": "c47f9e8cbe908252",
-    "a242af85de96a9dfca9efcac4b77990d": "581fcf690b30eade"
+    "a242af85de96a9dfca9efcac4b77990d": "581fcf690b30eade",
+    "c531684cdb0da76a5c5150ac4822a665": "3a5ada85a2684aa1",
+    "fb3ee1fa42f716fb728c020a18e09e06": "7e61baa8b4a15399",
+    "a6987bd1da661a4c73dd4639ead80ed3": "fb7f45bcfa44f3ad"
   }
 }
