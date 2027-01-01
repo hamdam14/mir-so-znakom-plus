@@ -8519,6 +8519,36 @@
       "event_date": "2027-01-01",
       "editorial_score": 8.67,
       "editorial_notes": ""
+    },
+    {
+      "id": "031f8cd4282a1933",
+      "idempotency_key": "aa7f30ecc9bad4f1f197e73a",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nНа GitHub вышел инструмент для аудита YouTube-каналов на базе Claude Code. Программа помогает собирать SEO для роликов, анализировать статистику, планировать сценарии и оптимизировать короткие видео.\n\nПроект написан на Python под лицензией MIT и доступен разработчикам бесплатно.\n\nИсточник: https://github.com/AgriciDaniel/claude-youtube",
+      "source_url": "https://github.com/AgriciDaniel/claude-youtube",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "source_item_id": "7036da28bab28fdb",
+      "title": "Open-source проект AgriciDaniel/claude-youtube: Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Sho",
+      "quality_score": 88.3,
+      "significance_score": 59.3,
+      "interest_score": 73.3,
+      "format_name": "practical_takeaway",
+      "created_at": "2027-01-01T11:31:10+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "34d23a0a2218863b10e0d4de93877afc",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2027-01-01",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

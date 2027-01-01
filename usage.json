@@ -1,112 +1,112 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12
-    },
-    "2027-01-01": {
-      "llm_requests": 61,
-      "llm_input_tokens": 62485,
-      "quota_pauses": 0,
-      "threads_publish_calls": 20,
-      "threads_read_calls": 163,
-      "llm_output_tokens": 10160,
-      "llm_cache_hits": 0
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
+    "2026-12-27": {
       "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0
-    },
-    "2026-12-30": {
-      "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0
-    },
-    "2026-12-31": {
-      "llm_requests": 164,
-      "llm_input_tokens": 186409,
+      "llm_cache_hits": 4,
       "quota_pauses": 0,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 196,
-      "llm_output_tokens": 35300,
-      "llm_cache_hits": 0
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_requests": 164
     },
     "2026-12-25": {
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
       "threads_publish_calls": 45,
-      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
       "llm_output_tokens": 38988,
-      "llm_cache_hits": 6
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4
-    },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180
     },
     "2026-12-29": {
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "quota_pauses": 147,
       "threads_publish_calls": 40,
-      "threads_read_calls": 193,
+      "llm_cache_hits": 2,
+      "quota_pauses": 147,
       "llm_output_tokens": 50886,
-      "llm_cache_hits": 2
+      "threads_read_calls": 193,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180
+    },
+    "2027-01-01": {
+      "threads_publish_calls": 20,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_output_tokens": 10569,
+      "threads_read_calls": 163,
+      "llm_input_tokens": 65950,
+      "llm_requests": 64
+    },
+    "2026-12-30": {
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "quota_pauses": 107,
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
+      "llm_input_tokens": 241374,
+      "llm_requests": 180
     },
     "2026-12-26": {
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
       "threads_publish_calls": 32,
-      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
       "llm_output_tokens": 32054,
-      "llm_cache_hits": 0
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_requests": 168
+    },
+    "2026-12-31": {
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_output_tokens": 35300,
+      "threads_read_calls": 196,
+      "llm_input_tokens": 186409,
+      "llm_requests": 164
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_requests": 259
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151
     }
   },
   "llm_cache": {
@@ -7669,12 +7669,24 @@
     "40e58e2cd9aa44e568bc4413a930608a": {
       "value": "[\n  {\n    \"id\": \"81580a9e90d9a2f6\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это подборка и прогноз на будущий год, содержащая элементы бизнес-сплетен и драмы, не подходит под формат позитивных и практичных новостей.\"\n  }\n]",
       "cached_at": "2027-01-01T11:16:05+00:00"
+    },
+    "53236816ea57c654f1456391eea7681c": {
+      "value": "[\n  {\n    \"id\": \"7036da28bab28fdb\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструмент для авторов контента на базе открытого кода\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-01T11:31:06+00:00"
+    },
+    "e8e3ebce80ee3bb0eceecdbb19c3963b": {
+      "value": "{\"text\": \"На GitHub выложили инструмент для аудита YouTube-каналов и работы над контентом на базе Claude Code. Программа помогает собирать SEO для видео, анализировать статистику, планировать сценарии и оптимизировать короткие ролик.\\n\\nПроект написан на Python под лицензией MIT и доступен бесплатно на GitHub.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T11:31:08+00:00"
+    },
+    "05ae8f0535260cf6dc4774d1d2d63c17": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"На GitHub вышел инструмент для аудита YouTube-каналов на базе Claude Code. Программа помогает собирать SEO для роликов, анализировать статистику, планировать сценарии и оптимизировать короткие видео.\\n\\nПроект написан на Python под лицензией MIT и доступен разработчикам бесплатно.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-01T11:31:10+00:00"
     }
   },
   "gh_runs": {
     "2027-01": {
-      "runs": 46,
-      "estimated_minutes": 46
+      "runs": 47,
+      "estimated_minutes": 47
     },
     "2026-12": {
       "runs": 1004,
