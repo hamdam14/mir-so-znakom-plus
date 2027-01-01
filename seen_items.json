@@ -110772,6 +110772,54 @@
       "published_at": "2027-01-01T01:56:32+00:00",
       "fetched_at": "2027-01-01T02:16:06+00:00",
       "status": "queued"
+    },
+    "9a41298ca5574902": {
+      "id": "9a41298ca5574902",
+      "source_id": "cleantechnica",
+      "title": "Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update",
+      "canonical_url": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update",
+      "content_hash": "b22e7123eab190d7c456fe1923883062",
+      "simhash": 17586627327258325824,
+      "tokens": [
+        "tesla",
+        "byd",
+        "shine",
+        "bev",
+        "share",
+        "europea",
+        "market",
+        "novembe",
+        "sales",
+        "update",
+        "bevs",
+        "remain",
+        "high",
+        "demand",
+        "europe",
+        "pure",
+        "electri",
+        "reachin",
+        "record",
+        "last",
+        "month",
+        "thanks",
+        "395",
+        "000",
+        "fully",
+        "passeng",
+        "cars",
+        "being",
+        "registe",
+        "increas",
+        "year",
+        "yoy",
+        "meant",
+        "surpass"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T02:33:52+00:00",
+      "fetched_at": "2027-01-01T02:46:06+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -113717,7 +113765,8 @@
     "https://github.com/shiwenwen/hope-agent": "c2885161ee2f28c2",
     "https://simonwillison.net/2027/Jan/1/ben-collins": "9cf654b3f455447f",
     "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority": "5713a135a7c3c598",
-    "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees": "b9edcab164858c71"
+    "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees": "b9edcab164858c71",
+    "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update": "9a41298ca5574902"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -116663,6 +116712,7 @@
     "473f3d33dd9ce7787a9f916e5e243f50": "c2885161ee2f28c2",
     "e36f69a20a5469a77e9f31a1072fbcfb": "9cf654b3f455447f",
     "d3807b9280c822449face115f4120157": "5713a135a7c3c598",
-    "2e213c0ccfa1cbf0ab99902adc40c326": "b9edcab164858c71"
+    "2e213c0ccfa1cbf0ab99902adc40c326": "b9edcab164858c71",
+    "b22e7123eab190d7c456fe1923883062": "9a41298ca5574902"
   }
 }
