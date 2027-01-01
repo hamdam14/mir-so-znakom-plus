@@ -111118,6 +111118,45 @@
       "published_at": "2026-12-31T14:51:14+00:00",
       "fetched_at": "2027-01-01T05:01:06+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "a0e1d04071ad37a0": {
+      "id": "a0e1d04071ad37a0",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект ThinkInAIXYZ/deepchat: 🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
+      "canonical_url": "https://github.com/ThinkInAIXYZ/deepchat",
+      "content_hash": "f7a1181315ccf40e63b58db77dfe9209",
+      "simhash": 13720558722181124428,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "thinkin",
+        "deepcha",
+        "smart",
+        "assista",
+        "connect",
+        "powerfu",
+        "persona",
+        "world",
+        "репозит",
+        "github",
+        "6471",
+        "звёзд",
+        "язык",
+        "rust",
+        "лицензи",
+        "apache",
+        "описани",
+        "темы",
+        "agent",
+        "skills",
+        "chatgpt",
+        "claude"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T05:29:17+00:00",
+      "fetched_at": "2027-01-01T05:31:23+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -114072,7 +114111,8 @@
     "https://github.com/OWASP/wrongsecrets": "3903033ce1862930",
     "https://newatlas.com/consumer-tech/xteink-x3-x4pro-review-ereader": "5b87d30fd9f13811",
     "https://historyproblems.com/about": "c26bf4bd92f85c1d",
-    "https://dr-knz.net/ha": "21dbde7e9299c10b"
+    "https://dr-knz.net/ha": "21dbde7e9299c10b",
+    "https://github.com/ThinkInAIXYZ/deepchat": "a0e1d04071ad37a0"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -117027,6 +117067,7 @@
     "0dc6c34c40ce8a00d152a4bc2f7eed7a": "3903033ce1862930",
     "d345ed386beec0275883d630f81b5830": "5b87d30fd9f13811",
     "6ee237e551c3e34c88270e3d2479a571": "c26bf4bd92f85c1d",
-    "5203786194d5c1254cdbd7862085f518": "21dbde7e9299c10b"
+    "5203786194d5c1254cdbd7862085f518": "21dbde7e9299c10b",
+    "f7a1181315ccf40e63b58db77dfe9209": "a0e1d04071ad37a0"
   }
 }
