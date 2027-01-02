@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "threads_read_calls": 85,
-      "quota_pauses": 0
-    },
-    "2027-01-01": {
-      "llm_cache_hits": 1,
-      "threads_publish_calls": 38,
-      "llm_requests": 213,
-      "llm_input_tokens": 277261,
-      "llm_output_tokens": 50580,
-      "threads_read_calls": 205,
-      "quota_pauses": 4
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "quota_pauses": 56
-    },
-    "2026-12-26": {
+    "2027-01-02": {
+      "llm_input_tokens": 83673,
+      "quota_pauses": 0,
+      "threads_publish_calls": 18,
+      "llm_requests": 64,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "quota_pauses": 27
+      "threads_read_calls": 155,
+      "llm_output_tokens": 11702
     },
     "2026-12-31": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "llm_requests": 164,
       "llm_input_tokens": 186409,
-      "llm_output_tokens": 35300,
-      "threads_read_calls": 196,
-      "quota_pauses": 0
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "quota_pauses": 466
-    },
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "threads_read_calls": 38,
-      "quota_pauses": 33
-    },
-    "2027-01-02": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 16,
-      "llm_requests": 63,
-      "llm_input_tokens": 82925,
-      "llm_output_tokens": 11570,
-      "threads_read_calls": 151,
-      "quota_pauses": 0
-    },
-    "2026-12-29": {
-      "llm_cache_hits": 2,
+      "quota_pauses": 0,
       "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193,
-      "quota_pauses": 147
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
-      "quota_pauses": 74
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
-      "quota_pauses": 129
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
       "llm_requests": 164,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287,
-      "quota_pauses": 0
+      "llm_cache_hits": 0,
+      "threads_read_calls": 196,
+      "llm_output_tokens": 35300
     },
     "2026-12-30": {
-      "llm_cache_hits": 0,
+      "llm_input_tokens": 241374,
+      "quota_pauses": 107,
       "threads_publish_calls": 40,
       "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
       "threads_read_calls": 205,
-      "quota_pauses": 107
+      "llm_output_tokens": 53514
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989
+    },
+    "2027-01-01": {
+      "llm_input_tokens": 277261,
+      "quota_pauses": 4,
+      "threads_publish_calls": 38,
+      "llm_requests": 213,
+      "llm_cache_hits": 1,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 50580
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-29": {
+      "llm_input_tokens": 242923,
+      "quota_pauses": 147,
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054
     }
   },
   "llm_cache": {
@@ -8270,6 +8270,10 @@
     "4dd50ae4c5c3742712220ef81d276339": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Электронная коммерция\", \"corrected_text\": \"Появилась карманная камера DA1, печатающая снимки без использования чернил благодаря специальной технологии. Возможна ниша для локального фотосервиса на мероприятиях с такими устройствами: продажа расходников или аренда техники.\\n\\nПроверить спрос можно через тест-закупку пробной партии под event-рынок.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-02T09:16:47+00:00"
+    },
+    "97e790827badf05b509b6b4ce9c9f2f1": {
+      "value": "[\n  {\n    \"id\": \"fbe4e7e8519419a8\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный личный опыт разработчика, обрывок текста, не оформленный как полноценная новость или практичный материал для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2027-01-02T10:01:05+00:00"
     }
   },
   "gh_runs": {
@@ -8278,8 +8282,8 @@
       "estimated_minutes": 1004
     },
     "2027-01": {
-      "runs": 137,
-      "estimated_minutes": 137
+      "runs": 138,
+      "estimated_minutes": 138
     }
   }
 }

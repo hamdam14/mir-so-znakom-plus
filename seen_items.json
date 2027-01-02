@@ -116621,6 +116621,55 @@
       "published_at": "2027-01-02T09:16:04+00:00",
       "fetched_at": "2027-01-02T09:16:23+00:00",
       "status": "queued"
+    },
+    "fbe4e7e8519419a8": {
+      "id": "fbe4e7e8519419a8",
+      "source_id": "habr_ai",
+      "title": "Я перебрал 15 эмбеддеров для RAG, а потом посмотрел, как режу PDF",
+      "canonical_url": "https://habr.com/ru/articles/1127556",
+      "content_hash": "54390d12686d69c791f2cdab68a39c70",
+      "simhash": 16710260340158062927,
+      "tokens": [
+        "перебра",
+        "эмбедде",
+        "rag",
+        "потом",
+        "посмотр",
+        "режу",
+        "pdf",
+        "предусм",
+        "окнах",
+        "комната",
+        "где",
+        "дети",
+        "остават",
+        "взрослы",
+        "мой",
+        "локальн",
+        "поиск",
+        "предлож",
+        "жалюзи",
+        "детском",
+        "лагере",
+        "окно",
+        "эвакуац",
+        "защиту",
+        "солнца",
+        "решётки",
+        "здании",
+        "суда",
+        "окна",
+        "полиции",
+        "шторы",
+        "колонии",
+        "чтобы",
+        "улицы",
+        "подгляд"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T09:42:36+00:00",
+      "fetched_at": "2027-01-02T10:01:04+00:00",
+      "status": "rejected:Узкоспециализированный личный опыт разработчика, обрывок текста, не оформленный как полноценная новость или практичный материал для широкой аудитории."
     }
   },
   "url_index": {
@@ -119723,7 +119772,8 @@
     "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1": "c9beed3c86adbc3e",
     "https://simonwillison.net/2027/Jan/2/trivial": "4eb824a2e1e50287",
     "https://newatlas.com/photography/twogather-da1-screenless-camera-thermal-printer": "19359f4fc77e4c78",
-    "https://github.com/xuanyustudio/LocalMiniDrama": "c190e58ad6c3028e"
+    "https://github.com/xuanyustudio/LocalMiniDrama": "c190e58ad6c3028e",
+    "https://habr.com/ru/articles/1127556": "fbe4e7e8519419a8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -122826,6 +122876,7 @@
     "8952cdf987197cc722d8f1746687efb0": "c9beed3c86adbc3e",
     "45092a431c641cb792a94bcb098f2a71": "4eb824a2e1e50287",
     "168af1fd50646dd33bcd3eade41c9e11": "19359f4fc77e4c78",
-    "c8fb15cf0293b853a0f6e81630c3cccc": "c190e58ad6c3028e"
+    "c8fb15cf0293b853a0f6e81630c3cccc": "c190e58ad6c3028e",
+    "54390d12686d69c791f2cdab68a39c70": "fbe4e7e8519419a8"
   }
 }
