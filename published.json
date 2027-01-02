@@ -5255,6 +5255,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "c8936fbd32533878",
+      "idempotency_key": "4e6d160775abbfc124d05d22",
+      "media_id": "18231583381337660",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhsMex3mz10",
+      "rubric": "innovations",
+      "title": "US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft",
+      "text": "🚀 Инновации\n\nАмериканская армия начала испытания беспилотников на солнечных батареях для полетов с нулевыми выбросами. Инженеры объединили легкие электромоторы и фотоэлементы, чтобы обеспечить длительное зависание летательных аппаратов в воздухе без дозаправки. К проекту подключились ВВС, ВМС и Корпус морской пехоты США.\n\nИсточник: https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl",
+      "source_url": "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl/",
+      "source_name": "CleanTechnica",
+      "published_at": "2027-01-02T10:46:32+00:00",
+      "published_local_hour": 13,
+      "format_name": "problem_solution",
+      "content_hash": "f720920a6ddf1a5bdad97fa4197de778",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6432,6 +6452,12 @@
       "media_id": "18516684250100541",
       "published_at": "2027-01-02T10:01:15+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "4e6d160775abbfc124d05d22": {
+      "media_id": "18231583381337660",
+      "published_at": "2027-01-02T10:46:32+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }

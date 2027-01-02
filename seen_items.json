@@ -116803,6 +116803,53 @@
       "published_at": "2027-01-02T10:00:00+00:00",
       "fetched_at": "2027-01-02T10:16:07+00:00",
       "status": "queued"
+    },
+    "ccc7c7c1958d4e28": {
+      "id": "ccc7c7c1958d4e28",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект PycKamil/skyfall: A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actio",
+      "canonical_url": "https://github.com/PycKamil/skyfall",
+      "content_hash": "1efa359c7f5c9537217e2cb560faae18",
+      "simhash": 11937599755476432717,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "pyckami",
+        "skyfall",
+        "local",
+        "macos",
+        "compute",
+        "use",
+        "agent",
+        "powered",
+        "gemma",
+        "apple",
+        "core",
+        "underst",
+        "screen",
+        "propose",
+        "actio",
+        "репозит",
+        "github",
+        "3480",
+        "звёзд",
+        "язык",
+        "swift",
+        "лицензи",
+        "mit",
+        "описани",
+        "actions",
+        "without",
+        "sending",
+        "data",
+        "cloud",
+        "темы"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T10:45:11+00:00",
+      "fetched_at": "2027-01-02T10:46:13+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -119909,7 +119956,8 @@
     "https://habr.com/ru/articles/1127556": "fbe4e7e8519419a8",
     "https://nplus1.ru/material/2027/01/02/winter-forest-noises": "abbc09d75e285dcd",
     "https://fastcompany.com/91655599/ai-is-about-to-break-encryption-here-are-3-things-you-can-do-to-protect-yourself-update-browser-apps-cloud-storage-quantum": "8ae0ce78ceaba4b2",
-    "https://fastcompany.com/91661023/watch-internet-archive-video": "ab2e75329f0a00f2"
+    "https://fastcompany.com/91661023/watch-internet-archive-video": "ab2e75329f0a00f2",
+    "https://github.com/PycKamil/skyfall": "ccc7c7c1958d4e28"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -123016,6 +123064,7 @@
     "54390d12686d69c791f2cdab68a39c70": "fbe4e7e8519419a8",
     "96e2cb6a6ac857b49e456ce1b353eb67": "abbc09d75e285dcd",
     "7427662f9afb6a880842c47ea5e7960d": "8ae0ce78ceaba4b2",
-    "b470b9179b7e6db267acff674ebf3b20": "ab2e75329f0a00f2"
+    "b470b9179b7e6db267acff674ebf3b20": "ab2e75329f0a00f2",
+    "1efa359c7f5c9537217e2cb560faae18": "ccc7c7c1958d4e28"
   }
 }
