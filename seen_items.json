@@ -117569,6 +117569,56 @@
       "published_at": "2027-01-02T13:20:01+00:00",
       "fetched_at": "2027-01-02T13:31:00+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "d899dee2e4bec7b1": {
+      "id": "d899dee2e4bec7b1",
+      "source_id": "habr_ai",
+      "title": "Harness Engineering на практике. Как я перестала вручную управлять Codex и начала проверять результат",
+      "canonical_url": "https://habr.com/ru/articles/1127614",
+      "content_hash": "622174e4ab8ea04bf9843c2672aa8863",
+      "simhash": 14854355403888704830,
+      "tokens": [
+        "harness",
+        "enginee",
+        "практик",
+        "переста",
+        "вручную",
+        "управля",
+        "codex",
+        "начала",
+        "проверя",
+        "результ",
+        "первой",
+        "статье",
+        "рассказ",
+        "почему",
+        "отказал",
+        "papercl",
+        "обязате",
+        "контура",
+        "разрабо",
+        "собстве",
+        "продукт",
+        "решила",
+        "перейти",
+        "прямой",
+        "работе",
+        "тогда",
+        "меня",
+        "был",
+        "план",
+        "построи",
+        "инженер",
+        "среду",
+        "вокруг",
+        "исполни",
+        "провери",
+        "реальн"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T13:37:42+00:00",
+      "fetched_at": "2027-01-02T13:46:16+00:00",
+      "status": "rejected:Это личный опыт и узкоспециализированная статья (кейс-стади) разработчика, а не широкая новость об искусственном интеллекте для массовой аудитории."
     }
   },
   "url_index": {
@@ -120693,7 +120743,8 @@
     "https://habr.com/ru/articles/1127610": "57220f67e479f278",
     "https://space.com/stargazing/meteor-showers/the-first-major-meteor-shower-of-2027-could-produce-120-meteors-per-hour-but-theres-a-catch": "e679307faa5b9de8",
     "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant": "a1df3b8e9dfa7761",
-    "https://medicalxpress.com/news/2026-12-probiotic-blood-pressure-drug-preclinical.html": "767ef0b9813120dd"
+    "https://medicalxpress.com/news/2026-12-probiotic-blood-pressure-drug-preclinical.html": "767ef0b9813120dd",
+    "https://habr.com/ru/articles/1127614": "d899dee2e4bec7b1"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -123818,6 +123869,7 @@
     "71daa6c6fd2b75058f8f4e390ea43b56": "57220f67e479f278",
     "007fac1ec754198a875ccad288ff0d4b": "e679307faa5b9de8",
     "75c0a494b88c6a0fb009c00d50535fd8": "a1df3b8e9dfa7761",
-    "8f89d16df350fa507bd618e9c82749f1": "767ef0b9813120dd"
+    "8f89d16df350fa507bd618e9c82749f1": "767ef0b9813120dd",
+    "622174e4ab8ea04bf9843c2672aa8863": "d899dee2e4bec7b1"
   }
 }

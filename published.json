@@ -5315,6 +5315,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "f403733300d84cae",
+      "idempotency_key": "a5a9d6b3513da4ded6913efc",
+      "media_id": "18139859710748559",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhshE-IFQWY",
+      "rubric": "innovations",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "text": "🚀 Инновации\n\nРаспознавание речи обычно требует мощных нейросетей, что делает его недоступным для простых микроконтроллеров. Разработчики создали библиотеку на языке Си объемом всего 18 килобайт, которая детектирует человеческую речь без использования ИИ.\n\nПроект с открытым исходным кодом уже доступен для установки на встраиваемые системы.\n\nИсточник: https://arxiv.org/abs/2612.49265",
+      "source_url": "https://arxiv.org/abs/2612.49265",
+      "source_name": "Hacker News (Official Firebase API)",
+      "published_at": "2027-01-02T13:46:29+00:00",
+      "published_local_hour": 16,
+      "format_name": "problem_solution",
+      "content_hash": "12c1966778727c85b98e799f22e17bdf",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6510,6 +6530,12 @@
       "media_id": "17993874486092071",
       "published_at": "2027-01-02T12:16:41+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "a5a9d6b3513da4ded6913efc": {
+      "media_id": "18139859710748559",
+      "published_at": "2027-01-02T13:46:29+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
