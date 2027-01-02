@@ -118362,6 +118362,48 @@
       "published_at": "2027-01-02T16:28:20+00:00",
       "fetched_at": "2027-01-02T16:31:07+00:00",
       "status": "queued"
+    },
+    "873b8c5144371a0e": {
+      "id": "873b8c5144371a0e",
+      "source_id": "cleantechnica",
+      "title": "Ukraine Adds More Wind Power As Putin’s “Energy War” Sputters",
+      "canonical_url": "https://cleantechnica.com/2027/01/02/ukraine-wind-farms-rise-despite-putin-attacks",
+      "content_hash": "d439979cf6cea3e1dc342c153247d6f9",
+      "simhash": 9235063673009969008,
+      "tokens": [
+        "ukraine",
+        "adds",
+        "wind",
+        "power",
+        "putin",
+        "energy",
+        "war",
+        "sputter",
+        "ukraini",
+        "firm",
+        "dtek",
+        "renewab",
+        "among",
+        "industr",
+        "stakeho",
+        "buildin",
+        "farms",
+        "country",
+        "even",
+        "russian",
+        "preside",
+        "vladimi",
+        "continu",
+        "attack",
+        "critica",
+        "civilia",
+        "infrast",
+        "post"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-02T16:37:11+00:00",
+      "fetched_at": "2027-01-02T16:46:05+00:00",
+      "status": "rejected:Новость содержит элементы геополитического конфликта и войны, что противоречит концепции позитивного медиа."
     }
   },
   "url_index": {
@@ -121506,7 +121548,8 @@
     "https://news.un.org/feed/view/en/story/2027/01/1169100": "d3ffa61860194dcf",
     "https://newatlas.com/architecture/2026-top-10-buildings": "ebca2ea7fbac0d7c",
     "https://goodnewsnetwork.org/hundreds-of-marble-like-sea-gooseberries-wash-up-on-beach": "9c6002534209a6cc",
-    "https://github.com/cocoindex-io/cocoindex": "23eb3880f83e8b9e"
+    "https://github.com/cocoindex-io/cocoindex": "23eb3880f83e8b9e",
+    "https://cleantechnica.com/2027/01/02/ukraine-wind-farms-rise-despite-putin-attacks": "873b8c5144371a0e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -124651,6 +124694,7 @@
     "282d50775e6501a27d065a227442a904": "d3ffa61860194dcf",
     "417fc22160c3af6b6e94d54e71355caf": "ebca2ea7fbac0d7c",
     "c17f255be784c0dfd90c62af02a1a2bc": "9c6002534209a6cc",
-    "7d6525fb2fca3c7a62ace2cc624bbbb6": "23eb3880f83e8b9e"
+    "7d6525fb2fca3c7a62ace2cc624bbbb6": "23eb3880f83e8b9e",
+    "d439979cf6cea3e1dc342c153247d6f9": "873b8c5144371a0e"
   }
 }
