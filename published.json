@@ -5335,6 +5335,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "4e526b91ca248f28",
+      "idempotency_key": "e3f839d97bb218db5fc2caf7",
+      "media_id": "18133389928883391",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhsmOOUkfiZ",
+      "rubric": "good_news",
+      "title": "Ghana’s unwanted textiles find new life as acoustic panels and speakers",
+      "text": "🌍 Хорошие новости\n\nВ Гане нераспроданную одежду с рынков начали перерабатывать в звукопоглощающие панели и колонки. Проект помогает сократить горы текстильного мусора, который загрязнял местные свалки.\n\nИнициатива дает ненужным вещам вторую жизнь, превращая их в долговечные акустические материалы для местных зданий и студий.\n\nИсточник: https://news.un.org/feed/view/en/story/2027/01/1169097",
+      "source_url": "https://news.un.org/feed/view/en/story/2027/01/1169097",
+      "source_name": "UN News",
+      "published_at": "2027-01-02T14:31:25+00:00",
+      "published_local_hour": 17,
+      "format_name": "human_impact",
+      "content_hash": "e959f70db1366dc81f6207e88f82a8cc",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6536,6 +6556,12 @@
       "media_id": "18139859710748559",
       "published_at": "2027-01-02T13:46:29+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "e3f839d97bb218db5fc2caf7": {
+      "media_id": "18133389928883391",
+      "published_at": "2027-01-02T14:31:25+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
