@@ -117111,6 +117111,53 @@
       "published_at": "2027-01-02T12:08:08+00:00",
       "fetched_at": "2027-01-02T12:16:26+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "0a5f1561b33fb5d8": {
+      "id": "0a5f1561b33fb5d8",
+      "source_id": "fast_company",
+      "title": "Release your font rage with our new game, Fontsmasher",
+      "canonical_url": "https://fastcompany.com/91662634/fontsmasher-ai-vibe-coded-game",
+      "content_hash": "d73b00775983469dac6f4441c6b8d457",
+      "simhash": 8360195715673267286,
+      "tokens": [
+        "release",
+        "font",
+        "rage",
+        "game",
+        "fontsma",
+        "pixelat",
+        "lightni",
+        "shootin",
+        "blood",
+        "red",
+        "decembe",
+        "sky",
+        "charact",
+        "bit",
+        "eyes",
+        "bloodsh",
+        "wearing",
+        "green",
+        "hulk",
+        "hands",
+        "rain",
+        "coming",
+        "down",
+        "sheets",
+        "fonts",
+        "falling",
+        "too",
+        "fast",
+        "don",
+        "know",
+        "stop",
+        "madness",
+        "video"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2027-01-02T12:00:00+00:00",
+      "fetched_at": "2027-01-02T12:31:05+00:00",
+      "status": "rejected:Это развлекательная заметка/колонка о создании небольшой личной игры и использовании ИИ, материал не несет значимой пользы или прорывной технологической ценности для широкой аудитории."
     }
   },
   "url_index": {
@@ -120224,7 +120271,8 @@
     "https://habr.com/ru/articles/1124848": "17a2edc5d7c31e83",
     "https://github.com/ZHAOoops/AI-Notes": "7806e16beecb753f",
     "https://newatlas.com/motorcycles/silence-s02-paddock": "f2bcf956dac4bcef",
-    "https://habr.com/ru/articles/1127590": "04caa41a08cd844e"
+    "https://habr.com/ru/articles/1127590": "04caa41a08cd844e",
+    "https://fastcompany.com/91662634/fontsmasher-ai-vibe-coded-game": "0a5f1561b33fb5d8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -123338,6 +123386,7 @@
     "f5f21c2439fd7a08e6e67bddc78b0141": "17a2edc5d7c31e83",
     "ccb21165191e8e321a775d47f2a8961f": "7806e16beecb753f",
     "ed7f95ccd375a9b626b58329b360d96e": "f2bcf956dac4bcef",
-    "8a6a276ec6f8e4f6490c51cfc35bd174": "04caa41a08cd844e"
+    "8a6a276ec6f8e4f6490c51cfc35bd174": "04caa41a08cd844e",
+    "d73b00775983469dac6f4441c6b8d457": "0a5f1561b33fb5d8"
   }
 }
