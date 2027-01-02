@@ -116850,6 +116850,54 @@
       "published_at": "2027-01-02T10:45:11+00:00",
       "fetched_at": "2027-01-02T10:46:13+00:00",
       "status": "queued"
+    },
+    "bb66c3b04c724ca4": {
+      "id": "bb66c3b04c724ca4",
+      "source_id": "habr_ai",
+      "title": "Модель от Telegram и что ещё нового",
+      "canonical_url": "https://habr.com/ru/companies/gigapisar/articles/1127580",
+      "content_hash": "89442ea880a3155f37e868efc5cb1295",
+      "simhash": 18215979067823588796,
+      "tokens": [
+        "модель",
+        "telegra",
+        "ещё",
+        "нового",
+        "новым",
+        "годом",
+        "хабр",
+        "пока",
+        "доедали",
+        "оливье",
+        "выкатил",
+        "новую",
+        "версию",
+        "писаря",
+        "прошлой",
+        "статьи",
+        "прошло",
+        "чуть",
+        "меньше",
+        "месяца",
+        "время",
+        "писаре",
+        "появила",
+        "вторая",
+        "распозн",
+        "слова",
+        "теперь",
+        "можно",
+        "видеть",
+        "поле",
+        "прямо",
+        "речи",
+        "расскаж",
+        "полу"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T10:55:52+00:00",
+      "fetched_at": "2027-01-02T11:01:07+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -119957,7 +120005,8 @@
     "https://nplus1.ru/material/2027/01/02/winter-forest-noises": "abbc09d75e285dcd",
     "https://fastcompany.com/91655599/ai-is-about-to-break-encryption-here-are-3-things-you-can-do-to-protect-yourself-update-browser-apps-cloud-storage-quantum": "8ae0ce78ceaba4b2",
     "https://fastcompany.com/91661023/watch-internet-archive-video": "ab2e75329f0a00f2",
-    "https://github.com/PycKamil/skyfall": "ccc7c7c1958d4e28"
+    "https://github.com/PycKamil/skyfall": "ccc7c7c1958d4e28",
+    "https://habr.com/ru/companies/gigapisar/articles/1127580": "bb66c3b04c724ca4"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -123065,6 +123114,7 @@
     "96e2cb6a6ac857b49e456ce1b353eb67": "abbc09d75e285dcd",
     "7427662f9afb6a880842c47ea5e7960d": "8ae0ce78ceaba4b2",
     "b470b9179b7e6db267acff674ebf3b20": "ab2e75329f0a00f2",
-    "1efa359c7f5c9537217e2cb560faae18": "ccc7c7c1958d4e28"
+    "1efa359c7f5c9537217e2cb560faae18": "ccc7c7c1958d4e28",
+    "89442ea880a3155f37e868efc5cb1295": "bb66c3b04c724ca4"
   }
 }

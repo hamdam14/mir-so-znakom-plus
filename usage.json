@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798
-    },
-    "2027-01-02": {
-      "threads_read_calls": 159,
-      "llm_output_tokens": 12788,
-      "threads_publish_calls": 20,
-      "llm_cache_hits": 0,
-      "llm_requests": 70,
-      "quota_pauses": 0,
-      "llm_input_tokens": 91602
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960
-    },
     "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
       "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
       "llm_requests": 81,
       "quota_pauses": 0,
-      "llm_input_tokens": 118275
-    },
-    "2027-01-01": {
-      "threads_read_calls": 205,
-      "llm_output_tokens": 50580,
-      "threads_publish_calls": 38,
-      "llm_cache_hits": 1,
-      "llm_requests": 213,
-      "quota_pauses": 4,
-      "llm_input_tokens": 277261
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923
-    },
-    "2026-12-30": {
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
       "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
       "llm_requests": 259,
       "quota_pauses": 466,
-      "llm_input_tokens": 305685
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
     },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
+    "2026-12-25": {
+      "threads_publish_calls": 45,
       "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 44,
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206
     },
     "2026-12-31": {
-      "threads_read_calls": 196,
-      "llm_output_tokens": 35300,
       "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
       "llm_requests": 164,
       "quota_pauses": 0,
-      "llm_input_tokens": 186409
+      "llm_input_tokens": 186409,
+      "llm_output_tokens": 35300,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 196
+    },
+    "2027-01-02": {
+      "threads_publish_calls": 20,
+      "llm_requests": 73,
+      "quota_pauses": 0,
+      "llm_input_tokens": 95081,
+      "llm_output_tokens": 13175,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 159
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177
+    },
+    "2026-12-30": {
+      "threads_publish_calls": 40,
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 205
+    },
+    "2027-01-01": {
+      "threads_publish_calls": 38,
+      "llm_requests": 213,
+      "quota_pauses": 4,
+      "llm_input_tokens": 277261,
+      "llm_output_tokens": 50580,
+      "llm_cache_hits": 1,
+      "threads_read_calls": 205
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 239
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287
     }
   },
   "llm_cache": {
@@ -8298,16 +8298,28 @@
     "232ed306d24562ffa699df8eb1e7ba65": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"На GitHub вышел Skyfall — локальный агент для macOS, который работает прямо на устройстве без отправки данных в облако. Проект написан на Swift и задействует модели Gemma вместе с Apple Core AI.\\n\\nПрограмма анализирует происходящее на экране и предлагает сценарии для автоматизации задач. Исходный код открыт по лицензии MIT.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-02T10:46:20+00:00"
+    },
+    "f1734f1d8335a0a5bad65eda57a6f236": {
+      "value": "[\n  {\n    \"id\": \"bb66c3b04c724ca4\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T11:01:08+00:00"
+    },
+    "a503f5081a61990b3ea5b18e9baf778f": {
+      "value": "{\"text\": \"Вышло обновление бесплатной программы для диктовки Писарь с открытым кодом для macOS, Windows, Linux и Android. Теперь слова появляются в поле ввода прямо во время речи благодаря второй встроенной модели.\\n\\nРаспознавание звука происходит полностью локально на устройстве без отправки данных на сервер.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T11:01:10+00:00"
+    },
+    "1061631b9c4d480f63bc6d66a7ed3446": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Материал является личным постом автора на Хабре об обновлении своего пет-проекта («Писарь»), а не значимым индустриальным релизом. Новость не дотягивает по масштабу до федеральных или широких медиа ИИ-новостей.\"}",
+      "cached_at": "2027-01-02T11:01:12+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 143,
+      "estimated_minutes": 143
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 142,
-      "estimated_minutes": 142
     }
   }
 }
