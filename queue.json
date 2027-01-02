@@ -9419,6 +9419,36 @@
       "event_date": "2027-01-02",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "e7bfc77a6b705f2d",
+      "idempotency_key": "de3bcba827a0b739d67901e4",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nВышел open-source проект caveman на Go для оптимизации работы агентов кодинга. Инструмент сокращает длину ответов моделей и объем вывода инструментов через локальный прокси.\n\nЭто снижает расход токенов с возможностью восстановления исходных данных. Репозиторий опубликован на GitHub по лицензии Apache 2.0.\n\nИсточник: https://github.com/JuliusBrussee/caveman",
+      "source_url": "https://github.com/JuliusBrussee/caveman",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "source_item_id": "60f21db5db060c3c",
+      "title": "Open-source проект JuliusBrussee/caveman: why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output,",
+      "quality_score": 90.0,
+      "significance_score": 59.3,
+      "interest_score": 73.3,
+      "format_name": "workflow_change",
+      "created_at": "2027-01-02T20:31:27+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "cd5e417daaff861203d09e62b6f75bf2",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2027-01-02",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

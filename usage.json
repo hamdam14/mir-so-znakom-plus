@@ -1,120 +1,120 @@
 {
   "daily": {
-    "2026-12-31": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 35300,
-      "threads_read_calls": 196,
-      "llm_requests": 164,
-      "llm_input_tokens": 186409,
-      "quota_pauses": 0
-    },
-    "2027-01-02": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 36,
-      "llm_output_tokens": 23505,
-      "threads_read_calls": 195,
-      "llm_requests": 125,
-      "llm_input_tokens": 149285,
-      "quota_pauses": 0
-    },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100,
-      "llm_requests": 259,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466
-    },
-    "2026-12-30": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 53514,
-      "threads_read_calls": 205,
-      "llm_requests": 180,
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56
-    },
     "2026-12-21": {
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
       "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
       "threads_read_calls": 38,
       "llm_requests": 151,
-      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
       "quota_pauses": 33
     },
-    "2027-01-01": {
-      "llm_cache_hits": 1,
-      "threads_publish_calls": 38,
-      "llm_output_tokens": 50580,
-      "threads_read_calls": 205,
-      "llm_requests": 213,
-      "llm_input_tokens": 277261,
-      "quota_pauses": 4
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177,
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
       "llm_requests": 180,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129
+      "threads_publish_calls": 45,
+      "quota_pauses": 56
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "quota_pauses": 74
     },
     "2026-12-27": {
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
       "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
       "threads_read_calls": 287,
       "llm_requests": 164,
-      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "quota_pauses": 0
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "quota_pauses": 466
+    },
+    "2027-01-01": {
+      "llm_output_tokens": 50580,
+      "llm_cache_hits": 1,
+      "llm_input_tokens": 277261,
+      "threads_read_calls": 205,
+      "llm_requests": 213,
+      "threads_publish_calls": 38,
+      "quota_pauses": 4
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "quota_pauses": 27
+    },
+    "2026-12-31": {
+      "llm_output_tokens": 35300,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 186409,
+      "threads_read_calls": 196,
+      "llm_requests": 164,
+      "threads_publish_calls": 40,
+      "quota_pauses": 0
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "threads_read_calls": 177,
+      "llm_requests": 180,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129
+    },
+    "2026-12-30": {
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 241374,
+      "threads_read_calls": 205,
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "quota_pauses": 107
+    },
+    "2027-01-02": {
+      "llm_output_tokens": 24188,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 153003,
+      "threads_read_calls": 195,
+      "llm_requests": 128,
+      "threads_publish_calls": 36,
       "quota_pauses": 0
     },
     "2026-12-22": {
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
       "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
       "threads_read_calls": 85,
       "llm_requests": 81,
-      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
       "quota_pauses": 0
     },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74
-    },
     "2026-12-29": {
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
       "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
       "threads_read_calls": 193,
       "llm_requests": 180,
-      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
       "quota_pauses": 147
     }
   },
@@ -8518,16 +8518,28 @@
     "b22af2387dde7e430eb25da414db20cd": {
       "value": "[\n  {\n    \"id\": \"73aa8310a89c1b19\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Негативный контекст, кража труда и жалобы не соответствуют позитивной повестке медиа.\"\n  }\n]",
       "cached_at": "2027-01-02T20:16:16+00:00"
+    },
+    "f0fb778483c809958d91e0475e15503c": {
+      "value": "[\n  {\n    \"id\": \"001e0f370b45c286\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал носит дискуссионный характер и касается медицинской предосторожности для беременных, нет четкого позитивного факта или прорыва.\"\n  },\n  {\n    \"id\": \"ee1432a170a275d0\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 60,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"«Нецензурированные» домашние модели блогеров не соответствуют стандартам научно-технологического позитивного медиа.\"\n  },\n  {\n    \"id\": \"60f21db5db060c3c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный open-source инструмент для оптимизации токенов у агентов кодинга.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T20:31:24+00:00"
+    },
+    "a09ca6f5606c8a6c5d11a6348bbe179d": {
+      "value": "{\"text\": \"Вышел open-source проект caveman на Go для оптимизации работы агентов кодинга. Инструмент использует локальный прокси и специальные скиллы, чтобы сокращать длину ответов моделей и уменьшать объем вывода инструментов.\\n\\nЭто снижает расход токенов при сохранении возможности восстановить исходные данные. Проект распространяется по лицензии Apache 2.0 на GitHub.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T20:31:26+00:00"
+    },
+    "b618476cca4ad3443135da2bd0dc7dd0": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел open-source проект caveman на Go для оптимизации работы агентов кодинга. Инструмент сокращает длину ответов моделей и объем вывода инструментов через локальный прокси.\\n\\nЭто снижает расход токенов с возможностью восстановления исходных данных. Репозиторий опубликован на GitHub по лицензии Apache 2.0.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T20:31:27+00:00"
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 180,
-      "estimated_minutes": 180
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 181,
+      "estimated_minutes": 181
     }
   }
 }
