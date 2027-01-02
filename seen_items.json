@@ -115490,6 +115490,56 @@
       "published_at": "2027-01-02T00:03:00+00:00",
       "fetched_at": "2027-01-02T00:16:08+00:00",
       "status": "rejected:uncorroborated_sensitive_claim"
+    },
+    "e33228493ed22f89": {
+      "id": "e33228493ed22f89",
+      "source_id": "habr_ai",
+      "title": "«А девочка созрела» или теперь можно подружить ИИ агента с XWiki",
+      "canonical_url": "https://habr.com/ru/articles/1127510",
+      "content_hash": "8994eb5f5865fdcc23d4c831944d99a3",
+      "simhash": 608645748818673467,
+      "tokens": [
+        "девочка",
+        "созрела",
+        "теперь",
+        "можно",
+        "подружи",
+        "агента",
+        "xwiki",
+        "бывало",
+        "вас",
+        "некий",
+        "умудрен",
+        "сединам",
+        "старец",
+        "нет",
+        "прищури",
+        "глаз",
+        "того",
+        "сего",
+        "изречет",
+        "раз",
+        "год",
+        "палка",
+        "стреляе",
+        "бывает",
+        "вот",
+        "спешите",
+        "нести",
+        "деду",
+        "таблетк",
+        "ибо",
+        "сегодня",
+        "никогда",
+        "прав",
+        "прошел",
+        "пришло",
+        "время"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T00:31:18+00:00",
+      "fetched_at": "2027-01-02T00:46:04+00:00",
+      "status": "rejected:Узкоспециализированная техническая статья (интеграция ИИ с конкретным ПО) с разговорным и неформальным стилем изложения, не подходящая под формат широкого медиа."
     }
   },
   "url_index": {
@@ -118562,7 +118612,8 @@
     "https://github.com/chthollyphile/folia-major": "6479c045e34b74a7",
     "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader": "132b4cbf4cee9e24",
     "https://fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027": "f64506e473206a93",
-    "https://newatlas.com/architecture/wallmakers-bee-hive-kerala": "41846675b7c9c1d9"
+    "https://newatlas.com/architecture/wallmakers-bee-hive-kerala": "41846675b7c9c1d9",
+    "https://habr.com/ru/articles/1127510": "e33228493ed22f89"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121635,6 +121686,7 @@
     "f5c0845e0d678451d263f19f1bd86045": "6479c045e34b74a7",
     "61f3797824dbd77eabe3b6c251d18483": "132b4cbf4cee9e24",
     "ab8b11fa6228260cfecbb47e3f35c747": "f64506e473206a93",
-    "d1543ad74f65b4005e47bec805ad2afd": "41846675b7c9c1d9"
+    "d1543ad74f65b4005e47bec805ad2afd": "41846675b7c9c1d9",
+    "8994eb5f5865fdcc23d4c831944d99a3": "e33228493ed22f89"
   }
 }
