@@ -118939,6 +118939,34 @@
       "published_at": "2027-01-02T15:19:13+00:00",
       "fetched_at": "2027-01-02T19:01:04+00:00",
       "status": "queued"
+    },
+    "0fe0d0777a87e92e": {
+      "id": "0fe0d0777a87e92e",
+      "source_id": "hacker_news_api",
+      "title": "Classic 1931 films of 'Dracula' and 'Frankenstein' enter the public domain",
+      "canonical_url": "https://polygon.com/public-domain-list-2027",
+      "content_hash": "9c3cda1be002b10b225d148dc283e62f",
+      "simhash": 870326589635318926,
+      "tokens": [
+        "classic",
+        "1931",
+        "films",
+        "dracula",
+        "franken",
+        "enter",
+        "public",
+        "domain",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "150",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T17:01:50+00:00",
+      "fetched_at": "2027-01-02T19:16:03+00:00",
+      "status": "rejected:Неактуальное событие или архивное обсуждение, фильмы 1931 года перешли в общественное достояние гораздо раньше."
     }
   },
   "url_index": {
@@ -122099,7 +122127,8 @@
     "https://habr.com/ru/articles/1127676": "885e6dc201f8c3e6",
     "https://medicalxpress.com/news/2026-12-sick-ai.html": "43bcad0d51f5ea42",
     "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence": "4348d78f6ea21861",
-    "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server": "7bce1580e824d306"
+    "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server": "7bce1580e824d306",
+    "https://polygon.com/public-domain-list-2027": "0fe0d0777a87e92e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -125260,6 +125289,7 @@
     "e2af0ccc2cd28da67256ddc11ba5a596": "885e6dc201f8c3e6",
     "ed9507369646178f627914000bfe7ff9": "43bcad0d51f5ea42",
     "a5bb6d190170f0d5298e2c171bdc8d0d": "4348d78f6ea21861",
-    "3e9a9bdc3713a3d4cd7d9548553e6472": "7bce1580e824d306"
+    "3e9a9bdc3713a3d4cd7d9548553e6472": "7bce1580e824d306",
+    "9c3cda1be002b10b225d148dc283e62f": "0fe0d0777a87e92e"
   }
 }
