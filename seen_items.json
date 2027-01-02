@@ -115540,6 +115540,30 @@
       "published_at": "2027-01-02T00:31:18+00:00",
       "fetched_at": "2027-01-02T00:46:04+00:00",
       "status": "rejected:Узкоспециализированная техническая статья (интеграция ИИ с конкретным ПО) с разговорным и неформальным стилем изложения, не подходящая под формат широкого медиа."
+    },
+    "4a3e92c1e19936ba": {
+      "id": "4a3e92c1e19936ba",
+      "source_id": "hacker_news_api",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "canonical_url": "https://arxiv.org/abs/2612.49265",
+      "content_hash": "12c1966778727c85b98e799f22e17bdf",
+      "simhash": 10964207011532641794,
+      "tokens": [
+        "detecti",
+        "speech",
+        "without",
+        "kib",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T20:54:03+00:00",
+      "fetched_at": "2027-01-02T01:01:07+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -118613,7 +118637,8 @@
     "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader": "132b4cbf4cee9e24",
     "https://fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027": "f64506e473206a93",
     "https://newatlas.com/architecture/wallmakers-bee-hive-kerala": "41846675b7c9c1d9",
-    "https://habr.com/ru/articles/1127510": "e33228493ed22f89"
+    "https://habr.com/ru/articles/1127510": "e33228493ed22f89",
+    "https://arxiv.org/abs/2612.49265": "4a3e92c1e19936ba"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121687,6 +121712,7 @@
     "61f3797824dbd77eabe3b6c251d18483": "132b4cbf4cee9e24",
     "ab8b11fa6228260cfecbb47e3f35c747": "f64506e473206a93",
     "d1543ad74f65b4005e47bec805ad2afd": "41846675b7c9c1d9",
-    "8994eb5f5865fdcc23d4c831944d99a3": "e33228493ed22f89"
+    "8994eb5f5865fdcc23d4c831944d99a3": "e33228493ed22f89",
+    "12c1966778727c85b98e799f22e17bdf": "4a3e92c1e19936ba"
   }
 }
