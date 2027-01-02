@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193,
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "quota_pauses": 147
-    },
-    "2027-01-01": {
-      "llm_output_tokens": 50580,
-      "llm_input_tokens": 277261,
-      "threads_read_calls": 205,
-      "llm_cache_hits": 1,
-      "llm_requests": 213,
-      "threads_publish_calls": 38,
-      "quota_pauses": 4
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
+    "2027-01-02": {
+      "llm_input_tokens": 18062,
       "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56
-    },
-    "2026-12-31": {
-      "llm_output_tokens": 35300,
-      "llm_input_tokens": 186409,
-      "threads_read_calls": 196,
-      "llm_cache_hits": 0,
-      "llm_requests": 164,
-      "threads_publish_calls": 40,
-      "quota_pauses": 0
-    },
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74
+      "threads_publish_calls": 0,
+      "llm_output_tokens": 2563,
+      "quota_pauses": 0,
+      "threads_read_calls": 122,
+      "llm_requests": 15
     },
     "2026-12-22": {
-      "llm_output_tokens": 25930,
       "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
       "llm_cache_hits": 274,
-      "llm_requests": 81,
       "threads_publish_calls": 28,
-      "quota_pauses": 0
+      "llm_output_tokens": 25930,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_requests": 81
     },
-    "2027-01-02": {
-      "llm_output_tokens": 2068,
-      "llm_input_tokens": 13902,
-      "threads_read_calls": 122,
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
       "llm_cache_hits": 0,
-      "llm_requests": 12,
-      "threads_publish_calls": 0,
-      "quota_pauses": 0
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_requests": 180
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "threads_read_calls": 287,
+      "llm_requests": 164
+    },
+    "2026-12-21": {
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_requests": 151
     },
     "2026-12-30": {
-      "llm_output_tokens": 53514,
       "llm_input_tokens": 241374,
-      "threads_read_calls": 205,
       "llm_cache_hits": 0,
-      "llm_requests": 180,
       "threads_publish_calls": 40,
-      "quota_pauses": 107
+      "llm_output_tokens": 53514,
+      "quota_pauses": 107,
+      "threads_read_calls": 205,
+      "llm_requests": 180
+    },
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
+      "llm_requests": 180
+    },
+    "2026-12-29": {
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 50886,
+      "quota_pauses": 147,
+      "threads_read_calls": 193,
+      "llm_requests": 180
+    },
+    "2026-12-31": {
+      "llm_input_tokens": 186409,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 35300,
+      "quota_pauses": 0,
+      "threads_read_calls": 196,
+      "llm_requests": 164
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "threads_read_calls": 100,
+      "llm_requests": 259
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_requests": 180
+    },
+    "2027-01-01": {
+      "llm_input_tokens": 277261,
+      "llm_cache_hits": 1,
+      "threads_publish_calls": 38,
+      "llm_output_tokens": 50580,
+      "quota_pauses": 4,
+      "threads_read_calls": 205,
+      "llm_requests": 213
+    },
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "threads_read_calls": 239,
+      "llm_requests": 168
     }
   },
   "llm_cache": {
@@ -8066,6 +8066,18 @@
     "dca5c508d4a706918c546b13122ac57c": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"unknown\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Туризм\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 7}, \"reject_reason\": \"Материал основан на общей обзорной статье о природных явлениях 2027 года, а не на конкретной бизнес-модели, проверенном спросе или свежем бизнес-запуске. Это общие рассуждения о тренде.\"}",
       "cached_at": "2027-01-02T01:32:09+00:00"
+    },
+    "cd24c3c604a08ef4a69724714fff8427": {
+      "value": "[\n  {\n    \"id\": \"cc7a069d8bf3f651\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект доступен в виде открытого репозитория на GitHub.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T02:01:25+00:00"
+    },
+    "7be67ade61d3c2726fe017743e9581a9": {
+      "value": "{\"title\": \"Платформа цифровых текстов для востоковедов\", \"text\": \"Появление платформ вроде Fojin, агрегирующих тысячи редких канонов и исторических текстов с поиском по связям, показывает спрос на узкоспециализированные цифровые архивы в гуманитаристике.\\n\\nМожно запустить нишевой сервис для университетских кафедр востоковедения и независимых исследователей. Модель монетизации — платная подписка на расширенный доступ к редким источникам и закрытым базам данных.\\n\\nГлавный риск заключается в узости аудитории, поэтому перед разработкой стоит протестировать спрос через предзаказ подписки с будущими пользователями.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T02:01:27+00:00"
+    },
+    "76aa90089ef582bcb58685275928a616": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Малый бизнес\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 6, \"grammar\": 8}, \"reject_reason\": \"Бизнес-идея построена как гипотетическое предположение на основе чужого гик-репозитория с открытым кодом, реальный подтвержденный спрос и модель монетизации на университетских кафедрах отсутствуют в первоисточнике.\"}",
+      "cached_at": "2027-01-02T02:01:29+00:00"
     }
   },
   "gh_runs": {
@@ -8074,8 +8086,8 @@
       "estimated_minutes": 1004
     },
     "2027-01": {
-      "runs": 105,
-      "estimated_minutes": 105
+      "runs": 106,
+      "estimated_minutes": 106
     }
   }
 }
