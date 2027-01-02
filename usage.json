@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2027-01-01": {
-      "threads_read_calls": 205,
-      "threads_publish_calls": 38,
-      "llm_input_tokens": 277261,
-      "quota_pauses": 4,
-      "llm_requests": 213,
-      "llm_output_tokens": 50580,
-      "llm_cache_hits": 1
-    },
-    "2026-12-31": {
-      "threads_read_calls": 196,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 186409,
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "llm_output_tokens": 35300,
-      "llm_cache_hits": 0
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063
     },
     "2027-01-02": {
       "threads_read_calls": 195,
       "threads_publish_calls": 36,
-      "llm_input_tokens": 136184,
+      "llm_output_tokens": 21448,
+      "llm_cache_hits": 0,
       "quota_pauses": 0,
-      "llm_requests": 111,
-      "llm_output_tokens": 20954,
-      "llm_cache_hits": 0
-    },
-    "2026-12-23": {
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "llm_output_tokens": 52380,
-      "llm_cache_hits": 0
+      "llm_requests": 114,
+      "llm_input_tokens": 139663
     },
     "2026-12-30": {
       "threads_read_calls": 205,
       "threads_publish_calls": 40,
-      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
       "quota_pauses": 107,
       "llm_requests": 180,
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "llm_requests": 180,
-      "llm_output_tokens": 51924,
-      "llm_cache_hits": 0
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50
+      "llm_input_tokens": 241374
     },
     "2026-12-29": {
       "threads_read_calls": 193,
       "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
       "quota_pauses": 147,
       "llm_requests": 180,
-      "llm_output_tokens": 50886,
-      "llm_cache_hits": 2
+      "llm_input_tokens": 242923
     },
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0
+    "2026-12-31": {
+      "threads_read_calls": 196,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 35300,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_requests": 164,
+      "llm_input_tokens": 186409
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652
     },
     "2026-12-25": {
       "threads_read_calls": 285,
       "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
       "quota_pauses": 56,
       "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6
+      "llm_input_tokens": 238960
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798
+    },
+    "2027-01-01": {
+      "threads_read_calls": 205,
+      "threads_publish_calls": 38,
+      "llm_output_tokens": 50580,
+      "llm_cache_hits": 1,
+      "quota_pauses": 4,
+      "llm_requests": 213,
+      "llm_input_tokens": 277261
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310
     }
   },
   "llm_cache": {
@@ -8462,6 +8462,18 @@
     "5c13453a3c193d012d97179d37f2bc89": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 9, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Не подходит ни под одну из основных продуктивных рубрик (good_news / business_idea), так как это новость об изменении интерфейса и безопасности инструмента разработки (ai_news), а данная модель редакции настроена исключительно на отбор хороших новостей и бизнес-идей.\"}",
       "cached_at": "2027-01-02T17:01:37+00:00"
+    },
+    "34c318d8765f3744e2028ac66093f1d8": {
+      "value": "[\n  {\n    \"id\": \"b51c16e6dea4c8a1\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"ff7d8496e573fab4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"дискуссия о снижении продуктивности не соответствует формату позитивного медиа\"\n  }\n]",
+      "cached_at": "2027-01-02T17:31:17+00:00"
+    },
+    "1705bf9f9dc1cfda13f7ee038e9bf171": {
+      "value": "{\"text\": \"Вышла подробная инструкция по интеграции AI-агентов в Telegram-аккаунты. Автор разобрал методы от простой выгрузки истории чатов до полного входа в систему для автоматизации рутинных ответов.\\n\\nМатериал ориентирован на разработчиков и пользователей, настраивающих ассистентов под личные задачи. Статья уже доступна на Хабре.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T17:31:32+00:00"
+    },
+    "69ea01315273c0a0a5ecbf8bdba54f55": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является авторской инструкцией/обзором методов, а не конкретным свежим релизом технологии или продукта, что не подходит под строгие критерии свежего события для публикации.\"}",
+      "cached_at": "2027-01-02T17:31:46+00:00"
     }
   },
   "gh_runs": {
@@ -8470,8 +8482,8 @@
       "estimated_minutes": 1004
     },
     "2027-01": {
-      "runs": 168,
-      "estimated_minutes": 168
+      "runs": 169,
+      "estimated_minutes": 169
     }
   }
 }

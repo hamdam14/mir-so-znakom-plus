@@ -118642,6 +118642,79 @@
       "published_at": "2027-01-02T16:57:27+00:00",
       "fetched_at": "2027-01-02T17:01:08+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "ff7d8496e573fab4": {
+      "id": "ff7d8496e573fab4",
+      "source_id": "hacker_news_api",
+      "title": "AI doesn't seem to have lifted productivity",
+      "canonical_url": "https://economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "content_hash": "a4944b7bcf345efb4fe8e18909d552a9",
+      "simhash": 17163774459925682058,
+      "tokens": [
+        "doesn",
+        "seem",
+        "lifted",
+        "product",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "164",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T16:32:42+00:00",
+      "fetched_at": "2027-01-02T17:31:06+00:00",
+      "status": "rejected:дискуссия о снижении продуктивности не соответствует формату позитивного медиа"
+    },
+    "b51c16e6dea4c8a1": {
+      "id": "b51c16e6dea4c8a1",
+      "source_id": "habr_ai",
+      "title": "Неделя полезных AI-штук, 1 из 7: подключаем AI-агента к своим мессенджерам",
+      "canonical_url": "https://habr.com/ru/articles/1127664",
+      "content_hash": "42b8fde6c3de3afb8a21b2aeb083a9e9",
+      "simhash": 8078644308119110281,
+      "tokens": [
+        "неделя",
+        "полезны",
+        "штук",
+        "подключ",
+        "агента",
+        "своим",
+        "мессенд",
+        "своему",
+        "одна",
+        "самых",
+        "вещей",
+        "которые",
+        "делал",
+        "поэтому",
+        "решил",
+        "написат",
+        "коротку",
+        "сводку",
+        "том",
+        "какими",
+        "способа",
+        "вообще",
+        "делают",
+        "выгрузк",
+        "чата",
+        "файл",
+        "полного",
+        "входа",
+        "аккаунт",
+        "внутри",
+        "больше",
+        "внимани",
+        "отдал",
+        "telegra"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T17:19:05+00:00",
+      "fetched_at": "2027-01-02T17:31:07+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -121793,7 +121866,9 @@
     "https://medicalxpress.com/news/2026-12-gut-microbiota-extremely-preterm-infants.html": "a4d6e3110b674073",
     "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks": "d793a73a5f1b0305",
     "https://goodnewsnetwork.org/inhalable-therapy-aims-for-1-2-punch-against-deadliest-form-of-skin-cancer": "be72ccdac102cbd5",
-    "https://habr.com/ru/articles/1127652": "44a54a90d4f820d9"
+    "https://habr.com/ru/articles/1127652": "44a54a90d4f820d9",
+    "https://economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity": "ff7d8496e573fab4",
+    "https://habr.com/ru/articles/1127664": "b51c16e6dea4c8a1"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -124945,6 +125020,8 @@
     "6dedbd2fd3c05fbda0dfc0af3cf9d434": "a4d6e3110b674073",
     "7e685478afa4eb09929338a99798c3d3": "d793a73a5f1b0305",
     "0ccb0bdb5e89ecff0b7f1d390a70ae66": "be72ccdac102cbd5",
-    "47b89714506d855eeb2ddb63f0a8cd30": "44a54a90d4f820d9"
+    "47b89714506d855eeb2ddb63f0a8cd30": "44a54a90d4f820d9",
+    "a4944b7bcf345efb4fe8e18909d552a9": "ff7d8496e573fab4",
+    "42b8fde6c3de3afb8a21b2aeb083a9e9": "b51c16e6dea4c8a1"
   }
 }
