@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685,
-      "llm_cache_hits": 12,
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "quota_pauses": 466
-    },
-    "2027-01-02": {
-      "llm_output_tokens": 9510,
-      "llm_input_tokens": 67233,
-      "llm_cache_hits": 0,
-      "llm_requests": 52,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 147,
-      "quota_pauses": 0
-    },
     "2026-12-21": {
       "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798,
-      "llm_cache_hits": 50,
       "llm_requests": 151,
       "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "quota_pauses": 33
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652,
-      "llm_cache_hits": 4,
-      "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "quota_pauses": 0
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "quota_pauses": 129
-    },
-    "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "quota_pauses": 27
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "quota_pauses": 0
-    },
-    "2027-01-01": {
-      "llm_output_tokens": 50580,
-      "llm_input_tokens": 277261,
-      "llm_cache_hits": 1,
-      "llm_requests": 213,
-      "threads_publish_calls": 38,
-      "threads_read_calls": 205,
-      "quota_pauses": 4
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "threads_read_calls": 38
     },
     "2026-12-31": {
       "llm_output_tokens": 35300,
-      "llm_input_tokens": 186409,
-      "llm_cache_hits": 0,
       "llm_requests": 164,
       "threads_publish_calls": 40,
-      "threads_read_calls": 196,
-      "quota_pauses": 0
-    },
-    "2026-12-30": {
-      "llm_output_tokens": 53514,
-      "llm_input_tokens": 241374,
+      "llm_input_tokens": 186409,
+      "quota_pauses": 0,
       "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 205,
-      "quota_pauses": 107
+      "threads_read_calls": 196
     },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "quota_pauses": 56
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098,
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27,
       "llm_cache_hits": 0,
+      "threads_read_calls": 239
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
       "llm_requests": 180,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "quota_pauses": 74
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177
+    },
+    "2027-01-02": {
+      "llm_output_tokens": 11570,
+      "llm_requests": 63,
+      "threads_publish_calls": 16,
+      "llm_input_tokens": 82925,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 151
     },
     "2026-12-29": {
       "llm_output_tokens": 50886,
-      "llm_input_tokens": 242923,
-      "llm_cache_hits": 2,
       "llm_requests": 180,
       "threads_publish_calls": 40,
-      "threads_read_calls": 193,
-      "quota_pauses": 147
+      "llm_input_tokens": 242923,
+      "quota_pauses": 147,
+      "llm_cache_hits": 2,
+      "threads_read_calls": 193
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "threads_read_calls": 85
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206
+    },
+    "2027-01-01": {
+      "llm_output_tokens": 50580,
+      "llm_requests": 213,
+      "threads_publish_calls": 38,
+      "llm_input_tokens": 277261,
+      "quota_pauses": 4,
+      "llm_cache_hits": 1,
+      "threads_read_calls": 205
+    },
+    "2026-12-30": {
+      "llm_output_tokens": 53514,
+      "llm_requests": 180,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
+      "quota_pauses": 107,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 205
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "threads_read_calls": 287
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285
     }
   },
   "llm_cache": {
@@ -8226,16 +8226,60 @@
     "986ba6dd2251cb3c25c80b951125db5c": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Мировые продажи электромобилей в ноябре достигли рекордных 2,25 миллиона машин. Чистые электрокары на аккумуляторах выросли на 25%, заняв 26% глобального авторынка.\\n\\nПоказатели обошли предыдущий максимум декабря 2025 года на фоне общего роста сегмента на 13% год к году.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-02T08:16:09+00:00"
+    },
+    "19c28321e2e1a08d79056b1e2a52bb6a": {
+      "value": "[\n  {\n    \"id\": \"19359f4fc77e4c78\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4eb824a2e1e50287\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c9beed3c86adbc3e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактное обсуждение без четкого новостного повода\"\n  },\n  {\n    \"id\": \"c190e58ad6c3028e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 82,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Open-source проект от независимого разработчика\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T09:16:25+00:00"
+    },
+    "fac6f09402293a89fc6e4a5c236b9b00": {
+      "value": "{\"text\": \"Появление новых моделей изменило само понятие сложности в разработке. Если раньше тривиальными считались только задачи, алгоритм решения которых программист знал заранее, то теперь ИИ-агенты закрывают этот уровень почти для любого кода.\\n\\nГрань между простыми и сложными проектами сместилась в сторону архитектуры и постановки задач.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T09:16:27+00:00"
+    },
+    "9bd5fdabde4f10fc2f4a331cc8039518": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Исходный материал представляет собой авторское мнение и размышления блогера в формате колонки, а не конкретное свежее событие (релиз, запуск, измерение), что противоречит требованиям рубрики.\"}",
+      "cached_at": "2027-01-02T09:16:29+00:00"
+    },
+    "54fb2b2744db2556df8c701d3a68344f": {
+      "value": "{\"text\": \"Инженеры создали карманную камеру DA1 без экрана, которая печатает снимки вообще без чернил.\\n\\nУстройство использует специальную термобумагу: миниатюрный принтер внутри точечно нагревает ее поверхность, проявляя изображение за счет химической реакции.\\n\\nПроцесс печати одного кадра занимает около 30 секунд.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T09:16:34+00:00"
+    },
+    "e1f478f753fc6d4d7b83c753be431345": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 4, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Источник является обзором или авторской колонкой («just when I thought I'd seen enough...»), а не новостью о конкретном научном прорыве, клиническом испытании или рыночном релизе с подтвержденными метриками. Дата в будущем (2027 год) указывает на ошибку или художественный вымысел в метаданных источника.\"}",
+      "cached_at": "2027-01-02T09:16:36+00:00"
+    },
+    "f495fc94ce6bfd09b6c57771521bf4c3": {
+      "value": "{\"text\": \"На GitHub выложили LocalMiniDrama — бесплатный open-source инструмент под лицензией MIT для создания локальных ИИ-сериалов и анимации.\\n\\nПрограмма собирает весь процесс в одном месте: от сюжета и раскадровки до готового видео. Работает полностью оффлайн через Electron, данные не покидают устройство.\", \"format\": \"practical_takeaway\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T09:16:38+00:00"
+    },
+    "3955306af3348d36be71c0d457a4ae41": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"На GitHub вышел open-source инструмент LocalMiniDrama для создания локальных ИИ-сериалов и анимации. Приложение объединяет весь процесс создания контента в единую систему: от сценария и раскадровки до финального видео.\\n\\nПрограмма работает полностью оффлайн на базе Electron. Все данные пользователей остаются на локальном устройстве, обеспечивая полную конфиденциальность при генерации видео.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T09:16:40+00:00"
+    },
+    "15996c9b5f9cc7eb67adba18c62d6ec1": {
+      "value": "{\"title\": \"Верификация кода автономных агентов\", \"text\": \"Разработчики столкнулись с тем, что ИИ моментально генерирует огромные объемы кода, стирая грань между сложными и простыми задачами. Возникает гипотеза создать нишевый сервис по аудиту и безопасности такого сгенерированного кода для небольших команд.\\n\\nМодель дохода — разовая оплата за стресс-тест и поиск уязвимостей. Риск заключается в высокой динамике инструментов, из-за чего регламенты проверки придется обновлять еженедельно.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T09:16:42+00:00"
+    },
+    "6feea92d4a4e95ac7bf0c83dc00ddbe2": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 6, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 7}, \"reject_reason\": \"Исходный материал является блог-постом с размышлениями и авторской иронией, а не конкретным свежим событием, запуском продукта или подтвержденным бизнес-кейсом. Для рубрики business_idea требуется наличие реального продукта, услуги и подтвержденного спроса, а не теоретические предположения.\"}",
+      "cached_at": "2027-01-02T09:16:44+00:00"
+    },
+    "2a72d8baab1c13ec39628191d7af65bb": {
+      "value": "{\"title\": \"Безчернильная портативная печать фото\", \"text\": \"Появилась карманная камера DA1, печатающая снимки без использования чернил благодаря специальной технологии.\\n\\nВозможна ниша для локального фотосервиса на мероприятиях с такими принтерами: продажа расходников для безчернильной печати или аренда устройств.\\n\\nПроверить спрос можно через тест-закупку пробной партии под evento-рынок.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T09:16:46+00:00"
+    },
+    "4dd50ae4c5c3742712220ef81d276339": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Электронная коммерция\", \"corrected_text\": \"Появилась карманная камера DA1, печатающая снимки без использования чернил благодаря специальной технологии. Возможна ниша для локального фотосервиса на мероприятиях с такими устройствами: продажа расходников или аренда техники.\\n\\nПроверить спрос можно через тест-закупку пробной партии под event-рынок.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T09:16:47+00:00"
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 134,
-      "estimated_minutes": 134
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 135,
+      "estimated_minutes": 135
     }
   }
 }

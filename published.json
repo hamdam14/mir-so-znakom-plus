@@ -5215,6 +5215,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "b5f3b8826e9e2709",
+      "idempotency_key": "e5ed8d7026c17d5b084c3a3b",
+      "media_id": "18354527878286698",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhsCO-clq7F",
+      "rubric": "business_idea",
+      "title": "Безчернильная портативная печать фото",
+      "text": "💡 Бизнес-идея дня\n\nПоявилась карманная камера DA1, печатающая снимки без использования чернил благодаря специальной технологии. Возможна ниша для локального фотосервиса на мероприятиях с такими устройствами: продажа расходников или аренда техники.\n\nПроверить спрос можно через тест-закупку пробной партии под event-рынок.\n\nИсточник: https://newatlas.com/photography/twogather-da1-screenless-camera-thermal-printer",
+      "source_url": "https://newatlas.com/photography/twogather-da1-screenless-camera-thermal-printer/",
+      "source_name": "New Atlas",
+      "published_at": "2027-01-02T09:16:56+00:00",
+      "published_local_hour": 12,
+      "format_name": "trend_hypothesis",
+      "content_hash": "6d7589983fcb0bc756bd3f48b3c57ee8",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6380,6 +6400,12 @@
       "media_id": "18593655439075879",
       "published_at": "2027-01-02T08:32:21+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "e5ed8d7026c17d5b084c3a3b": {
+      "media_id": "18354527878286698",
+      "published_at": "2027-01-02T09:16:56+00:00",
+      "rubric": "business_idea",
       "dry_run": false
     }
   }
