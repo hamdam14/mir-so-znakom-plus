@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2027-01-02": {
-      "llm_input_tokens": 83673,
-      "quota_pauses": 0,
-      "threads_publish_calls": 18,
-      "llm_requests": 64,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 155,
-      "llm_output_tokens": 11702
-    },
-    "2026-12-31": {
-      "llm_input_tokens": 186409,
-      "quota_pauses": 0,
-      "threads_publish_calls": 40,
-      "llm_requests": 164,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 196,
-      "llm_output_tokens": 35300
-    },
-    "2026-12-30": {
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
-      "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989
-    },
-    "2027-01-01": {
-      "llm_input_tokens": 277261,
-      "quota_pauses": 4,
-      "threads_publish_calls": 38,
-      "llm_requests": 213,
-      "llm_cache_hits": 1,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 50580
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "threads_publish_calls": 28,
-      "llm_requests": 81,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380
-    },
     "2026-12-29": {
       "llm_input_tokens": 242923,
-      "quota_pauses": 147,
       "threads_publish_calls": 40,
-      "llm_requests": 180,
+      "llm_output_tokens": 50886,
       "llm_cache_hits": 2,
+      "llm_requests": 180,
       "threads_read_calls": 193,
-      "llm_output_tokens": 50886
+      "quota_pauses": 147
     },
     "2026-12-28": {
       "llm_input_tokens": 233098,
-      "quota_pauses": 74,
       "threads_publish_calls": 44,
-      "llm_requests": 180,
+      "llm_output_tokens": 51924,
       "llm_cache_hits": 0,
+      "llm_requests": 180,
       "threads_read_calls": 206,
-      "llm_output_tokens": 51924
+      "quota_pauses": 74
+    },
+    "2026-12-27": {
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "threads_read_calls": 287,
+      "quota_pauses": 0
+    },
+    "2026-12-22": {
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "quota_pauses": 0
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "quota_pauses": 56
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "threads_read_calls": 100,
+      "quota_pauses": 466
+    },
+    "2026-12-30": {
+      "llm_input_tokens": 241374,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 53514,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_read_calls": 205,
+      "quota_pauses": 107
     },
     "2026-12-21": {
       "llm_input_tokens": 201798,
-      "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "llm_requests": 151,
+      "llm_output_tokens": 38160,
       "llm_cache_hits": 50,
+      "llm_requests": 151,
       "threads_read_calls": 38,
-      "llm_output_tokens": 38160
+      "quota_pauses": 33
+    },
+    "2026-12-31": {
+      "llm_input_tokens": 186409,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 35300,
+      "llm_cache_hits": 0,
+      "llm_requests": 164,
+      "threads_read_calls": 196,
+      "quota_pauses": 0
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "threads_read_calls": 177,
+      "quota_pauses": 129
     },
     "2026-12-26": {
       "llm_input_tokens": 196063,
-      "quota_pauses": 27,
       "threads_publish_calls": 32,
-      "llm_requests": 168,
+      "llm_output_tokens": 32054,
       "llm_cache_hits": 0,
+      "llm_requests": 168,
       "threads_read_calls": 239,
-      "llm_output_tokens": 32054
+      "quota_pauses": 27
+    },
+    "2027-01-01": {
+      "llm_input_tokens": 277261,
+      "threads_publish_calls": 38,
+      "llm_output_tokens": 50580,
+      "llm_cache_hits": 1,
+      "llm_requests": 213,
+      "threads_read_calls": 205,
+      "quota_pauses": 4
+    },
+    "2027-01-02": {
+      "llm_input_tokens": 87915,
+      "threads_publish_calls": 18,
+      "llm_output_tokens": 12248,
+      "llm_cache_hits": 0,
+      "llm_requests": 67,
+      "threads_read_calls": 155,
+      "quota_pauses": 0
     }
   },
   "llm_cache": {
@@ -8274,16 +8274,28 @@
     "97e790827badf05b509b6b4ce9c9f2f1": {
       "value": "[\n  {\n    \"id\": \"fbe4e7e8519419a8\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный личный опыт разработчика, обрывок текста, не оформленный как полноценная новость или практичный материал для широкой аудитории.\"\n  }\n]",
       "cached_at": "2027-01-02T10:01:05+00:00"
+    },
+    "ffbfef625bc1ccb2da2f49c77b433152": {
+      "value": "[\n  {\n    \"id\": \"ab2e75329f0a00f2\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8ae0ce78ceaba4b2\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Нагнетание страха и спекуляции на тему угрозы шифрованию со стороны ИИ, не подходит для позитивного медиа.\"\n  }\n]",
+      "cached_at": "2027-01-02T10:16:08+00:00"
+    },
+    "deb7089b0f26e265e7b42aede1930167": {
+      "value": "{\"text\": \"Новый бесплатный сайт Spelunkr превращает огромный архив старых видеозаписей в полноценное кабельное телевидение из девяностых.\\n\\nСервис объединяет оцифрованные записи с рекламой и заставками прошлых лет в удобную сетку каналов с ТВ-программой. Платформа работает без регистрации и позволяет сразу начать просмотр эфира в ретростиле.\", \"format\": \"fact_story\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T10:16:11+00:00"
+    },
+    "693eeb351041850f6cf36e921418c4f5": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Технологии\", \"corrected_text\": \"Новый бесплатный сайт Spelunkr превращает архивные видеозаписи в кабельное телевидение из девяностых. Сервис объединяет оцифрованные эфиры прошлых лет вместе с оригинальной рекламой в удобную сетку каналов.\\n\\nПлатформа работает прямо в браузере без регистрации и настроек. Проект уже доступен для пользователей сети.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T10:16:13+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 139,
+      "estimated_minutes": 139
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 138,
-      "estimated_minutes": 138
     }
   }
 }
