@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-30": {
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
-      "llm_requests": 180,
+    "2027-01-01": {
       "threads_read_calls": 205,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 53514,
-      "threads_publish_calls": 40
+      "threads_publish_calls": 38,
+      "llm_input_tokens": 277261,
+      "llm_output_tokens": 50580,
+      "llm_requests": 213,
+      "quota_pauses": 4,
+      "llm_cache_hits": 1
     },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32
+    "2026-12-30": {
+      "threads_read_calls": 205,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
+      "llm_output_tokens": 53514,
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "llm_cache_hits": 0
     },
     "2026-12-31": {
-      "llm_input_tokens": 186409,
-      "quota_pauses": 0,
-      "llm_requests": 164,
       "threads_read_calls": 196,
-      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 186409,
       "llm_output_tokens": 35300,
-      "threads_publish_calls": 40
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "llm_requests": 180,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42
-    },
-    "2027-01-02": {
-      "llm_input_tokens": 25294,
-      "quota_pauses": 0,
-      "llm_requests": 21,
-      "threads_read_calls": 122,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 3443,
-      "threads_publish_calls": 0
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45
-    },
-    "2027-01-01": {
-      "llm_input_tokens": 277261,
-      "quota_pauses": 4,
-      "llm_requests": 213,
-      "threads_read_calls": 205,
-      "llm_cache_hits": 1,
-      "llm_output_tokens": 50580,
-      "threads_publish_calls": 38
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "quota_pauses": 0,
       "llm_requests": 164,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26
-    },
-    "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "quota_pauses": 147,
-      "llm_requests": 180,
-      "threads_read_calls": 193,
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40
+      "quota_pauses": 0,
+      "llm_cache_hits": 0
     },
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_requests": 151,
       "threads_read_calls": 38,
-      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
       "llm_output_tokens": 38160,
-      "threads_publish_calls": 14
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50
     },
     "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "llm_requests": 180,
       "threads_read_calls": 206,
-      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
       "llm_output_tokens": 51924,
-      "threads_publish_calls": 44
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_requests": 81,
       "threads_read_calls": 85,
-      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
       "llm_output_tokens": 25930,
-      "threads_publish_calls": 28
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "llm_cache_hits": 2
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6
+    },
+    "2027-01-02": {
+      "threads_read_calls": 125,
+      "threads_publish_calls": 2,
+      "llm_input_tokens": 32964,
+      "llm_output_tokens": 4495,
+      "llm_requests": 26,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0
+    },
+    "2026-12-24": {
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -8102,16 +8102,36 @@
     "28555f930323eb75520da4e626c5f568": {
       "value": "[\n  {\n    \"id\": \"9e164b41a3e87a1a\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Связано с геополитическими конфликтами и военными ударами, что не соответствует позитивной повестке медиа.\"\n  }\n]",
       "cached_at": "2027-01-02T03:46:03+00:00"
+    },
+    "6ec382109159836476cb423c14bf2d4d": {
+      "value": "[\n  {\n    \"id\": \"731d50ab712d4c22\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 80,\n    \"interest\": 65,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"83130a76bfbaf0f4\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированный технический релиз репозитория для широкой аудитории\"\n  },\n  {\n    \"id\": \"52eb5c4dd47d9d66\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T04:01:09+00:00"
+    },
+    "3e9e3001a511297d404dd87aa4322541": {
+      "value": "{\"text\": \"США и Китай впервые в истории потратили на исследования и разработки больше триллиона долларов каждая страна за один год.\\n\\nПо данным анализа OECD с учетом паритета покупательной способности, в 2024 году Китай направил на науку 859 миллиардов, а США — 848 миллиардов долларов в ценах 2020 года.\\n\\nВ текущих ценах обе державы преодолели планку в 1,03 и 1,01 триллиона долларов соответственно.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T04:01:15+00:00"
+    },
+    "f7e4f130005dd10ce42c4be5905bf6a9": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Наука\", \"corrected_text\": \"США и Китай в 2024 году впервые в истории преодолели отметку в триллион долларов годовых инвестиций в исследования и разработки. По данным анализа OECD в текущих ценах, Китай направил на науку 1,03 триллиона, а США — 1,01 триллиона долларов.\\n\\nС учетом паритета покупательной способности в ценах 2020 года расходы стран составили 859 и 848 миллиардов долларов соответственно.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T04:01:16+00:00"
+    },
+    "da58a01be57f1a015df4ca4266cdbb4b": {
+      "value": "{\"title\": \"Офлайн-тулбоксы для локальных ИИ-агентов\", \"text\": \"Появился новый класс десктопных утилит с локальными инструментами и офлайн-моделями для работы с медиа и кодом, дружелюбных к автономным агентам.\\n\\nМожно предложить малому бизнесу настройку защищенных локальных сред без отправки чувствительных файлов в облака, монетизируя установку и сервисную поддержку.\\n\\nГлавный риск — сложность настройки под специфическое ПО клиентов.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T04:01:20+00:00"
+    },
+    "37e458bba45fc53a46db1238a22a24d3": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик описывает общие рыночные рассуждения («Появился новый класс утилит... Можно предложить...»), а не подтвержденную бизнес-модель конкретного продукта из источника. Для рубрики business_idea требуется четкая связка продукта, клиента и модели монетизации без размытых спекуляций.\"}",
+      "cached_at": "2027-01-02T04:01:22+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 114,
+      "estimated_minutes": 114
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 113,
-      "estimated_minutes": 113
     }
   }
 }

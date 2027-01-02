@@ -115704,6 +115704,84 @@
       "published_at": "2027-01-02T01:59:26+00:00",
       "fetched_at": "2027-01-02T03:46:01+00:00",
       "status": "rejected:Связано с геополитическими конфликтами и военными ударами, что не соответствует позитивной повестке медиа."
+    },
+    "83130a76bfbaf0f4": {
+      "id": "83130a76bfbaf0f4",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект vegidio/open-photo-ai: An open source alternative to the popular photo AI editor.",
+      "canonical_url": "https://github.com/vegidio/open-photo-ai",
+      "content_hash": "6c80569a10bba29c0ccb6e2a98a2649a",
+      "simhash": 8992430012014941516,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "vegidio",
+        "photo",
+        "alterna",
+        "popular",
+        "editor",
+        "репозит",
+        "github",
+        "347",
+        "звёзд",
+        "язык",
+        "rust",
+        "лицензи",
+        "agpl",
+        "описани",
+        "темы",
+        "color",
+        "balance",
+        "correct",
+        "coloriz",
+        "denoise"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T03:58:33+00:00",
+      "fetched_at": "2027-01-02T04:01:07+00:00",
+      "status": "rejected:Слишком узкоспециализированный технический релиз репозитория для широкой аудитории"
+    },
+    "731d50ab712d4c22": {
+      "id": "731d50ab712d4c22",
+      "source_id": "ieee_spectrum",
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "canonical_url": "https://spectrum.ieee.org/rd-spending",
+      "content_hash": "6b7acadd05f2fa98b2d3e072b84f088b",
+      "simhash": 1272818471616267597,
+      "tokens": [
+        "trillio",
+        "dollar",
+        "dead",
+        "heat",
+        "spendin",
+        "two",
+        "largest",
+        "economi",
+        "world",
+        "those",
+        "united",
+        "states",
+        "china",
+        "whose",
+        "economy",
+        "overtoo",
+        "japan",
+        "around",
+        "2010",
+        "surpris",
+        "spender",
+        "researc",
+        "develop",
+        "fact",
+        "spent",
+        "almost",
+        "exact"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-01T14:00:02+00:00",
+      "fetched_at": "2027-01-02T04:01:06+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -118782,7 +118860,9 @@
     "https://simonwillison.net/2027/Jan/1/2026-in-llms": "0c50e8618ca1171c",
     "https://bbc.co.uk/weather/articles/cj7520xvewpwo?at_campaign=rss&at_medium=RSS": "e7c87bbbc229b9bb",
     "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market": "4e889d4eb3c7a54b",
-    "https://petervijeh.com/projects/iran-strike": "9e164b41a3e87a1a"
+    "https://petervijeh.com/projects/iran-strike": "9e164b41a3e87a1a",
+    "https://github.com/vegidio/open-photo-ai": "83130a76bfbaf0f4",
+    "https://spectrum.ieee.org/rd-spending": "731d50ab712d4c22"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121861,6 +121941,8 @@
     "e335d44365800a7c56bbde22144be409": "0c50e8618ca1171c",
     "bd9360d08807e66917f775c61309371c": "e7c87bbbc229b9bb",
     "0218c6c48ef775ccea8076ab9ce05625": "4e889d4eb3c7a54b",
-    "edb25d2c412ff6a17e909d7b1d1dee3c": "9e164b41a3e87a1a"
+    "edb25d2c412ff6a17e909d7b1d1dee3c": "9e164b41a3e87a1a",
+    "6c80569a10bba29c0ccb6e2a98a2649a": "83130a76bfbaf0f4",
+    "6b7acadd05f2fa98b2d3e072b84f088b": "731d50ab712d4c22"
   }
 }
