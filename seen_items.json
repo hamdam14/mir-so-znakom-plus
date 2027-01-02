@@ -117619,6 +117619,32 @@
       "published_at": "2027-01-02T13:37:42+00:00",
       "fetched_at": "2027-01-02T13:46:16+00:00",
       "status": "rejected:Это личный опыт и узкоспециализированная статья (кейс-стади) разработчика, а не широкая новость об искусственном интеллекте для массовой аудитории."
+    },
+    "ee1432a170a275d0": {
+      "id": "ee1432a170a275d0",
+      "source_id": "hacker_news_api",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "canonical_url": "https://data.pewdiepie.com/",
+      "content_hash": "7f43a343ed9806f3b8f9bf3f0de5ab9b",
+      "simhash": 12407436750159369474,
+      "tokens": [
+        "ajax",
+        "fine",
+        "tuned",
+        "qwen",
+        "pewdiep",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "100",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T11:58:16+00:00",
+      "fetched_at": "2027-01-02T14:16:07+00:00",
+      "status": "rejected:Локальное обсуждение и релиз кастомной модели от блогера без подтвержденной значимости для широкой аудитории."
     }
   },
   "url_index": {
@@ -120744,7 +120770,8 @@
     "https://space.com/stargazing/meteor-showers/the-first-major-meteor-shower-of-2027-could-produce-120-meteors-per-hour-but-theres-a-catch": "e679307faa5b9de8",
     "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant": "a1df3b8e9dfa7761",
     "https://medicalxpress.com/news/2026-12-probiotic-blood-pressure-drug-preclinical.html": "767ef0b9813120dd",
-    "https://habr.com/ru/articles/1127614": "d899dee2e4bec7b1"
+    "https://habr.com/ru/articles/1127614": "d899dee2e4bec7b1",
+    "https://data.pewdiepie.com/": "ee1432a170a275d0"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -123870,6 +123897,7 @@
     "007fac1ec754198a875ccad288ff0d4b": "e679307faa5b9de8",
     "75c0a494b88c6a0fb009c00d50535fd8": "a1df3b8e9dfa7761",
     "8f89d16df350fa507bd618e9c82749f1": "767ef0b9813120dd",
-    "622174e4ab8ea04bf9843c2672aa8863": "d899dee2e4bec7b1"
+    "622174e4ab8ea04bf9843c2672aa8863": "d899dee2e4bec7b1",
+    "7f43a343ed9806f3b8f9bf3f0de5ab9b": "ee1432a170a275d0"
   }
 }
