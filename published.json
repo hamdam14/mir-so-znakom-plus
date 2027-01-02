@@ -5175,6 +5175,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "66ea85c9ce610552",
+      "idempotency_key": "37e525688e551bfe00ea8024",
+      "media_id": "18450120403177312",
+      "permalink": "https://www.threads.com/@m1r_news/post/Dhr32xYlnWT",
+      "rubric": "good_news",
+      "title": "GoFundMe released its ‘Year in Help’ report, celebrating 84 million donations to people and nonprofits",
+      "text": "🌍 Хорошие новости\n\nКраудфандинг-платформа GoFundMe опубликовала ежегодный отчет об оказанной помощи. За год пользователи по всему миру совершили 84 миллиона пожертвований.\n\nОбщая сумма сборов на благотворительность и поддержку людей в трудной ситуации превысила 50 миллиардов долларов.\n\nИсточник: https://goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026",
+      "source_url": "https://www.goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026",
+      "source_name": "Good Good Good",
+      "published_at": "2027-01-02T07:46:17+00:00",
+      "published_local_hour": 10,
+      "format_name": "contrast_progress",
+      "content_hash": "89b1b4b34dfb21d69b0d65ae761c7d23",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6328,6 +6348,12 @@
       "media_id": "18084683330765853",
       "published_at": "2027-01-02T07:01:33+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "37e525688e551bfe00ea8024": {
+      "media_id": "18450120403177312",
+      "published_at": "2027-01-02T07:46:17+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
