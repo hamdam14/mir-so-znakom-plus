@@ -1,111 +1,120 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81
     },
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
       "llm_requests": 180
     },
     "2026-12-24": {
-      "llm_cache_hits": 0,
       "quota_pauses": 129,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
       "threads_read_calls": 177,
       "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
       "llm_requests": 180
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81
-    },
-    "2026-12-30": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 107,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 53514,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 241374,
-      "llm_requests": 180
-    },
-    "2026-12-28": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259
     },
     "2026-12-27": {
-      "llm_cache_hits": 4,
       "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652,
       "threads_read_calls": 287,
       "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180
-    },
-    "2026-12-31": {
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "threads_read_calls": 196,
-      "llm_output_tokens": 35300,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 186409,
       "llm_requests": 164
     },
     "2027-01-01": {
-      "llm_cache_hits": 1,
       "quota_pauses": 4,
+      "threads_publish_calls": 38,
+      "llm_cache_hits": 1,
+      "llm_input_tokens": 277261,
       "threads_read_calls": 205,
       "llm_output_tokens": 50580,
-      "threads_publish_calls": 38,
-      "llm_input_tokens": 277261,
       "llm_requests": 213
     },
-    "2026-12-26": {
+    "2026-12-25": {
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180
+    },
+    "2026-12-30": {
+      "quota_pauses": 107,
+      "threads_publish_calls": 40,
       "llm_cache_hits": 0,
+      "llm_input_tokens": 241374,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "llm_requests": 180
+    },
+    "2026-12-23": {
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259
+    },
+    "2026-12-31": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 186409,
+      "threads_read_calls": 196,
+      "llm_output_tokens": 35300,
+      "llm_requests": 164
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151
+    },
+    "2027-01-02": {
+      "quota_pauses": 0,
+      "threads_publish_calls": 0,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 0,
+      "llm_output_tokens": 649,
+      "llm_input_tokens": 4149,
+      "llm_requests": 3
+    },
+    "2026-12-29": {
+      "quota_pauses": 147,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180
+    },
+    "2026-12-26": {
       "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063,
       "threads_read_calls": 239,
       "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_input_tokens": 196063,
       "llm_requests": 168
     }
   },
@@ -8009,16 +8018,28 @@
     "f6a6329e67bf9ffa02995061026cf82f": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Игры\", \"corrected_text\": \"Фанаты пересобирают Oblivion на движке Skyrim уже много лет. И дождались: огромный мод Skyblivion выйдет 20 марта 2027 года.\\n\\nСколько лет вы ждали этот ремейк?\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\", \"why_interesting\": \"легендарный фанатский проект по культовой игре наконец получил точную дату релиза\"}",
       "cached_at": "2027-01-01T23:27:41+00:00"
+    },
+    "35941dad4b3df276e1fa34e285c19d85": {
+      "value": "[\n  {\n    \"id\": \"132b4cbf4cee9e24\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 15,\n    \"interest\": 20,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкая локальная тема (доступность старой кулинарной книги в формате ePub).\"\n  },\n  {\n    \"id\": \"f64506e473206a93\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 25,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Абстрактные прогнозы и рассуждения о трендах на 2027 год без конкретного свершившегося факта.\"\n  },\n  {\n    \"id\": \"610bc4970b2ce3a9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Пока только шаблон для разработчиков.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T00:01:06+00:00"
+    },
+    "b05d90ae4e12f1cdfb864df22c2462da": {
+      "value": "{\"title\": \"Конструктор маркетинговых кампаний\", \"text\": \"На фоне появления инструментов автоматизации рекламы на базе открытого кода растет запрос на настройку таких конвейеров для локального бизнеса. \\n\\nГипотеза: запуск сервиса по сборке кастомных маркетинговых связок под ключ для малых интернет-магазинов с оплатой за внедрение. \\n\\nГлавный риск — высокая зависимость от стабильности внешних API платформ.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T00:01:08+00:00"
+    },
+    "b6b38e26c6c5e9ff1d414eef38690b2f": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-01\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Текст содержит лишь общую рыночную гипотезу без подтвержденного спроса и конкретной бизнес-модели, что не соответствует жестким требованиям рубрики business_idea.\"}",
+      "cached_at": "2027-01-02T00:01:10+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 98,
+      "estimated_minutes": 98
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 97,
-      "estimated_minutes": 97
     }
   }
 }

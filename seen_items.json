@@ -115376,6 +115376,77 @@
       "published_at": "2027-01-01T23:43:45+00:00",
       "fetched_at": "2027-01-01T23:46:05+00:00",
       "status": "rejected:below_threshold(q=56.6,s=46.0,i=69.5)"
+    },
+    "132b4cbf4cee9e24": {
+      "id": "132b4cbf4cee9e24",
+      "source_id": "hacker_news_api",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "canonical_url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader",
+      "content_hash": "61f3797824dbd77eabe3b6c251d18483",
+      "simhash": 15758585098314233515,
+      "tokens": [
+        "1931",
+        "joy",
+        "cooking",
+        "epub",
+        "ready",
+        "phone",
+        "reader",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "124",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T20:14:16+00:00",
+      "fetched_at": "2027-01-02T00:01:02+00:00",
+      "status": "rejected:Слишком узкая локальная тема (доступность старой кулинарной книги в формате ePub)."
+    },
+    "f64506e473206a93": {
+      "id": "f64506e473206a93",
+      "source_id": "fast_company",
+      "title": "Five ways climate tech will grow in 2027",
+      "canonical_url": "https://fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027",
+      "content_hash": "ab8b11fa6228260cfecbb47e3f35c747",
+      "simhash": 2026676244438901060,
+      "tokens": [
+        "five",
+        "ways",
+        "climate",
+        "tech",
+        "grow",
+        "2027",
+        "two",
+        "years",
+        "politic",
+        "headwin",
+        "wave",
+        "clean",
+        "energy",
+        "project",
+        "cancell",
+        "lost",
+        "some",
+        "buzz",
+        "surroun",
+        "few",
+        "ago",
+        "busines",
+        "case",
+        "many",
+        "technol",
+        "getting",
+        "stronge",
+        "several",
+        "forces",
+        "push"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2027-01-01T23:00:00+00:00",
+      "fetched_at": "2027-01-02T00:01:03+00:00",
+      "status": "rejected:Абстрактные прогнозы и рассуждения о трендах на 2027 год без конкретного свершившегося факта."
     }
   },
   "url_index": {
@@ -118445,7 +118516,9 @@
     "https://news.un.org/feed/view/en/story/2027/01/1169095": "3b6bc774ecac0e84",
     "https://bbc.co.uk/news/articles/c5x220xz21k4o?at_campaign=rss&at_medium=RSS": "2a204acf175d1be7",
     "https://github.com/guy-hartstein/company-research-agent": "1211bf9790f58990",
-    "https://github.com/chthollyphile/folia-major": "6479c045e34b74a7"
+    "https://github.com/chthollyphile/folia-major": "6479c045e34b74a7",
+    "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader": "132b4cbf4cee9e24",
+    "https://fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027": "f64506e473206a93"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121515,6 +121588,8 @@
     "a1316bc00fab168d579da4516c1d57d1": "3b6bc774ecac0e84",
     "e38bd7158c0a3329a66c1467b5384684": "2a204acf175d1be7",
     "aba48c5fab704944e59f74d1b8ac9639": "1211bf9790f58990",
-    "f5c0845e0d678451d263f19f1bd86045": "6479c045e34b74a7"
+    "f5c0845e0d678451d263f19f1bd86045": "6479c045e34b74a7",
+    "61f3797824dbd77eabe3b6c251d18483": "132b4cbf4cee9e24",
+    "ab8b11fa6228260cfecbb47e3f35c747": "f64506e473206a93"
   }
 }
