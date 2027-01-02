@@ -115447,6 +115447,49 @@
       "published_at": "2027-01-01T23:00:00+00:00",
       "fetched_at": "2027-01-02T00:01:03+00:00",
       "status": "rejected:Абстрактные прогнозы и рассуждения о трендах на 2027 год без конкретного свершившегося факта."
+    },
+    "41846675b7c9c1d9": {
+      "id": "41846675b7c9c1d9",
+      "source_id": "new_atlas",
+      "title": "Lone tree dramatically bursts through the heart of Indian home",
+      "canonical_url": "https://newatlas.com/architecture/wallmakers-bee-hive-kerala",
+      "content_hash": "d1543ad74f65b4005e47bec805ad2afd",
+      "simhash": 13936619003483498882,
+      "tokens": [
+        "lone",
+        "tree",
+        "dramati",
+        "bursts",
+        "through",
+        "heart",
+        "indian",
+        "home",
+        "archite",
+        "studio",
+        "wallmak",
+        "complet",
+        "unusual",
+        "residen",
+        "pala",
+        "kerala",
+        "large",
+        "rising",
+        "buildin",
+        "named",
+        "bee",
+        "hive",
+        "feature",
+        "thick",
+        "walls",
+        "made",
+        "poured",
+        "earth",
+        "series"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-02T00:03:00+00:00",
+      "fetched_at": "2027-01-02T00:16:08+00:00",
+      "status": "rejected:uncorroborated_sensitive_claim"
     }
   },
   "url_index": {
@@ -118518,7 +118561,8 @@
     "https://github.com/guy-hartstein/company-research-agent": "1211bf9790f58990",
     "https://github.com/chthollyphile/folia-major": "6479c045e34b74a7",
     "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader": "132b4cbf4cee9e24",
-    "https://fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027": "f64506e473206a93"
+    "https://fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027": "f64506e473206a93",
+    "https://newatlas.com/architecture/wallmakers-bee-hive-kerala": "41846675b7c9c1d9"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121590,6 +121634,7 @@
     "aba48c5fab704944e59f74d1b8ac9639": "1211bf9790f58990",
     "f5c0845e0d678451d263f19f1bd86045": "6479c045e34b74a7",
     "61f3797824dbd77eabe3b6c251d18483": "132b4cbf4cee9e24",
-    "ab8b11fa6228260cfecbb47e3f35c747": "f64506e473206a93"
+    "ab8b11fa6228260cfecbb47e3f35c747": "f64506e473206a93",
+    "d1543ad74f65b4005e47bec805ad2afd": "41846675b7c9c1d9"
   }
 }
