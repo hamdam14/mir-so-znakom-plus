@@ -117158,6 +117158,35 @@
       "published_at": "2027-01-02T12:00:00+00:00",
       "fetched_at": "2027-01-02T12:31:05+00:00",
       "status": "rejected:Это развлекательная заметка/колонка о создании небольшой личной игры и использовании ИИ, материал не несет значимой пользы или прорывной технологической ценности для широкой аудитории."
+    },
+    "e9d256eaece06779": {
+      "id": "e9d256eaece06779",
+      "source_id": "hacker_news_api",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "canonical_url": "https://font.subf.dev/?v=8",
+      "content_hash": "869ff850fd89a780a1265829d25c3b8b",
+      "simhash": 9127592432778244616,
+      "tokens": [
+        "maple",
+        "mono",
+        "open",
+        "source",
+        "rounded",
+        "monospa",
+        "font",
+        "variabl",
+        "weight",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "122",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T08:15:53+00:00",
+      "fetched_at": "2027-01-02T12:46:04+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -120272,7 +120301,8 @@
     "https://github.com/ZHAOoops/AI-Notes": "7806e16beecb753f",
     "https://newatlas.com/motorcycles/silence-s02-paddock": "f2bcf956dac4bcef",
     "https://habr.com/ru/articles/1127590": "04caa41a08cd844e",
-    "https://fastcompany.com/91662634/fontsmasher-ai-vibe-coded-game": "0a5f1561b33fb5d8"
+    "https://fastcompany.com/91662634/fontsmasher-ai-vibe-coded-game": "0a5f1561b33fb5d8",
+    "https://font.subf.dev/?v=8": "e9d256eaece06779"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -123387,6 +123417,7 @@
     "ccb21165191e8e321a775d47f2a8961f": "7806e16beecb753f",
     "ed7f95ccd375a9b626b58329b360d96e": "f2bcf956dac4bcef",
     "8a6a276ec6f8e4f6490c51cfc35bd174": "04caa41a08cd844e",
-    "d73b00775983469dac6f4441c6b8d457": "0a5f1561b33fb5d8"
+    "d73b00775983469dac6f4441c6b8d457": "0a5f1561b33fb5d8",
+    "869ff850fd89a780a1265829d25c3b8b": "e9d256eaece06779"
   }
 }
