@@ -117413,6 +117413,83 @@
       "published_at": "2027-01-02T12:38:29+00:00",
       "fetched_at": "2027-01-02T13:01:07+00:00",
       "status": "queued"
+    },
+    "57220f67e479f278": {
+      "id": "57220f67e479f278",
+      "source_id": "habr_ai",
+      "title": "Надуманный страх с отупения",
+      "canonical_url": "https://habr.com/ru/articles/1127610",
+      "content_hash": "71daa6c6fd2b75058f8f4e390ea43b56",
+      "simhash": 2642196035565253341,
+      "tokens": [
+        "надуман",
+        "страх",
+        "отупени",
+        "фоне",
+        "происхо",
+        "мире",
+        "изменен",
+        "прихода",
+        "людей",
+        "появилс",
+        "останем",
+        "работы",
+        "отупеем",
+        "предлаг",
+        "посмотр",
+        "проблем",
+        "загляне",
+        "прошлое",
+        "утраты",
+        "умений",
+        "навыков",
+        "сопрово",
+        "будет"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T12:59:49+00:00",
+      "fetched_at": "2027-01-02T13:16:00+00:00",
+      "status": "rejected:Субъективное мнение автора, рассуждения на тему страхов без конкретных фактов, исследований или технологических новостей."
+    },
+    "e679307faa5b9de8": {
+      "id": "e679307faa5b9de8",
+      "source_id": "space_com",
+      "title": "The first major meteor shower of 2027 could produce 120 meteors per hour — but there's a catch",
+      "canonical_url": "https://space.com/stargazing/meteor-showers/the-first-major-meteor-shower-of-2027-could-produce-120-meteors-per-hour-but-theres-a-catch",
+      "content_hash": "007fac1ec754198a875ccad288ff0d4b",
+      "simhash": 9829140994381586726,
+      "tokens": [
+        "major",
+        "meteor",
+        "shower",
+        "2027",
+        "produce",
+        "120",
+        "meteors",
+        "per",
+        "hour",
+        "there",
+        "catch",
+        "despite",
+        "favorab",
+        "moonlig",
+        "conditi",
+        "timing",
+        "year",
+        "quadran",
+        "peak",
+        "leave",
+        "skywatc",
+        "disadva",
+        "don",
+        "give",
+        "hope",
+        "yet"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-02T13:00:00+00:00",
+      "fetched_at": "2027-01-02T13:15:59+00:00",
+      "status": "rejected:Новость о метеорном потоке на 2027 год слишком ранняя и не несёт практической пользы или технологического прорыва для медиа."
     }
   },
   "url_index": {
@@ -120533,7 +120610,9 @@
     "https://habr.com/ru/companies/amvera/articles/1127604": "c54be5c077bbe214",
     "https://habr.com/ru/companies/bothub/articles/1127602": "590227c321a45a94",
     "https://habr.com/ru/articles/1127600": "aee094a20fbb8069",
-    "https://habr.com/ru/articles/1127606": "63e1634ad0258505"
+    "https://habr.com/ru/articles/1127606": "63e1634ad0258505",
+    "https://habr.com/ru/articles/1127610": "57220f67e479f278",
+    "https://space.com/stargazing/meteor-showers/the-first-major-meteor-shower-of-2027-could-produce-120-meteors-per-hour-but-theres-a-catch": "e679307faa5b9de8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -123654,6 +123733,8 @@
     "abdd6dc94f99cf77d05ca944f0d3be2f": "c54be5c077bbe214",
     "27aea8bbeb0aa1911310ecccb0a31394": "590227c321a45a94",
     "0bd8cf9878d4546dc95562eff1cf37a2": "aee094a20fbb8069",
-    "644b4bc529fbf7f7b4ba1d93bbb242be": "63e1634ad0258505"
+    "644b4bc529fbf7f7b4ba1d93bbb242be": "63e1634ad0258505",
+    "71daa6c6fd2b75058f8f4e390ea43b56": "57220f67e479f278",
+    "007fac1ec754198a875ccad288ff0d4b": "e679307faa5b9de8"
   }
 }
