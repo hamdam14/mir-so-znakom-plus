@@ -5135,6 +5135,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "8f86e89c64b18e22",
+      "idempotency_key": "802df8f29ad2c8f5103cb220",
+      "media_id": "17947141032407487",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhrtleZla4U",
+      "rubric": "innovations",
+      "title": "Transformable robo-gym accommodates 12-plus sports via the tap of an app",
+      "text": "🚀 Инновации\n\nСпортзалы обычно рассчитаны на одну игру, из-за чего площадки пустуют часами. Инженеры SMC2 создали трансформер Fit Arena, который по клику в приложении меняет разметку и оборудование под 12 видов спорта.\n\nДесять таких залов уже работают, принимая сотни посетителей ежедневно.\n\nИсточник: https://newatlas.com/sports/smc2-fit-arena-transformable-gym",
+      "source_url": "https://newatlas.com/sports/smc2-fit-arena-transformable-gym/",
+      "source_name": "New Atlas",
+      "published_at": "2027-01-02T06:16:31+00:00",
+      "published_local_hour": 9,
+      "format_name": "problem_solution",
+      "content_hash": "db432c11093fffd02154a565b129d8cc",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6276,6 +6296,12 @@
       "media_id": "18139040257892800",
       "published_at": "2027-01-02T05:31:19+00:00",
       "rubric": "good_news",
+      "dry_run": false
+    },
+    "802df8f29ad2c8f5103cb220": {
+      "media_id": "17947141032407487",
+      "published_at": "2027-01-02T06:16:31+00:00",
+      "rubric": "innovations",
       "dry_run": false
     }
   }
