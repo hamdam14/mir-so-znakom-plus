@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2027-01-01": {
-      "threads_read_calls": 205,
-      "threads_publish_calls": 38,
-      "llm_input_tokens": 277261,
-      "llm_output_tokens": 50580,
-      "llm_requests": 213,
-      "quota_pauses": 4,
-      "llm_cache_hits": 1
-    },
-    "2026-12-30": {
-      "threads_read_calls": 205,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 241374,
-      "llm_output_tokens": 53514,
-      "llm_requests": 180,
-      "quota_pauses": 107,
-      "llm_cache_hits": 0
-    },
-    "2026-12-31": {
-      "threads_read_calls": 196,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 186409,
-      "llm_output_tokens": 35300,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "threads_publish_calls": 14,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50
-    },
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "threads_publish_calls": 44,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_cache_hits": 0
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "threads_publish_calls": 28,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "threads_publish_calls": 40,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "threads_publish_calls": 45,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6
-    },
     "2027-01-02": {
-      "threads_read_calls": 125,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 36379,
+      "llm_requests": 29,
+      "llm_output_tokens": 5023,
       "threads_publish_calls": 2,
-      "llm_input_tokens": 32964,
-      "llm_output_tokens": 4495,
-      "llm_requests": 26,
       "quota_pauses": 0,
-      "llm_cache_hits": 0
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "threads_publish_calls": 42,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0
+      "threads_read_calls": 125
     },
     "2026-12-27": {
-      "threads_read_calls": 287,
-      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
       "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
       "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42,
       "quota_pauses": 0,
-      "llm_cache_hits": 4
+      "threads_read_calls": 287
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798,
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14,
+      "quota_pauses": 33,
+      "threads_read_calls": 38
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42,
+      "quota_pauses": 129,
+      "threads_read_calls": 177
+    },
+    "2026-12-30": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 241374,
+      "llm_requests": 180,
+      "llm_output_tokens": 53514,
+      "threads_publish_calls": 40,
+      "quota_pauses": 107,
+      "threads_read_calls": 205
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "llm_output_tokens": 50886,
+      "threads_publish_calls": 40,
+      "quota_pauses": 147,
+      "threads_read_calls": 193
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275,
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28,
+      "quota_pauses": 0,
+      "threads_read_calls": 85
+    },
+    "2026-12-25": {
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960,
+      "llm_requests": 180,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45,
+      "quota_pauses": 56,
+      "threads_read_calls": 285
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098,
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44,
+      "quota_pauses": 74,
+      "threads_read_calls": 206
     },
     "2026-12-23": {
-      "threads_read_calls": 100,
-      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
       "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590,
       "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26,
       "quota_pauses": 466,
-      "llm_cache_hits": 12
+      "threads_read_calls": 100
+    },
+    "2027-01-01": {
+      "llm_cache_hits": 1,
+      "llm_input_tokens": 277261,
+      "llm_requests": 213,
+      "llm_output_tokens": 50580,
+      "threads_publish_calls": 38,
+      "quota_pauses": 4,
+      "threads_read_calls": 205
     },
     "2026-12-26": {
-      "threads_read_calls": 239,
-      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
       "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
       "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32,
       "quota_pauses": 27,
-      "llm_cache_hits": 0
+      "threads_read_calls": 239
+    },
+    "2026-12-31": {
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 186409,
+      "llm_requests": 164,
+      "llm_output_tokens": 35300,
+      "threads_publish_calls": 40,
+      "quota_pauses": 0,
+      "threads_read_calls": 196
     }
   },
   "llm_cache": {
@@ -8122,16 +8122,28 @@
     "37e458bba45fc53a46db1238a22a24d3": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Черновик описывает общие рыночные рассуждения («Появился новый класс утилит... Можно предложить...»), а не подтвержденную бизнес-модель конкретного продукта из источника. Для рубрики business_idea требуется четкая связка продукта, клиента и модели монетизации без размытых спекуляций.\"}",
       "cached_at": "2027-01-02T04:01:22+00:00"
+    },
+    "cf99e3de211fad120eb57abd7bb97b55": {
+      "value": "[\n  {\n    \"id\": \"9686b684adbdb5ab\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"1995c2d479db2ab5\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это рекламная колонка/советы по бизнесу, а не конкретная новость или научное достижение.\"\n  }\n]",
+      "cached_at": "2027-01-02T04:16:08+00:00"
+    },
+    "306c3aba4204fb4172a0429719ac0dcb": {
+      "value": "{\"text\": \"Спортзалы обычно рассчитаны на одну игру, из-за чего площадки пустуют часами. Инженеры SMC2 создали трансформер Fit Arena, который по клику в приложении меняет разметку и оборудование под 12 видов спорта.\\n\\nДесять таких залов уже работают, принимая сотни посетителей ежедневно.\", \"format\": \"problem_solution\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T04:16:10+00:00"
+    },
+    "becb664335bb08ae54fe7309fb886716": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Робототехника\", \"corrected_text\": \"Спортзалы обычно рассчитаны на одну игру, из-за чего площадки пустуют часами. Инженеры SMC2 создали трансформер Fit Arena, который по клику в приложении меняет разметку и оборудование под 12 видов спорта.\\n\\nДесять таких залов уже работают, принимая сотни посетителей ежедневно.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T04:16:12+00:00"
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 114,
-      "estimated_minutes": 114
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 115,
+      "estimated_minutes": 115
     }
   }
 }

@@ -115782,6 +115782,84 @@
       "published_at": "2027-01-01T14:00:02+00:00",
       "fetched_at": "2027-01-02T04:01:06+00:00",
       "status": "queued"
+    },
+    "1995c2d479db2ab5": {
+      "id": "1995c2d479db2ab5",
+      "source_id": "entrepreneur",
+      "title": "Your One-Person Business Might Not Need More Leads in 2027. Here’s the ChatGPT Growth Audit I’d Run to Find Out.",
+      "canonical_url": "https://entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-growth-team-for-your-one-person-business",
+      "content_hash": "b3a9cb6b503da16fdbf80e9fb26ce79f",
+      "simhash": 18407914252025344939,
+      "tokens": [
+        "one",
+        "person",
+        "busines",
+        "need",
+        "leads",
+        "2027",
+        "here",
+        "chatgpt",
+        "growth",
+        "audit",
+        "run",
+        "find",
+        "before",
+        "create",
+        "marketi",
+        "use",
+        "whether",
+        "really",
+        "needs"
+      ],
+      "rubric_hint": "business_idea",
+      "published_at": "2027-01-02T03:00:00+00:00",
+      "fetched_at": "2027-01-02T04:16:06+00:00",
+      "status": "rejected:Это рекламная колонка/советы по бизнесу, а не конкретная новость или научное достижение."
+    },
+    "9686b684adbdb5ab": {
+      "id": "9686b684adbdb5ab",
+      "source_id": "new_atlas",
+      "title": "Transformable robo-gym accommodates 12-plus sports via the tap of an app",
+      "canonical_url": "https://newatlas.com/sports/smc2-fit-arena-transformable-gym",
+      "content_hash": "db432c11093fffd02154a565b129d8cc",
+      "simhash": 8634924414271871276,
+      "tokens": [
+        "transfo",
+        "robo",
+        "gym",
+        "accommo",
+        "plus",
+        "sports",
+        "via",
+        "tap",
+        "app",
+        "imagine",
+        "coming",
+        "local",
+        "morning",
+        "pickleb",
+        "session",
+        "returni",
+        "evening",
+        "exact",
+        "same",
+        "space",
+        "basketb",
+        "court",
+        "sounds",
+        "quite",
+        "futuris",
+        "these",
+        "gyms",
+        "already",
+        "exist",
+        "hundred",
+        "peopl"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-02T04:03:00+00:00",
+      "fetched_at": "2027-01-02T04:16:04+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -118862,7 +118940,9 @@
     "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market": "4e889d4eb3c7a54b",
     "https://petervijeh.com/projects/iran-strike": "9e164b41a3e87a1a",
     "https://github.com/vegidio/open-photo-ai": "83130a76bfbaf0f4",
-    "https://spectrum.ieee.org/rd-spending": "731d50ab712d4c22"
+    "https://spectrum.ieee.org/rd-spending": "731d50ab712d4c22",
+    "https://entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-growth-team-for-your-one-person-business": "1995c2d479db2ab5",
+    "https://newatlas.com/sports/smc2-fit-arena-transformable-gym": "9686b684adbdb5ab"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121943,6 +122023,8 @@
     "0218c6c48ef775ccea8076ab9ce05625": "4e889d4eb3c7a54b",
     "edb25d2c412ff6a17e909d7b1d1dee3c": "9e164b41a3e87a1a",
     "6c80569a10bba29c0ccb6e2a98a2649a": "83130a76bfbaf0f4",
-    "6b7acadd05f2fa98b2d3e072b84f088b": "731d50ab712d4c22"
+    "6b7acadd05f2fa98b2d3e072b84f088b": "731d50ab712d4c22",
+    "b3a9cb6b503da16fdbf80e9fb26ce79f": "1995c2d479db2ab5",
+    "db432c11093fffd02154a565b129d8cc": "9686b684adbdb5ab"
   }
 }
