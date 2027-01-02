@@ -119061,6 +119061,33 @@
       "published_at": "2027-01-02T19:40:34+00:00",
       "fetched_at": "2027-01-02T19:46:17+00:00",
       "status": "rejected:Личный опыт участия в хакатоне и описание процесса разработки, больше подходит для блога на Хабре, чем для новостного медиа."
+    },
+    "73aa8310a89c1b19": {
+      "id": "73aa8310a89c1b19",
+      "source_id": "hacker_news_api",
+      "title": "6 Years of Work Stolen with AI: Felt Like \"A Stab in the Chest\"",
+      "canonical_url": "https://levelup.com/en/news/6-years-of-work-stolen-with-ai-creator-of-popular-game-ui-database-says-scraped-clone-felt-like-a-stab-in-the-chest",
+      "content_hash": "01c751068985aefa8a64fc9475828611",
+      "simhash": 8949968089710696111,
+      "tokens": [
+        "years",
+        "work",
+        "stolen",
+        "felt",
+        "like",
+        "stab",
+        "chest",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "127",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T19:36:04+00:00",
+      "fetched_at": "2027-01-02T20:16:06+00:00",
+      "status": "rejected:Негативный контекст, кража труда и жалобы не соответствуют позитивной повестке медиа."
     }
   },
   "url_index": {
@@ -122225,7 +122252,8 @@
     "https://polygon.com/public-domain-list-2027": "0fe0d0777a87e92e",
     "https://elbowsapp.ca/": "367655f62e18a0ed",
     "https://glthr.com/secret-messages-in-the-new-york-times": "d3f937f57158bf62",
-    "https://habr.com/ru/articles/1127700": "596d6005157168f0"
+    "https://habr.com/ru/articles/1127700": "596d6005157168f0",
+    "https://levelup.com/en/news/6-years-of-work-stolen-with-ai-creator-of-popular-game-ui-database-says-scraped-clone-felt-like-a-stab-in-the-chest": "73aa8310a89c1b19"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -125390,6 +125418,7 @@
     "9c3cda1be002b10b225d148dc283e62f": "0fe0d0777a87e92e",
     "01a0e079605c08f4391e1f82c348d209": "367655f62e18a0ed",
     "252a49c636095e55b80a6bffa71cc0d5": "d3f937f57158bf62",
-    "3db16209319f4d528aee38f6fc6a5217": "596d6005157168f0"
+    "3db16209319f4d528aee38f6fc6a5217": "596d6005157168f0",
+    "01c751068985aefa8a64fc9475828611": "73aa8310a89c1b19"
   }
 }
