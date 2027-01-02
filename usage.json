@@ -1,121 +1,121 @@
 {
   "daily": {
     "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "quota_pauses": 33,
       "threads_publish_calls": 14,
-      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_input_tokens": 201798,
       "llm_cache_hits": 50,
       "llm_output_tokens": 38160,
-      "threads_read_calls": 38
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "threads_publish_calls": 44,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924,
-      "threads_read_calls": 206
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "threads_publish_calls": 45,
-      "llm_requests": 180,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "threads_read_calls": 285
-    },
-    "2027-01-02": {
-      "llm_input_tokens": 42432,
-      "quota_pauses": 0,
-      "threads_publish_calls": 8,
-      "llm_requests": 34,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 6136,
-      "threads_read_calls": 135
-    },
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "threads_publish_calls": 26,
-      "llm_requests": 259,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_read_calls": 100
-    },
-    "2027-01-01": {
-      "llm_input_tokens": 277261,
-      "quota_pauses": 4,
-      "threads_publish_calls": 38,
-      "llm_requests": 213,
-      "llm_cache_hits": 1,
-      "llm_output_tokens": 50580,
-      "threads_read_calls": 205
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
-      "threads_publish_calls": 42,
-      "llm_requests": 180,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_read_calls": 177
-    },
-    "2026-12-31": {
-      "llm_input_tokens": 186409,
-      "quota_pauses": 0,
-      "threads_publish_calls": 40,
-      "llm_requests": 164,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 35300,
-      "threads_read_calls": 196
+      "quota_pauses": 33,
+      "llm_requests": 151
     },
     "2026-12-30": {
-      "llm_input_tokens": 241374,
-      "quota_pauses": 107,
       "threads_publish_calls": 40,
-      "llm_requests": 180,
+      "threads_read_calls": 205,
+      "llm_input_tokens": 241374,
       "llm_cache_hits": 0,
       "llm_output_tokens": 53514,
-      "threads_read_calls": 205
+      "quota_pauses": 107,
+      "llm_requests": 180
     },
-    "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "quota_pauses": 147,
+    "2026-12-31": {
       "threads_publish_calls": 40,
-      "llm_requests": 180,
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 50886,
-      "threads_read_calls": 193
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "threads_publish_calls": 32,
-      "llm_requests": 168,
+      "threads_read_calls": 196,
+      "llm_input_tokens": 186409,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "threads_read_calls": 239
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
+      "llm_output_tokens": 35300,
       "quota_pauses": 0,
-      "threads_publish_calls": 42,
-      "llm_requests": 164,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
-      "threads_read_calls": 287
+      "llm_requests": 164
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 51924,
+      "quota_pauses": 74,
+      "llm_requests": 180
+    },
+    "2026-12-23": {
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "llm_output_tokens": 79590,
+      "quota_pauses": 466,
+      "llm_requests": 259
     },
     "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "quota_pauses": 0,
       "threads_publish_calls": 28,
-      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_input_tokens": 118275,
       "llm_cache_hits": 274,
       "llm_output_tokens": 25930,
-      "threads_read_calls": 85
+      "quota_pauses": 0,
+      "llm_requests": 81
+    },
+    "2027-01-01": {
+      "threads_publish_calls": 38,
+      "threads_read_calls": 205,
+      "llm_input_tokens": 277261,
+      "llm_cache_hits": 1,
+      "llm_output_tokens": 50580,
+      "quota_pauses": 4,
+      "llm_requests": 213
+    },
+    "2027-01-02": {
+      "threads_publish_calls": 10,
+      "threads_read_calls": 139,
+      "llm_input_tokens": 49379,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 7197,
+      "quota_pauses": 0,
+      "llm_requests": 39
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 52380,
+      "quota_pauses": 129,
+      "llm_requests": 180
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "llm_output_tokens": 38988,
+      "quota_pauses": 56,
+      "llm_requests": 180
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193,
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2,
+      "llm_output_tokens": 50886,
+      "quota_pauses": 147,
+      "llm_requests": 180
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4,
+      "llm_output_tokens": 32989,
+      "quota_pauses": 0,
+      "llm_requests": 164
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0,
+      "llm_output_tokens": 32054,
+      "quota_pauses": 27,
+      "llm_requests": 168
     }
   },
   "llm_cache": {
@@ -8154,16 +8154,36 @@
     "f13b96d861c243d3bd06a683fc99e7ee": {
       "value": "[\n  {\n    \"id\": \"3462e72dd982cd6f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это обычный репозиторий с навигацией и подборками, не несущий конкретного прорывного события или новости для широкой аудитории.\"\n  }\n]",
       "cached_at": "2027-01-02T06:31:13+00:00"
+    },
+    "516107b038b9aac28ff6b6d48971c735": {
+      "value": "[\n  {\n    \"id\": \"ad450476080e7500\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал является исторической и художественной заметкой (иллюстрации к книге), не несет актуальной технологической ценности для медиа.\"\n  },\n  {\n    \"id\": \"4d6172b3d33273ad\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"8512155bb656b489\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком расплывчатые рассуждения и ожидания без конкретного факта или позитивного прорыва.\"\n  }\n]",
+      "cached_at": "2027-01-02T07:01:06+00:00"
+    },
+    "ab9f7cc0bd123b2a25accb6ac6007145": {
+      "value": "{\"text\": \"Инженеры NASA рассчитали траекторию зонда «Стардаст», который в 2004 году пролетел всего в 240 километрах от ядра кометы Вильда 2. Аппарат пересек плотное газопылевое облако на скорости более шести километров в секунду, чтобы собрать первичные образцы солнечной системы.\\n\\nДля защиты от ледяных и пылевых частиц инженеры установили на зонд многослойный экран из углеродного волокна и керамической ткани толщиной 30 сантиметров.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 7, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"Событие произошло в 2004 году, новость не относится к актуальным инновациям\"}",
+      "cached_at": "2027-01-02T07:01:13+00:00"
+    },
+    "7939542ece73507db3ffc614b8d45c9d": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2004-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Космос\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 2, \"credibility\": 8, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Событие произошло в 2004 году, новость не является свежей (исторический факт).\"}}",
+      "cached_at": "2027-01-02T07:01:17+00:00"
+    },
+    "88ede737e029eefc02312e33f83719cb": {
+      "value": "{\"title\": \"Космический научно-популярный мерч\", \"text\": \"Год назад архивы миссий NASA пополнились уникальными деталями комет, привлекая внимание к астрономии. Интерес к реальной космонавтике дает шанс запустить производство детализированных 3D-моделей небесных тел по архивным данным зондов.\\n\\nЦелевая аудитория — планетарии, музеи науки и частные коллекционеры. Модель монетизации строится на продаже готовых физических изделий и лицензировании цифровых макетов для печати.\\n\\nГлавный риск — сложность точной детализации текстур. Проверить гипотезу можно с пробной партии.\", \"format\": \"trend_hypothesis\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T07:01:21+00:00"
+    },
+    "14feb3846a0327ef8cd0366cac1a01cf": {
+      "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2004-01-02\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Космос\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 3, \"credibility\": 7, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5, \"grammar\": 6}, \"reject_reason\": \"Событие в первоисточнике произошло более 20 лет назад (январь 2004 года) и не является свежим. Идея строить бизнес на основе архивных данных NASA опирается на умозрительные предположения, а не на подтвержденный рыночный спрос.\"}",
+      "cached_at": "2027-01-02T07:01:22+00:00"
     }
   },
   "gh_runs": {
-    "2027-01": {
-      "runs": 125,
-      "estimated_minutes": 125
-    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
+    },
+    "2027-01": {
+      "runs": 126,
+      "estimated_minutes": 126
     }
   }
 }

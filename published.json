@@ -5155,6 +5155,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "d0fc3440e63ded90",
+      "idempotency_key": "02f9481ddb756faf257655c6",
+      "media_id": "18084683330765853",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhryvH5jnYA",
+      "rubric": "ai_news",
+      "title": "Open-source проект magicapple123/ResumeForge: 简历通ResumeForge: a professional resume editor with a local AI workbench — fine-grained layout and typography control, a f",
+      "text": "🤖 Новости ИИ\n\nВышел открытый редактор ResumeForge для создания резюме с локальным ИИ-ассистентом на TypeScript. Инструмент позволяет настраивать верстку, отслеживать отклики, проводить тестовые интервью и анализировать поиск работы.\n\nВсе данные обрабатываются на компьютере пользователя без отправки в облако и создания аккаунта. Проект распространяется по лицензии Apache-2.0.\n\nИсточник: https://github.com/magicapple123/ResumeForge",
+      "source_url": "https://github.com/magicapple123/ResumeForge",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2027-01-02T07:01:33+00:00",
+      "published_local_hour": 10,
+      "format_name": "workflow_change",
+      "content_hash": "99498a0a69f3ebbf19dfca8438aee1f9",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6302,6 +6322,12 @@
       "media_id": "17947141032407487",
       "published_at": "2027-01-02T06:16:31+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "02f9481ddb756faf257655c6": {
+      "media_id": "18084683330765853",
+      "published_at": "2027-01-02T07:01:33+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
