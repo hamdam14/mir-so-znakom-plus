@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2027-01-01": {
-      "llm_output_tokens": 50580,
-      "threads_publish_calls": 38,
-      "threads_read_calls": 205,
-      "quota_pauses": 4,
-      "llm_cache_hits": 1,
-      "llm_input_tokens": 277261,
-      "llm_requests": 213
-    },
-    "2026-12-28": {
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "quota_pauses": 74,
+    "2026-12-31": {
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "threads_read_calls": 196,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180
-    },
-    "2026-12-30": {
-      "llm_output_tokens": 53514,
       "threads_publish_calls": 40,
-      "threads_read_calls": 205,
-      "quota_pauses": 107,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 241374,
-      "llm_requests": 180
-    },
-    "2026-12-24": {
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
-      "quota_pauses": 129,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180
-    },
-    "2026-12-29": {
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 193,
-      "quota_pauses": 147,
-      "llm_cache_hits": 2,
-      "llm_input_tokens": 242923,
-      "llm_requests": 180
+      "llm_output_tokens": 35300,
+      "llm_input_tokens": 186409
     },
     "2026-12-26": {
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
+      "llm_requests": 168,
       "quota_pauses": 27,
+      "threads_read_calls": 239,
       "llm_cache_hits": 0,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168
-    },
-    "2026-12-27": {
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "quota_pauses": 0,
-      "llm_cache_hits": 4,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164
-    },
-    "2026-12-31": {
-      "llm_output_tokens": 35300,
-      "threads_publish_calls": 40,
-      "threads_read_calls": 196,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 186409,
-      "llm_requests": 164
-    },
-    "2026-12-22": {
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "quota_pauses": 0,
-      "llm_cache_hits": 274,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81
-    },
-    "2027-01-02": {
-      "llm_output_tokens": 8521,
-      "threads_publish_calls": 12,
-      "threads_read_calls": 143,
-      "quota_pauses": 0,
-      "llm_cache_hits": 0,
-      "llm_input_tokens": 60080,
-      "llm_requests": 46
-    },
-    "2026-12-21": {
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "quota_pauses": 33,
-      "llm_cache_hits": 50,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151
-    },
-    "2026-12-25": {
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "quota_pauses": 56,
-      "llm_cache_hits": 6,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063
     },
     "2026-12-23": {
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
+      "llm_requests": 259,
       "quota_pauses": 466,
+      "threads_read_calls": 100,
       "llm_cache_hits": 12,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "threads_read_calls": 193,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 50886,
+      "llm_input_tokens": 242923
+    },
+    "2027-01-02": {
+      "llm_requests": 49,
+      "quota_pauses": 0,
+      "threads_read_calls": 143,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 12,
+      "llm_output_tokens": 9080,
+      "llm_input_tokens": 63795
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "threads_read_calls": 206,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "threads_read_calls": 287,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "threads_read_calls": 205,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 53514,
+      "llm_input_tokens": 241374
+    },
+    "2027-01-01": {
+      "llm_requests": 213,
+      "quota_pauses": 4,
+      "threads_read_calls": 205,
+      "llm_cache_hits": 1,
+      "threads_publish_calls": 38,
+      "llm_output_tokens": 50580,
+      "llm_input_tokens": 277261
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960
     }
   },
   "llm_cache": {
@@ -8202,16 +8202,28 @@
     "dcfa67417604a36eb389ccb9f2af2c99": {
       "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": false, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 7, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 6, \"grammar\": 7}, \"reject_reason\": \"Исходный материал представляет собой частный эксперимент энтузиаста на Хабре с субъективным сравнением конкретных настроек (Xiaomi, RTX 3080 Ti), а не готовую бизнес-идею или подтвержденный рыночный спрос на услугу аудита.\"}",
       "cached_at": "2027-01-02T07:31:32+00:00"
+    },
+    "2b90336e104f02cc81cc73d060f9f963": {
+      "value": "[\n  {\n    \"id\": \"0291899d6f227f5e\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Старая не официальная игровая реконструкция, не подходит под критерии научно-практического медиа.\"\n  },\n  {\n    \"id\": \"9c18c530b38fb9ce\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Проект с открытым исходным кодом, требует установки.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T08:01:13+00:00"
+    },
+    "6b0cd5976edefe5aba0057c5d8613ff7": {
+      "value": "{\"text\": \"Вышел OneBox — универсальный open-source набор инструментов и агент для Android с открытой лицензией Apache-2.0.\\n\\nПриложение включает 120 локальных инструментов, поддержку 124 форматов файлов и пять встроенных моделей LiteRT-LM для работы прямо на устройстве.\\n\\nПроект доступен на GitHub, поддерживает подключение Ollama и собственные ключи.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 9, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T08:01:14+00:00"
+    },
+    "8f9e9b0797a634303342f901b522b32c": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел OneBox — универсальный open-source набор инструментов и агент для Android с открытой лицензией Apache-2.0. Приложение включает 120 локальных инструментов, поддержку 124 форматов файлов и пять встроенных моделей LiteRT-LM для работы на устройстве.\\n\\nПроект доступен на GitHub, поддерживает подключение Ollama и сторонние ключи API.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T08:01:19+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 130,
+      "estimated_minutes": 130
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 129,
-      "estimated_minutes": 129
     }
   }
 }

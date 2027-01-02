@@ -116316,6 +116316,75 @@
       "published_at": "2027-01-02T07:29:32+00:00",
       "fetched_at": "2027-01-02T07:31:18+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "0291899d6f227f5e": {
+      "id": "0291899d6f227f5e",
+      "source_id": "hacker_news_api",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "canonical_url": "https://ghost.hack.build/",
+      "content_hash": "2f86804b1d7024fc296ec06e3e532eb2",
+      "simhash": 12120479760942384769,
+      "tokens": [
+        "starcra",
+        "ghost",
+        "full",
+        "game",
+        "restore",
+        "mostly",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T04:13:42+00:00",
+      "fetched_at": "2027-01-02T08:01:09+00:00",
+      "status": "rejected:Старая не официальная игровая реконструкция, не подходит под критерии научно-практического медиа."
+    },
+    "9c18c530b38fb9ce": {
+      "id": "9c18c530b38fb9ce",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект wangzhishou/OneBox: All-in-One AI Toolbox & Agent for Android (Apache-2.0) — 8 categories, 120+ offline-first craft tools, 124 file formats,",
+      "canonical_url": "https://github.com/wangzhishou/OneBox",
+      "content_hash": "e50d6318ecda9e9c2dd5c617aa36c861",
+      "simhash": 13740411426516063976,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "wangzhi",
+        "onebox",
+        "one",
+        "toolbox",
+        "agent",
+        "android",
+        "apache",
+        "categor",
+        "120",
+        "offline",
+        "craft",
+        "tools",
+        "124",
+        "file",
+        "formats",
+        "репозит",
+        "github",
+        "1336",
+        "звёзд",
+        "язык",
+        "kotlin",
+        "лицензи",
+        "описани",
+        "device",
+        "models",
+        "litert"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T07:57:39+00:00",
+      "fetched_at": "2027-01-02T08:01:10+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -119409,7 +119478,9 @@
     "https://bbc.co.uk/news/articles/c6d011gn00njo?at_campaign=rss&at_medium=RSS": "8512155bb656b489",
     "https://naked-science.ru/article/video/wild2-flyby": "4d6172b3d33273ad",
     "https://habr.com/ru/articles/1127368": "68648265a87bc7f1",
-    "https://habr.com/ru/articles/1127330": "c0ad17cf0263b907"
+    "https://habr.com/ru/articles/1127330": "c0ad17cf0263b907",
+    "https://ghost.hack.build/": "0291899d6f227f5e",
+    "https://github.com/wangzhishou/OneBox": "9c18c530b38fb9ce"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -122503,6 +122574,8 @@
     "41fb3be77b9ac90f5ea8b5fa050b98ff": "8512155bb656b489",
     "f0c33cbb8e76ca27d90eee59b640a1e8": "4d6172b3d33273ad",
     "50189167a30f5374610cd0c7dfb0ed72": "68648265a87bc7f1",
-    "b5e6b4c3472f2de6b0cfc4915aeaab13": "c0ad17cf0263b907"
+    "b5e6b4c3472f2de6b0cfc4915aeaab13": "c0ad17cf0263b907",
+    "2f86804b1d7024fc296ec06e3e532eb2": "0291899d6f227f5e",
+    "e50d6318ecda9e9c2dd5c617aa36c861": "9c18c530b38fb9ce"
   }
 }

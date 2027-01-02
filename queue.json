@@ -9029,6 +9029,36 @@
       "event_date": "2027-01-02",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "8dd6a8e6789135b6",
+      "idempotency_key": "f0c6486da9693adb4fefe640",
+      "rubric": "ai_news",
+      "text": "🤖 Новости ИИ\n\nВышел OneBox — универсальный open-source набор инструментов и агент для Android с открытой лицензией Apache-2.0. Приложение включает 120 локальных инструментов, поддержку 124 форматов файлов и пять встроенных моделей LiteRT-LM для работы на устройстве.\n\nПроект доступен на GitHub, поддерживает подключение Ollama и сторонние ключи API.\n\nИсточник: https://github.com/wangzhishou/OneBox",
+      "source_url": "https://github.com/wangzhishou/OneBox",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "source_item_id": "9c18c530b38fb9ce",
+      "title": "Open-source проект wangzhishou/OneBox: All-in-One AI Toolbox & Agent for Android (Apache-2.0) — 8 categories, 120+ offline-first craft tools, 124 file formats,",
+      "quality_score": 88.3,
+      "significance_score": 66.3,
+      "interest_score": 76.8,
+      "format_name": "release_brief",
+      "created_at": "2027-01-02T08:01:19+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "e50d6318ecda9e9c2dd5c617aa36c861",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2027-01-02",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }
