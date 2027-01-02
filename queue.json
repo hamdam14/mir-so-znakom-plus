@@ -9299,6 +9299,36 @@
       "event_date": "2027-01-02",
       "editorial_score": 9.17,
       "editorial_notes": ""
+    },
+    {
+      "id": "689836da383ca8c6",
+      "idempotency_key": "76370f7a5fb818f022115256",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nКомпания Tesla впервые в истории передала покупателям более полумиллиона электромобилей за квартал. С октября по декабрь 2026 года на рынок отправили 511 тысяч машин, что переломило двухлетний спад годовых продаж.\n\nИтоговый результат за весь прошлый год составил 1,83 миллиона электрокаров.\n\nИсточник: https://electrek.co/2027/01/02/tesla-q4-2026-deliveries-511037-record",
+      "source_url": "https://electrek.co/2027/01/02/tesla-q4-2026-deliveries-511037-record/",
+      "source_name": "Electrek (EV & Clean Energy)",
+      "source_item_id": "4376178e52b89b6e",
+      "title": "Tesla (TSLA) Q4 2026 deliveries hit record 511,037, beating estimates",
+      "quality_score": 93.3,
+      "significance_score": 72.4,
+      "interest_score": 79.5,
+      "format_name": "how_it_works",
+      "created_at": "2027-01-02T15:16:11+00:00",
+      "status": "published",
+      "creation_id": "18105255380139099",
+      "published_media_id": "17920499040514972",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhsrXQalKS9",
+      "published_at": "2027-01-02T15:16:25+00:00",
+      "content_hash": "f820b0487797cc254a1b07ca38b604b3",
+      "attempts": 1,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Транспорт",
+      "event_date": "2027-01-02",
+      "editorial_score": 9.33,
+      "editorial_notes": ""
     }
   ]
 }
