@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-28": {
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_input_tokens": 233098
-    },
-    "2026-12-21": {
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_output_tokens": 38160,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "llm_requests": 151,
-      "llm_input_tokens": 201798
-    },
-    "2027-01-02": {
-      "quota_pauses": 0,
-      "threads_read_calls": 195,
-      "llm_output_tokens": 19960,
-      "threads_publish_calls": 36,
-      "llm_cache_hits": 0,
-      "llm_requests": 108,
-      "llm_input_tokens": 131802
-    },
-    "2026-12-22": {
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_output_tokens": 25930,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "llm_requests": 81,
-      "llm_input_tokens": 118275
-    },
-    "2027-01-01": {
-      "quota_pauses": 4,
-      "threads_read_calls": 205,
-      "llm_output_tokens": 50580,
-      "threads_publish_calls": 38,
-      "llm_cache_hits": 1,
-      "llm_requests": 213,
-      "llm_input_tokens": 277261
-    },
     "2026-12-31": {
-      "quota_pauses": 0,
-      "threads_read_calls": 196,
-      "llm_output_tokens": 35300,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
       "llm_requests": 164,
-      "llm_input_tokens": 186409
+      "threads_read_calls": 196,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 35300,
+      "llm_input_tokens": 186409,
+      "quota_pauses": 0
     },
     "2026-12-23": {
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
       "llm_requests": 259,
-      "llm_input_tokens": 305685
+      "threads_read_calls": 100,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "quota_pauses": 466
     },
     "2026-12-30": {
-      "quota_pauses": 107,
+      "llm_requests": 180,
       "threads_read_calls": 205,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
       "llm_output_tokens": 53514,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
-      "llm_requests": 180,
-      "llm_input_tokens": 241374
-    },
-    "2026-12-29": {
-      "quota_pauses": 147,
-      "threads_read_calls": 193,
-      "llm_output_tokens": 50886,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 2,
-      "llm_requests": 180,
-      "llm_input_tokens": 242923
-    },
-    "2026-12-26": {
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "llm_requests": 168,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-25": {
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "llm_requests": 180,
-      "llm_input_tokens": 238960
+      "llm_input_tokens": 241374,
+      "quota_pauses": 107
     },
     "2026-12-24": {
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 0,
       "llm_requests": 180,
-      "llm_input_tokens": 233310
+      "threads_read_calls": 177,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "quota_pauses": 129
+    },
+    "2026-12-25": {
+      "llm_requests": 180,
+      "threads_read_calls": 285,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "quota_pauses": 56
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "threads_read_calls": 85,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "quota_pauses": 0
+    },
+    "2027-01-02": {
+      "llm_requests": 111,
+      "threads_read_calls": 195,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 36,
+      "llm_output_tokens": 20954,
+      "llm_input_tokens": 136184,
+      "quota_pauses": 0
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "threads_read_calls": 193,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 50886,
+      "llm_input_tokens": 242923,
+      "quota_pauses": 147
     },
     "2026-12-27": {
-      "quota_pauses": 0,
-      "threads_read_calls": 287,
-      "llm_output_tokens": 32989,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
       "llm_requests": 164,
-      "llm_input_tokens": 184652
+      "threads_read_calls": 287,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "quota_pauses": 0
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "threads_read_calls": 239,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "quota_pauses": 27
+    },
+    "2026-12-28": {
+      "llm_requests": 180,
+      "threads_read_calls": 206,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "quota_pauses": 74
+    },
+    "2026-12-21": {
+      "llm_requests": 151,
+      "threads_read_calls": 38,
+      "llm_cache_hits": 50,
+      "threads_publish_calls": 14,
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "quota_pauses": 33
+    },
+    "2027-01-01": {
+      "llm_requests": 213,
+      "threads_read_calls": 205,
+      "llm_cache_hits": 1,
+      "threads_publish_calls": 38,
+      "llm_output_tokens": 50580,
+      "llm_input_tokens": 277261,
+      "quota_pauses": 4
     }
   },
   "llm_cache": {
@@ -8450,6 +8450,18 @@
     "2980d617a085c297373533c92a248e6a": {
       "value": "[\n  {\n    \"id\": \"873b8c5144371a0e\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость содержит элементы геополитического конфликта и войны, что противоречит концепции позитивного медиа.\"\n  },\n  {\n    \"id\": \"60f21db5db060c3c\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 65,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Полезный инструмент для разработчиков, оптимизирующий работу токенов в ИИ-агентах.\",\n    \"reject_reason\": \"\"\n  }\n]",
       "cached_at": "2027-01-02T16:46:14+00:00"
+    },
+    "4c6a6c7288edd127a8a724ec08f20e6a": {
+      "value": "[\n  {\n    \"id\": \"407b6da7dc7941f6\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 45,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это ретроспективный подкаст-обсуждение из будущего/прошлого без конкретной точечной новости или прорыва.\"\n  },\n  {\n    \"id\": \"f81138320f3ba7a3\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 35,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком абстрактная авторская колонка без конкретного технологического релиза или события.\"\n  },\n  {\n    \"id\": \"be72ccdac102cbd5\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 80,\n    \"interest\": 85,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"Пока проведены тесты только на мышах, до клинических испытаний на людях должно пройти время.\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a4d6e3110b674073\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 40,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком узкоспециализированное медицинское исследование для широкой аудитории.\"\n  },\n  {\n    \"id\": \"d793a73a5f1b0305\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о кибератаке и взломе, относится к негативу и политическим скандалам.\"\n  },\n  {\n    \"id\": \"44a54a90d4f820d9\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"Автономный режим работы инструментов разработки требует внимательности от инженеров.\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T17:01:24+00:00"
+    },
+    "8bee606173085d1be0e6e82c30e5cb94": {
+      "value": "{\"text\": \"Инструмент Claude Code получил обновление до версии 2.1.283, где по умолчанию включен автономный режим. Теперь решение о выполнении команд принимает встроенный классификатор без запроса подтверждения.\\n\\nВ ходе тестов на опасных запросах модель блокировала скрытые команды из файлов, но прямо выполняла базовые инструкции. Обновление уже доступно пользователям терминала и VS Code.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T17:01:30+00:00"
+    },
+    "5c13453a3c193d012d97179d37f2bc89": {
+      "value": "{\"approved\": false, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 9, \"credibility\": 8, \"interest\": 7, \"usefulness\": 7, \"naturalness\": 7, \"grammar\": 8}, \"reject_reason\": \"Не подходит ни под одну из основных продуктивных рубрик (good_news / business_idea), так как это новость об изменении интерфейса и безопасности инструмента разработки (ai_news), а данная модель редакции настроена исключительно на отбор хороших новостей и бизнес-идей.\"}",
+      "cached_at": "2027-01-02T17:01:37+00:00"
     }
   },
   "gh_runs": {
@@ -8458,8 +8470,8 @@
       "estimated_minutes": 1004
     },
     "2027-01": {
-      "runs": 166,
-      "estimated_minutes": 166
+      "runs": 167,
+      "estimated_minutes": 167
     }
   }
 }
