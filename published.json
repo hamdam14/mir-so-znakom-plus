@@ -5115,6 +5115,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "358bb7c14ea2d73a",
+      "idempotency_key": "938e92a14bdc21c4ac1303ff",
+      "media_id": "18139040257892800",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhroaTjjdzh",
+      "rubric": "good_news",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "text": "🌍 Хорошие новости\n\nВ Кашмире из-за сильного снегопада туристы застряли на заблокированных дорогах без связи и теплой одежды.\n\nМестные жители бесплатно разместили путешественников в своих домах, накормили горячей едой и обеспечили теплой одеждой до расчистки трасс.\n\nИсточник: https://bbc.co.uk/news/articles/c5x220xz21k4o?at_campaign=rss&at_medium=RSS",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC Science & Environment",
+      "published_at": "2027-01-02T05:31:19+00:00",
+      "published_local_hour": 8,
+      "format_name": "contrast_progress",
+      "content_hash": "e38bd7158c0a3329a66c1467b5384684",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6250,6 +6270,12 @@
       "media_id": "18081085829782618",
       "published_at": "2027-01-02T04:46:15+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "938e92a14bdc21c4ac1303ff": {
+      "media_id": "18139040257892800",
+      "published_at": "2027-01-02T05:31:19+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
