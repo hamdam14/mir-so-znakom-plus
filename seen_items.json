@@ -118075,6 +118075,80 @@
       "published_at": "2027-01-02T13:29:44+00:00",
       "fetched_at": "2027-01-02T15:31:04+00:00",
       "status": "queued"
+    },
+    "3838ee4a1caa561d": {
+      "id": "3838ee4a1caa561d",
+      "source_id": "sciencedaily_env",
+      "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+      "canonical_url": "https://sciencedaily.com/releases/2026/12/261221234548.htm",
+      "content_hash": "7fc64b0a9be99ca1c1169c1beb5f6937",
+      "simhash": 12407772294117319447,
+      "tokens": [
+        "scienti",
+        "finally",
+        "found",
+        "ocean",
+        "missing",
+        "plastic",
+        "worse",
+        "thought",
+        "discove",
+        "estimat",
+        "million",
+        "tons",
+        "nanopla",
+        "north",
+        "atlanti",
+        "potenti",
+        "solving",
+        "one",
+        "biggest",
+        "mysteri",
+        "surroun",
+        "global",
+        "polluti",
+        "these",
+        "nearly",
+        "invisib",
+        "particl",
+        "permeat",
+        "entire",
+        "marine",
+        "food",
+        "chain"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-02T15:37:19+00:00",
+      "fetched_at": "2027-01-02T15:46:04+00:00",
+      "status": "rejected:Новость несет выраженный негативный и тревожный характер ('worse than we thought', угроза экологии)."
+    },
+    "5cf4a03106af5ce8": {
+      "id": "5cf4a03106af5ce8",
+      "source_id": "hacker_news_api",
+      "title": "Greece becomes first EU country to ban social media for children under 15",
+      "canonical_url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+      "content_hash": "2bd2e96d00b8b379cd6e273a31da9f67",
+      "simhash": 156975351630148360,
+      "tokens": [
+        "greece",
+        "becomes",
+        "country",
+        "ban",
+        "social",
+        "media",
+        "childre",
+        "under",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T13:19:07+00:00",
+      "fetched_at": "2027-01-02T15:46:05+00:00",
+      "status": "rejected:Это политическое/социальное ограничение (запрет соцсетей), а не позитивная или научно-технологическая новость для нашего медиа."
     }
   },
   "url_index": {
@@ -121212,7 +121286,9 @@
     "https://habr.com/ru/articles/1127630": "74db624e048d38c4",
     "https://habr.com/ru/companies/bothub/articles/1127632": "97039f8fcbbdd6a1",
     "https://electrek.co/2027/01/02/tesla-q4-2026-deliveries-511037-record": "4376178e52b89b6e",
-    "https://comaps.app/news/2026-12-27/Release-2026.12.27-release-notes": "d4986d11bd12123c"
+    "https://comaps.app/news/2026-12-27/Release-2026.12.27-release-notes": "d4986d11bd12123c",
+    "https://sciencedaily.com/releases/2026/12/261221234548.htm": "3838ee4a1caa561d",
+    "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15": "5cf4a03106af5ce8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -124350,6 +124426,8 @@
     "e5271b48fab38efd9983368100c2ca8a": "74db624e048d38c4",
     "8248e909f2f9364004ca2efedfd34c50": "97039f8fcbbdd6a1",
     "f820b0487797cc254a1b07ca38b604b3": "4376178e52b89b6e",
-    "aa5c62082723d31353962cf8279b60eb": "d4986d11bd12123c"
+    "aa5c62082723d31353962cf8279b60eb": "d4986d11bd12123c",
+    "7fc64b0a9be99ca1c1169c1beb5f6937": "3838ee4a1caa561d",
+    "2bd2e96d00b8b379cd6e273a31da9f67": "5cf4a03106af5ce8"
   }
 }
