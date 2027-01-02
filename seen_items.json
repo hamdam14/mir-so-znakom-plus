@@ -115564,6 +115564,81 @@
       "published_at": "2027-01-01T20:54:03+00:00",
       "fetched_at": "2027-01-02T01:01:07+00:00",
       "status": "queued"
+    },
+    "0c50e8618ca1171c": {
+      "id": "0c50e8618ca1171c",
+      "source_id": "simon_willison",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "canonical_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "content_hash": "e335d44365800a7c56bbde22144be409",
+      "simhash": 16467993780921729875,
+      "tokens": [
+        "2026",
+        "llms",
+        "year",
+        "tools",
+        "loop",
+        "extraor",
+        "labs",
+        "found",
+        "busines",
+        "model",
+        "which",
+        "scored",
+        "anthrop",
+        "trillio",
+        "dollar",
+        "ipo",
+        "agents",
+        "useful",
+        "categor",
+        "softwar",
+        "practic",
+        "develop",
+        "been",
+        "transfo",
+        "almost",
+        "beyond",
+        "recogni",
+        "saying"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T23:58:18+00:00",
+      "fetched_at": "2027-01-02T01:31:22+00:00",
+      "status": "rejected:Это футуристический спекулятивный пост-размышление о гипотетическом будущем, а не новость о свершившемся факте."
+    },
+    "e7c87bbbc229b9bb": {
+      "id": "e7c87bbbc229b9bb",
+      "source_id": "bbc_science_env",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "canonical_url": "https://bbc.co.uk/weather/articles/cj7520xvewpwo?at_campaign=rss&at_medium=RSS",
+      "content_hash": "bd9360d08807e66917f775c61309371c",
+      "simhash": 7155366584945195600,
+      "tokens": [
+        "another",
+        "solar",
+        "eclipse",
+        "five",
+        "celesti",
+        "highlig",
+        "look",
+        "forward",
+        "2027",
+        "remarka",
+        "summer",
+        "shootin",
+        "stars",
+        "unusual",
+        "low",
+        "full",
+        "moon",
+        "among",
+        "astrono"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-02T01:17:07+00:00",
+      "fetched_at": "2027-01-02T01:31:22+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -118638,7 +118713,9 @@
     "https://fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027": "f64506e473206a93",
     "https://newatlas.com/architecture/wallmakers-bee-hive-kerala": "41846675b7c9c1d9",
     "https://habr.com/ru/articles/1127510": "e33228493ed22f89",
-    "https://arxiv.org/abs/2612.49265": "4a3e92c1e19936ba"
+    "https://arxiv.org/abs/2612.49265": "4a3e92c1e19936ba",
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms": "0c50e8618ca1171c",
+    "https://bbc.co.uk/weather/articles/cj7520xvewpwo?at_campaign=rss&at_medium=RSS": "e7c87bbbc229b9bb"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121713,6 +121790,8 @@
     "ab8b11fa6228260cfecbb47e3f35c747": "f64506e473206a93",
     "d1543ad74f65b4005e47bec805ad2afd": "41846675b7c9c1d9",
     "8994eb5f5865fdcc23d4c831944d99a3": "e33228493ed22f89",
-    "12c1966778727c85b98e799f22e17bdf": "4a3e92c1e19936ba"
+    "12c1966778727c85b98e799f22e17bdf": "4a3e92c1e19936ba",
+    "e335d44365800a7c56bbde22144be409": "0c50e8618ca1171c",
+    "bd9360d08807e66917f775c61309371c": "e7c87bbbc229b9bb"
   }
 }
