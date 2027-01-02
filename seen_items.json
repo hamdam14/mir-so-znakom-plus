@@ -115639,6 +115639,43 @@
       "published_at": "2027-01-02T01:17:07+00:00",
       "fetched_at": "2027-01-02T01:31:22+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "4e889d4eb3c7a54b": {
+      "id": "4e889d4eb3c7a54b",
+      "source_id": "cleantechnica",
+      "title": "Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars",
+      "canonical_url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market",
+      "content_hash": "0218c6c48ef775ccea8076ab9ce05625",
+      "simhash": 11695762313752036693,
+      "tokens": [
+        "toyota",
+        "launche",
+        "kei",
+        "truck",
+        "teases",
+        "solid",
+        "state",
+        "battery",
+        "sports",
+        "cars",
+        "doesn",
+        "mean",
+        "never",
+        "launch",
+        "tiny",
+        "utility",
+        "2027",
+        "under",
+        "scion",
+        "innovat",
+        "centere",
+        "brand",
+        "post"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-02T02:58:26+00:00",
+      "fetched_at": "2027-01-02T03:01:20+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -118715,7 +118752,8 @@
     "https://habr.com/ru/articles/1127510": "e33228493ed22f89",
     "https://arxiv.org/abs/2612.49265": "4a3e92c1e19936ba",
     "https://simonwillison.net/2027/Jan/1/2026-in-llms": "0c50e8618ca1171c",
-    "https://bbc.co.uk/weather/articles/cj7520xvewpwo?at_campaign=rss&at_medium=RSS": "e7c87bbbc229b9bb"
+    "https://bbc.co.uk/weather/articles/cj7520xvewpwo?at_campaign=rss&at_medium=RSS": "e7c87bbbc229b9bb",
+    "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market": "4e889d4eb3c7a54b"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -121792,6 +121830,7 @@
     "8994eb5f5865fdcc23d4c831944d99a3": "e33228493ed22f89",
     "12c1966778727c85b98e799f22e17bdf": "4a3e92c1e19936ba",
     "e335d44365800a7c56bbde22144be409": "0c50e8618ca1171c",
-    "bd9360d08807e66917f775c61309371c": "e7c87bbbc229b9bb"
+    "bd9360d08807e66917f775c61309371c": "e7c87bbbc229b9bb",
+    "0218c6c48ef775ccea8076ab9ce05625": "4e889d4eb3c7a54b"
   }
 }
