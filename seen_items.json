@@ -117490,6 +117490,85 @@
       "published_at": "2027-01-02T13:00:00+00:00",
       "fetched_at": "2027-01-02T13:15:59+00:00",
       "status": "rejected:Новость о метеорном потоке на 2027 год слишком ранняя и не несёт практической пользы или технологического прорыва для медиа."
+    },
+    "a1df3b8e9dfa7761": {
+      "id": "a1df3b8e9dfa7761",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект Natively-AI-assistant/natively-cluely-ai-assistant: Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in th",
+      "canonical_url": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+      "content_hash": "75c0a494b88c6a0fb009c00d50535fd8",
+      "simhash": 12018598014415754574,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "nativel",
+        "assista",
+        "cluely",
+        "real",
+        "time",
+        "meeting",
+        "intervi",
+        "copilot",
+        "note",
+        "taker",
+        "mac",
+        "windows",
+        "bot",
+        "репозит",
+        "github",
+        "3641",
+        "звёзд",
+        "язык",
+        "typescr",
+        "лицензи",
+        "noasser",
+        "описани"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T13:28:29+00:00",
+      "fetched_at": "2027-01-02T13:31:01+00:00",
+      "status": "queued"
+    },
+    "767ef0b9813120dd": {
+      "id": "767ef0b9813120dd",
+      "source_id": "medicalxpress",
+      "title": "Probiotic helps blood pressure drug work better in preclinical study",
+      "canonical_url": "https://medicalxpress.com/news/2026-12-probiotic-blood-pressure-drug-preclinical.html",
+      "content_hash": "8f89d16df350fa507bd618e9c82749f1",
+      "simhash": 4704028193322811578,
+      "tokens": [
+        "probiot",
+        "helps",
+        "blood",
+        "pressur",
+        "drug",
+        "work",
+        "better",
+        "preclin",
+        "researc",
+        "univers",
+        "granada",
+        "ugr",
+        "biomedi",
+        "institu",
+        "ibs",
+        "demonst",
+        "publish",
+        "gut",
+        "microbe",
+        "enhance",
+        "effecti",
+        "one",
+        "most",
+        "widely",
+        "used",
+        "treatm"
+      ],
+      "rubric_hint": "good_news",
+      "published_at": "2027-01-02T13:20:01+00:00",
+      "fetched_at": "2027-01-02T13:31:00+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -120612,7 +120691,9 @@
     "https://habr.com/ru/articles/1127600": "aee094a20fbb8069",
     "https://habr.com/ru/articles/1127606": "63e1634ad0258505",
     "https://habr.com/ru/articles/1127610": "57220f67e479f278",
-    "https://space.com/stargazing/meteor-showers/the-first-major-meteor-shower-of-2027-could-produce-120-meteors-per-hour-but-theres-a-catch": "e679307faa5b9de8"
+    "https://space.com/stargazing/meteor-showers/the-first-major-meteor-shower-of-2027-could-produce-120-meteors-per-hour-but-theres-a-catch": "e679307faa5b9de8",
+    "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant": "a1df3b8e9dfa7761",
+    "https://medicalxpress.com/news/2026-12-probiotic-blood-pressure-drug-preclinical.html": "767ef0b9813120dd"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -123735,6 +123816,8 @@
     "0bd8cf9878d4546dc95562eff1cf37a2": "aee094a20fbb8069",
     "644b4bc529fbf7f7b4ba1d93bbb242be": "63e1634ad0258505",
     "71daa6c6fd2b75058f8f4e390ea43b56": "57220f67e479f278",
-    "007fac1ec754198a875ccad288ff0d4b": "e679307faa5b9de8"
+    "007fac1ec754198a875ccad288ff0d4b": "e679307faa5b9de8",
+    "75c0a494b88c6a0fb009c00d50535fd8": "a1df3b8e9dfa7761",
+    "8f89d16df350fa507bd618e9c82749f1": "767ef0b9813120dd"
   }
 }

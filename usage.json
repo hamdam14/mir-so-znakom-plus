@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-27": {
-      "llm_requests": 164,
-      "llm_output_tokens": 32989,
-      "llm_cache_hits": 4,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0
-    },
     "2026-12-24": {
-      "llm_requests": 180,
       "llm_output_tokens": 52380,
-      "llm_cache_hits": 0,
       "threads_read_calls": 177,
-      "llm_input_tokens": 233310,
+      "llm_requests": 180,
+      "quota_pauses": 129,
       "threads_publish_calls": 42,
-      "quota_pauses": 129
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0
     },
     "2026-12-28": {
-      "llm_requests": 180,
       "llm_output_tokens": 51924,
-      "llm_cache_hits": 0,
       "threads_read_calls": 206,
-      "llm_input_tokens": 233098,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74
-    },
-    "2026-12-25": {
       "llm_requests": 180,
-      "llm_output_tokens": 38988,
-      "llm_cache_hits": 6,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "threads_publish_calls": 45,
-      "quota_pauses": 56
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "llm_output_tokens": 25930,
-      "llm_cache_hits": 274,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "llm_output_tokens": 32054,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "llm_output_tokens": 79590,
-      "llm_cache_hits": 12,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "threads_publish_calls": 26,
-      "quota_pauses": 466
+      "quota_pauses": 74,
+      "threads_publish_calls": 44,
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0
     },
     "2026-12-29": {
-      "llm_requests": 180,
       "llm_output_tokens": 50886,
-      "llm_cache_hits": 2,
       "threads_read_calls": 193,
-      "llm_input_tokens": 242923,
+      "llm_requests": 180,
+      "quota_pauses": 147,
       "threads_publish_calls": 40,
-      "quota_pauses": 147
+      "llm_input_tokens": 242923,
+      "llm_cache_hits": 2
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063,
+      "llm_cache_hits": 0
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652,
+      "llm_cache_hits": 4
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6
     },
     "2027-01-01": {
-      "llm_requests": 213,
       "llm_output_tokens": 50580,
-      "llm_cache_hits": 1,
       "threads_read_calls": 205,
-      "llm_input_tokens": 277261,
+      "llm_requests": 213,
+      "quota_pauses": 4,
       "threads_publish_calls": 38,
-      "quota_pauses": 4
+      "llm_input_tokens": 277261,
+      "llm_cache_hits": 1
     },
-    "2027-01-02": {
-      "llm_requests": 83,
-      "llm_output_tokens": 15508,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 174,
-      "llm_input_tokens": 105501,
-      "threads_publish_calls": 26,
-      "quota_pauses": 0
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "llm_output_tokens": 38160,
-      "llm_cache_hits": 50,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33
-    },
-    "2026-12-30": {
-      "llm_requests": 180,
-      "llm_output_tokens": 53514,
-      "llm_cache_hits": 0,
-      "threads_read_calls": 205,
-      "llm_input_tokens": 241374,
-      "threads_publish_calls": 40,
-      "quota_pauses": 107
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275,
+      "llm_cache_hits": 274
     },
     "2026-12-31": {
-      "llm_requests": 164,
       "llm_output_tokens": 35300,
-      "llm_cache_hits": 0,
       "threads_read_calls": 196,
-      "llm_input_tokens": 186409,
+      "llm_requests": 164,
+      "quota_pauses": 0,
       "threads_publish_calls": 40,
-      "quota_pauses": 0
+      "llm_input_tokens": 186409,
+      "llm_cache_hits": 0
+    },
+    "2027-01-02": {
+      "llm_output_tokens": 16161,
+      "threads_read_calls": 176,
+      "llm_requests": 87,
+      "quota_pauses": 0,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 110496,
+      "llm_cache_hits": 0
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "threads_publish_calls": 14,
+      "llm_input_tokens": 201798,
+      "llm_cache_hits": 50
+    },
+    "2026-12-30": {
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374,
+      "llm_cache_hits": 0
     }
   },
   "llm_cache": {
@@ -8350,16 +8350,32 @@
     "4b4cc537a4ce738201db130d2436bb6b": {
       "value": "[\n  {\n    \"id\": \"57220f67e479f278\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективное мнение автора, рассуждения на тему страхов без конкретных фактов, исследований или технологических новостей.\"\n  },\n  {\n    \"id\": \"e679307faa5b9de8\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Новость о метеорном потоке на 2027 год слишком ранняя и не несёт практической пользы или технологического прорыва для медиа.\"\n  }\n]",
       "cached_at": "2027-01-02T13:16:06+00:00"
+    },
+    "56600adf49c1e62d00487d5d9c5137ec": {
+      "value": "[\n  {\n    \"id\": \"767ef0b9813120dd\",\n    \"accept\": true,\n    \"rubric\": \"good_news\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"early_research\",\n    \"caution_note\": \"пока только доклиническое исследование на крысах\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a1df3b8e9dfa7761\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 72,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T13:31:04+00:00"
+    },
+    "fcdf2521b40e563ca0cec6d3f3acd742": {
+      "value": "{\"text\": \"Вышел open-source ассистент Natively для Mac и Windows, который работает в реальном времени во время звонков и собеседований.\\n\\nПрограмма не требует добавления ботов в звонок. Инструмент поддерживает работу с локальными моделями или через собственные API-ключи пользователя.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T13:31:08+00:00"
+    },
+    "f495f509400840e69201a82d8d37126d": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел open-source ассистент Natively для Mac и Windows, работающий в реальном времени во время звонков и собеседований.\\n\\nПрограмма не требует присутствия сторонних ботов на встрече. Инструмент поддерживает работу с локальными моделями или через личные API-ключи пользователя.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T13:31:08+00:00"
+    },
+    "3a6957f1ae926cbf1858b673306aba23": {
+      "value": "{\"text\": \"Обычный пробиотик помог сделать популярное лекарство от гипертонии эффективнее.\\n\\nУченые из Гранадского университета проверили добавку на крысах. Оказалось, полезные бактерии усиливают действие препарата от давления без дополнительных побочных эффектов.\\n\\nЭксперимент провели в рамках доклинического исследования.\", \"format\": \"human_impact\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 5, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Доклиническое исследование на крысах, нет прямого положительного результата для людей на данный момент.\"}",
+      "cached_at": "2027-01-02T13:31:14+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 153,
+      "estimated_minutes": 153
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 152,
-      "estimated_minutes": 152
     }
   }
 }
