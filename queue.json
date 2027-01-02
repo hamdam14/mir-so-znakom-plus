@@ -9389,6 +9389,36 @@
       "event_date": "2027-01-02",
       "editorial_score": 9.0,
       "editorial_notes": ""
+    },
+    {
+      "id": "3c54d5707521e031",
+      "idempotency_key": "d9c269211fe4bf62fbee701a",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nСтарый офисный системник Dell Optiplex с процессором 2015 года и 32 ГБ ОЗУ запустил модель на 27 млрд параметров со скоростью 15 токенов в секунду.\n\nИнженеры оптимизировали квантование весов под устаревшее железо без мощных видеокарт, перенеся часть вычислений в оперативную память.\n\nИсточник: https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server",
+      "source_url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "source_name": "Hacker News (Official Firebase API)",
+      "source_item_id": "7bce1580e824d306",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "quality_score": 90.0,
+      "significance_score": 69.2,
+      "interest_score": 79.2,
+      "format_name": "future_shift",
+      "created_at": "2027-01-02T19:01:16+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "3e9a9bdc3713a3d4cd7d9548553e6472",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Искусственный интеллект",
+      "event_date": "2027-01-02",
+      "editorial_score": 9.0,
+      "editorial_notes": ""
     }
   ]
 }

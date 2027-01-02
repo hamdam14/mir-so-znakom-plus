@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-28": {
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "threads_publish_calls": 44
-    },
-    "2026-12-22": {
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "threads_publish_calls": 28
-    },
-    "2027-01-01": {
-      "threads_read_calls": 205,
-      "llm_cache_hits": 1,
-      "quota_pauses": 4,
-      "llm_input_tokens": 277261,
-      "llm_output_tokens": 50580,
-      "llm_requests": 213,
-      "threads_publish_calls": 38
-    },
-    "2026-12-29": {
-      "threads_read_calls": 193,
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "threads_publish_calls": 40
-    },
-    "2026-12-26": {
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "threads_publish_calls": 32
-    },
-    "2026-12-27": {
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164,
-      "threads_publish_calls": 42
-    },
-    "2027-01-02": {
-      "threads_read_calls": 195,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_input_tokens": 143174,
-      "llm_output_tokens": 22331,
-      "llm_requests": 118,
-      "threads_publish_calls": 36
-    },
-    "2026-12-24": {
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "threads_publish_calls": 42
-    },
-    "2026-12-25": {
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "threads_publish_calls": 45
-    },
-    "2026-12-31": {
-      "threads_read_calls": 196,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "llm_input_tokens": 186409,
-      "llm_output_tokens": 35300,
-      "llm_requests": 164,
-      "threads_publish_calls": 40
-    },
-    "2026-12-30": {
-      "threads_read_calls": 205,
-      "llm_cache_hits": 0,
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374,
-      "llm_output_tokens": 53514,
-      "llm_requests": 180,
-      "threads_publish_calls": 40
-    },
-    "2026-12-21": {
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "threads_publish_calls": 14
-    },
     "2026-12-23": {
+      "threads_publish_calls": 26,
       "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
       "llm_output_tokens": 79590,
       "llm_requests": 259,
-      "threads_publish_calls": 26
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "llm_input_tokens": 305685
+    },
+    "2026-12-27": {
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-28": {
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233098
+    },
+    "2026-12-31": {
+      "threads_publish_calls": 40,
+      "threads_read_calls": 196,
+      "llm_output_tokens": 35300,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 186409
+    },
+    "2027-01-01": {
+      "threads_publish_calls": 38,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 50580,
+      "llm_requests": 213,
+      "quota_pauses": 4,
+      "llm_cache_hits": 1,
+      "llm_input_tokens": 277261
+    },
+    "2027-01-02": {
+      "threads_publish_calls": 36,
+      "threads_read_calls": 195,
+      "llm_output_tokens": 22911,
+      "llm_requests": 121,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 146518
+    },
+    "2026-12-21": {
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "llm_cache_hits": 50,
+      "llm_input_tokens": 201798
+    },
+    "2026-12-26": {
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 196063
+    },
+    "2026-12-22": {
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-29": {
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886,
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "llm_cache_hits": 2,
+      "llm_input_tokens": 242923
+    },
+    "2026-12-24": {
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-25": {
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "llm_input_tokens": 238960
+    },
+    "2026-12-30": {
+      "threads_publish_calls": 40,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514,
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "llm_cache_hits": 0,
+      "llm_input_tokens": 241374
     }
   },
   "llm_cache": {
@@ -8490,12 +8490,24 @@
     "e917c65c724b2940669cc82729559976": {
       "value": "{\"text\": \"Использование языковых моделей для ночной самодиагностики симптомов становится все более популярным, но несет серьезные риски для здоровья. Нейросети способны лишь описать возможные причины недомогания, опираясь на общие данные, но они не умеют проводить дифференциальную диагностику.\\n\\nВ критических ситуациях ИИ часто дает сбой, путая опасные для жизни состояния с безобидными симптомами. При резкой боли в груди или других тревожных признаках надежнее использовать прямую связь со скорой помощью, а не консультироваться с ботами.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 4, \"naturalness\": 8}, \"reject_reason\": \"Мелкий или нерелевантный инфоповод для рубрики про ИИ-инструменты\"}",
       "cached_at": "2027-01-02T18:46:25+00:00"
+    },
+    "024d067437371b79c134e031c4c09b1e": {
+      "value": "[\n  {\n    \"id\": \"7bce1580e824d306\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 72,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"требуется техническая конкретика по оптимизации\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"4348d78f6ea21861\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Общие слова и долгосрочные прогнозы топ-менеджеров без конкретных технологических достижений\"\n  }\n]",
+      "cached_at": "2027-01-02T19:01:09+00:00"
+    },
+    "ef96964dc6a4d0044fdd9a83654fce03": {
+      "value": "{\"text\": \"Старый офисный системник Dell Optiplex смог запустить языковую модель на 27 миллиардов параметров со скоростью 15 токенов в секунду.\\n\\nИнженеры оптимизировали квантование весов под устаревшие процессоры без мощных видеокарт, перенеся часть вычислений на оперативную память.\\n\\nДля запуска использовался ПК с процессором 2015 года выпуска и 32 гигабайтами ОЗУ.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T19:01:14+00:00"
+    },
+    "7653b49ca35c34ea13cdde062e072eb1": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Старый офисный системник Dell Optiplex с процессором 2015 года и 32 ГБ ОЗУ запустил модель на 27 млрд параметров со скоростью 15 токенов в секунду.\\n\\nИнженеры оптимизировали квантование весов под устаревшее железо без мощных видеокарт, перенеся часть вычислений в оперативную память.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T19:01:16+00:00"
     }
   },
   "gh_runs": {
     "2027-01": {
-      "runs": 174,
-      "estimated_minutes": 174
+      "runs": 175,
+      "estimated_minutes": 175
     },
     "2026-12": {
       "runs": 1004,

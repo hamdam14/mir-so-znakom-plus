@@ -118887,6 +118887,58 @@
       "published_at": "2027-01-02T18:40:01+00:00",
       "fetched_at": "2027-01-02T18:46:06+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "4348d78f6ea21861": {
+      "id": "4348d78f6ea21861",
+      "source_id": "techcrunch_ai",
+      "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+      "canonical_url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence",
+      "content_hash": "a5bb6d190170f0d5298e2c171bdc8d0d",
+      "simhash": 10832835274113682340,
+      "tokens": [
+        "xbox",
+        "ceo",
+        "2027",
+        "year",
+        "gaming",
+        "advance",
+        "superin",
+        "asha",
+        "sharma",
+        "still",
+        "bullish"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T18:53:25+00:00",
+      "fetched_at": "2027-01-02T19:01:04+00:00",
+      "status": "rejected:Общие слова и долгосрочные прогнозы топ-менеджеров без конкретных технологических достижений"
+    },
+    "7bce1580e824d306": {
+      "id": "7bce1580e824d306",
+      "source_id": "hacker_news_api",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "canonical_url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server",
+      "content_hash": "3e9a9bdc3713a3d4cd7d9548553e6472",
+      "simhash": 1338225797940934171,
+      "tokens": [
+        "old",
+        "dell",
+        "optiple",
+        "running",
+        "27b",
+        "model",
+        "tps",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "120",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T15:19:13+00:00",
+      "fetched_at": "2027-01-02T19:01:04+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -122045,7 +122097,9 @@
     "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy": "425474780dc6424e",
     "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms": "2d651a47eb19d25e",
     "https://habr.com/ru/articles/1127676": "885e6dc201f8c3e6",
-    "https://medicalxpress.com/news/2026-12-sick-ai.html": "43bcad0d51f5ea42"
+    "https://medicalxpress.com/news/2026-12-sick-ai.html": "43bcad0d51f5ea42",
+    "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence": "4348d78f6ea21861",
+    "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server": "7bce1580e824d306"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -125204,6 +125258,8 @@
     "9dae3df40933c97c11837c44668fa414": "425474780dc6424e",
     "4e4a416fb362a51a06086b3cac147525": "2d651a47eb19d25e",
     "e2af0ccc2cd28da67256ddc11ba5a596": "885e6dc201f8c3e6",
-    "ed9507369646178f627914000bfe7ff9": "43bcad0d51f5ea42"
+    "ed9507369646178f627914000bfe7ff9": "43bcad0d51f5ea42",
+    "a5bb6d190170f0d5298e2c171bdc8d0d": "4348d78f6ea21861",
+    "3e9a9bdc3713a3d4cd7d9548553e6472": "7bce1580e824d306"
   }
 }
