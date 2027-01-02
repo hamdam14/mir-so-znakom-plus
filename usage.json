@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-31": {
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "threads_read_calls": 196,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 35300,
-      "llm_input_tokens": 186409
-    },
     "2026-12-26": {
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
       "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
       "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "llm_input_tokens": 196063
-    },
-    "2026-12-23": {
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-29": {
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "threads_read_calls": 193,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
-      "llm_input_tokens": 242923
+      "threads_read_calls": 239,
+      "llm_output_tokens": 32054
     },
     "2027-01-02": {
-      "llm_requests": 49,
-      "quota_pauses": 0,
-      "threads_read_calls": 143,
       "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_requests": 52,
+      "llm_input_tokens": 67233,
       "threads_publish_calls": 12,
-      "llm_output_tokens": 9080,
-      "llm_input_tokens": 63795
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "llm_input_tokens": 118275
-    },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "llm_input_tokens": 233098
-    },
-    "2026-12-27": {
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "llm_input_tokens": 184652
-    },
-    "2026-12-24": {
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "threads_read_calls": 177,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "llm_input_tokens": 233310
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-30": {
-      "llm_requests": 180,
-      "quota_pauses": 107,
-      "threads_read_calls": 205,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 53514,
-      "llm_input_tokens": 241374
-    },
-    "2027-01-01": {
-      "llm_requests": 213,
-      "quota_pauses": 4,
-      "threads_read_calls": 205,
-      "llm_cache_hits": 1,
-      "threads_publish_calls": 38,
-      "llm_output_tokens": 50580,
-      "llm_input_tokens": 277261
+      "threads_read_calls": 143,
+      "llm_output_tokens": 9510
     },
     "2026-12-25": {
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
       "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
       "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "llm_input_tokens": 238960
+      "threads_read_calls": 285,
+      "llm_output_tokens": 38988
+    },
+    "2026-12-27": {
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287,
+      "llm_output_tokens": 32989
+    },
+    "2026-12-30": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 107,
+      "llm_requests": 180,
+      "llm_input_tokens": 241374,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 53514
+    },
+    "2026-12-28": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206,
+      "llm_output_tokens": 51924
+    },
+    "2027-01-01": {
+      "llm_cache_hits": 1,
+      "quota_pauses": 4,
+      "llm_requests": 213,
+      "llm_input_tokens": 277261,
+      "threads_publish_calls": 38,
+      "threads_read_calls": 205,
+      "llm_output_tokens": 50580
+    },
+    "2026-12-31": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_requests": 164,
+      "llm_input_tokens": 186409,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 196,
+      "llm_output_tokens": 35300
+    },
+    "2026-12-24": {
+      "llm_cache_hits": 0,
+      "quota_pauses": 129,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177,
+      "llm_output_tokens": 52380
+    },
+    "2026-12-21": {
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38,
+      "llm_output_tokens": 38160
+    },
+    "2026-12-23": {
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100,
+      "llm_output_tokens": 79590
+    },
+    "2026-12-29": {
+      "llm_cache_hits": 2,
+      "quota_pauses": 147,
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193,
+      "llm_output_tokens": 50886
+    },
+    "2026-12-22": {
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85,
+      "llm_output_tokens": 25930
     }
   },
   "llm_cache": {
@@ -8214,12 +8214,24 @@
     "8f9e9b0797a634303342f901b522b32c": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Вышел OneBox — универсальный open-source набор инструментов и агент для Android с открытой лицензией Apache-2.0. Приложение включает 120 локальных инструментов, поддержку 124 форматов файлов и пять встроенных моделей LiteRT-LM для работы на устройстве.\\n\\nПроект доступен на GitHub, поддерживает подключение Ollama и сторонние ключи API.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-02T08:01:19+00:00"
+    },
+    "50e6f24ca0b3e4982fd10592800f3b35": {
+      "value": "[\n  {\n    \"id\": \"e11a22d9f8fa19d3\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 75,\n    \"interest\": 80,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T08:16:05+00:00"
+    },
+    "99d5fda142e9cc181f8f1b4f70bb339e": {
+      "value": "{\"text\": \"Мировые продажи электромобилей в ноябре достигли рекордных 2,25 миллиона машин за месяц.\\n\\nЧистые электрокары на аккумуляторах выросли на 25%, заняв 26% глобального авторынка, пока гибриды постепенно уступают им место.\\n\\nДоля полностью электрического транспорта выросла на 4% за год.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 7, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T08:16:07+00:00"
+    },
+    "986ba6dd2251cb3c25c80b951125db5c": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Мировые продажи электромобилей в ноябре достигли рекордных 2,25 миллиона машин. Чистые электрокары на аккумуляторах выросли на 25%, заняв 26% глобального авторынка.\\n\\nПоказатели обошли предыдущий максимум декабря 2025 года на фоне общего роста сегмента на 13% год к году.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T08:16:09+00:00"
     }
   },
   "gh_runs": {
     "2027-01": {
-      "runs": 130,
-      "estimated_minutes": 130
+      "runs": 131,
+      "estimated_minutes": 131
     },
     "2026-12": {
       "runs": 1004,

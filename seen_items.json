@@ -116385,6 +116385,98 @@
       "published_at": "2027-01-02T07:57:39+00:00",
       "fetched_at": "2027-01-02T08:01:10+00:00",
       "status": "queued"
+    },
+    "b53ce6639b7e99e1": {
+      "id": "b53ce6639b7e99e1",
+      "source_id": "product_hunt",
+      "title": "iClare Mail",
+      "canonical_url": "https://producthunt.com/products/iclare-mail",
+      "content_hash": "9b71535fca542108115592084301d9e8",
+      "simhash": 4045226638793906509,
+      "tokens": [
+        "iclare",
+        "mail",
+        "open",
+        "source",
+        "email",
+        "client",
+        "agent",
+        "control",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T03:11:47+00:00",
+      "fetched_at": "2027-01-02T08:16:03+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "54476f238a6be9e1": {
+      "id": "54476f238a6be9e1",
+      "source_id": "product_hunt",
+      "title": "TypeKite",
+      "canonical_url": "https://producthunt.com/products/typekite",
+      "content_hash": "7bdfb67323152892f6d9c332f46bee01",
+      "simhash": 761178938809260736,
+      "tokens": [
+        "typekit",
+        "keyboar",
+        "asks",
+        "before",
+        "changes",
+        "text",
+        "discuss",
+        "link"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T16:04:45+00:00",
+      "fetched_at": "2027-01-02T08:16:03+00:00",
+      "status": "rejected:title_too_short"
+    },
+    "e11a22d9f8fa19d3": {
+      "id": "e11a22d9f8fa19d3",
+      "source_id": "cleantechnica",
+      "title": "Top Selling Electric Vehicles in the World — Record Month, 26% BEV Share in November!",
+      "canonical_url": "https://cleantechnica.com/2027/01/01/top-selling-electric-vehicles-in-the-world-record-month-26-bev-share-in-november",
+      "content_hash": "9f1b1229cc2ef5472447aee97d689285",
+      "simhash": 13018606145466404983,
+      "tokens": [
+        "top",
+        "selling",
+        "electri",
+        "vehicle",
+        "world",
+        "record",
+        "month",
+        "bev",
+        "share",
+        "novembe",
+        "bevs",
+        "ramping",
+        "while",
+        "phevs",
+        "slowly",
+        "walk",
+        "down",
+        "extinct",
+        "plugin",
+        "registr",
+        "year",
+        "yoy",
+        "globall",
+        "ending",
+        "around",
+        "million",
+        "units",
+        "beat",
+        "time",
+        "set",
+        "decembe",
+        "2025"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-02T04:58:50+00:00",
+      "fetched_at": "2027-01-02T08:16:02+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -119480,7 +119572,10 @@
     "https://habr.com/ru/articles/1127368": "68648265a87bc7f1",
     "https://habr.com/ru/articles/1127330": "c0ad17cf0263b907",
     "https://ghost.hack.build/": "0291899d6f227f5e",
-    "https://github.com/wangzhishou/OneBox": "9c18c530b38fb9ce"
+    "https://github.com/wangzhishou/OneBox": "9c18c530b38fb9ce",
+    "https://producthunt.com/products/iclare-mail": "b53ce6639b7e99e1",
+    "https://producthunt.com/products/typekite": "54476f238a6be9e1",
+    "https://cleantechnica.com/2027/01/01/top-selling-electric-vehicles-in-the-world-record-month-26-bev-share-in-november": "e11a22d9f8fa19d3"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -122576,6 +122671,9 @@
     "50189167a30f5374610cd0c7dfb0ed72": "68648265a87bc7f1",
     "b5e6b4c3472f2de6b0cfc4915aeaab13": "c0ad17cf0263b907",
     "2f86804b1d7024fc296ec06e3e532eb2": "0291899d6f227f5e",
-    "e50d6318ecda9e9c2dd5c617aa36c861": "9c18c530b38fb9ce"
+    "e50d6318ecda9e9c2dd5c617aa36c861": "9c18c530b38fb9ce",
+    "9b71535fca542108115592084301d9e8": "b53ce6639b7e99e1",
+    "7bdfb67323152892f6d9c332f46bee01": "54476f238a6be9e1",
+    "9f1b1229cc2ef5472447aee97d689285": "e11a22d9f8fa19d3"
   }
 }

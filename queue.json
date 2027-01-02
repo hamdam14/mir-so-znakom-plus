@@ -9059,6 +9059,36 @@
       "event_date": "2027-01-02",
       "editorial_score": 8.83,
       "editorial_notes": ""
+    },
+    {
+      "id": "2a3746cb4a607f12",
+      "idempotency_key": "17b986c768a44ef22626d0e6",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nМировые продажи электромобилей в ноябре достигли рекордных 2,25 миллиона машин. Чистые электрокары на аккумуляторах выросли на 25%, заняв 26% глобального авторынка.\n\nПоказатели обошли предыдущий максимум декабря 2025 года на фоне общего роста сегмента на 13% год к году.\n\nИсточник: https://cleantechnica.com/2027/01/01/top-selling-electric-vehicles-in-the-world-record-month-26-bev-share-in-november",
+      "source_url": "https://cleantechnica.com/2027/01/01/top-selling-electric-vehicles-in-the-world-record-month-26-bev-share-in-november/",
+      "source_name": "CleanTechnica",
+      "source_item_id": "e11a22d9f8fa19d3",
+      "title": "Top Selling Electric Vehicles in the World — Record Month, 26% BEV Share in November!",
+      "quality_score": 86.7,
+      "significance_score": 71.3,
+      "interest_score": 80.6,
+      "format_name": "how_it_works",
+      "created_at": "2027-01-02T08:16:10+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "9f1b1229cc2ef5472447aee97d689285",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Транспорт",
+      "event_date": "2027-01-02",
+      "editorial_score": 8.67,
+      "editorial_notes": ""
     }
   ]
 }
