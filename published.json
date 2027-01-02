@@ -5275,6 +5275,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "0b94943397385458",
+      "idempotency_key": "4b8cd504cb95d6c0704c5ffd",
+      "media_id": "18047676368844447",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhsRnHYm9zJ",
+      "rubric": "ai_news",
+      "title": "Open-source проект PycKamil/skyfall: A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actio",
+      "text": "🤖 Новости ИИ\n\nНа GitHub вышел Skyfall — локальный агент для macOS, который работает прямо на устройстве без отправки данных в облако. Проект написан на Swift и задействует модели Gemma вместе с Apple Core AI.\n\nПрограмма анализирует происходящее на экране и предлагает сценарии для автоматизации задач. Исходный код открыт по лицензии MIT.\n\nИсточник: https://github.com/PycKamil/skyfall",
+      "source_url": "https://github.com/PycKamil/skyfall",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2027-01-02T11:31:19+00:00",
+      "published_local_hour": 14,
+      "format_name": "workflow_change",
+      "content_hash": "1efa359c7f5c9537217e2cb560faae18",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6458,6 +6478,12 @@
       "media_id": "18231583381337660",
       "published_at": "2027-01-02T10:46:32+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "4b8cd504cb95d6c0704c5ffd": {
+      "media_id": "18047676368844447",
+      "published_at": "2027-01-02T11:31:19+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
