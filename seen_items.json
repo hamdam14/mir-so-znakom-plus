@@ -118715,6 +118715,95 @@
       "published_at": "2027-01-02T17:19:05+00:00",
       "fetched_at": "2027-01-02T17:31:07+00:00",
       "status": "rejected_by_quality_gate"
+    },
+    "a8f6d8700746cb35": {
+      "id": "a8f6d8700746cb35",
+      "source_id": "space_com",
+      "title": "On this day in space! Jan. 2, 2004: NASA's Stardust spacecraft has close encounter with Comet Wild 2",
+      "canonical_url": "https://space.com/space-exploration/on-this-day-in-space-january-2-2027",
+      "content_hash": "905a0e4e3ee0f422c481e5012848eb8e",
+      "simhash": 7755320279283512289,
+      "tokens": [
+        "day",
+        "space",
+        "jan",
+        "2004",
+        "nasa",
+        "stardus",
+        "spacecr",
+        "close",
+        "encount",
+        "comet",
+        "wild",
+        "probe",
+        "flew",
+        "collect",
+        "some",
+        "dust",
+        "bring",
+        "back",
+        "earth",
+        "here",
+        "mattere"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-02T18:06:27+00:00",
+      "fetched_at": "2027-01-02T18:16:04+00:00",
+      "status": "rejected:Историческая справка/архивная годовщина, а не свежее событие или инновация."
+    },
+    "425474780dc6424e": {
+      "id": "425474780dc6424e",
+      "source_id": "techcrunch_ai",
+      "title": "A bad week for Anthropic and privacy",
+      "canonical_url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy",
+      "content_hash": "9dae3df40933c97c11837c44668fa414",
+      "simhash": 1433834733902512762,
+      "tokens": [
+        "bad",
+        "week",
+        "anthrop",
+        "privacy",
+        "oops"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T18:12:30+00:00",
+      "fetched_at": "2027-01-02T18:16:04+00:00",
+      "status": "rejected:Слишком короткий и кликбейтный заголовок без содержательной пользы и позитивной повестки."
+    },
+    "2d651a47eb19d25e": {
+      "id": "2d651a47eb19d25e",
+      "source_id": "techcrunch_ai",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "canonical_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+      "content_hash": "4e4a416fb362a51a06086b3cac147525",
+      "simhash": 6951640222856323431,
+      "tokens": [
+        "regain",
+        "control",
+        "feed",
+        "stickin",
+        "social",
+        "media",
+        "quittin",
+        "easier",
+        "done",
+        "tired",
+        "feeds",
+        "aren",
+        "ready",
+        "give",
+        "altoget",
+        "take",
+        "steps",
+        "reclaim",
+        "make",
+        "work",
+        "again"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "fetched_at": "2027-01-02T18:16:04+00:00",
+      "status": "rejected_by_quality_gate"
     }
   },
   "url_index": {
@@ -121868,7 +121957,10 @@
     "https://goodnewsnetwork.org/inhalable-therapy-aims-for-1-2-punch-against-deadliest-form-of-skin-cancer": "be72ccdac102cbd5",
     "https://habr.com/ru/articles/1127652": "44a54a90d4f820d9",
     "https://economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity": "ff7d8496e573fab4",
-    "https://habr.com/ru/articles/1127664": "b51c16e6dea4c8a1"
+    "https://habr.com/ru/articles/1127664": "b51c16e6dea4c8a1",
+    "https://space.com/space-exploration/on-this-day-in-space-january-2-2027": "a8f6d8700746cb35",
+    "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy": "425474780dc6424e",
+    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms": "2d651a47eb19d25e"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -125022,6 +125114,9 @@
     "0ccb0bdb5e89ecff0b7f1d390a70ae66": "be72ccdac102cbd5",
     "47b89714506d855eeb2ddb63f0a8cd30": "44a54a90d4f820d9",
     "a4944b7bcf345efb4fe8e18909d552a9": "ff7d8496e573fab4",
-    "42b8fde6c3de3afb8a21b2aeb083a9e9": "b51c16e6dea4c8a1"
+    "42b8fde6c3de3afb8a21b2aeb083a9e9": "b51c16e6dea4c8a1",
+    "905a0e4e3ee0f422c481e5012848eb8e": "a8f6d8700746cb35",
+    "9dae3df40933c97c11837c44668fa414": "425474780dc6424e",
+    "4e4a416fb362a51a06086b3cac147525": "2d651a47eb19d25e"
   }
 }

@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-25": {
-      "threads_publish_calls": 45,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "llm_requests": 180,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960
-    },
-    "2026-12-28": {
-      "threads_publish_calls": 44,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098
-    },
-    "2026-12-30": {
-      "threads_publish_calls": 40,
-      "threads_read_calls": 205,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 53514,
-      "llm_requests": 180,
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374
-    },
-    "2026-12-22": {
-      "threads_publish_calls": 28,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275
-    },
-    "2027-01-02": {
-      "threads_publish_calls": 36,
-      "threads_read_calls": 195,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 21448,
-      "llm_requests": 114,
-      "quota_pauses": 0,
-      "llm_input_tokens": 139663
-    },
-    "2026-12-31": {
-      "threads_publish_calls": 40,
-      "threads_read_calls": 196,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 35300,
-      "llm_requests": 164,
-      "quota_pauses": 0,
-      "llm_input_tokens": 186409
-    },
-    "2026-12-29": {
-      "threads_publish_calls": 40,
-      "threads_read_calls": 193,
-      "llm_cache_hits": 2,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923
-    },
-    "2026-12-21": {
-      "threads_publish_calls": 14,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798
-    },
-    "2026-12-23": {
-      "threads_publish_calls": 26,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "llm_requests": 259,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685
-    },
-    "2026-12-26": {
-      "threads_publish_calls": 32,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063
-    },
     "2027-01-01": {
-      "threads_publish_calls": 38,
-      "threads_read_calls": 205,
-      "llm_cache_hits": 1,
       "llm_output_tokens": 50580,
+      "llm_input_tokens": 277261,
+      "threads_publish_calls": 38,
+      "llm_cache_hits": 1,
       "llm_requests": 213,
       "quota_pauses": 4,
-      "llm_input_tokens": 277261
+      "threads_read_calls": 205
     },
-    "2026-12-24": {
-      "threads_publish_calls": 42,
-      "threads_read_calls": 177,
+    "2027-01-02": {
+      "llm_output_tokens": 21903,
+      "llm_input_tokens": 141398,
+      "threads_publish_calls": 36,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310
+      "llm_requests": 116,
+      "quota_pauses": 0,
+      "threads_read_calls": 195
     },
-    "2026-12-27": {
-      "threads_publish_calls": 42,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "llm_output_tokens": 32989,
+    "2026-12-29": {
+      "llm_output_tokens": 50886,
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 2,
+      "llm_requests": 180,
+      "quota_pauses": 147,
+      "threads_read_calls": 193
+    },
+    "2026-12-21": {
+      "llm_output_tokens": 38160,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "quota_pauses": 33,
+      "threads_read_calls": 38
+    },
+    "2026-12-23": {
+      "llm_output_tokens": 79590,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "quota_pauses": 466,
+      "threads_read_calls": 100
+    },
+    "2026-12-30": {
+      "llm_output_tokens": 53514,
+      "llm_input_tokens": 241374,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "quota_pauses": 107,
+      "threads_read_calls": 205
+    },
+    "2026-12-22": {
+      "llm_output_tokens": 25930,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "quota_pauses": 0,
+      "threads_read_calls": 85
+    },
+    "2026-12-31": {
+      "llm_output_tokens": 35300,
+      "llm_input_tokens": 186409,
+      "threads_publish_calls": 40,
+      "llm_cache_hits": 0,
       "llm_requests": 164,
       "quota_pauses": 0,
-      "llm_input_tokens": 184652
+      "threads_read_calls": 196
+    },
+    "2026-12-27": {
+      "llm_output_tokens": 32989,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "quota_pauses": 0,
+      "threads_read_calls": 287
+    },
+    "2026-12-24": {
+      "llm_output_tokens": 52380,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "quota_pauses": 129,
+      "threads_read_calls": 177
+    },
+    "2026-12-28": {
+      "llm_output_tokens": 51924,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "quota_pauses": 74,
+      "threads_read_calls": 206
+    },
+    "2026-12-26": {
+      "llm_output_tokens": 32054,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "llm_cache_hits": 0,
+      "llm_requests": 168,
+      "quota_pauses": 27,
+      "threads_read_calls": 239
+    },
+    "2026-12-25": {
+      "llm_output_tokens": 38988,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "quota_pauses": 56,
+      "threads_read_calls": 285
     }
   },
   "llm_cache": {
@@ -8474,6 +8474,14 @@
     "69ea01315273c0a0a5ecbf8bdba54f55": {
       "value": "{\"approved\": false, \"is_fresh_event\": false, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 6, \"naturalness\": 7, \"grammar\": 9}, \"reject_reason\": \"Материал является авторской инструкцией/обзором методов, а не конкретным свежим релизом технологии или продукта, что не подходит под строгие критерии свежего события для публикации.\"}",
       "cached_at": "2027-01-02T17:31:46+00:00"
+    },
+    "92bb41e155635e4bd07dd05e0449fc18": {
+      "value": "[\n  {\n    \"id\": \"2d651a47eb19d25e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 60,\n    \"interest\": 75,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"a8f6d8700746cb35\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Историческая справка/архивная годовщина, а не свежее событие или инновация.\"\n  },\n  {\n    \"id\": \"425474780dc6424e\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Слишком короткий и кликбейтный заголовок без содержательной пользы и позитивной повестки.\"\n  }\n]",
+      "cached_at": "2027-01-02T18:16:21+00:00"
+    },
+    "47882f2d7119a3f02d8d5933b3579c21": {
+      "value": "{\"text\": \"Вышла новая версия редактора кода Cursor, которая позволяет подключать локальные модели для автодополнения без отправки данных на сервер. Инструмент ускоряет написание рутинных функций и полностью работает на вашем железе без ограничений.\", \"format\": \"workflow_change\", \"scores\": {\"relevance\": 5, \"credibility\": 4, \"interest\": 4, \"usefulness\": 4, \"naturalness\": 5}, \"reject_reason\": \"Материал не относится к ИИ-новостям, а является старой инструкцией по настройке соцсетей.\"}",
+      "cached_at": "2027-01-02T18:16:22+00:00"
     }
   },
   "gh_runs": {
@@ -8482,8 +8490,8 @@
       "estimated_minutes": 1004
     },
     "2027-01": {
-      "runs": 171,
-      "estimated_minutes": 171
+      "runs": 172,
+      "estimated_minutes": 172
     }
   }
 }
