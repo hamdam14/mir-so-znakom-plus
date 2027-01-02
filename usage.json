@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_requests": 259,
-      "threads_publish_calls": 26,
-      "llm_cache_hits": 12,
-      "quota_pauses": 466,
-      "threads_read_calls": 100,
-      "llm_input_tokens": 305685,
-      "llm_output_tokens": 79590
-    },
-    "2026-12-21": {
-      "llm_requests": 151,
-      "threads_publish_calls": 14,
-      "llm_cache_hits": 50,
-      "quota_pauses": 33,
-      "threads_read_calls": 38,
-      "llm_input_tokens": 201798,
-      "llm_output_tokens": 38160
-    },
-    "2026-12-29": {
-      "llm_requests": 180,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 2,
-      "quota_pauses": 147,
-      "threads_read_calls": 193,
-      "llm_input_tokens": 242923,
-      "llm_output_tokens": 50886
-    },
-    "2026-12-26": {
-      "llm_requests": 168,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "quota_pauses": 27,
-      "threads_read_calls": 239,
-      "llm_input_tokens": 196063,
-      "llm_output_tokens": 32054
-    },
-    "2026-12-22": {
-      "llm_requests": 81,
-      "threads_publish_calls": 28,
-      "llm_cache_hits": 274,
-      "quota_pauses": 0,
-      "threads_read_calls": 85,
-      "llm_input_tokens": 118275,
-      "llm_output_tokens": 25930
-    },
     "2026-12-31": {
-      "llm_requests": 164,
-      "threads_publish_calls": 40,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
       "threads_read_calls": 196,
-      "llm_input_tokens": 186409,
-      "llm_output_tokens": 35300
-    },
-    "2027-01-02": {
-      "llm_requests": 98,
-      "threads_publish_calls": 32,
-      "llm_cache_hits": 0,
-      "quota_pauses": 0,
-      "threads_read_calls": 187,
-      "llm_input_tokens": 122088,
-      "llm_output_tokens": 18292
-    },
-    "2026-12-25": {
-      "llm_requests": 180,
-      "threads_publish_calls": 45,
-      "llm_cache_hits": 6,
-      "quota_pauses": 56,
-      "threads_read_calls": 285,
-      "llm_input_tokens": 238960,
-      "llm_output_tokens": 38988
-    },
-    "2027-01-01": {
-      "llm_requests": 213,
-      "threads_publish_calls": 38,
-      "llm_cache_hits": 1,
-      "quota_pauses": 4,
-      "threads_read_calls": 205,
-      "llm_input_tokens": 277261,
-      "llm_output_tokens": 50580
-    },
-    "2026-12-27": {
       "llm_requests": 164,
-      "threads_publish_calls": 42,
-      "llm_cache_hits": 4,
-      "quota_pauses": 0,
-      "threads_read_calls": 287,
-      "llm_input_tokens": 184652,
-      "llm_output_tokens": 32989
-    },
-    "2026-12-28": {
-      "llm_requests": 180,
-      "threads_publish_calls": 44,
       "llm_cache_hits": 0,
-      "quota_pauses": 74,
-      "threads_read_calls": 206,
-      "llm_input_tokens": 233098,
-      "llm_output_tokens": 51924
+      "quota_pauses": 0,
+      "llm_input_tokens": 186409,
+      "llm_output_tokens": 35300,
+      "threads_publish_calls": 40
     },
     "2026-12-30": {
+      "threads_read_calls": 205,
       "llm_requests": 180,
-      "threads_publish_calls": 40,
       "llm_cache_hits": 0,
       "quota_pauses": 107,
-      "threads_read_calls": 205,
       "llm_input_tokens": 241374,
-      "llm_output_tokens": 53514
+      "llm_output_tokens": 53514,
+      "threads_publish_calls": 40
+    },
+    "2026-12-27": {
+      "threads_read_calls": 287,
+      "llm_requests": 164,
+      "llm_cache_hits": 4,
+      "quota_pauses": 0,
+      "llm_input_tokens": 184652,
+      "llm_output_tokens": 32989,
+      "threads_publish_calls": 42
+    },
+    "2026-12-26": {
+      "threads_read_calls": 239,
+      "llm_requests": 168,
+      "llm_cache_hits": 0,
+      "quota_pauses": 27,
+      "llm_input_tokens": 196063,
+      "llm_output_tokens": 32054,
+      "threads_publish_calls": 32
+    },
+    "2026-12-23": {
+      "threads_read_calls": 100,
+      "llm_requests": 259,
+      "llm_cache_hits": 12,
+      "quota_pauses": 466,
+      "llm_input_tokens": 305685,
+      "llm_output_tokens": 79590,
+      "threads_publish_calls": 26
+    },
+    "2026-12-21": {
+      "threads_read_calls": 38,
+      "llm_requests": 151,
+      "llm_cache_hits": 50,
+      "quota_pauses": 33,
+      "llm_input_tokens": 201798,
+      "llm_output_tokens": 38160,
+      "threads_publish_calls": 14
     },
     "2026-12-24": {
+      "threads_read_calls": 177,
       "llm_requests": 180,
-      "threads_publish_calls": 42,
       "llm_cache_hits": 0,
       "quota_pauses": 129,
-      "threads_read_calls": 177,
       "llm_input_tokens": 233310,
-      "llm_output_tokens": 52380
+      "llm_output_tokens": 52380,
+      "threads_publish_calls": 42
+    },
+    "2026-12-25": {
+      "threads_read_calls": 285,
+      "llm_requests": 180,
+      "llm_cache_hits": 6,
+      "quota_pauses": 56,
+      "llm_input_tokens": 238960,
+      "llm_output_tokens": 38988,
+      "threads_publish_calls": 45
+    },
+    "2027-01-02": {
+      "threads_read_calls": 187,
+      "llm_requests": 101,
+      "llm_cache_hits": 0,
+      "quota_pauses": 0,
+      "llm_input_tokens": 125311,
+      "llm_output_tokens": 18716,
+      "threads_publish_calls": 32
+    },
+    "2026-12-29": {
+      "threads_read_calls": 193,
+      "llm_requests": 180,
+      "llm_cache_hits": 2,
+      "quota_pauses": 147,
+      "llm_input_tokens": 242923,
+      "llm_output_tokens": 50886,
+      "threads_publish_calls": 40
+    },
+    "2027-01-01": {
+      "threads_read_calls": 205,
+      "llm_requests": 213,
+      "llm_cache_hits": 1,
+      "quota_pauses": 4,
+      "llm_input_tokens": 277261,
+      "llm_output_tokens": 50580,
+      "threads_publish_calls": 38
+    },
+    "2026-12-22": {
+      "threads_read_calls": 85,
+      "llm_requests": 81,
+      "llm_cache_hits": 274,
+      "quota_pauses": 0,
+      "llm_input_tokens": 118275,
+      "llm_output_tokens": 25930,
+      "threads_publish_calls": 28
+    },
+    "2026-12-28": {
+      "threads_read_calls": 206,
+      "llm_requests": 180,
+      "llm_cache_hits": 0,
+      "quota_pauses": 74,
+      "llm_input_tokens": 233098,
+      "llm_output_tokens": 51924,
+      "threads_publish_calls": 44
     }
   },
   "llm_cache": {
@@ -8410,16 +8410,28 @@
     "85bad4f3d14cb5f710eb70b71ccfe1ee": {
       "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Транспорт\", \"corrected_text\": \"Компания Tesla впервые в истории передала покупателям более полумиллиона электромобилей за квартал. С октября по декабрь 2026 года на рынок отправили 511 тысяч машин, что переломило двухлетний спад годовых продаж.\\n\\nИтоговый результат за весь прошлый год составил 1,83 миллиона электрокаров.\", \"scores\": {\"relevance\": 10, \"credibility\": 10, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
       "cached_at": "2027-01-02T15:16:11+00:00"
+    },
+    "74777e8f3aaca7b0d6c44d19562316be": {
+      "value": "[\n  {\n    \"id\": \"d4986d11bd12123c\",\n    \"accept\": true,\n    \"rubric\": \"innovations\",\n    \"significance\": 65,\n    \"interest\": 70,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T15:31:07+00:00"
+    },
+    "fa17b2831f42d8a708bf39464999e719": {
+      "value": "{\"text\": \"Навигаторы научились строить маршруты внутри зданий благодаря свежему обновлению проекта CoMaps.\\n\\nАлгоритмы теперь детально прокладывают путь сквозь этажи торговых центров и вокзалов, используя данные открытых архитектурных планов и Wi-Fi-триангуляцию.\\n\\nПогрешность позиционирования внутри помещений сократилась до двух метров.\", \"format\": \"future_shift\", \"scores\": {\"relevance\": 8, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T15:31:09+00:00"
+    },
+    "a345fd59eca46042c8ee05f6e109da4a": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2026-12-27\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Навигация\", \"corrected_text\": \"Проект CoMaps выпустил обновление с поддержкой навигации внутри зданий. Алгоритмы теперь строят маршруты сквозь этажи торговых центров и вокзалов по открытым планам и Wi-Fi-триангуляции.\\n\\nПогрешность позиционирования внутри помещений сократилась до двух метров.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 8, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T15:31:15+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 161,
+      "estimated_minutes": 161
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 160,
-      "estimated_minutes": 160
     }
   }
 }

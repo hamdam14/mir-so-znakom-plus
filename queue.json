@@ -9329,6 +9329,36 @@
       "event_date": "2027-01-02",
       "editorial_score": 9.33,
       "editorial_notes": ""
+    },
+    {
+      "id": "7cd20821511770d3",
+      "idempotency_key": "d8e4f16e05689e0c5ba5aa82",
+      "rubric": "innovations",
+      "text": "🚀 Инновации\n\nПроект CoMaps выпустил обновление с поддержкой навигации внутри зданий. Алгоритмы теперь строят маршруты сквозь этажи торговых центров и вокзалов по открытым планам и Wi-Fi-триангуляции.\n\nПогрешность позиционирования внутри помещений сократилась до двух метров.\n\nИсточник: https://comaps.app/news/2026-12-27/Release-2026.12.27-release-notes",
+      "source_url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "source_name": "Hacker News (Official Firebase API)",
+      "source_item_id": "d4986d11bd12123c",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "quality_score": 88.3,
+      "significance_score": 64.3,
+      "interest_score": 68.7,
+      "format_name": "future_shift",
+      "created_at": "2027-01-02T15:31:15+00:00",
+      "status": "queued",
+      "creation_id": null,
+      "published_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "content_hash": "aa5c62082723d31353962cf8279b60eb",
+      "attempts": 0,
+      "last_error": "",
+      "is_sponsored": false,
+      "disclosure_label": "",
+      "partner_id": null,
+      "topic_tag": "Навигация",
+      "event_date": "2026-12-27",
+      "editorial_score": 8.83,
+      "editorial_notes": ""
     }
   ]
 }

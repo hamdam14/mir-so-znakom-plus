@@ -118050,6 +118050,31 @@
       "published_at": "2027-01-02T15:13:42+00:00",
       "fetched_at": "2027-01-02T15:16:01+00:00",
       "status": "queued"
+    },
+    "d4986d11bd12123c": {
+      "id": "d4986d11bd12123c",
+      "source_id": "hacker_news_api",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "canonical_url": "https://comaps.app/news/2026-12-27/Release-2026.12.27-release-notes",
+      "content_hash": "aa5c62082723d31353962cf8279b60eb",
+      "simhash": 6499874300840148554,
+      "tokens": [
+        "comaps",
+        "release",
+        "2026",
+        "indoor",
+        "maps",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "128",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T13:29:44+00:00",
+      "fetched_at": "2027-01-02T15:31:04+00:00",
+      "status": "queued"
     }
   },
   "url_index": {
@@ -121186,7 +121211,8 @@
     "https://42-decks.vercel.app/": "e2a15ad8942081ee",
     "https://habr.com/ru/articles/1127630": "74db624e048d38c4",
     "https://habr.com/ru/companies/bothub/articles/1127632": "97039f8fcbbdd6a1",
-    "https://electrek.co/2027/01/02/tesla-q4-2026-deliveries-511037-record": "4376178e52b89b6e"
+    "https://electrek.co/2027/01/02/tesla-q4-2026-deliveries-511037-record": "4376178e52b89b6e",
+    "https://comaps.app/news/2026-12-27/Release-2026.12.27-release-notes": "d4986d11bd12123c"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -124323,6 +124349,7 @@
     "07f8a9922cef8925f0182b3b586bec6e": "e2a15ad8942081ee",
     "e5271b48fab38efd9983368100c2ca8a": "74db624e048d38c4",
     "8248e909f2f9364004ca2efedfd34c50": "97039f8fcbbdd6a1",
-    "f820b0487797cc254a1b07ca38b604b3": "4376178e52b89b6e"
+    "f820b0487797cc254a1b07ca38b604b3": "4376178e52b89b6e",
+    "aa5c62082723d31353962cf8279b60eb": "d4986d11bd12123c"
   }
 }
