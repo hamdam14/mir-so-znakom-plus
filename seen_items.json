@@ -115860,6 +115860,29 @@
       "published_at": "2027-01-02T04:03:00+00:00",
       "fetched_at": "2027-01-02T04:16:04+00:00",
       "status": "queued"
+    },
+    "008f570a7653e6e8": {
+      "id": "008f570a7653e6e8",
+      "source_id": "hacker_news_api",
+      "title": "Stewart Brand has died",
+      "canonical_url": "https://nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "content_hash": "0a4cdd9b74f13073e5c3cf4cf5e6ef5e",
+      "simhash": 9810028580402036618,
+      "tokens": [
+        "stewart",
+        "brand",
+        "died",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "143",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T02:42:33+00:00",
+      "fetched_at": "2027-01-02T04:31:05+00:00",
+      "status": "rejected:Негативная новость (смерть человека), не соответствует позитивной тематике медиа"
     }
   },
   "url_index": {
@@ -118942,7 +118965,8 @@
     "https://github.com/vegidio/open-photo-ai": "83130a76bfbaf0f4",
     "https://spectrum.ieee.org/rd-spending": "731d50ab712d4c22",
     "https://entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-growth-team-for-your-one-person-business": "1995c2d479db2ab5",
-    "https://newatlas.com/sports/smc2-fit-arena-transformable-gym": "9686b684adbdb5ab"
+    "https://newatlas.com/sports/smc2-fit-arena-transformable-gym": "9686b684adbdb5ab",
+    "https://nytimes.com/2027/01/01/us/stewart-brand-dead.html": "008f570a7653e6e8"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -122025,6 +122049,7 @@
     "6c80569a10bba29c0ccb6e2a98a2649a": "83130a76bfbaf0f4",
     "6b7acadd05f2fa98b2d3e072b84f088b": "731d50ab712d4c22",
     "b3a9cb6b503da16fdbf80e9fb26ce79f": "1995c2d479db2ab5",
-    "db432c11093fffd02154a565b129d8cc": "9686b684adbdb5ab"
+    "db432c11093fffd02154a565b129d8cc": "9686b684adbdb5ab",
+    "0a4cdd9b74f13073e5c3cf4cf5e6ef5e": "008f570a7653e6e8"
   }
 }
