@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-21": {
-      "llm_input_tokens": 201798,
-      "threads_read_calls": 38,
-      "llm_cache_hits": 50,
-      "threads_publish_calls": 14,
-      "quota_pauses": 33,
-      "llm_output_tokens": 38160,
-      "llm_requests": 151
-    },
-    "2026-12-22": {
-      "llm_input_tokens": 118275,
-      "threads_read_calls": 85,
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "quota_pauses": 0,
-      "llm_output_tokens": 25930,
-      "llm_requests": 81
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "quota_pauses": 27,
-      "llm_output_tokens": 32054,
-      "llm_requests": 168
-    },
-    "2026-12-27": {
-      "llm_input_tokens": 184652,
-      "threads_read_calls": 287,
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "quota_pauses": 0,
-      "llm_output_tokens": 32989,
-      "llm_requests": 164
-    },
-    "2026-12-29": {
-      "llm_input_tokens": 242923,
-      "threads_read_calls": 193,
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
-      "quota_pauses": 147,
-      "llm_output_tokens": 50886,
-      "llm_requests": 180
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 44,
-      "quota_pauses": 74,
-      "llm_output_tokens": 51924,
-      "llm_requests": 180
-    },
-    "2026-12-31": {
-      "llm_input_tokens": 186409,
-      "threads_read_calls": 196,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "quota_pauses": 0,
-      "llm_output_tokens": 35300,
-      "llm_requests": 164
-    },
     "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
       "quota_pauses": 466,
       "llm_output_tokens": 79590,
-      "llm_requests": 259
+      "llm_cache_hits": 12,
+      "llm_requests": 259,
+      "llm_input_tokens": 305685,
+      "threads_publish_calls": 26,
+      "threads_read_calls": 100
     },
     "2027-01-02": {
-      "llm_input_tokens": 147168,
-      "threads_read_calls": 195,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 36,
       "quota_pauses": 0,
-      "llm_output_tokens": 23034,
-      "llm_requests": 122
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "threads_read_calls": 177,
+      "llm_output_tokens": 23262,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "quota_pauses": 129,
-      "llm_output_tokens": 52380,
-      "llm_requests": 180
+      "llm_requests": 123,
+      "llm_input_tokens": 147902,
+      "threads_publish_calls": 36,
+      "threads_read_calls": 195
+    },
+    "2026-12-26": {
+      "quota_pauses": 27,
+      "llm_output_tokens": 32054,
+      "llm_cache_hits": 0,
+      "llm_requests": 168,
+      "llm_input_tokens": 196063,
+      "threads_publish_calls": 32,
+      "threads_read_calls": 239
     },
     "2026-12-30": {
-      "llm_input_tokens": 241374,
-      "threads_read_calls": 205,
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
       "quota_pauses": 107,
       "llm_output_tokens": 53514,
-      "llm_requests": 180
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 241374,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 205
     },
     "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
       "quota_pauses": 56,
       "llm_output_tokens": 38988,
-      "llm_requests": 180
+      "llm_cache_hits": 6,
+      "llm_requests": 180,
+      "llm_input_tokens": 238960,
+      "threads_publish_calls": 45,
+      "threads_read_calls": 285
     },
     "2027-01-01": {
-      "llm_input_tokens": 277261,
-      "threads_read_calls": 205,
-      "llm_cache_hits": 1,
-      "threads_publish_calls": 38,
       "quota_pauses": 4,
       "llm_output_tokens": 50580,
-      "llm_requests": 213
+      "llm_cache_hits": 1,
+      "llm_requests": 213,
+      "llm_input_tokens": 277261,
+      "threads_publish_calls": 38,
+      "threads_read_calls": 205
+    },
+    "2026-12-28": {
+      "quota_pauses": 74,
+      "llm_output_tokens": 51924,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 233098,
+      "threads_publish_calls": 44,
+      "threads_read_calls": 206
+    },
+    "2026-12-21": {
+      "quota_pauses": 33,
+      "llm_output_tokens": 38160,
+      "llm_cache_hits": 50,
+      "llm_requests": 151,
+      "llm_input_tokens": 201798,
+      "threads_publish_calls": 14,
+      "threads_read_calls": 38
+    },
+    "2026-12-27": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 32989,
+      "llm_cache_hits": 4,
+      "llm_requests": 164,
+      "llm_input_tokens": 184652,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 287
+    },
+    "2026-12-31": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 35300,
+      "llm_cache_hits": 0,
+      "llm_requests": 164,
+      "llm_input_tokens": 186409,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 196
+    },
+    "2026-12-22": {
+      "quota_pauses": 0,
+      "llm_output_tokens": 25930,
+      "llm_cache_hits": 274,
+      "llm_requests": 81,
+      "llm_input_tokens": 118275,
+      "threads_publish_calls": 28,
+      "threads_read_calls": 85
+    },
+    "2026-12-24": {
+      "quota_pauses": 129,
+      "llm_output_tokens": 52380,
+      "llm_cache_hits": 0,
+      "llm_requests": 180,
+      "llm_input_tokens": 233310,
+      "threads_publish_calls": 42,
+      "threads_read_calls": 177
+    },
+    "2026-12-29": {
+      "quota_pauses": 147,
+      "llm_output_tokens": 50886,
+      "llm_cache_hits": 2,
+      "llm_requests": 180,
+      "llm_input_tokens": 242923,
+      "threads_publish_calls": 40,
+      "threads_read_calls": 193
     }
   },
   "llm_cache": {
@@ -8506,16 +8506,20 @@
     "1880e42611c076cae1e36b11aac415fc": {
       "value": "[\n  {\n    \"id\": \"0fe0d0777a87e92e\",\n    \"accept\": false,\n    \"rubric\": \"good_news\",\n    \"significance\": 20,\n    \"interest\": 30,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Неактуальное событие или архивное обсуждение, фильмы 1931 года перешли в общественное достояние гораздо раньше.\"\n  }\n]",
       "cached_at": "2027-01-02T19:16:11+00:00"
+    },
+    "39a657a3ff80d44e57b7946564ac22b4": {
+      "value": "[\n  {\n    \"id\": \"367655f62e18a0ed\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 10,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Приложение без шифрования и удаления данных не соответствует стандартам безопасности и позитивной повестки медиа.\"\n  },\n  {\n    \"id\": \"d3f937f57158bf62\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 15,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Недостаточно практической пользы и позитивной ценности для широкой аудитории.\"\n  }\n]",
+      "cached_at": "2027-01-02T19:31:11+00:00"
     }
   },
   "gh_runs": {
+    "2027-01": {
+      "runs": 177,
+      "estimated_minutes": 177
+    },
     "2026-12": {
       "runs": 1004,
       "estimated_minutes": 1004
-    },
-    "2027-01": {
-      "runs": 176,
-      "estimated_minutes": 176
     }
   }
 }

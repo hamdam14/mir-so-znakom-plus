@@ -118967,6 +118967,56 @@
       "published_at": "2027-01-02T17:01:50+00:00",
       "fetched_at": "2027-01-02T19:16:03+00:00",
       "status": "rejected:Неактуальное событие или архивное обсуждение, фильмы 1931 года перешли в общественное достояние гораздо раньше."
+    },
+    "367655f62e18a0ed": {
+      "id": "367655f62e18a0ed",
+      "source_id": "hacker_news_api",
+      "title": "ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted",
+      "canonical_url": "https://elbowsapp.ca/",
+      "content_hash": "01a0e079605c08f4391e1f82c348d209",
+      "simhash": 6494816594057795082,
+      "tokens": [
+        "elbowsa",
+        "built",
+        "canada",
+        "nothing",
+        "encrypt",
+        "deleted",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "169",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T17:43:10+00:00",
+      "fetched_at": "2027-01-02T19:31:03+00:00",
+      "status": "rejected:Приложение без шифрования и удаления данных не соответствует стандартам безопасности и позитивной повестки медиа."
+    },
+    "d3f937f57158bf62": {
+      "id": "d3f937f57158bf62",
+      "source_id": "hacker_news_api",
+      "title": "Secret messages in the New York Times",
+      "canonical_url": "https://glthr.com/secret-messages-in-the-new-york-times",
+      "content_hash": "252a49c636095e55b80a6bffa71cc0d5",
+      "simhash": 5383684220013040650,
+      "tokens": [
+        "secret",
+        "message",
+        "york",
+        "times",
+        "обсужде",
+        "hacker",
+        "рейтинг",
+        "123",
+        "коммент",
+        "заголов"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T16:34:03+00:00",
+      "fetched_at": "2027-01-02T19:31:03+00:00",
+      "status": "rejected:Недостаточно практической пользы и позитивной ценности для широкой аудитории."
     }
   },
   "url_index": {
@@ -122128,7 +122178,9 @@
     "https://medicalxpress.com/news/2026-12-sick-ai.html": "43bcad0d51f5ea42",
     "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence": "4348d78f6ea21861",
     "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server": "7bce1580e824d306",
-    "https://polygon.com/public-domain-list-2027": "0fe0d0777a87e92e"
+    "https://polygon.com/public-domain-list-2027": "0fe0d0777a87e92e",
+    "https://elbowsapp.ca/": "367655f62e18a0ed",
+    "https://glthr.com/secret-messages-in-the-new-york-times": "d3f937f57158bf62"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -125290,6 +125342,8 @@
     "ed9507369646178f627914000bfe7ff9": "43bcad0d51f5ea42",
     "a5bb6d190170f0d5298e2c171bdc8d0d": "4348d78f6ea21861",
     "3e9a9bdc3713a3d4cd7d9548553e6472": "7bce1580e824d306",
-    "9c3cda1be002b10b225d148dc283e62f": "0fe0d0777a87e92e"
+    "9c3cda1be002b10b225d148dc283e62f": "0fe0d0777a87e92e",
+    "01a0e079605c08f4391e1f82c348d209": "367655f62e18a0ed",
+    "252a49c636095e55b80a6bffa71cc0d5": "d3f937f57158bf62"
   }
 }
