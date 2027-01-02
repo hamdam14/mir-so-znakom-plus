@@ -118149,6 +118149,51 @@
       "published_at": "2027-01-02T13:19:07+00:00",
       "fetched_at": "2027-01-02T15:46:05+00:00",
       "status": "rejected:Это политическое/социальное ограничение (запрет соцсетей), а не позитивная или научно-технологическая новость для нашего медиа."
+    },
+    "61e6f9d412145d03": {
+      "id": "61e6f9d412145d03",
+      "source_id": "cleantechnica",
+      "title": "VDA Expects European EV SalesTo Increase Significantly In 2027",
+      "canonical_url": "https://cleantechnica.com/2027/01/02/vda-expects-european-ev-salesto-increase-significantly-in-2027",
+      "content_hash": "c56e3f0af14732bc7cc8f5d8db8f7e89",
+      "simhash": 17773501022146182164,
+      "tokens": [
+        "vda",
+        "expects",
+        "europea",
+        "salesto",
+        "increas",
+        "signifi",
+        "2027",
+        "europe",
+        "both",
+        "large",
+        "legacy",
+        "automak",
+        "facing",
+        "competi",
+        "chinese",
+        "manufac",
+        "last",
+        "week",
+        "banned",
+        "sales",
+        "cars",
+        "entirel",
+        "until",
+        "2042",
+        "other",
+        "hand",
+        "elected",
+        "manage",
+        "influx",
+        "trucks",
+        "made"
+      ],
+      "rubric_hint": "innovations",
+      "published_at": "2027-01-02T15:56:03+00:00",
+      "fetched_at": "2027-01-02T16:01:08+00:00",
+      "status": "rejected:Материал больше посвящен прогнозам рынка и регуляторным ограничениям, а не конкретной позитивной инновации или технологии"
     }
   },
   "url_index": {
@@ -121288,7 +121333,8 @@
     "https://electrek.co/2027/01/02/tesla-q4-2026-deliveries-511037-record": "4376178e52b89b6e",
     "https://comaps.app/news/2026-12-27/Release-2026.12.27-release-notes": "d4986d11bd12123c",
     "https://sciencedaily.com/releases/2026/12/261221234548.htm": "3838ee4a1caa561d",
-    "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15": "5cf4a03106af5ce8"
+    "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15": "5cf4a03106af5ce8",
+    "https://cleantechnica.com/2027/01/02/vda-expects-european-ev-salesto-increase-significantly-in-2027": "61e6f9d412145d03"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -124428,6 +124474,7 @@
     "f820b0487797cc254a1b07ca38b604b3": "4376178e52b89b6e",
     "aa5c62082723d31353962cf8279b60eb": "d4986d11bd12123c",
     "7fc64b0a9be99ca1c1169c1beb5f6937": "3838ee4a1caa561d",
-    "2bd2e96d00b8b379cd6e273a31da9f67": "5cf4a03106af5ce8"
+    "2bd2e96d00b8b379cd6e273a31da9f67": "5cf4a03106af5ce8",
+    "c56e3f0af14732bc7cc8f5d8db8f7e89": "61e6f9d412145d03"
   }
 }

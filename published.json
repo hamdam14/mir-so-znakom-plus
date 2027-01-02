@@ -5375,6 +5375,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "66240fb5d802beb3",
+      "idempotency_key": "352b156c7ec82fdf00e86957",
+      "media_id": "18133373794990722",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhswhH9lmfB",
+      "rubric": "ai_news",
+      "title": "Open-source проект Natively-AI-assistant/natively-cluely-ai-assistant: Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in th",
+      "text": "🤖 Новости ИИ\n\nВышел open-source ассистент Natively для Mac и Windows, работающий в реальном времени во время звонков и собеседований.\n\nПрограмма не требует присутствия сторонних ботов на встрече. Инструмент поддерживает работу с локальными моделями или через личные API-ключи пользователя.\n\nИсточник: https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+      "source_url": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+      "source_name": "GitHub Open-Source AI (Official Search API)",
+      "published_at": "2027-01-02T16:01:26+00:00",
+      "published_local_hour": 19,
+      "format_name": "release_brief",
+      "content_hash": "75c0a494b88c6a0fb009c00d50535fd8",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6588,6 +6608,12 @@
       "media_id": "17920499040514972",
       "published_at": "2027-01-02T15:16:25+00:00",
       "rubric": "innovations",
+      "dry_run": false
+    },
+    "352b156c7ec82fdf00e86957": {
+      "media_id": "18133373794990722",
+      "published_at": "2027-01-02T16:01:26+00:00",
+      "rubric": "ai_news",
       "dry_run": false
     }
   }
