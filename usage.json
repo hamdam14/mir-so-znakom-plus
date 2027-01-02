@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2027-01-02": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 22,
-      "llm_output_tokens": 13532,
-      "quota_pauses": 0,
-      "llm_input_tokens": 96211,
-      "llm_requests": 74,
-      "threads_read_calls": 163
-    },
-    "2026-12-29": {
-      "llm_cache_hits": 2,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 50886,
-      "quota_pauses": 147,
-      "llm_input_tokens": 242923,
-      "llm_requests": 180,
-      "threads_read_calls": 193
-    },
-    "2026-12-24": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 52380,
-      "quota_pauses": 129,
-      "llm_input_tokens": 233310,
-      "llm_requests": 180,
-      "threads_read_calls": 177
-    },
-    "2026-12-25": {
-      "llm_cache_hits": 6,
-      "threads_publish_calls": 45,
-      "llm_output_tokens": 38988,
-      "quota_pauses": 56,
-      "llm_input_tokens": 238960,
-      "llm_requests": 180,
-      "threads_read_calls": 285
-    },
-    "2027-01-01": {
-      "llm_cache_hits": 1,
-      "threads_publish_calls": 38,
-      "llm_output_tokens": 50580,
-      "quota_pauses": 4,
-      "llm_input_tokens": 277261,
-      "llm_requests": 213,
-      "threads_read_calls": 205
-    },
-    "2026-12-31": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 35300,
-      "quota_pauses": 0,
-      "llm_input_tokens": 186409,
-      "llm_requests": 164,
-      "threads_read_calls": 196
-    },
-    "2026-12-23": {
-      "llm_cache_hits": 12,
-      "threads_publish_calls": 26,
-      "llm_output_tokens": 79590,
-      "quota_pauses": 466,
-      "llm_input_tokens": 305685,
-      "llm_requests": 259,
-      "threads_read_calls": 100
-    },
-    "2026-12-22": {
-      "llm_cache_hits": 274,
-      "threads_publish_calls": 28,
-      "llm_output_tokens": 25930,
-      "quota_pauses": 0,
-      "llm_input_tokens": 118275,
-      "llm_requests": 81,
-      "threads_read_calls": 85
-    },
-    "2026-12-27": {
-      "llm_cache_hits": 4,
-      "threads_publish_calls": 42,
-      "llm_output_tokens": 32989,
-      "quota_pauses": 0,
-      "llm_input_tokens": 184652,
-      "llm_requests": 164,
-      "threads_read_calls": 287
-    },
-    "2026-12-26": {
-      "llm_cache_hits": 0,
-      "threads_publish_calls": 32,
-      "llm_output_tokens": 32054,
-      "quota_pauses": 27,
-      "llm_input_tokens": 196063,
-      "llm_requests": 168,
-      "threads_read_calls": 239
-    },
     "2026-12-28": {
+      "llm_requests": 180,
+      "llm_output_tokens": 51924,
+      "threads_read_calls": 206,
+      "quota_pauses": 74,
       "llm_cache_hits": 0,
       "threads_publish_calls": 44,
-      "llm_output_tokens": 51924,
-      "quota_pauses": 74,
-      "llm_input_tokens": 233098,
-      "llm_requests": 180,
-      "threads_read_calls": 206
+      "llm_input_tokens": 233098
     },
-    "2026-12-30": {
+    "2027-01-02": {
+      "llm_requests": 76,
+      "llm_output_tokens": 13889,
+      "threads_read_calls": 167,
+      "quota_pauses": 0,
       "llm_cache_hits": 0,
-      "threads_publish_calls": 40,
-      "llm_output_tokens": 53514,
-      "quota_pauses": 107,
-      "llm_input_tokens": 241374,
+      "threads_publish_calls": 24,
+      "llm_input_tokens": 98089
+    },
+    "2026-12-25": {
       "llm_requests": 180,
-      "threads_read_calls": 205
+      "llm_output_tokens": 38988,
+      "threads_read_calls": 285,
+      "quota_pauses": 56,
+      "llm_cache_hits": 6,
+      "threads_publish_calls": 45,
+      "llm_input_tokens": 238960
     },
     "2026-12-21": {
+      "llm_requests": 151,
+      "llm_output_tokens": 38160,
+      "threads_read_calls": 38,
+      "quota_pauses": 33,
       "llm_cache_hits": 50,
       "threads_publish_calls": 14,
-      "llm_output_tokens": 38160,
-      "quota_pauses": 33,
-      "llm_input_tokens": 201798,
-      "llm_requests": 151,
-      "threads_read_calls": 38
+      "llm_input_tokens": 201798
+    },
+    "2026-12-24": {
+      "llm_requests": 180,
+      "llm_output_tokens": 52380,
+      "threads_read_calls": 177,
+      "quota_pauses": 129,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 233310
+    },
+    "2026-12-30": {
+      "llm_requests": 180,
+      "llm_output_tokens": 53514,
+      "threads_read_calls": 205,
+      "quota_pauses": 107,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 241374
+    },
+    "2026-12-27": {
+      "llm_requests": 164,
+      "llm_output_tokens": 32989,
+      "threads_read_calls": 287,
+      "quota_pauses": 0,
+      "llm_cache_hits": 4,
+      "threads_publish_calls": 42,
+      "llm_input_tokens": 184652
+    },
+    "2026-12-22": {
+      "llm_requests": 81,
+      "llm_output_tokens": 25930,
+      "threads_read_calls": 85,
+      "quota_pauses": 0,
+      "llm_cache_hits": 274,
+      "threads_publish_calls": 28,
+      "llm_input_tokens": 118275
+    },
+    "2026-12-29": {
+      "llm_requests": 180,
+      "llm_output_tokens": 50886,
+      "threads_read_calls": 193,
+      "quota_pauses": 147,
+      "llm_cache_hits": 2,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 242923
+    },
+    "2026-12-31": {
+      "llm_requests": 164,
+      "llm_output_tokens": 35300,
+      "threads_read_calls": 196,
+      "quota_pauses": 0,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
+      "llm_input_tokens": 186409
+    },
+    "2026-12-26": {
+      "llm_requests": 168,
+      "llm_output_tokens": 32054,
+      "threads_read_calls": 239,
+      "quota_pauses": 27,
+      "llm_cache_hits": 0,
+      "threads_publish_calls": 32,
+      "llm_input_tokens": 196063
+    },
+    "2026-12-23": {
+      "llm_requests": 259,
+      "llm_output_tokens": 79590,
+      "threads_read_calls": 100,
+      "quota_pauses": 466,
+      "llm_cache_hits": 12,
+      "threads_publish_calls": 26,
+      "llm_input_tokens": 305685
+    },
+    "2027-01-01": {
+      "llm_requests": 213,
+      "llm_output_tokens": 50580,
+      "threads_read_calls": 205,
+      "quota_pauses": 4,
+      "llm_cache_hits": 1,
+      "threads_publish_calls": 38,
+      "llm_input_tokens": 277261
     }
   },
   "llm_cache": {
@@ -8314,6 +8314,14 @@
     "dcdcb2e15087a105d5344094663ba402": {
       "value": "[\n  {\n    \"id\": \"a1cb492c72ed0516\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 15,\n    \"interest\": 20,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Субъективное эссе автора о правилах и личных привычках ввода текста, нет практической пользы или новости.\"\n  },\n  {\n    \"id\": \"17a2edc5d7c31e83\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 25,\n    \"interest\": 30,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Обсуждение корпоративных проблем и скептицизма вокруг ИИ-трансформации без конкретных практических кейсов или прорывов.\"\n  },\n  {\n    \"id\": \"7806e16beecb753f\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 20,\n    \"interest\": 25,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Нишевый репозиторий с личными заметками, не представляющий широкого интереса для аудитории.\"\n  }\n]",
       "cached_at": "2027-01-02T11:31:09+00:00"
+    },
+    "9f000a003193c200fa25d3d1b1240423": {
+      "value": "[\n  {\n    \"id\": \"f2bcf956dac4bcef\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 20,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Концепт-фантазия или дизайн-проект без реального серийного продукта или технологического прорыва.\"\n  },\n  {\n    \"id\": \"04caa41a08cd844e\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 70,\n    \"interest\": 85,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  }\n]",
+      "cached_at": "2027-01-02T12:16:28+00:00"
+    },
+    "d75bcad7ae52ba1dd01a25b56572d0a5": {
+      "value": "{\"text\": \"Вышла обзорная статья об эволюции алгоритмов от первых идей Ады Лавлейс до современных ассистентов для написания кода.\\n\\nАвтор на личном примере показал, как использовать нейросети для изучения C# и WPF, разбирая частые ошибки формулировок и границы возможностей моделей.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 5, \"credibility\": 7, \"interest\": 6, \"usefulness\": 5, \"naturalness\": 8}, \"reject_reason\": \"Статья является личным размышлением и обзором без конкретного релиза или полезного инструмента, оценка ниже порога 8.\"}",
+      "cached_at": "2027-01-02T12:16:30+00:00"
     }
   },
   "gh_runs": {
@@ -8322,8 +8330,8 @@
       "estimated_minutes": 1004
     },
     "2027-01": {
-      "runs": 147,
-      "estimated_minutes": 147
+      "runs": 148,
+      "estimated_minutes": 148
     }
   }
 }

@@ -5295,6 +5295,26 @@
       "partner_id": null,
       "metrics": {},
       "metrics_updated_at": null
+    },
+    {
+      "id": "edfaa2f830c1f860",
+      "idempotency_key": "98e14f98474b6cdf0d479bb6",
+      "media_id": "17993874486092071",
+      "permalink": "https://www.threads.com/@m1r_news/post/DhsWzOPm-SM",
+      "rubric": "good_news",
+      "title": "Watch out, YouTube: This free site turns the Internet Archive into live ’90s cable",
+      "text": "🌍 Хорошие новости\n\nНовый бесплатный сайт Spelunkr превращает архивные видеозаписи в кабельное телевидение из девяностых. Сервис объединяет оцифрованные эфиры прошлых лет вместе с оригинальной рекламой в удобную сетку каналов.\n\nПлатформа работает прямо в браузере без регистрации и настроек. Проект уже доступен для пользователей сети.\n\nИсточник: https://fastcompany.com/91661023/watch-internet-archive-video",
+      "source_url": "https://www.fastcompany.com/91661023/watch-internet-archive-video",
+      "source_name": "Fast Company",
+      "published_at": "2027-01-02T12:16:41+00:00",
+      "published_local_hour": 15,
+      "format_name": "fact_story",
+      "content_hash": "b470b9179b7e6db267acff674ebf3b20",
+      "dry_run": false,
+      "is_sponsored": false,
+      "partner_id": null,
+      "metrics": {},
+      "metrics_updated_at": null
     }
   ],
   "idempotency_keys": {
@@ -6484,6 +6504,12 @@
       "media_id": "18047676368844447",
       "published_at": "2027-01-02T11:31:19+00:00",
       "rubric": "ai_news",
+      "dry_run": false
+    },
+    "98e14f98474b6cdf0d479bb6": {
+      "media_id": "17993874486092071",
+      "published_at": "2027-01-02T12:16:41+00:00",
+      "rubric": "good_news",
       "dry_run": false
     }
   }
