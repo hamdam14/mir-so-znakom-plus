@@ -116048,6 +116048,48 @@
       "published_at": "2027-01-02T06:00:00+00:00",
       "fetched_at": "2027-01-02T06:16:06+00:00",
       "status": "rejected:Карьерный совет / колонки не соответствуют формату новостей науки и технологий."
+    },
+    "3462e72dd982cd6f": {
+      "id": "3462e72dd982cd6f",
+      "source_id": "github_trending_ai",
+      "title": "Open-source проект tingaicompass/AI-Compass: AI-Compass — Full-stack AI navigation, weekly LLM/Agent frontier digest, runnable code & Coding Agent skill hub（全栈 AI 技术",
+      "canonical_url": "https://github.com/tingaicompass/AI-Compass",
+      "content_hash": "6bbff08a0010ad94d9a529fe946ef42c",
+      "simhash": 7101049981705733448,
+      "tokens": [
+        "open",
+        "source",
+        "проект",
+        "tingaic",
+        "compass",
+        "full",
+        "stack",
+        "navigat",
+        "weekly",
+        "llm",
+        "agent",
+        "frontie",
+        "digest",
+        "runnabl",
+        "code",
+        "coding",
+        "skill",
+        "hub",
+        "репозит",
+        "github",
+        "1026",
+        "звёзд",
+        "язык",
+        "python",
+        "лицензи",
+        "noasser",
+        "описани",
+        "темы"
+      ],
+      "rubric_hint": "ai_news",
+      "published_at": "2027-01-02T06:28:51+00:00",
+      "fetched_at": "2027-01-02T06:31:10+00:00",
+      "status": "rejected:Это обычный репозиторий с навигацией и подборками, не несущий конкретного прорывного события или новости для широкой аудитории."
     }
   },
   "url_index": {
@@ -119135,7 +119177,8 @@
     "https://fastcompany.com/91659130/3-ai-resolutions-for-2027": "4f6a9fe2b537f538",
     "https://cleantechnica.com/2027/01/02/chinese-automakers-have-already-reshaped-philippine-auto-market": "d572bbcbe080b50a",
     "https://fastcompany.com/91659345/4-crucial-tips-for-working-moms-in-2027": "17d3f451d9cb3ad2",
-    "https://fastcompany.com/91659898/3-product-management-habits-that-can-get-your-career-unstuck-in-2027": "21170bc3156942d0"
+    "https://fastcompany.com/91659898/3-product-management-habits-that-can-get-your-career-unstuck-in-2027": "21170bc3156942d0",
+    "https://github.com/tingaicompass/AI-Compass": "3462e72dd982cd6f"
   },
   "hash_index": {
     "5632c8236f4f984533bb771d2a879a92": "8c8f8d4fe945c6a8",
@@ -122223,6 +122266,7 @@
     "1b454fbcad9d869281df6638b0c70da0": "4f6a9fe2b537f538",
     "93c96fe7d495d2e30bcee9014a4d4269": "d572bbcbe080b50a",
     "e9847a6702e154a972a860c1c2b0ee3a": "17d3f451d9cb3ad2",
-    "9a72d9be47c591646bd7077239477403": "21170bc3156942d0"
+    "9a72d9be47c591646bd7077239477403": "21170bc3156942d0",
+    "6bbff08a0010ad94d9a529fe946ef42c": "3462e72dd982cd6f"
   }
 }
