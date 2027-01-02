@@ -1,121 +1,121 @@
 {
   "daily": {
-    "2026-12-23": {
-      "llm_input_tokens": 305685,
-      "quota_pauses": 466,
-      "llm_requests": 259,
-      "threads_read_calls": 100,
-      "llm_cache_hits": 12,
-      "llm_output_tokens": 79590,
-      "threads_publish_calls": 26
+    "2026-12-28": {
+      "llm_input_tokens": 233098,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 206,
+      "threads_publish_calls": 44,
+      "llm_output_tokens": 51924,
+      "llm_requests": 180,
+      "quota_pauses": 74
     },
     "2026-12-27": {
       "llm_input_tokens": 184652,
-      "quota_pauses": 0,
-      "llm_requests": 164,
-      "threads_read_calls": 287,
       "llm_cache_hits": 4,
+      "threads_read_calls": 287,
+      "threads_publish_calls": 42,
       "llm_output_tokens": 32989,
-      "threads_publish_calls": 42
-    },
-    "2026-12-25": {
-      "llm_input_tokens": 238960,
-      "quota_pauses": 56,
-      "llm_requests": 180,
-      "threads_read_calls": 285,
-      "llm_cache_hits": 6,
-      "llm_output_tokens": 38988,
-      "threads_publish_calls": 45
-    },
-    "2026-12-28": {
-      "llm_input_tokens": 233098,
-      "quota_pauses": 74,
-      "llm_requests": 180,
-      "threads_read_calls": 206,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 51924,
-      "threads_publish_calls": 44
-    },
-    "2027-01-01": {
-      "llm_input_tokens": 277261,
-      "quota_pauses": 4,
-      "llm_requests": 213,
-      "threads_read_calls": 205,
-      "llm_cache_hits": 1,
-      "llm_output_tokens": 50580,
-      "threads_publish_calls": 38
-    },
-    "2026-12-31": {
-      "llm_input_tokens": 186409,
-      "quota_pauses": 0,
       "llm_requests": 164,
-      "threads_read_calls": 196,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 35300,
-      "threads_publish_calls": 40
-    },
-    "2026-12-26": {
-      "llm_input_tokens": 196063,
-      "quota_pauses": 27,
-      "llm_requests": 168,
-      "threads_read_calls": 239,
-      "llm_cache_hits": 0,
-      "llm_output_tokens": 32054,
-      "threads_publish_calls": 32
+      "quota_pauses": 0
     },
     "2026-12-30": {
       "llm_input_tokens": 241374,
-      "quota_pauses": 107,
-      "llm_requests": 180,
+      "llm_cache_hits": 0,
       "threads_read_calls": 205,
-      "llm_cache_hits": 0,
+      "threads_publish_calls": 40,
       "llm_output_tokens": 53514,
-      "threads_publish_calls": 40
-    },
-    "2026-12-24": {
-      "llm_input_tokens": 233310,
-      "quota_pauses": 129,
       "llm_requests": 180,
-      "threads_read_calls": 177,
+      "quota_pauses": 107
+    },
+    "2027-01-02": {
+      "llm_input_tokens": 104670,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 52380,
-      "threads_publish_calls": 42
+      "threads_read_calls": 170,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 15261,
+      "llm_requests": 82,
+      "quota_pauses": 0
+    },
+    "2027-01-01": {
+      "llm_input_tokens": 277261,
+      "llm_cache_hits": 1,
+      "threads_read_calls": 205,
+      "threads_publish_calls": 38,
+      "llm_output_tokens": 50580,
+      "llm_requests": 213,
+      "quota_pauses": 4
     },
     "2026-12-29": {
       "llm_input_tokens": 242923,
-      "quota_pauses": 147,
-      "llm_requests": 180,
-      "threads_read_calls": 193,
       "llm_cache_hits": 2,
+      "threads_read_calls": 193,
+      "threads_publish_calls": 40,
       "llm_output_tokens": 50886,
-      "threads_publish_calls": 40
+      "llm_requests": 180,
+      "quota_pauses": 147
     },
-    "2027-01-02": {
-      "llm_input_tokens": 100323,
-      "quota_pauses": 0,
-      "llm_requests": 79,
-      "threads_read_calls": 167,
+    "2026-12-26": {
+      "llm_input_tokens": 196063,
       "llm_cache_hits": 0,
-      "llm_output_tokens": 14325,
-      "threads_publish_calls": 24
+      "threads_read_calls": 239,
+      "threads_publish_calls": 32,
+      "llm_output_tokens": 32054,
+      "llm_requests": 168,
+      "quota_pauses": 27
+    },
+    "2026-12-23": {
+      "llm_input_tokens": 305685,
+      "llm_cache_hits": 12,
+      "threads_read_calls": 100,
+      "threads_publish_calls": 26,
+      "llm_output_tokens": 79590,
+      "llm_requests": 259,
+      "quota_pauses": 466
     },
     "2026-12-21": {
       "llm_input_tokens": 201798,
-      "quota_pauses": 33,
-      "llm_requests": 151,
-      "threads_read_calls": 38,
       "llm_cache_hits": 50,
+      "threads_read_calls": 38,
+      "threads_publish_calls": 14,
       "llm_output_tokens": 38160,
-      "threads_publish_calls": 14
+      "llm_requests": 151,
+      "quota_pauses": 33
     },
     "2026-12-22": {
       "llm_input_tokens": 118275,
-      "quota_pauses": 0,
-      "llm_requests": 81,
-      "threads_read_calls": 85,
       "llm_cache_hits": 274,
+      "threads_read_calls": 85,
+      "threads_publish_calls": 28,
       "llm_output_tokens": 25930,
-      "threads_publish_calls": 28
+      "llm_requests": 81,
+      "quota_pauses": 0
+    },
+    "2026-12-31": {
+      "llm_input_tokens": 186409,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 196,
+      "threads_publish_calls": 40,
+      "llm_output_tokens": 35300,
+      "llm_requests": 164,
+      "quota_pauses": 0
+    },
+    "2026-12-24": {
+      "llm_input_tokens": 233310,
+      "llm_cache_hits": 0,
+      "threads_read_calls": 177,
+      "threads_publish_calls": 42,
+      "llm_output_tokens": 52380,
+      "llm_requests": 180,
+      "quota_pauses": 129
+    },
+    "2026-12-25": {
+      "llm_input_tokens": 238960,
+      "llm_cache_hits": 6,
+      "threads_read_calls": 285,
+      "threads_publish_calls": 45,
+      "llm_output_tokens": 38988,
+      "llm_requests": 180,
+      "quota_pauses": 56
     }
   },
   "llm_cache": {
@@ -8334,6 +8334,18 @@
     "e9e636e97627e22933c15c4dd09f801f": {
       "value": "{\"text\": \"Выпустили восьмую версию шрифта Maple Mono с округлыми углами и плавной настройкой толщины под любые экраны.\\n\\nПроект объединяет моноширинную сетку для кода и мягкий дизайн букв, снижающий утомляемость глаз при долгой работе. Набор уже доступен для установки.\\n\\nШрифт поддерживает настраиваемую вариативность веса от ультратонкого до жирного начертания.\", \"format\": \"how_it_works\", \"scores\": {\"relevance\": 5, \"credibility\": 8, \"interest\": 6, \"usefulness\": 7, \"naturalness\": 8}, \"reject_reason\": \"Тема относится к разработке ПО и шрифтам, а не к заявленным технологическим рубрикам инноваций (медицина, энергетика, космос, новые материалы и т.д.), низкая релевантность рубрике.\"}",
       "cached_at": "2027-01-02T12:46:13+00:00"
+    },
+    "3a0695b7792b7f049e8a2675604a1621": {
+      "value": "[\n  {\n    \"id\": \"7cf3603b08e8e403\",\n    \"accept\": false,\n    \"rubric\": \"innovations\",\n    \"significance\": 30,\n    \"interest\": 40,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это личное эссе/некролог, а не техническая или практическая новость об инновациях.\"\n  },\n  {\n    \"id\": \"63e1634ad0258505\",\n    \"accept\": true,\n    \"rubric\": \"ai_news\",\n    \"significance\": 75,\n    \"interest\": 88,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"\"\n  },\n  {\n    \"id\": \"c54be5c077bbe214\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 40,\n    \"interest\": 50,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Материал содержит упоминания негативных инцидентов и блокировок, что не подходит под формат позитивного медиа.\"\n  },\n  {\n    \"id\": \"590227c321a45a94\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 45,\n    \"interest\": 60,\n    \"evidence_level\": \"unverified\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Это личный эксперимент с мошенниками и ИИ-ассистентом, формат блог-поста, а не масштабная новость.\"\n  },\n  {\n    \"id\": \"aee094a20fbb8069\",\n    \"accept\": false,\n    \"rubric\": \"ai_news\",\n    \"significance\": 50,\n    \"interest\": 45,\n    \"evidence_level\": \"confirmed\",\n    \"caution_note\": \"\",\n    \"reject_reason\": \"Узкоспециализированный технический туториал/бенчмарк для IT-специалистов, малоинтересный широкой аудитории.\"\n  }\n]",
+      "cached_at": "2027-01-02T13:01:19+00:00"
+    },
+    "0261679a2520869c75bc7004a4ffaac5": {
+      "value": "{\"text\": \"Разработчик собрал полноценный градостроительный симулятор Q4 City за несколько часов с помощью Claude Code и модели Opus 5.6.\\n\\nСама игра занимает всего 1,8 МБ, а ещё около 10 МБ весит музыка от ElevenLabs. Текстуры и 3D-модели генерируются программно на устройстве игрока.\\n\\nНа эксперименты ушло 1,7 млрд токенов.\", \"format\": \"release_brief\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T13:01:25+00:00"
+    },
+    "c053f35b8ae122e7d3b3ddeff1fe8bbb": {
+      "value": "{\"approved\": true, \"is_fresh_event\": true, \"event_date\": \"2027-01-02\", \"medical_safe\": true, \"grammar_ok\": true, \"topic_tag\": \"Искусственный интеллект\", \"corrected_text\": \"Разработчик собрал градостроительный симулятор Q4 City за несколько часов с помощью Claude Code и модели Opus 5.6.\\n\\nСама игра занимает всего 1,8 МБ, а ещё 10 МБ весит музыка от ElevenLabs. Текстуры и 3D-модели генерируются программно на устройстве игрока. На эксперименты ушло 1,7 млрд токенов.\", \"scores\": {\"relevance\": 9, \"credibility\": 9, \"interest\": 9, \"usefulness\": 8, \"naturalness\": 9, \"grammar\": 10}, \"reject_reason\": \"\"}",
+      "cached_at": "2027-01-02T13:01:26+00:00"
     }
   },
   "gh_runs": {
@@ -8342,8 +8354,8 @@
       "estimated_minutes": 1004
     },
     "2027-01": {
-      "runs": 150,
-      "estimated_minutes": 150
+      "runs": 151,
+      "estimated_minutes": 151
     }
   }
 }
